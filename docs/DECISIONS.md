@@ -355,3 +355,14 @@ files and push it.
 Percentages now follow the app language rather than the macOS region, so the English interface shows
 "70.3%" on a Russian Mac. Debug builds accept `WORDWALK_DEBUG_WINDOW_SIZE=WxH` for screenshots of a
 fixed size.
+
+**D-047 · Downloadable build on GitHub Releases (owner's decision, 2026-12-07).** Visitors from the
+posts are learners, not developers, so the repo now offers `Wordwalk.dmg` on GitHub Releases next to
+the build-from-source steps. `scripts/release.sh` builds it from the published source. The release
+build is ad-hoc signed, not with the owner's personal team: a free team cannot notarize anyway, and an
+Apple Development certificate would put the owner's account details into a public file. Without
+notarization macOS blocks the first launch, so the README explains the one-time
+Privacy & Security → Open Anyway step. Apple silicon only, as before. The asset name stays
+`Wordwalk.dmg` so `releases/latest/download/Wordwalk.dmg` keeps working for later versions. From now on
+the public repo gets normal commits on top of "Wordwalk 1.0" (same changes as `main`, without CLAUDE.md
+and PROGRESS.md), so its published history is never rewritten.

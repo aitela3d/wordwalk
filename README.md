@@ -21,6 +21,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/aitela3d/wordwalk/releases/latest/download/Wordwalk.dmg"><img alt="Download Wordwalk for Mac" src="https://img.shields.io/badge/Download-Wordwalk%20for%20Mac-2EA043?style=for-the-badge&logo=apple&logoColor=white"></a><br>
+  <sub>Free · 12 MB · macOS 26+ on Apple silicon · <a href="#install">first launch steps</a></sub>
+</p>
+
+<p align="center">
   <img src="docs/hero.png" alt="Wordwalk Today screen with Biscuit the corgi, a 49-day streak and the Start Walk button">
 </p>
 
@@ -103,7 +108,24 @@ All content ships inside the app as static JSON. Nothing is generated or downloa
 
 ## Install
 
-Wordwalk is distributed as source. Building takes a few minutes.
+### Download
+
+You need a Mac with Apple silicon and macOS 26 or later.
+
+1. Download **[Wordwalk.dmg](https://github.com/aitela3d/wordwalk/releases/latest/download/Wordwalk.dmg)**
+   from the [latest release](https://github.com/aitela3d/wordwalk/releases/latest).
+2. Open it and drag **Wordwalk** into **Applications**.
+3. Open Wordwalk. The first time, macOS says it could not verify the app, because Wordwalk is a
+   free app that is not notarized by Apple. Click **Done**, then go to
+   **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the
+   message about Wordwalk. Confirm with your password or Touch ID.
+
+You only need to do this once. To update, download the new version and replace the app. Your
+progress stays in `~/Library/Application Support/Wordwalk/` and is not touched.
+
+### Build from source
+
+Building takes a few minutes.
 
 **Requirements:** a Mac with Apple silicon, macOS 26 or later, Xcode 27, and
 [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`).
