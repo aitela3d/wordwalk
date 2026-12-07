@@ -6,7 +6,9 @@
 
 <p align="center">
   <b>A native macOS app for learning English, from A1 to a confident B2.</b><br>
-  Built for Russian speakers. Free, fully offline, no account. With Biscuit the corgi.
+  Built for Russian speakers. Free, fully offline, no account. With Biscuit the corgi.<br>
+  <sub>Designed by me, built with Claude Code · <a href="#how-it-was-made">how it was made</a> ·
+  <a href="docs/wordwalk-facts.pdf">interesting facts (PDF)</a></sub>
 </p>
 
 <p align="center">
@@ -175,6 +177,20 @@ docs/DECISIONS.md    The log of every design decision
 
 Before every commit, `scripts/check.sh` runs the build (warnings are errors), all tests,
 `swift format lint`, the content validator and the String Catalog check.
+
+## How it was made
+
+I designed Wordwalk: the idea, a detailed spec ([SPEC.md](SPEC.md)) and the product decisions along
+the way. [Claude Code](https://claude.com/claude-code) (Claude Opus 5.5) built it phase by phase: the
+code, the tests and the learning content. Claude Sonnet 5.5 helpers wrote content batches in
+parallel, and a validator checked every batch before it went into the app. Every decision is logged
+with its reason in [docs/DECISIONS.md](docs/DECISIONS.md).
+
+It took about 5 hours of agent time and about 20 messages from me. The app itself has no AI inside:
+all content was prepared during development and ships as static files.
+
+The numbers behind it (time, cost, code and content) are in
+**[Interesting facts about Wordwalk (PDF)](docs/wordwalk-facts.pdf)**.
 
 ## Credits
 

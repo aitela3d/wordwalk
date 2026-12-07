@@ -366,3 +366,9 @@ Privacy & Security → Open Anyway step. Apple silicon only, as before. The asse
 `Wordwalk.dmg` so `releases/latest/download/Wordwalk.dmg` keeps working for later versions. From now on
 the public repo gets normal commits on top of "Wordwalk 1.0" (same changes as `main`, without CLAUDE.md
 and PROGRESS.md), so its published history is never rewritten.
+
+**D-048 · Open about how the app was made (owner's decision, 2026-12-07).** The README now says
+plainly that the owner designed Wordwalk (idea, spec, product decisions) and Claude Code built it, and
+links an English "interesting facts" PDF (`docs/wordwalk-facts.pdf`, also attached to the v1.0.0
+release) with the time, cost, code and content numbers. The same framing goes into the social posts.
+The app itself still has no AI and makes no network calls.
