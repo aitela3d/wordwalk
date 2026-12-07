@@ -1,0 +1,2081 @@
+{
+ "batch": 43,
+ "items": [
+  {
+   "id": "w.formula",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "формула",
+     "hint": "в математике, химии"
+    },
+    {
+     "ru": "рецепт, способ",
+     "hint": "путь к успеху"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a math formula",
+     "ru": "математическая формула"
+    },
+    {
+     "en": "a formula for success",
+     "ru": "рецепт успеха"
+    },
+    {
+     "en": "a chemical formula",
+     "ru": "химическая формула"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 290789,
+     "ru_id": 3699023
+    },
+    {
+     "en_id": 299919,
+     "ru_id": 13357637
+    }
+   ]
+  },
+  {
+   "id": "w.alter",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "изменять, менять",
+     "hint": "немного, формально"
+    },
+    {
+     "ru": "переделывать",
+     "hint": "одежду по размеру"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "alter plans",
+     "ru": "менять планы"
+    },
+    {
+     "en": "alter a dress",
+     "ru": "переделать платье"
+    },
+    {
+     "en": "alter course",
+     "ru": "изменить курс"
+    }
+   ],
+   "synonyms": [
+    "change"
+   ],
+   "examples": [
+    {
+     "en_id": 313382,
+     "ru_id": 4758460
+    },
+    {
+     "en_id": 6359658,
+     "ru_id": 7104390
+    }
+   ]
+  },
+  {
+   "id": "w.perceive",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "воспринимать",
+     "hint": "видеть и понимать по-своему"
+    },
+    {
+     "ru": "замечать, ощущать",
+     "hint": "органами чувств"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "perceive a threat",
+     "ru": "воспринимать как угрозу"
+    },
+    {
+     "en": "perceived as",
+     "ru": "восприниматься как"
+    },
+    {
+     "en": "perceive a difference",
+     "ru": "заметить разницу"
+    }
+   ],
+   "synonyms": [
+    "see"
+   ],
+   "examples": [
+    {
+     "en": "She is perceived as a strong leader.",
+     "ru": "Её воспринимают как сильного лидера."
+    },
+    {
+     "en_id": 777279,
+     "ru_id": 777280
+    }
+   ]
+  },
+  {
+   "id": "w.routine",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "распорядок, рутина",
+     "hint": "то, что делаешь каждый день"
+    },
+    {
+     "ru": "обычный, плановый",
+     "hint": "повторяющийся, не особенный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "daily routine",
+     "ru": "распорядок дня"
+    },
+    {
+     "en": "a morning routine",
+     "ru": "утренний распорядок"
+    },
+    {
+     "en": "a routine check",
+     "ru": "плановая проверка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5657254,
+     "ru_id": 6954003
+    },
+    {
+     "en_id": 10094605,
+     "ru_id": 10094619
+    }
+   ]
+  },
+  {
+   "id": "w.sink",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тонуть, опускаться",
+     "hint": "в воде, в грязи"
+    },
+    {
+     "ru": "раковина",
+     "hint": "на кухне, в ванной"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sink to the bottom",
+     "ru": "опуститься на дно"
+    },
+    {
+     "en": "the ship sank",
+     "ru": "корабль затонул"
+    },
+    {
+     "en": "a kitchen sink",
+     "ru": "кухонная раковина"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2244929,
+     "ru_id": 3054660
+    },
+    {
+     "en_id": 6593349,
+     "ru_id": 13625001
+    }
+   ]
+  },
+  {
+   "id": "w.stare",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "пристально смотреть, пялиться",
+     "hint": "долго, не отводя глаз"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "stare at",
+     "ru": "пялиться на"
+    },
+    {
+     "en": "stare at the screen",
+     "ru": "смотреть на экран"
+    },
+    {
+     "en": "stare into space",
+     "ru": "смотреть в пустоту"
+    }
+   ],
+   "synonyms": [
+    "gaze"
+   ],
+   "examples": [
+    {
+     "en_id": 2322740,
+     "ru_id": 13752821
+    },
+    {
+     "en_id": 1495805,
+     "ru_id": 3648553
+    }
+   ]
+  },
+  {
+   "id": "w.anymore",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "больше (не)",
+     "hint": "в отрицании: уже не"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "not anymore",
+     "ru": "уже нет"
+    },
+    {
+     "en": "don't live here anymore",
+     "ru": "больше здесь не живу"
+    },
+    {
+     "en": "can't do it anymore",
+     "ru": "больше не могу"
+    }
+   ],
+   "synonyms": [
+    "any longer"
+   ],
+   "examples": [
+    {
+     "en_id": 1421553,
+     "ru_id": 6396147
+    },
+    {
+     "en_id": 1813905,
+     "ru_id": 2567895
+    }
+   ]
+  },
+  {
+   "id": "w.hero",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "герой",
+     "hint": "храбрый человек, спасает других"
+    },
+    {
+     "ru": "главный герой",
+     "hint": "в книге, фильме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a national hero",
+     "ru": "национальный герой"
+    },
+    {
+     "en": "a real hero",
+     "ru": "настоящий герой"
+    },
+    {
+     "en": "the hero of the story",
+     "ru": "герой истории"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2049763,
+     "ru_id": 2652867
+    },
+    {
+     "en_id": 3594749,
+     "ru_id": 3598982
+    }
+   ]
+  },
+  {
+   "id": "w.supporter",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сторонник",
+     "hint": "поддерживает идею, человека"
+    },
+    {
+     "ru": "болельщик",
+     "hint": "спортивной команды"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a strong supporter",
+     "ru": "убеждённый сторонник"
+    },
+    {
+     "en": "football supporters",
+     "ru": "футбольные болельщики"
+    },
+    {
+     "en": "supporters of the plan",
+     "ru": "сторонники плана"
+    }
+   ],
+   "synonyms": [
+    "backer"
+   ],
+   "examples": [
+    {
+     "en_id": 5752079,
+     "ru_id": 6775316
+    },
+    {
+     "en": "She is a strong supporter of our plan.",
+     "ru": "Она активно поддерживает наш план."
+    }
+   ]
+  },
+  {
+   "id": "w.convert",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "преобразовывать, переводить",
+     "hint": "из одной формы в другую"
+    },
+    {
+     "ru": "обращать",
+     "hint": "в другую веру"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "convert miles to kilometers",
+     "ru": "перевести мили в километры"
+    },
+    {
+     "en": "convert a file",
+     "ru": "преобразовать файл"
+    },
+    {
+     "en": "convert into",
+     "ru": "превратить в"
+    }
+   ],
+   "synonyms": [
+    "change"
+   ],
+   "examples": [
+    {
+     "en": "Can you convert miles to kilometers?",
+     "ru": "Ты можешь перевести мили в километры?"
+    },
+    {
+     "en": "We converted the garage into a room.",
+     "ru": "Мы переделали гараж в комнату."
+    }
+   ]
+  },
+  {
+   "id": "w.steady",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "устойчивый, твёрдый",
+     "hint": "не шатается, не дрожит"
+    },
+    {
+     "ru": "постоянный, стабильный",
+     "hint": "о работе, темпе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a steady job",
+     "ru": "постоянная работа"
+    },
+    {
+     "en": "a steady hand",
+     "ru": "твёрдая рука"
+    },
+    {
+     "en": "at a steady pace",
+     "ru": "ровным темпом"
+    }
+   ],
+   "synonyms": [
+    "stable"
+   ],
+   "examples": [
+    {
+     "en_id": 3060846,
+     "ru_id": 3060847
+    },
+    {
+     "en_id": 10577869,
+     "ru_id": 11238047
+    }
+   ]
+  },
+  {
+   "id": "w.meter",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "метр",
+     "hint": "единица длины"
+    },
+    {
+     "ru": "счётчик",
+     "hint": "газа, воды, парковки"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "one meter long",
+     "ru": "длиной в один метр"
+    },
+    {
+     "en": "read the meter",
+     "ru": "снять показания счётчика"
+    },
+    {
+     "en": "a parking meter",
+     "ru": "паркомат"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2848012,
+     "ru_id": 7354867
+    },
+    {
+     "en_id": 31847,
+     "ru_id": 5802647
+    }
+   ]
+  },
+  {
+   "id": "w.truck",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "грузовик",
+     "hint": "большая машина для грузов"
+    },
+    {
+     "ru": "пикап",
+     "hint": "с открытым кузовом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a truck driver",
+     "ru": "водитель грузовика"
+    },
+    {
+     "en": "a pickup truck",
+     "ru": "пикап"
+    },
+    {
+     "en": "load a truck",
+     "ru": "загрузить грузовик"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7240905,
+     "ru_id": 7340233
+    },
+    {
+     "en_id": 10152310,
+     "ru_id": 10152318
+    }
+   ]
+  },
+  {
+   "id": "w.nose",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "нос",
+     "hint": "часть лица"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a runny nose",
+     "ru": "насморк"
+    },
+    {
+     "en": "blow your nose",
+     "ru": "высморкаться"
+    },
+    {
+     "en": "a big nose",
+     "ru": "большой нос"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2505852,
+     "ru_id": 3375222
+    },
+    {
+     "en_id": 8502469,
+     "ru_id": 8538963
+    }
+   ]
+  },
+  {
+   "id": "w.beside",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "рядом с, около",
+     "hint": "по соседству"
+    },
+    {
+     "ru": "по сравнению с",
+     "hint": "в сравнении"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sit beside me",
+     "ru": "сидеть рядом со мной"
+    },
+    {
+     "en": "beside the window",
+     "ru": "у окна"
+    },
+    {
+     "en": "beside the point",
+     "ru": "не по делу"
+    }
+   ],
+   "synonyms": [
+    "next to"
+   ],
+   "examples": [
+    {
+     "en": "The dog is sleeping beside the bed.",
+     "ru": "Собака спит рядом с кроватью."
+    },
+    {
+     "en_id": 250562,
+     "ru_id": 7497575
+    }
+   ]
+  },
+  {
+   "id": "w.sail",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "плыть, ходить под парусом",
+     "hint": "на корабле, яхте"
+    },
+    {
+     "ru": "парус",
+     "hint": "ткань на мачте"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sail around the world",
+     "ru": "плыть вокруг света"
+    },
+    {
+     "en": "set sail",
+     "ru": "отплыть"
+    },
+    {
+     "en": "a white sail",
+     "ru": "белый парус"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 273400,
+     "ru_id": 4855721
+    },
+    {
+     "en_id": 282775,
+     "ru_id": 2306291
+    }
+   ]
+  },
+  {
+   "id": "w.disaster",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "катастрофа, бедствие",
+     "hint": "очень плохое событие"
+    },
+    {
+     "ru": "провал, фиаско",
+     "hint": "когда всё прошло ужасно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a natural disaster",
+     "ru": "стихийное бедствие"
+    },
+    {
+     "en": "a complete disaster",
+     "ru": "полная катастрофа"
+    },
+    {
+     "en": "avoid a disaster",
+     "ru": "избежать катастрофы"
+    }
+   ],
+   "synonyms": [
+    "catastrophe"
+   ],
+   "examples": [
+    {
+     "en_id": 2199188,
+     "ru_id": 2836559
+    },
+    {
+     "en": "The dinner was a disaster.",
+     "ru": "Ужин был полным провалом."
+    }
+   ]
+  },
+  {
+   "id": "w.pace",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "темп, скорость",
+     "hint": "с какой скоростью что-то делаешь"
+    },
+    {
+     "ru": "шаг",
+     "hint": "при ходьбе"
+    },
+    {
+     "ru": "ходить взад-вперёд",
+     "hint": "нервничая"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at my own pace",
+     "ru": "в своём темпе"
+    },
+    {
+     "en": "keep pace with",
+     "ru": "не отставать от"
+    },
+    {
+     "en": "a fast pace",
+     "ru": "быстрый темп"
+    }
+   ],
+   "synonyms": [
+    "speed",
+    "rate"
+   ],
+   "examples": [
+    {
+     "en_id": 250422,
+     "ru_id": 10425132
+    },
+    {
+     "en_id": 12186146,
+     "ru_id": 12186147
+    }
+   ]
+  },
+  {
+   "id": "w.heavily",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "сильно, очень",
+     "hint": "в большой степени"
+    },
+    {
+     "ru": "тяжело",
+     "hint": "о дыхании, шагах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "rain heavily",
+     "ru": "идёт сильный дождь"
+    },
+    {
+     "en": "heavily damaged",
+     "ru": "сильно повреждён"
+    },
+    {
+     "en": "depend heavily on",
+     "ru": "сильно зависеть от"
+    }
+   ],
+   "synonyms": [
+    "greatly"
+   ],
+   "examples": [
+    {
+     "en_id": 48310,
+     "ru_id": 740319
+    },
+    {
+     "en": "It rained heavily all night.",
+     "ru": "Всю ночь шёл сильный дождь."
+    }
+   ]
+  },
+  {
+   "id": "w.devote",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "посвящать",
+     "hint": "время, жизнь, силы чему-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "devote time to",
+     "ru": "уделять время"
+    },
+    {
+     "en": "devote your life to",
+     "ru": "посвятить жизнь"
+    },
+    {
+     "en": "devoted to",
+     "ru": "преданный"
+    }
+   ],
+   "synonyms": [
+    "dedicate"
+   ],
+   "examples": [
+    {
+     "en_id": 312740,
+     "ru_id": 3406607
+    },
+    {
+     "en_id": 301107,
+     "ru_id": 446997
+    }
+   ]
+  },
+  {
+   "id": "w.terrorist",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "террорист",
+     "hint": "человек, который сеет страх"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a terrorist attack",
+     "ru": "теракт"
+    },
+    {
+     "en": "a terrorist group",
+     "ru": "террористическая группа"
+    },
+    {
+     "en": "a suspected terrorist",
+     "ru": "подозреваемый в терроризме"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5851579,
+     "ru_id": 6321608
+    },
+    {
+     "en_id": 1542534,
+     "ru_id": 5501064
+    }
+   ]
+  },
+  {
+   "id": "w.justify",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "оправдывать",
+     "hint": "объяснять, что это правильно"
+    },
+    {
+     "ru": "обосновывать",
+     "hint": "решение, расходы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "justify the cost",
+     "ru": "оправдать расходы"
+    },
+    {
+     "en": "justify a decision",
+     "ru": "обосновать решение"
+    },
+    {
+     "en": "hard to justify",
+     "ru": "трудно оправдать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11742599,
+     "ru_id": 11742638
+    },
+    {
+     "en_id": 26656,
+     "ru_id": 468680
+    }
+   ]
+  },
+  {
+   "id": "w.vital",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "жизненно важный",
+     "hint": "абсолютно необходимый"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "of vital importance",
+     "ru": "жизненной важности"
+    },
+    {
+     "en": "vital information",
+     "ru": "важнейшая информация"
+    },
+    {
+     "en": "play a vital role",
+     "ru": "играть важнейшую роль"
+    }
+   ],
+   "synonyms": [
+    "essential",
+    "crucial"
+   ],
+   "examples": [
+    {
+     "en_id": 12473825,
+     "ru_id": 14053257
+    },
+    {
+     "en_id": 3596982,
+     "ru_id": 3599120
+    }
+   ]
+  },
+  {
+   "id": "w.fascinate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "очаровывать, увлекать",
+     "hint": "очень интересовать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fascinated by",
+     "ru": "увлечённый чем-то"
+    },
+    {
+     "en": "a fascinating story",
+     "ru": "увлекательная история"
+    },
+    {
+     "en": "fascinate children",
+     "ru": "увлекать детей"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 12597526,
+     "ru_id": 12597508
+    },
+    {
+     "en_id": 13809032,
+     "ru_id": 13809033
+    }
+   ]
+  },
+  {
+   "id": "w.external",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "внешний",
+     "hint": "снаружи, не внутри"
+    },
+    {
+     "ru": "посторонний",
+     "hint": "не из вашей группы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an external drive",
+     "ru": "внешний диск"
+    },
+    {
+     "en": "external help",
+     "ru": "посторонняя помощь"
+    },
+    {
+     "en": "external factors",
+     "ru": "внешние факторы"
+    }
+   ],
+   "synonyms": [
+    "outside",
+    "outer"
+   ],
+   "examples": [
+    {
+     "en_id": 21846,
+     "ru_id": 2912167
+    },
+    {
+     "en_id": 9670122,
+     "ru_id": 3477161
+    }
+   ]
+  },
+  {
+   "id": "w.spare",
+   "pos": [
+    "adjective",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "запасной",
+     "hint": "на случай, если понадобится"
+    },
+    {
+     "ru": "свободный",
+     "hint": "о времени, не занятом делами"
+    },
+    {
+     "ru": "уделять",
+     "hint": "время кому-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a spare key",
+     "ru": "запасной ключ"
+    },
+    {
+     "en": "spare time",
+     "ru": "свободное время"
+    },
+    {
+     "en": "a spare tire",
+     "ru": "запасное колесо"
+    }
+   ],
+   "synonyms": [
+    "extra"
+   ],
+   "examples": [
+    {
+     "en": "Do you have a spare key?",
+     "ru": "У тебя есть запасной ключ?"
+    },
+    {
+     "en_id": 6351261,
+     "ru_id": 6580589
+    }
+   ]
+  },
+  {
+   "id": "w.whenever",
+   "pos": [
+    "conjunction",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "всякий раз, когда",
+     "hint": "каждый раз"
+    },
+    {
+     "ru": "когда угодно",
+     "hint": "в любое время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "whenever you want",
+     "ru": "когда захочешь"
+    },
+    {
+     "en": "whenever possible",
+     "ru": "когда возможно"
+    },
+    {
+     "en": "whenever you like",
+     "ru": "когда тебе угодно"
+    }
+   ],
+   "synonyms": [
+    "any time"
+   ],
+   "examples": [
+    {
+     "en_id": 66197,
+     "ru_id": 11276356
+    },
+    {
+     "en_id": 13339015,
+     "ru_id": 13336283
+    }
+   ]
+  },
+  {
+   "id": "w.depression",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "депрессия",
+     "hint": "болезнь, сильная грусть"
+    },
+    {
+     "ru": "спад, кризис",
+     "hint": "в экономике"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "suffer from depression",
+     "ru": "страдать от депрессии"
+    },
+    {
+     "en": "deal with depression",
+     "ru": "справляться с депрессией"
+    },
+    {
+     "en": "the Great Depression",
+     "ru": "Великая депрессия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8790521,
+     "ru_id": 6794132
+    },
+    {
+     "en_id": 8338175,
+     "ru_id": 13055167
+    }
+   ]
+  },
+  {
+   "id": "w.guilty",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "виноватый",
+     "hint": "чувствуешь вину"
+    },
+    {
+     "ru": "виновный",
+     "hint": "в суде, в преступлении"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "feel guilty",
+     "ru": "чувствовать вину"
+    },
+    {
+     "en": "find someone guilty",
+     "ru": "признать виновным"
+    },
+    {
+     "en": "plead guilty",
+     "ru": "признать вину"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2396178,
+     "ru_id": 13518649
+    },
+    {
+     "en_id": 471363,
+     "ru_id": 6561651
+    }
+   ]
+  },
+  {
+   "id": "w.underlie",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "лежать в основе",
+     "hint": "быть основой или причиной"
+    },
+    {
+     "ru": "основной, скрытый",
+     "hint": "о причине, проблеме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the underlying cause",
+     "ru": "основная причина"
+    },
+    {
+     "en": "an underlying problem",
+     "ru": "скрытая проблема"
+    },
+    {
+     "en": "underlie a theory",
+     "ru": "лежать в основе теории"
+    }
+   ],
+   "synonyms": [
+    "form the basis of"
+   ],
+   "examples": [
+    {
+     "en": "A simple idea underlies this plan.",
+     "ru": "В основе этого плана лежит простая идея."
+    },
+    {
+     "en": "The underlying cause is stress.",
+     "ru": "Основная причина — стресс."
+    }
+   ]
+  },
+  {
+   "id": "w.mom",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мама",
+     "hint": "неформально о матери"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "my mom",
+     "ru": "моя мама"
+    },
+    {
+     "en": "mom and dad",
+     "ru": "мама и папа"
+    },
+    {
+     "en": "call mom",
+     "ru": "позвонить маме"
+    }
+   ],
+   "synonyms": [
+    "mother"
+   ],
+   "examples": [
+    {
+     "en_id": 2819542,
+     "ru_id": 3542571
+    },
+    {
+     "en_id": 3938398,
+     "ru_id": 3938409
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.distinction",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "различие",
+     "hint": "разница между вещами"
+    },
+    {
+     "ru": "отличие, почётная оценка",
+     "hint": "окончить с отличием"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make a distinction",
+     "ru": "проводить различие"
+    },
+    {
+     "en": "a clear distinction",
+     "ru": "чёткое различие"
+    },
+    {
+     "en": "graduate with distinction",
+     "ru": "окончить с отличием"
+    }
+   ],
+   "synonyms": [
+    "difference"
+   ],
+   "examples": [
+    {
+     "en_id": 249707,
+     "ru_id": 3449825
+    },
+    {
+     "en_id": 2267461,
+     "ru_id": 10051855
+    }
+   ]
+  },
+  {
+   "id": "w.satisfaction",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "удовлетворение",
+     "hint": "приятное чувство от сделанного"
+    },
+    {
+     "ru": "удовлетворённость",
+     "hint": "клиентов, работой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "job satisfaction",
+     "ru": "удовлетворённость работой"
+    },
+    {
+     "en": "customer satisfaction",
+     "ru": "удовлетворённость клиентов"
+    },
+    {
+     "en": "with satisfaction",
+     "ru": "с удовлетворением"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11720048,
+     "ru_id": 11720057
+    },
+    {
+     "en": "Customer satisfaction is very important.",
+     "ru": "Удовлетворённость клиентов очень важна."
+    }
+   ]
+  },
+  {
+   "id": "w.incorporate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "включать",
+     "hint": "делать частью чего-то"
+    },
+    {
+     "ru": "учитывать",
+     "hint": "отзывы, пожелания"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "incorporate ideas",
+     "ru": "включить идеи"
+    },
+    {
+     "en": "incorporate into",
+     "ru": "включить в состав"
+    },
+    {
+     "en": "incorporate feedback",
+     "ru": "учесть отзывы"
+    }
+   ],
+   "synonyms": [
+    "include"
+   ],
+   "examples": [
+    {
+     "en_id": 5134251,
+     "ru_id": 10935314
+    },
+    {
+     "en": "We incorporated your ideas into the plan.",
+     "ru": "Мы включили ваши идеи в план."
+    }
+   ]
+  },
+  {
+   "id": "w.pour",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "лить, наливать",
+     "hint": "жидкость из ёмкости"
+    },
+    {
+     "ru": "лить как из ведра",
+     "hint": "о сильном дожде"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pour water",
+     "ru": "налить воду"
+    },
+    {
+     "en": "pour tea",
+     "ru": "налить чай"
+    },
+    {
+     "en": "pour down",
+     "ru": "лить как из ведра"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7382870,
+     "ru_id": 7955771
+    },
+    {
+     "en_id": 8582077,
+     "ru_id": 8582292
+    }
+   ]
+  },
+  {
+   "id": "w.sweep",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "подметать",
+     "hint": "веником, щёткой"
+    },
+    {
+     "ru": "прокатываться, охватывать",
+     "hint": "о моде, волне"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sweep the floor",
+     "ru": "подметать пол"
+    },
+    {
+     "en": "sweep the room",
+     "ru": "подмести комнату"
+    },
+    {
+     "en": "sweep away",
+     "ru": "смести"
+    }
+   ],
+   "synonyms": [
+    "brush"
+   ],
+   "examples": [
+    {
+     "en_id": 3100884,
+     "ru_id": 4794225
+    },
+    {
+     "en_id": 10726999,
+     "ru_id": 4549935
+    }
+   ]
+  },
+  {
+   "id": "w.obligation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "обязанность, долг",
+     "hint": "то, что надо сделать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a legal obligation",
+     "ru": "юридическая обязанность"
+    },
+    {
+     "en": "have an obligation to",
+     "ru": "быть обязанным"
+    },
+    {
+     "en": "no obligation",
+     "ru": "без обязательств"
+    }
+   ],
+   "synonyms": [
+    "duty"
+   ],
+   "examples": [
+    {
+     "en_id": 2539321,
+     "ru_id": 3958341
+    },
+    {
+     "en_id": 5903208,
+     "ru_id": 6995880
+    }
+   ]
+  },
+  {
+   "id": "w.sir",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сэр, господин",
+     "hint": "вежливое обращение к мужчине"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "yes, sir",
+     "ru": "да, сэр"
+    },
+    {
+     "en": "excuse me, sir",
+     "ru": "простите, сэр"
+    },
+    {
+     "en": "thank you, sir",
+     "ru": "спасибо, сэр"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1493518,
+     "ru_id": 1607556
+    },
+    {
+     "en_id": 3938435,
+     "ru_id": 6481832
+    }
+   ]
+  },
+  {
+   "id": "w.evaluate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "оценивать",
+     "hint": "обдумать и сделать вывод"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "evaluate results",
+     "ru": "оценить результаты"
+    },
+    {
+     "en": "evaluate a plan",
+     "ru": "оценить план"
+    },
+    {
+     "en": "evaluate a student",
+     "ru": "оценить ученика"
+    }
+   ],
+   "synonyms": [
+    "assess"
+   ],
+   "examples": [
+    {
+     "en_id": 285213,
+     "ru_id": 9830913
+    },
+    {
+     "en": "The teacher will evaluate our work.",
+     "ru": "Учитель оценит нашу работу."
+    }
+   ]
+  },
+  {
+   "id": "w.anger",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "гнев, злость",
+     "hint": "сильное чувство"
+    },
+    {
+     "ru": "злить, сердить",
+     "hint": "вызывать гнев"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hold back anger",
+     "ru": "сдержать гнев"
+    },
+    {
+     "en": "in anger",
+     "ru": "в гневе"
+    },
+    {
+     "en": "anger management",
+     "ru": "управление гневом"
+    }
+   ],
+   "synonyms": [
+    "rage"
+   ],
+   "examples": [
+    {
+     "en_id": 301882,
+     "ru_id": 2661531
+    },
+    {
+     "en_id": 315961,
+     "ru_id": 424152
+    }
+   ]
+  },
+  {
+   "id": "w.pub",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "паб",
+     "hint": "место с пивом и едой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to the pub",
+     "ru": "пойти в паб"
+    },
+    {
+     "en": "a local pub",
+     "ru": "местный паб"
+    },
+    {
+     "en": "pub food",
+     "ru": "еда в пабе"
+    }
+   ],
+   "synonyms": [
+    "bar"
+   ],
+   "examples": [
+    {
+     "en_id": 719447,
+     "ru_id": 1498897
+    },
+    {
+     "en_id": 3121874,
+     "ru_id": 9528779
+    }
+   ]
+  },
+  {
+   "id": "w.perception",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "восприятие",
+     "hint": "как видишь и понимаешь"
+    },
+    {
+     "ru": "представление, мнение",
+     "hint": "о ком-то или чём-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "public perception",
+     "ru": "общественное мнение"
+    },
+    {
+     "en": "change perception",
+     "ru": "изменить восприятие"
+    },
+    {
+     "en": "depth perception",
+     "ru": "восприятие глубины"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 10579615,
+     "ru_id": 10579610
+    },
+    {
+     "en_id": 5780448,
+     "ru_id": 5780491
+    }
+   ]
+  },
+  {
+   "id": "w.naturally",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "естественно, непринуждённо",
+     "hint": "без притворства"
+    },
+    {
+     "ru": "от природы",
+     "hint": "с рождения"
+    },
+    {
+     "ru": "конечно, разумеется",
+     "hint": "как и ожидалось"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "act naturally",
+     "ru": "вести себя естественно"
+    },
+    {
+     "en": "come naturally",
+     "ru": "даваться легко"
+    },
+    {
+     "en": "naturally curly hair",
+     "ru": "вьющиеся от природы волосы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 6547983,
+     "ru_id": 6553441
+    },
+    {
+     "en_id": 4211825,
+     "ru_id": 10805868
+    }
+   ]
+  },
+  {
+   "id": "w.currency",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "валюта",
+     "hint": "деньги страны"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "foreign currency",
+     "ru": "иностранная валюта"
+    },
+    {
+     "en": "local currency",
+     "ru": "местная валюта"
+    },
+    {
+     "en": "exchange currency",
+     "ru": "обменять валюту"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11900886,
+     "ru_id": 11900889
+    },
+    {
+     "en_id": 12440134,
+     "ru_id": 11122359
+    }
+   ]
+  },
+  {
+   "id": "w.database",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "база данных",
+     "hint": "информация в компьютере"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a large database",
+     "ru": "большая база данных"
+    },
+    {
+     "en": "update the database",
+     "ru": "обновить базу данных"
+    },
+    {
+     "en": "a customer database",
+     "ru": "база клиентов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1359538,
+     "ru_id": 4898322
+    },
+    {
+     "en_id": 6582755,
+     "ru_id": 13625006
+    }
+   ]
+  },
+  {
+   "id": "w.initially",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "сначала, изначально",
+     "hint": "в самом начале"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "initially planned",
+     "ru": "изначально запланированный"
+    },
+    {
+     "en": "initially thought",
+     "ru": "сначала думал"
+    },
+    {
+     "en": "initially, it was",
+     "ru": "поначалу это было"
+    }
+   ],
+   "synonyms": [
+    "at first",
+    "originally"
+   ],
+   "examples": [
+    {
+     "en_id": 8887862,
+     "ru_id": 8891925
+    },
+    {
+     "en_id": 1493356,
+     "ru_id": 3771340
+    }
+   ]
+  },
+  {
+   "id": "w.territory",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "территория",
+     "hint": "земля страны или человека"
+    },
+    {
+     "ru": "участок животного",
+     "hint": "который зверь защищает"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "enemy territory",
+     "ru": "вражеская территория"
+    },
+    {
+     "en": "mark territory",
+     "ru": "метить территорию"
+    },
+    {
+     "en": "new territory",
+     "ru": "неизведанная область"
+    }
+   ],
+   "synonyms": [
+    "land",
+    "area"
+   ],
+   "examples": [
+    {
+     "en_id": 4661215,
+     "ru_id": 2792574
+    },
+    {
+     "en_id": 7446391,
+     "ru_id": 10311128
+    }
+   ]
+  },
+  {
+   "id": "w.stream",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ручей, речка",
+     "hint": "маленькая река"
+    },
+    {
+     "ru": "поток",
+     "hint": "людей, воды, данных"
+    },
+    {
+     "ru": "смотреть онлайн",
+     "hint": "видео, музыку в интернете"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a small stream",
+     "ru": "небольшой ручей"
+    },
+    {
+     "en": "a live stream",
+     "ru": "прямая трансляция"
+    },
+    {
+     "en": "stream a movie",
+     "ru": "смотреть фильм онлайн"
+    }
+   ],
+   "synonyms": [
+    "brook"
+   ],
+   "examples": [
+    {
+     "en_id": 250502,
+     "ru_id": 447963
+    },
+    {
+     "en_id": 3060934,
+     "ru_id": 3060935
+    }
+   ]
+  },
+  {
+   "id": "w.rarely",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "редко",
+     "hint": "почти никогда"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "rarely see",
+     "ru": "редко видеть"
+    },
+    {
+     "en": "very rarely",
+     "ru": "очень редко"
+    },
+    {
+     "en": "rarely happens",
+     "ru": "редко случается"
+    }
+   ],
+   "synonyms": [
+    "seldom"
+   ],
+   "examples": [
+    {
+     "en_id": 256656,
+     "ru_id": 6970694
+    },
+    {
+     "en_id": 9195720,
+     "ru_id": 7133897
+    }
+   ]
+  },
+  {
+   "id": "w.height",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "высота",
+     "hint": "здания, горы"
+    },
+    {
+     "ru": "рост",
+     "hint": "человека"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the same height",
+     "ru": "одинаковая высота"
+    },
+    {
+     "en": "height and weight",
+     "ru": "рост и вес"
+    },
+    {
+     "en": "a fear of heights",
+     "ru": "боязнь высоты"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8869495,
+     "ru_id": 14074686
+    },
+    {
+     "en_id": 1456814,
+     "ru_id": 1510404
+    }
+   ]
+  }
+ ]
+}

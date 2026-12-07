@@ -1,0 +1,2126 @@
+{
+ "batch": 1,
+ "items": [
+  {
+   "id": "w.the",
+   "pos": [
+    "article"
+   ],
+   "meanings": [
+    {
+     "ru": "определённый артикль",
+     "hint": "тот самый, известный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the same",
+     "ru": "то же самое"
+    },
+    {
+     "en": "the best",
+     "ru": "лучший"
+    },
+    {
+     "en": "in the morning",
+     "ru": "утром"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The book is on the table.",
+     "ru": "Книга лежит на столе."
+    },
+    {
+     "en": "Please close the door.",
+     "ru": "Пожалуйста, закрой дверь."
+    }
+   ]
+  },
+  {
+   "id": "w.be",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "быть, являться",
+     "hint": "связка: Он врач; Мы дома"
+    },
+    {
+     "ru": "находиться",
+     "hint": "быть в каком-то месте"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "be careful",
+     "ru": "быть осторожным"
+    },
+    {
+     "en": "be late",
+     "ru": "опаздывать"
+    },
+    {
+     "en": "be at home",
+     "ru": "быть дома"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I am at home.",
+     "ru": "Я дома."
+    },
+    {
+     "en": "They are very kind.",
+     "ru": "Они очень добрые."
+    }
+   ]
+  },
+  {
+   "id": "w.and",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "и, а",
+     "hint": "соединяет слова и части фразы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "black and white",
+     "ru": "чёрно-белый"
+    },
+    {
+     "en": "and so on",
+     "ru": "и так далее"
+    },
+    {
+     "en": "bread and butter",
+     "ru": "хлеб с маслом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I like tea and coffee.",
+     "ru": "Я люблю чай и кофе."
+    },
+    {
+     "en": "Come here and sit down.",
+     "ru": "Иди сюда и садись."
+    }
+   ]
+  },
+  {
+   "id": "w.of",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "предлог принадлежности",
+     "hint": "the name of the street: название улицы"
+    },
+    {
+     "ru": "из, состоящий из",
+     "hint": "состав, наполнение: a cup of tea"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a cup of tea",
+     "ru": "чашка чая"
+    },
+    {
+     "en": "a lot of",
+     "ru": "много"
+    },
+    {
+     "en": "one of them",
+     "ru": "один из них"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "What is the name of this street?",
+     "ru": "Как называется эта улица?"
+    },
+    {
+     "en": "I drink a cup of tea every morning.",
+     "ru": "Каждое утро я пью чашку чая."
+    }
+   ]
+  },
+  {
+   "id": "w.to",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "к, в, до",
+     "hint": "направление: go to school"
+    },
+    {
+     "ru": "частица инфинитива",
+     "hint": "to go, to eat: перед глаголом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to school",
+     "ru": "ходить в школу"
+    },
+    {
+     "en": "talk to a friend",
+     "ru": "поговорить с другом"
+    },
+    {
+     "en": "want to go",
+     "ru": "хотеть пойти"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "We go to school by bus.",
+     "ru": "Мы ездим в школу на автобусе."
+    },
+    {
+     "en": "I want to learn English.",
+     "ru": "Я хочу выучить английский."
+    }
+   ]
+  },
+  {
+   "id": "w.a",
+   "pos": [
+    "article"
+   ],
+   "meanings": [
+    {
+     "ru": "неопределённый артикль",
+     "hint": "один из многих; an — перед гласной"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a lot",
+     "ru": "много"
+    },
+    {
+     "en": "have a look",
+     "ru": "взглянуть"
+    },
+    {
+     "en": "a cup of coffee",
+     "ru": "чашка кофе"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I have a dog.",
+     "ru": "У меня есть собака."
+    },
+    {
+     "en": "She eats an apple every day.",
+     "ru": "Она каждый день ест яблоко."
+    }
+   ]
+  },
+  {
+   "id": "w.in",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "в, внутри",
+     "hint": "где-то внутри: in the box"
+    },
+    {
+     "ru": "в",
+     "hint": "о времени: in May, in 2020"
+    },
+    {
+     "ru": "через",
+     "hint": "in ten minutes: спустя время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in the morning",
+     "ru": "утром"
+    },
+    {
+     "en": "in the room",
+     "ru": "в комнате"
+    },
+    {
+     "en": "in English",
+     "ru": "по-английски"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The keys are in my bag.",
+     "ru": "Ключи у меня в сумке."
+    },
+    {
+     "en": "My birthday is in May.",
+     "ru": "У меня день рождения в мае."
+    }
+   ]
+  },
+  {
+   "id": "w.have",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "иметь, владеть",
+     "hint": "у меня есть, обладать"
+    },
+    {
+     "ru": "есть, пить",
+     "hint": "еда, напитки: have lunch"
+    },
+    {
+     "ru": "вспомогательный глагол",
+     "hint": "have done: законченное действие"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "have lunch",
+     "ru": "обедать"
+    },
+    {
+     "en": "have a good time",
+     "ru": "хорошо провести время"
+    },
+    {
+     "en": "have to go",
+     "ru": "нужно идти"
+    }
+   ],
+   "synonyms": [
+    "own"
+   ],
+   "examples": [
+    {
+     "en": "I have two brothers.",
+     "ru": "У меня два брата."
+    },
+    {
+     "en": "We had lunch at noon.",
+     "ru": "Мы пообедали в полдень."
+    }
+   ]
+  },
+  {
+   "id": "w.it",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "он, она, оно",
+     "hint": "о вещи или животном"
+    },
+    {
+     "ru": "это",
+     "hint": "безличное: It is cold"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "it is raining",
+     "ru": "идёт дождь"
+    },
+    {
+     "en": "it takes time",
+     "ru": "это требует времени"
+    },
+    {
+     "en": "it is time",
+     "ru": "пора"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I like this book. It is very good.",
+     "ru": "Мне нравится эта книга. Она очень хорошая."
+    },
+    {
+     "en": "It is cold today.",
+     "ru": "Сегодня холодно."
+    }
+   ]
+  },
+  {
+   "id": "w.you",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "ты, вы",
+     "hint": "тот, с кем говорят"
+    },
+    {
+     "ru": "твой, ваш",
+     "hint": "your: чей-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "thank you",
+     "ru": "спасибо"
+    },
+    {
+     "en": "see you",
+     "ru": "увидимся"
+    },
+    {
+     "en": "how are you",
+     "ru": "как дела"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Can you help me?",
+     "ru": "Ты можешь мне помочь?"
+    },
+    {
+     "en": "Is this your phone?",
+     "ru": "Это твой телефон?"
+    }
+   ]
+  },
+  {
+   "id": "w.he",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "он",
+     "hint": "о мужчине или мальчике"
+    },
+    {
+     "ru": "его, ему",
+     "hint": "him, his: другие формы he"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "he said",
+     "ru": "он сказал"
+    },
+    {
+     "en": "tell him",
+     "ru": "скажи ему"
+    },
+    {
+     "en": "his name",
+     "ru": "его имя"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "He works in a bank.",
+     "ru": "Он работает в банке."
+    },
+    {
+     "en": "I know him very well.",
+     "ru": "Я его очень хорошо знаю."
+    }
+   ]
+  },
+  {
+   "id": "w.for",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "для",
+     "hint": "кому-то или чему-то"
+    },
+    {
+     "ru": "в течение, на",
+     "hint": "for two hours: как долго"
+    },
+    {
+     "ru": "за",
+     "hint": "платить за что-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "for example",
+     "ru": "например"
+    },
+    {
+     "en": "wait for me",
+     "ru": "подожди меня"
+    },
+    {
+     "en": "for a long time",
+     "ru": "долго"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "This gift is for you.",
+     "ru": "Этот подарок для тебя."
+    },
+    {
+     "en": "We waited for an hour.",
+     "ru": "Мы ждали целый час."
+    }
+   ]
+  },
+  {
+   "id": "w.they",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "они",
+     "hint": "о людях, животных, вещах"
+    },
+    {
+     "ru": "их, им",
+     "hint": "them, their: другие формы they"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "they say",
+     "ru": "говорят"
+    },
+    {
+     "en": "tell them",
+     "ru": "скажи им"
+    },
+    {
+     "en": "their house",
+     "ru": "их дом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "They live near the park.",
+     "ru": "Они живут рядом с парком."
+    },
+    {
+     "en": "I often see them there.",
+     "ru": "Я часто вижу их там."
+    }
+   ]
+  },
+  {
+   "id": "w.not",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "не",
+     "hint": "отрицание: do not, is not"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "not at all",
+     "ru": "совсем нет"
+    },
+    {
+     "en": "not yet",
+     "ru": "ещё нет"
+    },
+    {
+     "en": "do not worry",
+     "ru": "не волнуйся"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I am not tired.",
+     "ru": "Я не устал."
+    },
+    {
+     "en": "This is not my book.",
+     "ru": "Это не моя книга."
+    }
+   ]
+  },
+  {
+   "id": "w.that",
+   "pos": [
+    "determiner",
+    "pronoun",
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "тот, та, то",
+     "hint": "то, что дальше от говорящего"
+    },
+    {
+     "ru": "что",
+     "hint": "союз: I know that..."
+    }
+   ],
+   "collocations": [
+    {
+     "en": "that is why",
+     "ru": "вот почему"
+    },
+    {
+     "en": "that day",
+     "ru": "в тот день"
+    },
+    {
+     "en": "those people",
+     "ru": "те люди"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I like that red car.",
+     "ru": "Мне нравится та красная машина."
+    },
+    {
+     "en": "Those shoes are very nice.",
+     "ru": "Те туфли очень красивые."
+    }
+   ]
+  },
+  {
+   "id": "w.we",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "мы",
+     "hint": "я и другие"
+    },
+    {
+     "ru": "нас, нам, наш",
+     "hint": "us, our: другие формы we"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "we need to",
+     "ru": "нам нужно"
+    },
+    {
+     "en": "all of us",
+     "ru": "все мы"
+    },
+    {
+     "en": "our house",
+     "ru": "наш дом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "We live in Boston.",
+     "ru": "Мы живём в Бостоне."
+    },
+    {
+     "en": "Our teacher is very kind.",
+     "ru": "Наш учитель очень добрый."
+    }
+   ]
+  },
+  {
+   "id": "w.on",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "на",
+     "hint": "на поверхности: on the table"
+    },
+    {
+     "ru": "в",
+     "hint": "о дне: on Monday, on May 5"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on the table",
+     "ru": "на столе"
+    },
+    {
+     "en": "on Monday",
+     "ru": "в понедельник"
+    },
+    {
+     "en": "on time",
+     "ru": "вовремя"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The book is on the table.",
+     "ru": "Книга лежит на столе."
+    },
+    {
+     "en": "We have a test on Monday.",
+     "ru": "В понедельник у нас контрольная."
+    }
+   ]
+  },
+  {
+   "id": "w.with",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "с, вместе с",
+     "hint": "совместно с кем-то"
+    },
+    {
+     "ru": "с помощью",
+     "hint": "чем-то: write with a pen"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "with me",
+     "ru": "со мной"
+    },
+    {
+     "en": "with a smile",
+     "ru": "с улыбкой"
+    },
+    {
+     "en": "coffee with milk",
+     "ru": "кофе с молоком"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Come with me.",
+     "ru": "Пойдём со мной."
+    },
+    {
+     "en": "He cut the paper with scissors.",
+     "ru": "Он разрезал бумагу ножницами."
+    }
+   ]
+  },
+  {
+   "id": "w.this",
+   "pos": [
+    "determiner",
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "этот, эта, это",
+     "hint": "то, что рядом"
+    },
+    {
+     "ru": "эти",
+     "hint": "these: множественное число"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "this morning",
+     "ru": "сегодня утром"
+    },
+    {
+     "en": "this way",
+     "ru": "сюда, вот так"
+    },
+    {
+     "en": "these days",
+     "ru": "в эти дни"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "This is my sister.",
+     "ru": "Это моя сестра."
+    },
+    {
+     "en": "I like these shoes.",
+     "ru": "Мне нравятся эти туфли."
+    }
+   ]
+  },
+  {
+   "id": "w.i",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "я",
+     "hint": "о себе"
+    },
+    {
+     "ru": "меня, мне",
+     "hint": "me: я как объект"
+    },
+    {
+     "ru": "мой",
+     "hint": "my, mine: чей-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "I think",
+     "ru": "я думаю"
+    },
+    {
+     "en": "give me",
+     "ru": "дай мне"
+    },
+    {
+     "en": "my friend",
+     "ru": "мой друг"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I am a student.",
+     "ru": "Я студент."
+    },
+    {
+     "en": "Please give me a pen.",
+     "ru": "Дай мне, пожалуйста, ручку."
+    }
+   ]
+  },
+  {
+   "id": "w.do",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "делать",
+     "hint": "заниматься чем-то"
+    },
+    {
+     "ru": "вспомогательный глагол",
+     "hint": "Do you like...? вопрос, отрицание"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "do homework",
+     "ru": "делать домашнее задание"
+    },
+    {
+     "en": "do the dishes",
+     "ru": "мыть посуду"
+    },
+    {
+     "en": "do my best",
+     "ru": "сделать всё возможное"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I do my homework after school.",
+     "ru": "Я делаю уроки после школы."
+    },
+    {
+     "en": "Do you like pizza?",
+     "ru": "Ты любишь пиццу?"
+    }
+   ]
+  },
+  {
+   "id": "w.as",
+   "pos": [
+    "conjunction",
+    "preposition",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "так же, как",
+     "hint": "as tall as: сравнение"
+    },
+    {
+     "ru": "в качестве, как",
+     "hint": "работать кем-то: as a teacher"
+    },
+    {
+     "ru": "когда, пока",
+     "hint": "as I walked: в то же время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "as soon as",
+     "ru": "как только"
+    },
+    {
+     "en": "as well",
+     "ru": "тоже"
+    },
+    {
+     "en": "as usual",
+     "ru": "как обычно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "She is as tall as her brother.",
+     "ru": "Она такая же высокая, как её брат."
+    },
+    {
+     "en": "He works as a nurse.",
+     "ru": "Он работает медбратом."
+    }
+   ]
+  },
+  {
+   "id": "w.at",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "в, на, у",
+     "hint": "в точке: at home, at school"
+    },
+    {
+     "ru": "в",
+     "hint": "о точном времени: at five o'clock"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at home",
+     "ru": "дома"
+    },
+    {
+     "en": "at school",
+     "ru": "в школе"
+    },
+    {
+     "en": "at night",
+     "ru": "ночью"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "We are at home.",
+     "ru": "Мы дома."
+    },
+    {
+     "en": "The class starts at nine.",
+     "ru": "Урок начинается в девять."
+    }
+   ]
+  },
+  {
+   "id": "w.she",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "она",
+     "hint": "о женщине или девочке"
+    },
+    {
+     "ru": "её, ей",
+     "hint": "her: другие формы she"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "she said",
+     "ru": "она сказала"
+    },
+    {
+     "en": "tell her",
+     "ru": "скажи ей"
+    },
+    {
+     "en": "her name",
+     "ru": "её имя"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "She likes music.",
+     "ru": "Она любит музыку."
+    },
+    {
+     "en": "I know her brother.",
+     "ru": "Я знаю её брата."
+    }
+   ]
+  },
+  {
+   "id": "w.but",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "но, а",
+     "hint": "противопоставление"
+    },
+    {
+     "ru": "кроме",
+     "hint": "all but one: исключение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "but also",
+     "ru": "но ещё и"
+    },
+    {
+     "en": "yes, but",
+     "ru": "да, но"
+    },
+    {
+     "en": "sorry, but",
+     "ru": "извините, но"
+    }
+   ],
+   "synonyms": [
+    "yet"
+   ],
+   "examples": [
+    {
+     "en": "I like tea, but I like coffee more.",
+     "ru": "Я люблю чай, но кофе люблю больше."
+    },
+    {
+     "en": "It is small but nice.",
+     "ru": "Он маленький, но симпатичный."
+    }
+   ]
+  },
+  {
+   "id": "w.from",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "из, от",
+     "hint": "откуда: from Spain"
+    },
+    {
+     "ru": "с, начиная с",
+     "hint": "from nine to six: начало времени"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "from Russia",
+     "ru": "из России"
+    },
+    {
+     "en": "from morning to night",
+     "ru": "с утра до вечера"
+    },
+    {
+     "en": "far from here",
+     "ru": "далеко отсюда"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I am from Russia.",
+     "ru": "Я из России."
+    },
+    {
+     "en": "The store is open from nine to six.",
+     "ru": "Магазин открыт с девяти до шести."
+    }
+   ]
+  },
+  {
+   "id": "w.by",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "у, около",
+     "hint": "рядом: by the window"
+    },
+    {
+     "ru": "на",
+     "hint": "by bus, by train: способ поездки"
+    },
+    {
+     "ru": "к, не позже",
+     "hint": "by Friday: до какого срока"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "by the window",
+     "ru": "у окна"
+    },
+    {
+     "en": "by bus",
+     "ru": "на автобусе"
+    },
+    {
+     "en": "by the way",
+     "ru": "кстати"
+    }
+   ],
+   "synonyms": [
+    "near",
+    "next to"
+   ],
+   "examples": [
+    {
+     "en": "She is sitting by the window.",
+     "ru": "Она сидит у окна."
+    },
+    {
+     "en": "We go to work by bus.",
+     "ru": "Мы ездим на работу на автобусе."
+    }
+   ]
+  },
+  {
+   "id": "w.will",
+   "pos": [
+    "modal",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "будущее время",
+     "hint": "will go: я пойду, он придёт"
+    },
+    {
+     "ru": "воля",
+     "hint": "сила воли, желание"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "will be",
+     "ru": "будет"
+    },
+    {
+     "en": "will you help",
+     "ru": "ты поможешь"
+    },
+    {
+     "en": "strong will",
+     "ru": "сильная воля"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I will call you tomorrow.",
+     "ru": "Я позвоню тебе завтра."
+    },
+    {
+     "en": "It will rain this afternoon.",
+     "ru": "Сегодня днём пойдёт дождь."
+    }
+   ]
+  },
+  {
+   "id": "w.or",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "или",
+     "hint": "выбор из вариантов"
+    },
+    {
+     "ru": "иначе, а то",
+     "hint": "Hurry up, or...: угроза, последствие"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "yes or no",
+     "ru": "да или нет"
+    },
+    {
+     "en": "more or less",
+     "ru": "более или менее"
+    },
+    {
+     "en": "sooner or later",
+     "ru": "рано или поздно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Do you want tea or coffee?",
+     "ru": "Ты хочешь чай или кофе?"
+    },
+    {
+     "en": "Hurry up, or we will be late.",
+     "ru": "Поторопись, а то мы опоздаем."
+    }
+   ]
+  },
+  {
+   "id": "w.say",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "говорить, сказать",
+     "hint": "произносить слова"
+    },
+    {
+     "ru": "быть написанным",
+     "hint": "о тексте, знаке: The sign says..."
+    }
+   ],
+   "collocations": [
+    {
+     "en": "say hello",
+     "ru": "поздороваться"
+    },
+    {
+     "en": "say sorry",
+     "ru": "извиниться"
+    },
+    {
+     "en": "say goodbye",
+     "ru": "попрощаться"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "What did you say?",
+     "ru": "Что ты сказал?"
+    },
+    {
+     "en": "Please say it again.",
+     "ru": "Скажи это ещё раз, пожалуйста."
+    }
+   ]
+  },
+  {
+   "id": "w.go",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "идти, ехать, ходить",
+     "hint": "двигаться куда-то"
+    },
+    {
+     "ru": "уходить, уезжать",
+     "hint": "покидать место: I must go"
+    },
+    {
+     "ru": "собираться",
+     "hint": "be going to: планы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go home",
+     "ru": "идти домой"
+    },
+    {
+     "en": "go shopping",
+     "ru": "ходить за покупками"
+    },
+    {
+     "en": "go to bed",
+     "ru": "ложиться спать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I go to school every day.",
+     "ru": "Я каждый день хожу в школу."
+    },
+    {
+     "en": "We went to the beach on Sunday.",
+     "ru": "В воскресенье мы ездили на пляж."
+    }
+   ]
+  },
+  {
+   "id": "w.so",
+   "pos": [
+    "conjunction",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "поэтому, так что",
+     "hint": "результат: It rained, so..."
+    },
+    {
+     "ru": "так, очень",
+     "hint": "so big, so good: усиление"
+    },
+    {
+     "ru": "тоже",
+     "hint": "So do I: и я тоже"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "so much",
+     "ru": "так много"
+    },
+    {
+     "en": "so far",
+     "ru": "пока, до сих пор"
+    },
+    {
+     "en": "I think so",
+     "ru": "я так думаю"
+    }
+   ],
+   "synonyms": [
+    "therefore"
+   ],
+   "examples": [
+    {
+     "en": "It was raining, so we stayed home.",
+     "ru": "Шёл дождь, поэтому мы остались дома."
+    },
+    {
+     "en": "This soup is so good!",
+     "ru": "Этот суп такой вкусный!"
+    }
+   ]
+  },
+  {
+   "id": "w.all",
+   "pos": [
+    "determiner",
+    "pronoun",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "весь, все",
+     "hint": "всё количество, все люди"
+    },
+    {
+     "ru": "совсем, полностью",
+     "hint": "all alone: усиление"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "all day",
+     "ru": "весь день"
+    },
+    {
+     "en": "all of us",
+     "ru": "все мы"
+    },
+    {
+     "en": "all right",
+     "ru": "хорошо, ладно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "We stayed home all day.",
+     "ru": "Мы весь день просидели дома."
+    },
+    {
+     "en": "All the students are here.",
+     "ru": "Все ученики здесь."
+    }
+   ]
+  },
+  {
+   "id": "w.if",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "если",
+     "hint": "условие"
+    },
+    {
+     "ru": "ли",
+     "hint": "в вопросе: I ask if..."
+    }
+   ],
+   "collocations": [
+    {
+     "en": "what if",
+     "ru": "а что, если"
+    },
+    {
+     "en": "even if",
+     "ru": "даже если"
+    },
+    {
+     "en": "as if",
+     "ru": "как будто"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Call me if you need help.",
+     "ru": "Позвони мне, если нужна помощь."
+    },
+    {
+     "en": "I do not know if he is home.",
+     "ru": "Не знаю, дома ли он."
+    }
+   ]
+  },
+  {
+   "id": "w.one",
+   "pos": [
+    "number",
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "один",
+     "hint": "число 1"
+    },
+    {
+     "ru": "замена существительного",
+     "hint": "the red one: тот, красный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "one day",
+     "ru": "однажды"
+    },
+    {
+     "en": "one by one",
+     "ru": "один за другим"
+    },
+    {
+     "en": "the red one",
+     "ru": "красный"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I have one brother.",
+     "ru": "У меня один брат."
+    },
+    {
+     "en": "I like the blue ones.",
+     "ru": "Мне нравятся синие."
+    }
+   ]
+  },
+  {
+   "id": "w.would",
+   "pos": [
+    "modal"
+   ],
+   "meanings": [
+    {
+     "ru": "бы",
+     "hint": "условие: I would go, but..."
+    },
+    {
+     "ru": "вежливая просьба",
+     "hint": "в просьбе: Would you help me?"
+    },
+    {
+     "ru": "раньше, бывало",
+     "hint": "привычка в прошлом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "would like",
+     "ru": "хотел бы"
+    },
+    {
+     "en": "would you",
+     "ru": "не могли бы вы"
+    },
+    {
+     "en": "would rather",
+     "ru": "лучше бы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I would go, but I am busy.",
+     "ru": "Я бы пошёл, но я занят."
+    },
+    {
+     "en": "Would you like some tea?",
+     "ru": "Хотите чаю?"
+    }
+   ]
+  },
+  {
+   "id": "w.about",
+   "pos": [
+    "preposition",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "о, про",
+     "hint": "тема: talk about"
+    },
+    {
+     "ru": "около, примерно",
+     "hint": "about ten: приблизительно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "talk about",
+     "ru": "говорить о"
+    },
+    {
+     "en": "about ten minutes",
+     "ru": "около десяти минут"
+    },
+    {
+     "en": "what about",
+     "ru": "как насчёт"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "We talk about movies.",
+     "ru": "Мы говорим о кино."
+    },
+    {
+     "en": "It costs about ten dollars.",
+     "ru": "Это стоит около десяти долларов."
+    }
+   ]
+  },
+  {
+   "id": "w.can",
+   "pos": [
+    "modal",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мочь, уметь",
+     "hint": "способность, умение"
+    },
+    {
+     "ru": "можно",
+     "hint": "разрешение: Can I sit here?"
+    },
+    {
+     "ru": "банка",
+     "hint": "консервная, для напитка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "can swim",
+     "ru": "уметь плавать"
+    },
+    {
+     "en": "can I help",
+     "ru": "вам помочь"
+    },
+    {
+     "en": "a can of soda",
+     "ru": "банка газировки"
+    }
+   ],
+   "synonyms": [
+    "be able to"
+   ],
+   "examples": [
+    {
+     "en": "I can swim.",
+     "ru": "Я умею плавать."
+    },
+    {
+     "en": "Can I open the window?",
+     "ru": "Можно открыть окно?"
+    }
+   ]
+  },
+  {
+   "id": "w.which",
+   "pos": [
+    "determiner",
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "какой, который",
+     "hint": "выбор из нескольких"
+    },
+    {
+     "ru": "который, что",
+     "hint": "в середине фразы: the book which..."
+    }
+   ],
+   "collocations": [
+    {
+     "en": "which one",
+     "ru": "какой из них"
+    },
+    {
+     "en": "which way",
+     "ru": "в какую сторону"
+    },
+    {
+     "en": "which of you",
+     "ru": "кто из вас"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Which color do you like?",
+     "ru": "Какой цвет тебе нравится?"
+    },
+    {
+     "en": "This is the book which I read.",
+     "ru": "Это книга, которую я прочитал."
+    }
+   ]
+  },
+  {
+   "id": "w.there",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "там, туда",
+     "hint": "в том месте"
+    },
+    {
+     "ru": "есть, имеется",
+     "hint": "there is: что-то существует"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "over there",
+     "ru": "вон там"
+    },
+    {
+     "en": "there is",
+     "ru": "есть"
+    },
+    {
+     "en": "there are",
+     "ru": "имеются"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "My keys are over there.",
+     "ru": "Мои ключи вон там."
+    },
+    {
+     "en": "There is a cat on the sofa.",
+     "ru": "На диване сидит кошка."
+    }
+   ]
+  },
+  {
+   "id": "w.know",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "знать",
+     "hint": "иметь знания, факты"
+    },
+    {
+     "ru": "быть знакомым",
+     "hint": "know a person: знать человека"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "know the answer",
+     "ru": "знать ответ"
+    },
+    {
+     "en": "I know",
+     "ru": "я знаю"
+    },
+    {
+     "en": "let me know",
+     "ru": "дай мне знать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I know the answer.",
+     "ru": "Я знаю ответ."
+    },
+    {
+     "en": "Do you know Anna?",
+     "ru": "Ты знаешь Анну?"
+    }
+   ]
+  },
+  {
+   "id": "w.more",
+   "pos": [
+    "determiner",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "больше, ещё",
+     "hint": "в большем количестве"
+    },
+    {
+     "ru": "более",
+     "hint": "more beautiful: сравнение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "more than",
+     "ru": "больше чем"
+    },
+    {
+     "en": "one more",
+     "ru": "ещё один"
+    },
+    {
+     "en": "more and more",
+     "ru": "всё больше"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I need more time.",
+     "ru": "Мне нужно больше времени."
+    },
+    {
+     "en": "This book is more interesting.",
+     "ru": "Эта книга интереснее."
+    }
+   ]
+  },
+  {
+   "id": "w.get",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "получать, получить",
+     "hint": "что-то достаётся вам: get a gift"
+    },
+    {
+     "ru": "становиться",
+     "hint": "get cold, get tired: изменение"
+    },
+    {
+     "ru": "добираться",
+     "hint": "достичь места: get home"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "get a job",
+     "ru": "получить работу"
+    },
+    {
+     "en": "get tired",
+     "ru": "устать"
+    },
+    {
+     "en": "get home",
+     "ru": "добраться домой"
+    }
+   ],
+   "synonyms": [
+    "receive"
+   ],
+   "examples": [
+    {
+     "en": "I got a new phone today.",
+     "ru": "Сегодня я получил новый телефон."
+    },
+    {
+     "en": "It gets cold in winter.",
+     "ru": "Зимой становится холодно."
+    }
+   ]
+  },
+  {
+   "id": "w.who",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "кто",
+     "hint": "о человеке, вопрос"
+    },
+    {
+     "ru": "который, кто",
+     "hint": "the man who: о человеке"
+    },
+    {
+     "ru": "чей",
+     "hint": "whose: кому принадлежит"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "who is",
+     "ru": "кто это"
+    },
+    {
+     "en": "who else",
+     "ru": "кто ещё"
+    },
+    {
+     "en": "whose book",
+     "ru": "чья книга"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Who is your teacher?",
+     "ru": "Кто твой учитель?"
+    },
+    {
+     "en": "Whose phone is this?",
+     "ru": "Чей это телефон?"
+    }
+   ]
+  },
+  {
+   "id": "w.like",
+   "pos": [
+    "verb",
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "любить, нравиться",
+     "hint": "по вкусу: I like pizza"
+    },
+    {
+     "ru": "как, похожий на",
+     "hint": "like a dog: сходство"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "like to read",
+     "ru": "любить читать"
+    },
+    {
+     "en": "would like",
+     "ru": "хотел бы"
+    },
+    {
+     "en": "look like",
+     "ru": "выглядеть как"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I like pizza.",
+     "ru": "Я люблю пиццу."
+    },
+    {
+     "en": "She looks like her mother.",
+     "ru": "Она похожа на свою маму."
+    }
+   ]
+  },
+  {
+   "id": "w.when",
+   "pos": [
+    "adverb",
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "когда",
+     "hint": "в вопросе о времени"
+    },
+    {
+     "ru": "когда",
+     "hint": "соединяет два события"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "when I was young",
+     "ru": "когда я был молодым"
+    },
+    {
+     "en": "when you arrive",
+     "ru": "когда ты приедешь"
+    },
+    {
+     "en": "when is",
+     "ru": "когда будет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "When is your birthday?",
+     "ru": "Когда у тебя день рождения?"
+    },
+    {
+     "en": "Call me when you arrive.",
+     "ru": "Позвони мне, когда приедешь."
+    }
+   ]
+  },
+  {
+   "id": "w.think",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "думать, считать",
+     "hint": "иметь мнение, идею"
+    },
+    {
+     "ru": "размышлять",
+     "hint": "обдумывать, не спеша"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "I think so",
+     "ru": "я так думаю"
+    },
+    {
+     "en": "think about it",
+     "ru": "подумать об этом"
+    },
+    {
+     "en": "think twice",
+     "ru": "хорошенько подумать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "What do you think?",
+     "ru": "Что ты думаешь?"
+    },
+    {
+     "en": "Let me think about it.",
+     "ru": "Дай мне подумать об этом."
+    }
+   ]
+  },
+  {
+   "id": "w.make",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "делать, создавать",
+     "hint": "готовить, мастерить: make a cake"
+    },
+    {
+     "ru": "заставлять",
+     "hint": "make him laugh: вызывать реакцию"
+    },
+    {
+     "ru": "зарабатывать",
+     "hint": "деньги: make money"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make a cake",
+     "ru": "испечь торт"
+    },
+    {
+     "en": "make a decision",
+     "ru": "принять решение"
+    },
+    {
+     "en": "make money",
+     "ru": "зарабатывать деньги"
+    }
+   ],
+   "synonyms": [
+    "create"
+   ],
+   "examples": [
+    {
+     "en": "I make breakfast every morning.",
+     "ru": "Я каждое утро готовлю завтрак."
+    },
+    {
+     "en": "That joke makes me laugh.",
+     "ru": "Эта шутка меня смешит."
+    }
+   ]
+  },
+  {
+   "id": "w.time",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "время",
+     "hint": "часы, минуты, периоды"
+    },
+    {
+     "ru": "раз",
+     "hint": "three times: сколько раз"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on time",
+     "ru": "вовремя"
+    },
+    {
+     "en": "a long time",
+     "ru": "долгое время"
+    },
+    {
+     "en": "have a good time",
+     "ru": "хорошо провести время"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "What time is it?",
+     "ru": "Который час?"
+    },
+    {
+     "en": "I watched this movie three times.",
+     "ru": "Я смотрел этот фильм три раза."
+    }
+   ]
+  },
+  {
+   "id": "w.see",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "видеть",
+     "hint": "глазами"
+    },
+    {
+     "ru": "понимать",
+     "hint": "I see: понятно"
+    },
+    {
+     "ru": "видеться, встречаться",
+     "hint": "с другом, у врача: see a doctor"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "see you tomorrow",
+     "ru": "увидимся завтра"
+    },
+    {
+     "en": "see a doctor",
+     "ru": "сходить к врачу"
+    },
+    {
+     "en": "I see",
+     "ru": "понятно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Can you see that bird?",
+     "ru": "Ты видишь ту птицу?"
+    },
+    {
+     "en": "I see what you mean.",
+     "ru": "Понимаю, что ты имеешь в виду."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2131 @@
+{
+ "batch": 22,
+ "items": [
+  {
+   "id": "w.directly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "прямо, непосредственно",
+     "hint": "без посредников или обходов"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "talk directly",
+     "ru": "говорить прямо"
+    },
+    {
+     "en": "directly to",
+     "ru": "прямо к"
+    },
+    {
+     "en": "directly after",
+     "ru": "сразу после"
+    }
+   ],
+   "synonyms": [
+    "straight"
+   ],
+   "examples": [
+    {
+     "en_id": 2510807,
+     "ru_id": 2529452
+    },
+    {
+     "en_id": 246947,
+     "ru_id": 3064226
+    }
+   ]
+  },
+  {
+   "id": "w.heavy",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "тяжёлый",
+     "hint": "имеет большой вес"
+    },
+    {
+     "ru": "сильный, плотный",
+     "hint": "о дожде, движении"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "heavy rain",
+     "ru": "сильный дождь"
+    },
+    {
+     "en": "heavy traffic",
+     "ru": "плотное движение"
+    },
+    {
+     "en": "a heavy bag",
+     "ru": "тяжёлая сумка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 435788,
+     "ru_id": 3285470
+    },
+    {
+     "en_id": 2731664,
+     "ru_id": 2731665
+    }
+   ]
+  },
+  {
+   "id": "w.remove",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "убирать, удалять",
+     "hint": "забирать с места"
+    },
+    {
+     "ru": "снимать",
+     "hint": "одежду, крышку"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "remove the lid",
+     "ru": "снять крышку"
+    },
+    {
+     "en": "remove a stain",
+     "ru": "вывести пятно"
+    },
+    {
+     "en": "remove a file",
+     "ru": "удалить файл"
+    }
+   ],
+   "synonyms": [
+    "take away"
+   ],
+   "examples": [
+    {
+     "en_id": 8588873,
+     "ru_id": 8583643
+    },
+    {
+     "en_id": 3327472,
+     "ru_id": 5600857
+    }
+   ]
+  },
+  {
+   "id": "w.conduct",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "проводить",
+     "hint": "исследование, собрание, опрос"
+    },
+    {
+     "ru": "поведение",
+     "hint": "как человек себя ведёт"
+    },
+    {
+     "ru": "дирижировать",
+     "hint": "оркестром или хором"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "conduct a survey",
+     "ru": "провести опрос"
+    },
+    {
+     "en": "conduct an experiment",
+     "ru": "провести эксперимент"
+    },
+    {
+     "en": "code of conduct",
+     "ru": "кодекс поведения"
+    }
+   ],
+   "synonyms": [
+    "carry out"
+   ],
+   "examples": [
+    {
+     "en_id": 5064356,
+     "ru_id": 11312567
+    },
+    {
+     "en_id": 13004203,
+     "ru_id": 13882325
+    }
+   ]
+  },
+  {
+   "id": "w.equipment",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "оборудование, снаряжение",
+     "hint": "предметы для работы или спорта"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sports equipment",
+     "ru": "спортивный инвентарь"
+    },
+    {
+     "en": "medical equipment",
+     "ru": "медицинское оборудование"
+    },
+    {
+     "en": "office equipment",
+     "ru": "офисная техника"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2663055,
+     "ru_id": 3958270
+    },
+    {
+     "en_id": 802337,
+     "ru_id": 914449
+    }
+   ]
+  },
+  {
+   "id": "w.otherwise",
+   "pos": [
+    "adverb",
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "иначе, а то",
+     "hint": "если не сделать, будет плохо"
+    },
+    {
+     "ru": "иначе, по-другому",
+     "hint": "не так, как сказано"
+    },
+    {
+     "ru": "в остальном",
+     "hint": "кроме этого"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "or otherwise",
+     "ru": "или иначе"
+    },
+    {
+     "en": "think otherwise",
+     "ru": "думать иначе"
+    },
+    {
+     "en": "do otherwise",
+     "ru": "поступить иначе"
+    }
+   ],
+   "synonyms": [
+    "or else"
+   ],
+   "examples": [
+    {
+     "en_id": 7752557,
+     "ru_id": 14056584
+    },
+    {
+     "en_id": 2931937,
+     "ru_id": 2934322
+    }
+   ]
+  },
+  {
+   "id": "w.title",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "название, заголовок",
+     "hint": "книги, фильма, песни"
+    },
+    {
+     "ru": "звание, титул",
+     "hint": "например, чемпиона"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "book title",
+     "ru": "название книги"
+    },
+    {
+     "en": "movie title",
+     "ru": "название фильма"
+    },
+    {
+     "en": "job title",
+     "ru": "должность"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 43949,
+     "ru_id": 417680
+    },
+    {
+     "en_id": 5490606,
+     "ru_id": 5451649
+    }
+   ]
+  },
+  {
+   "id": "w.extra",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "дополнительный, лишний",
+     "hint": "сверх необходимого"
+    },
+    {
+     "ru": "дополнительно",
+     "hint": "сверх обычной цены"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "extra time",
+     "ru": "дополнительное время"
+    },
+    {
+     "en": "extra charge",
+     "ru": "доплата"
+    },
+    {
+     "en": "pay extra",
+     "ru": "платить дополнительно"
+    }
+   ],
+   "synonyms": [
+    "additional"
+   ],
+   "examples": [
+    {
+     "en_id": 1286505,
+     "ru_id": 1464724
+    },
+    {
+     "en_id": 12092538,
+     "ru_id": 8611966
+    }
+   ]
+  },
+  {
+   "id": "w.executive",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "руководитель",
+     "hint": "высокая должность в компании"
+    },
+    {
+     "ru": "исполнительный",
+     "hint": "в названии должности"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "chief executive",
+     "ru": "генеральный директор"
+    },
+    {
+     "en": "executive director",
+     "ru": "исполнительный директор"
+    },
+    {
+     "en": "senior executive",
+     "ru": "топ-менеджер"
+    }
+   ],
+   "synonyms": [
+    "manager"
+   ],
+   "examples": [
+    {
+     "en_id": 268298,
+     "ru_id": 4763569
+    },
+    {
+     "en_id": 3978489,
+     "ru_id": 2916981
+    }
+   ]
+  },
+  {
+   "id": "w.chair",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "стул, кресло",
+     "hint": "мебель для сидения"
+    },
+    {
+     "ru": "председатель",
+     "hint": "тот, кто ведёт собрание"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sit on a chair",
+     "ru": "сидеть на стуле"
+    },
+    {
+     "en": "comfortable chair",
+     "ru": "удобный стул"
+    },
+    {
+     "en": "high chair",
+     "ru": "детский стульчик"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 10110283,
+     "ru_id": 11434064
+    },
+    {
+     "en_id": 8289748,
+     "ru_id": 2298279
+    }
+   ]
+  },
+  {
+   "id": "w.expensive",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "дорогой",
+     "hint": "стоит много денег"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "too expensive",
+     "ru": "слишком дорого"
+    },
+    {
+     "en": "very expensive",
+     "ru": "очень дорого"
+    },
+    {
+     "en": "expensive car",
+     "ru": "дорогая машина"
+    }
+   ],
+   "synonyms": [
+    "costly"
+   ],
+   "examples": [
+    {
+     "en_id": 6040484,
+     "ru_id": 7878221
+    },
+    {
+     "en_id": 586669,
+     "ru_id": 5879883
+    }
+   ]
+  },
+  {
+   "id": "w.sample",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "образец, пробник",
+     "hint": "небольшая часть для пробы"
+    },
+    {
+     "ru": "пробовать",
+     "hint": "еду или напиток"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "free sample",
+     "ru": "бесплатный образец"
+    },
+    {
+     "en": "a sample of",
+     "ru": "образец чего-то"
+    },
+    {
+     "en": "sample size",
+     "ru": "размер выборки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 70648,
+     "ru_id": 14069096
+    },
+    {
+     "en_id": 9735467,
+     "ru_id": 10118442
+    }
+   ]
+  },
+  {
+   "id": "w.sex",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пол",
+     "hint": "мужской или женский"
+    },
+    {
+     "ru": "секс",
+     "hint": "физическая близость"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the opposite sex",
+     "ru": "противоположный пол"
+    },
+    {
+     "en": "age and sex",
+     "ru": "возраст и пол"
+    },
+    {
+     "en": "both sexes",
+     "ru": "оба пола"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Please write your age and sex on the form.",
+     "ru": "Укажите в анкете свой возраст и пол."
+    },
+    {
+     "en": "The class is open to both sexes.",
+     "ru": "Занятия открыты для обоих полов."
+    }
+   ]
+  },
+  {
+   "id": "w.deliver",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "доставлять, доставить",
+     "hint": "отвезти по адресу"
+    },
+    {
+     "ru": "произносить",
+     "hint": "речь, доклад"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "deliver a package",
+     "ru": "доставить посылку"
+    },
+    {
+     "en": "deliver a speech",
+     "ru": "произнести речь"
+    },
+    {
+     "en": "deliver the mail",
+     "ru": "доставлять почту"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11843296,
+     "ru_id": 11843301
+    },
+    {
+     "en_id": 3905959,
+     "ru_id": 4467353
+    }
+   ]
+  },
+  {
+   "id": "w.video",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "видео, ролик",
+     "hint": "запись с движением и звуком"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make a video",
+     "ru": "снять видео"
+    },
+    {
+     "en": "watch a video",
+     "ru": "смотреть видео"
+    },
+    {
+     "en": "video call",
+     "ru": "видеозвонок"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1677142,
+     "ru_id": 3461060
+    },
+    {
+     "en_id": 11151647,
+     "ru_id": 11151624
+    }
+   ]
+  },
+  {
+   "id": "w.connection",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "связь",
+     "hint": "то, что соединяет вещи"
+    },
+    {
+     "ru": "соединение, подключение",
+     "hint": "интернет, сеть"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "internet connection",
+     "ru": "подключение к интернету"
+    },
+    {
+     "en": "a close connection",
+     "ru": "тесная связь"
+    },
+    {
+     "en": "in connection with",
+     "ru": "в связи с"
+    }
+   ],
+   "synonyms": [
+    "link"
+   ],
+   "examples": [
+    {
+     "en_id": 2891115,
+     "ru_id": 4429434
+    },
+    {
+     "en_id": 2207143,
+     "ru_id": 897424
+    }
+   ]
+  },
+  {
+   "id": "w.primary",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "основной, главный",
+     "hint": "самый важный"
+    },
+    {
+     "ru": "начальный",
+     "hint": "«primary school» — первый этап"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "primary school",
+     "ru": "начальная школа"
+    },
+    {
+     "en": "primary goal",
+     "ru": "основная цель"
+    },
+    {
+     "en": "primary concern",
+     "ru": "главная забота"
+    }
+   ],
+   "synonyms": [
+    "main",
+    "chief"
+   ],
+   "examples": [
+    {
+     "en_id": 1042287,
+     "ru_id": 2590597
+    },
+    {
+     "en_id": 56676,
+     "ru_id": 447907
+    }
+   ]
+  },
+  {
+   "id": "w.weather",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "погода",
+     "hint": "дождь, солнце, холод"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "good weather",
+     "ru": "хорошая погода"
+    },
+    {
+     "en": "weather forecast",
+     "ru": "прогноз погоды"
+    },
+    {
+     "en": "bad weather",
+     "ru": "плохая погода"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 687482,
+     "ru_id": 4841149
+    },
+    {
+     "en_id": 6812235,
+     "ru_id": 10777651
+    }
+   ]
+  },
+  {
+   "id": "w.collect",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "собирать",
+     "hint": "сводить в одно место"
+    },
+    {
+     "ru": "коллекционировать",
+     "hint": "марки, монеты"
+    },
+    {
+     "ru": "забирать",
+     "hint": "приходить и брать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "collect stamps",
+     "ru": "собирать марки"
+    },
+    {
+     "en": "collect information",
+     "ru": "собирать информацию"
+    },
+    {
+     "en": "collect your thoughts",
+     "ru": "собраться с мыслями"
+    }
+   ],
+   "synonyms": [
+    "gather"
+   ],
+   "examples": [
+    {
+     "en_id": 9058253,
+     "ru_id": 9138746
+    },
+    {
+     "en_id": 7131750,
+     "ru_id": 11458035
+    }
+   ]
+  },
+  {
+   "id": "w.inform",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "сообщать, информировать",
+     "hint": "рассказать факты"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "keep informed",
+     "ru": "держать в курсе"
+    },
+    {
+     "en": "inform someone of",
+     "ru": "сообщить кому-то о"
+    },
+    {
+     "en": "well informed",
+     "ru": "хорошо осведомлённый"
+    }
+   ],
+   "synonyms": [
+    "tell",
+    "notify"
+   ],
+   "examples": [
+    {
+     "en_id": 260385,
+     "ru_id": 13973230
+    },
+    {
+     "en_id": 1121268,
+     "ru_id": 4778124
+    }
+   ]
+  },
+  {
+   "id": "w.principle",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "принцип",
+     "hint": "убеждение, правило поведения"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "against my principles",
+     "ru": "против моих принципов"
+    },
+    {
+     "en": "in principle",
+     "ru": "в принципе"
+    },
+    {
+     "en": "basic principles",
+     "ru": "основные принципы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 16040,
+     "ru_id": 13325454
+    },
+    {
+     "en_id": 3142794,
+     "ru_id": 4212608
+    }
+   ]
+  },
+  {
+   "id": "w.straight",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "прямой",
+     "hint": "без изгибов и поворотов"
+    },
+    {
+     "ru": "прямо",
+     "hint": "без поворотов и остановок"
+    },
+    {
+     "ru": "честный, откровенный",
+     "hint": "говорящий без обмана"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "straight line",
+     "ru": "прямая линия"
+    },
+    {
+     "en": "straight away",
+     "ru": "сразу"
+    },
+    {
+     "en": "go straight",
+     "ru": "идти прямо"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Draw a straight line with a ruler.",
+     "ru": "Проведи прямую линию линейкой."
+    },
+    {
+     "en_id": 873597,
+     "ru_id": 956188
+    }
+   ]
+  },
+  {
+   "id": "w.appeal",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "нравиться, привлекать",
+     "hint": "«appeal to» кого-то"
+    },
+    {
+     "ru": "обращаться, взывать",
+     "hint": "с просьбой о помощи"
+    },
+    {
+     "ru": "апелляция, жалоба",
+     "hint": "в суд на решение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "appeal to",
+     "ru": "нравиться"
+    },
+    {
+     "en": "appeal for help",
+     "ru": "призыв о помощи"
+    },
+    {
+     "en": "appeal a decision",
+     "ru": "обжаловать решение"
+    }
+   ],
+   "synonyms": [
+    "attract"
+   ],
+   "examples": [
+    {
+     "en_id": 314326,
+     "ru_id": 438108
+    },
+    {
+     "en_id": 297358,
+     "ru_id": 425655
+    }
+   ]
+  },
+  {
+   "id": "w.highly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "очень, весьма",
+     "hint": "в высокой степени"
+    },
+    {
+     "ru": "высоко",
+     "hint": "«think highly of» — о мнении"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "highly recommend",
+     "ru": "настоятельно рекомендовать"
+    },
+    {
+     "en": "highly skilled",
+     "ru": "высококвалифицированный"
+    },
+    {
+     "en": "think highly of",
+     "ru": "быть высокого мнения о"
+    }
+   ],
+   "synonyms": [
+    "very"
+   ],
+   "examples": [
+    {
+     "en_id": 260960,
+     "ru_id": 2825788
+    },
+    {
+     "en": "This restaurant is highly recommended.",
+     "ru": "Этот ресторан очень рекомендуют."
+    }
+   ]
+  },
+  {
+   "id": "w.trust",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "доверять, верить",
+     "hint": "считать честным и надёжным"
+    },
+    {
+     "ru": "доверие",
+     "hint": "уверенность в человеке"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "trust me",
+     "ru": "поверь мне"
+    },
+    {
+     "en": "trust each other",
+     "ru": "доверять друг другу"
+    },
+    {
+     "en": "gain trust",
+     "ru": "завоевать доверие"
+    }
+   ],
+   "synonyms": [
+    "rely on"
+   ],
+   "examples": [
+    {
+     "en_id": 2541137,
+     "ru_id": 1671025
+    },
+    {
+     "en_id": 676937,
+     "ru_id": 1643726
+    }
+   ]
+  },
+  {
+   "id": "w.wonderful",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "замечательный, чудесный",
+     "hint": "очень хороший"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "wonderful time",
+     "ru": "замечательное время"
+    },
+    {
+     "en": "a wonderful day",
+     "ru": "чудесный день"
+    },
+    {
+     "en": "wonderful news",
+     "ru": "замечательные новости"
+    }
+   ],
+   "synonyms": [
+    "great",
+    "amazing"
+   ],
+   "examples": [
+    {
+     "en_id": 37834,
+     "ru_id": 2574665
+    },
+    {
+     "en_id": 273949,
+     "ru_id": 4156937
+    }
+   ]
+  },
+  {
+   "id": "w.flat",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "плоский, ровный",
+     "hint": "без бугров и изгибов"
+    },
+    {
+     "ru": "спущенный",
+     "hint": "о шине, мяче"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "flat tire",
+     "ru": "спущенная шина"
+    },
+    {
+     "en": "flat surface",
+     "ru": "ровная поверхность"
+    },
+    {
+     "en": "flat screen",
+     "ru": "плоский экран"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5670018,
+     "ru_id": 5670236
+    },
+    {
+     "en": "We found a flat place to sit.",
+     "ru": "Мы нашли ровное место, чтобы сесть."
+    }
+   ]
+  },
+  {
+   "id": "w.absolutely",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "абсолютно, совершенно",
+     "hint": "на сто процентов"
+    },
+    {
+     "ru": "конечно, безусловно",
+     "hint": "как ответ: да"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "absolutely right",
+     "ru": "абсолютно прав"
+    },
+    {
+     "en": "absolutely not",
+     "ru": "ни в коем случае"
+    },
+    {
+     "en": "absolutely nothing",
+     "ru": "совсем ничего"
+    }
+   ],
+   "synonyms": [
+    "totally",
+    "completely"
+   ],
+   "examples": [
+    {
+     "en_id": 2458567,
+     "ru_id": 4940105
+    },
+    {
+     "en_id": 5135024,
+     "ru_id": 5135371
+    }
+   ]
+  },
+  {
+   "id": "w.flow",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "течь",
+     "hint": "о воде, реке"
+    },
+    {
+     "ru": "поток",
+     "hint": "движение чего-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go with the flow",
+     "ru": "плыть по течению"
+    },
+    {
+     "en": "flow through",
+     "ru": "протекать через"
+    },
+    {
+     "en": "cash flow",
+     "ru": "денежный поток"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 51353,
+     "ru_id": 412142
+    },
+    {
+     "en_id": 3634863,
+     "ru_id": 3739701
+    }
+   ]
+  },
+  {
+   "id": "w.fair",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "честный, справедливый",
+     "hint": "ко всем одинаково"
+    },
+    {
+     "ru": "ярмарка",
+     "hint": "с аттракционами и товарами"
+    },
+    {
+     "ru": "светлый",
+     "hint": "о коже, волосах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fair play",
+     "ru": "честная игра"
+    },
+    {
+     "en": "not fair",
+     "ru": "нечестно"
+    },
+    {
+     "en": "book fair",
+     "ru": "книжная ярмарка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3726701,
+     "ru_id": 7373028
+    },
+    {
+     "en_id": 1522306,
+     "ru_id": 1574319
+    }
+   ]
+  },
+  {
+   "id": "w.additional",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "дополнительный",
+     "hint": "сверх того, что есть"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "additional information",
+     "ru": "дополнительная информация"
+    },
+    {
+     "en": "additional cost",
+     "ru": "дополнительные расходы"
+    },
+    {
+     "en": "an additional day",
+     "ru": "ещё один день"
+    }
+   ],
+   "synonyms": [
+    "extra"
+   ],
+   "examples": [
+    {
+     "en_id": 12273421,
+     "ru_id": 12273446
+    },
+    {
+     "en_id": 13380651,
+     "ru_id": 10934832
+    }
+   ]
+  },
+  {
+   "id": "w.responsible",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "ответственный",
+     "hint": "отвечает за что-то"
+    },
+    {
+     "ru": "надёжный",
+     "hint": "серьёзный, на него можно положиться"
+    },
+    {
+     "ru": "виновный",
+     "hint": "стал причиной чего-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "responsible for",
+     "ru": "отвечать за"
+    },
+    {
+     "en": "responsible adult",
+     "ru": "ответственный взрослый"
+    },
+    {
+     "en": "hold responsible",
+     "ru": "считать ответственным"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 16045,
+     "ru_id": 788324
+    },
+    {
+     "en_id": 8937354,
+     "ru_id": 8941047
+    }
+   ]
+  },
+  {
+   "id": "w.farm",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ферма",
+     "hint": "земля для растений и животных"
+    },
+    {
+     "ru": "выращивать",
+     "hint": "заниматься сельским хозяйством"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "work on a farm",
+     "ru": "работать на ферме"
+    },
+    {
+     "en": "farm animals",
+     "ru": "домашние животные"
+    },
+    {
+     "en": "family farm",
+     "ru": "семейная ферма"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3097059,
+     "ru_id": 3097070
+    },
+    {
+     "en_id": 487163,
+     "ru_id": 7969693
+    }
+   ]
+  },
+  {
+   "id": "w.collection",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "коллекция",
+     "hint": "собранные вещи"
+    },
+    {
+     "ru": "сбор, вывоз",
+     "hint": "мусора, денег"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a collection of",
+     "ru": "коллекция чего-то"
+    },
+    {
+     "en": "stamp collection",
+     "ru": "коллекция марок"
+    },
+    {
+     "en": "garbage collection",
+     "ru": "вывоз мусора"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7963144,
+     "ru_id": 6480445
+    },
+    {
+     "en_id": 2290859,
+     "ru_id": 5691659
+    }
+   ]
+  },
+  {
+   "id": "w.hang",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "вешать, висеть",
+     "hint": "на стене или крючке"
+    },
+    {
+     "ru": "бросить трубку",
+     "hint": "«hang up» в телефоне"
+    },
+    {
+     "ru": "проводить время",
+     "hint": "«hang out» с друзьями"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hang up",
+     "ru": "положить трубку"
+    },
+    {
+     "en": "hang out",
+     "ru": "проводить время вместе"
+    },
+    {
+     "en": "hang a picture",
+     "ru": "повесить картину"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Please hang your coat on the hook.",
+     "ru": "Повесь пальто на крючок."
+    },
+    {
+     "en_id": 399469,
+     "ru_id": 5879328
+    }
+   ]
+  },
+  {
+   "id": "w.negative",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "негативный",
+     "hint": "плохой, унылый настрой"
+    },
+    {
+     "ru": "отрицательный",
+     "hint": "о результате, числе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "negative effect",
+     "ru": "негативный эффект"
+    },
+    {
+     "en": "negative number",
+     "ru": "отрицательное число"
+    },
+    {
+     "en": "negative attitude",
+     "ru": "негативное отношение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3359711,
+     "ru_id": 5960696
+    },
+    {
+     "en_id": 239085,
+     "ru_id": 11889381
+    }
+   ]
+  },
+  {
+   "id": "w.band",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "группа, ансамбль",
+     "hint": "музыканты вместе"
+    },
+    {
+     "ru": "лента, резинка",
+     "hint": "узкая полоса материала"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "play in a band",
+     "ru": "играть в группе"
+    },
+    {
+     "en": "rock band",
+     "ru": "рок-группа"
+    },
+    {
+     "en": "rubber band",
+     "ru": "резинка"
+    }
+   ],
+   "synonyms": [
+    "group"
+   ],
+   "examples": [
+    {
+     "en_id": 25513,
+     "ru_id": 788715
+    },
+    {
+     "en_id": 10972748,
+     "ru_id": 11614933
+    }
+   ]
+  },
+  {
+   "id": "w.relative",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "родственник",
+     "hint": "член семьи"
+    },
+    {
+     "ru": "относительный",
+     "hint": "по сравнению с другим"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "close relative",
+     "ru": "близкий родственник"
+    },
+    {
+     "en": "distant relative",
+     "ru": "дальний родственник"
+    },
+    {
+     "en": "relative to",
+     "ru": "относительно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7994056,
+     "ru_id": 8610008
+    },
+    {
+     "en_id": 2767845,
+     "ru_id": 3702576
+    }
+   ]
+  },
+  {
+   "id": "w.tour",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "тур, поездка",
+     "hint": "посещение нескольких мест"
+    },
+    {
+     "ru": "экскурсия",
+     "hint": "осмотр с гидом"
+    },
+    {
+     "ru": "объезжать",
+     "hint": "путешествовать по местам"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "guided tour",
+     "ru": "экскурсия с гидом"
+    },
+    {
+     "en": "bus tour",
+     "ru": "автобусный тур"
+    },
+    {
+     "en": "go on a tour",
+     "ru": "отправиться в поездку"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 50250,
+     "ru_id": 498257
+    },
+    {
+     "en_id": 558567,
+     "ru_id": 4418420
+    }
+   ]
+  },
+  {
+   "id": "w.alternative",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "альтернатива, вариант",
+     "hint": "другой выбор"
+    },
+    {
+     "ru": "альтернативный",
+     "hint": "другой, не обычный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "no alternative",
+     "ru": "нет другого выхода"
+    },
+    {
+     "en": "an alternative to",
+     "ru": "альтернатива чему-то"
+    },
+    {
+     "en": "alternative energy",
+     "ru": "альтернативная энергия"
+    }
+   ],
+   "synonyms": [
+    "option",
+    "choice"
+   ],
+   "examples": [
+    {
+     "en_id": 8213104,
+     "ru_id": 13501466
+    },
+    {
+     "en_id": 48544,
+     "ru_id": 4766278
+    }
+   ]
+  },
+  {
+   "id": "w.software",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "программное обеспечение",
+     "hint": "программы для компьютера"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "free software",
+     "ru": "бесплатная программа"
+    },
+    {
+     "en": "computer software",
+     "ru": "компьютерные программы"
+    },
+    {
+     "en": "install software",
+     "ru": "установить программу"
+    }
+   ],
+   "synonyms": [
+    "program"
+   ],
+   "examples": [
+    {
+     "en_id": 5849613,
+     "ru_id": 6044817
+    },
+    {
+     "en_id": 13009828,
+     "ru_id": 13093048
+    }
+   ]
+  },
+  {
+   "id": "w.pair",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "пара",
+     "hint": "два одинаковых предмета"
+    },
+    {
+     "ru": "пара, двое",
+     "hint": "два человека вместе"
+    },
+    {
+     "ru": "объединять в пары",
+     "hint": "разбивать по двое"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a pair of shoes",
+     "ru": "пара обуви"
+    },
+    {
+     "en": "a pair of socks",
+     "ru": "пара носков"
+    },
+    {
+     "en": "in pairs",
+     "ru": "парами"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I need a new pair of shoes.",
+     "ru": "Мне нужна новая пара обуви."
+    },
+    {
+     "en_id": 2481038,
+     "ru_id": 4821747
+    }
+   ]
+  },
+  {
+   "id": "w.ship",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "корабль, судно",
+     "hint": "большая лодка"
+    },
+    {
+     "ru": "отправлять",
+     "hint": "посылку или груз"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on a ship",
+     "ru": "на корабле"
+    },
+    {
+     "en": "cruise ship",
+     "ru": "круизный лайнер"
+    },
+    {
+     "en": "ship a package",
+     "ru": "отправить посылку"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 67093,
+     "ru_id": 407290
+    },
+    {
+     "en_id": 1963031,
+     "ru_id": 4526105
+    }
+   ]
+  },
+  {
+   "id": "w.attitude",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "отношение",
+     "hint": "как человек думает и ведёт себя"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "positive attitude",
+     "ru": "позитивный настрой"
+    },
+    {
+     "en": "bad attitude",
+     "ru": "плохое отношение"
+    },
+    {
+     "en": "attitude toward",
+     "ru": "отношение к"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1883056,
+     "ru_id": 2586772
+    },
+    {
+     "en_id": 7003109,
+     "ru_id": 1429407
+    }
+   ]
+  },
+  {
+   "id": "w.cheap",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "дешёвый",
+     "hint": "стоит мало денег"
+    },
+    {
+     "ru": "некачественный",
+     "hint": "дёшево, но плохо"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "cheap price",
+     "ru": "низкая цена"
+    },
+    {
+     "en": "cheap flight",
+     "ru": "дешёвый авиабилет"
+    },
+    {
+     "en": "much cheaper",
+     "ru": "намного дешевле"
+    }
+   ],
+   "synonyms": [
+    "inexpensive"
+   ],
+   "examples": [
+    {
+     "en_id": 9707478,
+     "ru_id": 11740335
+    },
+    {
+     "en_id": 56066,
+     "ru_id": 5349075
+    }
+   ]
+  },
+  {
+   "id": "w.double",
+   "pos": [
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "двойной",
+     "hint": "в два раза больше"
+    },
+    {
+     "ru": "удваивать, удвоить",
+     "hint": "делать вдвое больше"
+    },
+    {
+     "ru": "вдвое",
+     "hint": "«pay double» — в два раза"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "double room",
+     "ru": "двухместный номер"
+    },
+    {
+     "en": "double the price",
+     "ru": "удвоить цену"
+    },
+    {
+     "en": "double bed",
+     "ru": "двуспальная кровать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8832317,
+     "ru_id": 8832330
+    },
+    {
+     "en_id": 2270623,
+     "ru_id": 8308901
+    }
+   ]
+  },
+  {
+   "id": "w.leg",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "нога",
+     "hint": "от бедра и ниже"
+    },
+    {
+     "ru": "ножка",
+     "hint": "у стола или стула"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "broken leg",
+     "ru": "сломанная нога"
+    },
+    {
+     "en": "left leg",
+     "ru": "левая нога"
+    },
+    {
+     "en": "leg of a chair",
+     "ru": "ножка стула"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2360121,
+     "ru_id": 4083581
+    },
+    {
+     "en_id": 9149896,
+     "ru_id": 4813675
+    }
+   ]
+  },
+  {
+   "id": "w.observe",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "наблюдать",
+     "hint": "внимательно смотреть"
+    },
+    {
+     "ru": "соблюдать",
+     "hint": "правила, законы"
+    },
+    {
+     "ru": "замечать",
+     "hint": "высказать наблюдение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "observe people",
+     "ru": "наблюдать за людьми"
+    },
+    {
+     "en": "observe the rules",
+     "ru": "соблюдать правила"
+    },
+    {
+     "en": "carefully observe",
+     "ru": "внимательно наблюдать"
+    }
+   ],
+   "synonyms": [
+    "watch"
+   ],
+   "examples": [
+    {
+     "en_id": 2485280,
+     "ru_id": 4686103
+    },
+    {
+     "en": "Scientists observe the birds every spring.",
+     "ru": "Каждую весну учёные наблюдают за птицами."
+    }
+   ]
+  },
+  {
+   "id": "w.sentence",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "предложение",
+     "hint": "слова, образующие мысль"
+    },
+    {
+     "ru": "приговор",
+     "hint": "решение суда о наказании"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a long sentence",
+     "ru": "длинное предложение"
+    },
+    {
+     "en": "write a sentence",
+     "ru": "написать предложение"
+    },
+    {
+     "en": "first sentence",
+     "ru": "первое предложение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 57070,
+     "ru_id": 1903026
+    },
+    {
+     "en_id": 1820591,
+     "ru_id": 3902421
+    }
+   ]
+  },
+  {
+   "id": "w.print",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "печатать, распечатывать",
+     "hint": "на бумаге"
+    },
+    {
+     "ru": "шрифт, печать",
+     "hint": "напечатанный текст"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "print out",
+     "ru": "распечатать"
+    },
+    {
+     "en": "small print",
+     "ru": "мелкий шрифт"
+    },
+    {
+     "en": "print a photo",
+     "ru": "напечатать фото"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3329678,
+     "ru_id": 12586278
+    },
+    {
+     "en_id": 10772015,
+     "ru_id": 10772137
+    }
+   ]
+  }
+ ]
+}

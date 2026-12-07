@@ -1,0 +1,2144 @@
+{
+ "batch": 12,
+ "items": [
+  {
+   "id": "w.stage",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "сцена",
+     "hint": "где выступают актёры"
+    },
+    {
+     "ru": "этап, стадия",
+     "hint": "часть процесса"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on stage",
+     "ru": "на сцене"
+    },
+    {
+     "en": "at this stage",
+     "ru": "на этом этапе"
+    },
+    {
+     "en": "an early stage",
+     "ru": "ранняя стадия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3909667,
+     "ru_id": 4814188
+    },
+    {
+     "en_id": 10548110,
+     "ru_id": 4922785
+    }
+   ]
+  },
+  {
+   "id": "w.space",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "место, пространство",
+     "hint": "свободное, пустое"
+    },
+    {
+     "ru": "космос",
+     "hint": "где звёзды и планеты"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "outer space",
+     "ru": "космическое пространство"
+    },
+    {
+     "en": "a parking space",
+     "ru": "парковочное место"
+    },
+    {
+     "en": "a lot of space",
+     "ru": "много места"
+    }
+   ],
+   "synonyms": [
+    "room"
+   ],
+   "examples": [
+    {
+     "en_id": 5205486,
+     "ru_id": 4655952
+    },
+    {
+     "en_id": 6130542,
+     "ru_id": 7333012
+    }
+   ]
+  },
+  {
+   "id": "w.instead",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "вместо этого",
+     "hint": "а не то, что обычно"
+    },
+    {
+     "ru": "вместо",
+     "hint": "о замене человека или вещи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "instead of",
+     "ru": "вместо"
+    },
+    {
+     "en": "go instead of me",
+     "ru": "пойти вместо меня"
+    },
+    {
+     "en": "do this instead",
+     "ru": "сделать это вместо"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 251403,
+     "ru_id": 8855333
+    },
+    {
+     "en_id": 7929152,
+     "ru_id": 5519489
+    }
+   ]
+  },
+  {
+   "id": "w.realize",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "осознавать, понимать",
+     "hint": "вдруг или постепенно"
+    },
+    {
+     "ru": "осуществлять",
+     "hint": "мечту, план"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "realize your mistake",
+     "ru": "осознать свою ошибку"
+    },
+    {
+     "en": "I didn't realize",
+     "ru": "я не понимал"
+    },
+    {
+     "en": "realize a dream",
+     "ru": "осуществить мечту"
+    }
+   ],
+   "synonyms": [
+    "understand"
+   ],
+   "examples": [
+    {
+     "en_id": 7400021,
+     "ru_id": 14099868
+    },
+    {
+     "en_id": 8081430,
+     "ru_id": 8090366
+    }
+   ]
+  },
+  {
+   "id": "w.usually",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "обычно",
+     "hint": "в большинстве случаев"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "usually get up",
+     "ru": "обычно вставать"
+    },
+    {
+     "en": "usually at home",
+     "ru": "обычно дома"
+    },
+    {
+     "en": "usually don't",
+     "ru": "обычно не"
+    }
+   ],
+   "synonyms": [
+    "normally",
+    "generally"
+   ],
+   "examples": [
+    {
+     "en_id": 16774,
+     "ru_id": 2402522
+    },
+    {
+     "en_id": 3738130,
+     "ru_id": 4186206
+    }
+   ]
+  },
+  {
+   "id": "w.data",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "данные",
+     "hint": "цифры и факты"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "collect data",
+     "ru": "собирать данные"
+    },
+    {
+     "en": "personal data",
+     "ru": "личные данные"
+    },
+    {
+     "en": "analyze data",
+     "ru": "анализировать данные"
+    }
+   ],
+   "synonyms": [
+    "information"
+   ],
+   "examples": [
+    {
+     "en_id": 4501155,
+     "ru_id": 5671566
+    },
+    {
+     "en_id": 3330283,
+     "ru_id": 4143794
+    }
+   ]
+  },
+  {
+   "id": "w.single",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "единственный, один",
+     "hint": "только один, ни одного"
+    },
+    {
+     "ru": "холостой, одинокий",
+     "hint": "не женат, не замужем"
+    },
+    {
+     "ru": "одноместный",
+     "hint": "для одного человека"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "every single day",
+     "ru": "каждый божий день"
+    },
+    {
+     "en": "a single room",
+     "ru": "одноместный номер"
+    },
+    {
+     "en": "a single parent",
+     "ru": "родитель-одиночка"
+    }
+   ],
+   "synonyms": [
+    "only"
+   ],
+   "examples": [
+    {
+     "en_id": 2448007,
+     "ru_id": 9279290
+    },
+    {
+     "en_id": 6250294,
+     "ru_id": 7139966
+    }
+   ]
+  },
+  {
+   "id": "w.address",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "адрес",
+     "hint": "где человек живёт"
+    },
+    {
+     "ru": "обращаться к",
+     "hint": "говорить с людьми, к группе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "email address",
+     "ru": "адрес электронной почты"
+    },
+    {
+     "en": "home address",
+     "ru": "домашний адрес"
+    },
+    {
+     "en": "give your address",
+     "ru": "назвать свой адрес"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 38059,
+     "ru_id": 533776
+    },
+    {
+     "en_id": 266463,
+     "ru_id": 894604
+    }
+   ]
+  },
+  {
+   "id": "w.performance",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "представление, спектакль",
+     "hint": "в театре, на сцене"
+    },
+    {
+     "ru": "выступление",
+     "hint": "артиста, музыканта"
+    },
+    {
+     "ru": "работа, результаты",
+     "hint": "как хорошо что-то работает"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a live performance",
+     "ru": "живое выступление"
+    },
+    {
+     "en": "give a performance",
+     "ru": "дать представление"
+    },
+    {
+     "en": "job performance",
+     "ru": "результаты работы"
+    }
+   ],
+   "synonyms": [
+    "show"
+   ],
+   "examples": [
+    {
+     "en_id": 2270161,
+     "ru_id": 4754618
+    },
+    {
+     "en_id": 1884333,
+     "ru_id": 3346703
+    }
+   ]
+  },
+  {
+   "id": "w.chance",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "шанс, возможность",
+     "hint": "когда что-то может получиться"
+    },
+    {
+     "ru": "случайность",
+     "hint": "то, что бывает без плана"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "by chance",
+     "ru": "случайно"
+    },
+    {
+     "en": "a good chance",
+     "ru": "хороший шанс"
+    },
+    {
+     "en": "take a chance",
+     "ru": "рискнуть"
+    }
+   ],
+   "synonyms": [
+    "opportunity"
+   ],
+   "examples": [
+    {
+     "en_id": 16698,
+     "ru_id": 8053857
+    },
+    {
+     "en_id": 252236,
+     "ru_id": 2338940
+    }
+   ]
+  },
+  {
+   "id": "w.accept",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "принимать",
+     "hint": "согласиться взять что-то"
+    },
+    {
+     "ru": "признавать, мириться",
+     "hint": "с фактом, с человеком"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "accept an offer",
+     "ru": "принять предложение"
+    },
+    {
+     "en": "accept a gift",
+     "ru": "принять подарок"
+    },
+    {
+     "en": "accept the fact",
+     "ru": "смириться с фактом"
+    }
+   ],
+   "synonyms": [
+    "take"
+   ],
+   "examples": [
+    {
+     "en_id": 10165661,
+     "ru_id": 479690
+    },
+    {
+     "en_id": 281913,
+     "ru_id": 2774342
+    }
+   ]
+  },
+  {
+   "id": "w.society",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "общество",
+     "hint": "все люди вместе"
+    },
+    {
+     "ru": "общество, клуб",
+     "hint": "группа по интересам"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "modern society",
+     "ru": "современное общество"
+    },
+    {
+     "en": "a member of society",
+     "ru": "член общества"
+    },
+    {
+     "en": "a historical society",
+     "ru": "историческое общество"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7958052,
+     "ru_id": 7958059
+    },
+    {
+     "en_id": 9513576,
+     "ru_id": 12098051
+    }
+   ]
+  },
+  {
+   "id": "w.technology",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "технология, технологии",
+     "hint": "наука и техника"
+    },
+    {
+     "ru": "техника",
+     "hint": "приборы и устройства"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "modern technology",
+     "ru": "современные технологии"
+    },
+    {
+     "en": "new technology",
+     "ru": "новая технология"
+    },
+    {
+     "en": "information technology",
+     "ru": "информационные технологии"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5398363,
+     "ru_id": 11156071
+    },
+    {
+     "en_id": 23086,
+     "ru_id": 932754
+    }
+   ]
+  },
+  {
+   "id": "w.mention",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "упоминать",
+     "hint": "сказать коротко, к слову"
+    },
+    {
+     "ru": "упоминание",
+     "hint": "краткие слова о ком-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "don't mention it",
+     "ru": "не за что"
+    },
+    {
+     "en": "mention a name",
+     "ru": "назвать имя"
+    },
+    {
+     "en": "as I mentioned",
+     "ru": "как я уже упомянул"
+    }
+   ],
+   "synonyms": [
+    "refer to"
+   ],
+   "examples": [
+    {
+     "en_id": 2408613,
+     "ru_id": 3981941
+    },
+    {
+     "en_id": 7395124,
+     "ru_id": 8733618
+    }
+   ]
+  },
+  {
+   "id": "w.choice",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "выбор",
+     "hint": "решение из нескольких"
+    },
+    {
+     "ru": "вариант",
+     "hint": "то, что можно выбрать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "no choice",
+     "ru": "нет выбора"
+    },
+    {
+     "en": "make a choice",
+     "ru": "сделать выбор"
+    },
+    {
+     "en": "first choice",
+     "ru": "первый выбор"
+    }
+   ],
+   "synonyms": [
+    "option"
+   ],
+   "examples": [
+    {
+     "en_id": 53593,
+     "ru_id": 1882478
+    },
+    {
+     "en_id": 273563,
+     "ru_id": 10940199
+    }
+   ]
+  },
+  {
+   "id": "w.save",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "спасать, спасти",
+     "hint": "от опасности"
+    },
+    {
+     "ru": "копить, откладывать",
+     "hint": "деньги на будущее"
+    },
+    {
+     "ru": "экономить",
+     "hint": "время или деньги"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "save money",
+     "ru": "копить деньги"
+    },
+    {
+     "en": "save time",
+     "ru": "экономить время"
+    },
+    {
+     "en": "save a file",
+     "ru": "сохранить файл"
+    }
+   ],
+   "synonyms": [
+    "rescue"
+   ],
+   "examples": [
+    {
+     "en_id": 2375797,
+     "ru_id": 7146871
+    },
+    {
+     "en_id": 3150501,
+     "ru_id": 4053706
+    }
+   ]
+  },
+  {
+   "id": "w.common",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "обычный, распространённый",
+     "hint": "часто встречается"
+    },
+    {
+     "ru": "общий",
+     "hint": "у двоих: «in common»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in common",
+     "ru": "общее"
+    },
+    {
+     "en": "common sense",
+     "ru": "здравый смысл"
+    },
+    {
+     "en": "a common name",
+     "ru": "распространённое имя"
+    }
+   ],
+   "synonyms": [
+    "usual",
+    "normal"
+   ],
+   "examples": [
+    {
+     "en": "Colds are very common in winter.",
+     "ru": "Зимой простуды очень распространены."
+    },
+    {
+     "en_id": 249558,
+     "ru_id": 3073227
+    }
+   ]
+  },
+  {
+   "id": "w.culture",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "культура",
+     "hint": "обычаи и традиции народа"
+    },
+    {
+     "ru": "культура",
+     "hint": "музыка, театр, искусство"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "popular culture",
+     "ru": "массовая культура"
+    },
+    {
+     "en": "different cultures",
+     "ru": "разные культуры"
+    },
+    {
+     "en": "culture shock",
+     "ru": "культурный шок"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 23500,
+     "ru_id": 2692839
+    },
+    {
+     "en_id": 1869284,
+     "ru_id": 4921796
+    }
+   ]
+  },
+  {
+   "id": "w.total",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "итог, общая сумма",
+     "hint": "всё, что сложили"
+    },
+    {
+     "ru": "общий, полный",
+     "hint": "всё вместе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in total",
+     "ru": "всего"
+    },
+    {
+     "en": "the total number",
+     "ru": "общее число"
+    },
+    {
+     "en": "total cost",
+     "ru": "общая стоимость"
+    }
+   ],
+   "synonyms": [
+    "sum"
+   ],
+   "examples": [
+    {
+     "en_id": 2234129,
+     "ru_id": 8715136
+    },
+    {
+     "en_id": 845608,
+     "ru_id": 1855037
+    }
+   ]
+  },
+  {
+   "id": "w.demand",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "требовать",
+     "hint": "настойчиво, строго"
+    },
+    {
+     "ru": "требование",
+     "hint": "то, чего настойчиво хотят"
+    },
+    {
+     "ru": "спрос",
+     "hint": "у покупателей"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in demand",
+     "ru": "востребованный"
+    },
+    {
+     "en": "demand an answer",
+     "ru": "требовать ответа"
+    },
+    {
+     "en": "supply and demand",
+     "ru": "спрос и предложение"
+    }
+   ],
+   "synonyms": [
+    "insist on"
+   ],
+   "examples": [
+    {
+     "en_id": 285037,
+     "ru_id": 2927969
+    },
+    {
+     "en_id": 41974,
+     "ru_id": 3661413
+    }
+   ]
+  },
+  {
+   "id": "w.material",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "материал, вещество",
+     "hint": "из чего сделана вещь"
+    },
+    {
+     "ru": "материалы",
+     "hint": "тексты, инструменты для работы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "raw materials",
+     "ru": "сырьё"
+    },
+    {
+     "en": "building materials",
+     "ru": "строительные материалы"
+    },
+    {
+     "en": "learning materials",
+     "ru": "учебные материалы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2270085,
+     "ru_id": 9516903
+    },
+    {
+     "en_id": 4501574,
+     "ru_id": 4875428
+    }
+   ]
+  },
+  {
+   "id": "w.limit",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "предел, лимит",
+     "hint": "дальше нельзя"
+    },
+    {
+     "ru": "ограничивать",
+     "hint": "не давать больше"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "speed limit",
+     "ru": "ограничение скорости"
+    },
+    {
+     "en": "time limit",
+     "ru": "лимит времени"
+    },
+    {
+     "en": "limited time",
+     "ru": "ограниченное время"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3643361,
+     "ru_id": 3647015
+    },
+    {
+     "en_id": 2200123,
+     "ru_id": 2187605
+    }
+   ]
+  },
+  {
+   "id": "w.listen",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "слушать",
+     "hint": "стараться услышать"
+    },
+    {
+     "ru": "прислушиваться",
+     "hint": "следовать совету"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "listen to music",
+     "ru": "слушать музыку"
+    },
+    {
+     "en": "listen carefully",
+     "ru": "слушать внимательно"
+    },
+    {
+     "en": "listen to me",
+     "ru": "послушай меня"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 331189,
+     "ru_id": 598365
+    },
+    {
+     "en_id": 248009,
+     "ru_id": 513659
+    }
+   ]
+  },
+  {
+   "id": "w.due",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "ожидаемый, должен",
+     "hint": "по расписанию или плану"
+    },
+    {
+     "ru": "срок",
+     "hint": "когда нужно сдать: «due on Friday»"
+    },
+    {
+     "ru": "из-за",
+     "hint": "в сочетании «due to»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "due to",
+     "ru": "из-за"
+    },
+    {
+     "en": "the due date",
+     "ru": "срок сдачи"
+    },
+    {
+     "en": "due back",
+     "ru": "должен вернуться"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 29494,
+     "ru_id": 446028
+    },
+    {
+     "en_id": 3364598,
+     "ru_id": 5575973
+    }
+   ]
+  },
+  {
+   "id": "w.wrong",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "неправильный, неверный",
+     "hint": "не так, с ошибкой"
+    },
+    {
+     "ru": "неправый",
+     "hint": "о человеке: «I was wrong»"
+    },
+    {
+     "ru": "не так",
+     "hint": "о проблеме: «something is wrong»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the wrong number",
+     "ru": "не тот номер"
+    },
+    {
+     "en": "go wrong",
+     "ru": "пойти не так"
+    },
+    {
+     "en": "What's wrong?",
+     "ru": "что случилось?"
+    }
+   ],
+   "synonyms": [
+    "incorrect"
+   ],
+   "examples": [
+    {
+     "en_id": 279373,
+     "ru_id": 1990164
+    },
+    {
+     "en_id": 260479,
+     "ru_id": 819191
+    }
+   ]
+  },
+  {
+   "id": "w.foot",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ступня, нога",
+     "hint": "то, на чём мы стоим"
+    },
+    {
+     "ru": "фут",
+     "hint": "мера длины, 30 см"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on foot",
+     "ru": "пешком"
+    },
+    {
+     "en": "left foot",
+     "ru": "левая нога"
+    },
+    {
+     "en": "six feet tall",
+     "ru": "ростом шесть футов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "My left foot hurts.",
+     "ru": "У меня болит левая нога."
+    },
+    {
+     "en_id": 1557594,
+     "ru_id": 1555730
+    }
+   ]
+  },
+  {
+   "id": "w.effort",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "усилие",
+     "hint": "когда сильно стараешься"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make an effort",
+     "ru": "приложить усилия"
+    },
+    {
+     "en": "a lot of effort",
+     "ru": "много усилий"
+    },
+    {
+     "en": "without effort",
+     "ru": "без усилий"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 16959,
+     "ru_id": 7623491
+    },
+    {
+     "en_id": 6383491,
+     "ru_id": 6383742
+    }
+   ]
+  },
+  {
+   "id": "w.attention",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "внимание",
+     "hint": "когда слушаешь или смотришь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pay attention",
+     "ru": "обращать внимание"
+    },
+    {
+     "en": "get attention",
+     "ru": "привлечь внимание"
+    },
+    {
+     "en": "attention to detail",
+     "ru": "внимание к деталям"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 530767,
+     "ru_id": 2004722
+    },
+    {
+     "en_id": 1839544,
+     "ru_id": 2103771
+    }
+   ]
+  },
+  {
+   "id": "w.upon",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "на",
+     "hint": "книжный вариант слова «on»"
+    },
+    {
+     "ru": "по, при",
+     "hint": "сразу после: «upon arrival»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "once upon a time",
+     "ru": "давным-давно"
+    },
+    {
+     "en": "upon arrival",
+     "ru": "по прибытии"
+    },
+    {
+     "en": "depend upon",
+     "ru": "зависеть от"
+    }
+   ],
+   "synonyms": [
+    "on"
+   ],
+   "examples": [
+    {
+     "en": "Everything depends upon the weather.",
+     "ru": "Всё зависит от погоды."
+    },
+    {
+     "en": "Please call me upon arrival.",
+     "ru": "Позвоните мне по приезде."
+    }
+   ]
+  },
+  {
+   "id": "w.check",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "проверять, проверить",
+     "hint": "убедиться, что всё верно"
+    },
+    {
+     "ru": "чек",
+     "hint": "банковский, для оплаты"
+    },
+    {
+     "ru": "счёт",
+     "hint": "в ресторане"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "check the time",
+     "ru": "посмотреть время"
+    },
+    {
+     "en": "check in",
+     "ru": "зарегистрироваться"
+    },
+    {
+     "en": "check your email",
+     "ru": "проверить почту"
+    }
+   ],
+   "synonyms": [
+    "verify"
+   ],
+   "examples": [
+    {
+     "en_id": 1552565,
+     "ru_id": 6683262
+    },
+    {
+     "en_id": 2013864,
+     "ru_id": 3974666
+    }
+   ]
+  },
+  {
+   "id": "w.complete",
+   "pos": [
+    "verb",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "заканчивать, завершать",
+     "hint": "довести до конца"
+    },
+    {
+     "ru": "полный",
+     "hint": "ничего не пропущено"
+    },
+    {
+     "ru": "заполнять",
+     "hint": "анкету, форму"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "complete a form",
+     "ru": "заполнить анкету"
+    },
+    {
+     "en": "complete a task",
+     "ru": "выполнить задание"
+    },
+    {
+     "en": "a complete set",
+     "ru": "полный комплект"
+    }
+   ],
+   "synonyms": [
+    "finish"
+   ],
+   "examples": [
+    {
+     "en_id": 1154010,
+     "ru_id": 8580921
+    },
+    {
+     "en_id": 6873409,
+     "ru_id": 8041435
+    }
+   ]
+  },
+  {
+   "id": "w.lie",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "лгать, врать",
+     "hint": "говорить неправду"
+    },
+    {
+     "ru": "ложь",
+     "hint": "неправда"
+    },
+    {
+     "ru": "лежать",
+     "hint": "в горизонтальном положении"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "tell a lie",
+     "ru": "солгать"
+    },
+    {
+     "en": "lie to me",
+     "ru": "лгать мне"
+    },
+    {
+     "en": "lie down",
+     "ru": "лечь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 310383,
+     "ru_id": 3878969
+    },
+    {
+     "en_id": 297566,
+     "ru_id": 5578102
+    }
+   ]
+  },
+  {
+   "id": "w.pick",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "выбирать, выбрать",
+     "hint": "из нескольких вариантов"
+    },
+    {
+     "ru": "забирать, заезжать за",
+     "hint": "«pick up»: человека или вещь"
+    },
+    {
+     "ru": "срывать",
+     "hint": "цветы, ягоды"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pick up",
+     "ru": "забрать, подобрать"
+    },
+    {
+     "en": "pick a name",
+     "ru": "выбрать имя"
+    },
+    {
+     "en": "pick flowers",
+     "ru": "собирать цветы"
+    }
+   ],
+   "synonyms": [
+    "choose",
+    "select"
+   ],
+   "examples": [
+    {
+     "en_id": 1340510,
+     "ru_id": 6397205
+    },
+    {
+     "en_id": 1667720,
+     "ru_id": 5943845
+    }
+   ]
+  },
+  {
+   "id": "w.reduce",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "сокращать, уменьшать",
+     "hint": "делать меньше"
+    },
+    {
+     "ru": "снижать",
+     "hint": "цену, температуру"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "reduce costs",
+     "ru": "сократить расходы"
+    },
+    {
+     "en": "reduce the price",
+     "ru": "снизить цену"
+    },
+    {
+     "en": "at a reduced price",
+     "ru": "по сниженной цене"
+    }
+   ],
+   "synonyms": [
+    "cut",
+    "lower"
+   ],
+   "examples": [
+    {
+     "en_id": 30470,
+     "ru_id": 5296900
+    },
+    {
+     "en_id": 3147994,
+     "ru_id": 4955858
+    }
+   ]
+  },
+  {
+   "id": "w.personal",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "личный",
+     "hint": "касается одного человека"
+    },
+    {
+     "ru": "персональный, собственный",
+     "hint": "для конкретного человека"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "personal life",
+     "ru": "личная жизнь"
+    },
+    {
+     "en": "a personal question",
+     "ru": "личный вопрос"
+    },
+    {
+     "en": "personal opinion",
+     "ru": "личное мнение"
+    }
+   ],
+   "synonyms": [
+    "private"
+   ],
+   "examples": [
+    {
+     "en_id": 239828,
+     "ru_id": 4758868
+    },
+    {
+     "en_id": 2973492,
+     "ru_id": 2992326
+    }
+   ]
+  },
+  {
+   "id": "w.ground",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "земля, пол",
+     "hint": "поверхность под ногами"
+    },
+    {
+     "ru": "основание, довод",
+     "hint": "причина так думать, мн. ч."
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on the ground",
+     "ru": "на земле"
+    },
+    {
+     "en": "fall to the ground",
+     "ru": "упасть на землю"
+    },
+    {
+     "en": "hold your ground",
+     "ru": "стоять на своём"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 45279,
+     "ru_id": 1424291
+    },
+    {
+     "en_id": 49753,
+     "ru_id": 426994
+    }
+   ]
+  },
+  {
+   "id": "w.animal",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "животное",
+     "hint": "не растение и не человек"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "wild animals",
+     "ru": "дикие животные"
+    },
+    {
+     "en": "a farm animal",
+     "ru": "сельскохозяйственное животное"
+    },
+    {
+     "en": "an animal lover",
+     "ru": "любитель животных"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 57638,
+     "ru_id": 1171595
+    },
+    {
+     "en_id": 259710,
+     "ru_id": 721088
+    }
+   ]
+  },
+  {
+   "id": "w.arrive",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "прибывать, приезжать",
+     "hint": "дойти до места"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "arrive at",
+     "ru": "прибыть в"
+    },
+    {
+     "en": "arrive on time",
+     "ru": "прибыть вовремя"
+    },
+    {
+     "en": "arrive home",
+     "ru": "приехать домой"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 71338,
+     "ru_id": 2466167
+    },
+    {
+     "en_id": 290617,
+     "ru_id": 498290
+    }
+   ]
+  },
+  {
+   "id": "w.patient",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "терпеливый",
+     "hint": "не злится, умеет ждать"
+    },
+    {
+     "ru": "пациент",
+     "hint": "больной у врача"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "be patient",
+     "ru": "быть терпеливым"
+    },
+    {
+     "en": "a new patient",
+     "ru": "новый пациент"
+    },
+    {
+     "en": "patient with kids",
+     "ru": "терпеливый с детьми"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 6117890,
+     "ru_id": 11468944
+    },
+    {
+     "en_id": 5187491,
+     "ru_id": 5658242
+    }
+   ]
+  },
+  {
+   "id": "w.current",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "текущий, нынешний",
+     "hint": "происходящий сейчас"
+    },
+    {
+     "ru": "течение",
+     "hint": "воды или воздуха"
+    },
+    {
+     "ru": "ток",
+     "hint": "электрический"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "current events",
+     "ru": "текущие события"
+    },
+    {
+     "en": "the current situation",
+     "ru": "нынешняя ситуация"
+    },
+    {
+     "en": "a strong current",
+     "ru": "сильное течение"
+    }
+   ],
+   "synonyms": [
+    "present"
+   ],
+   "examples": [
+    {
+     "en_id": 1260261,
+     "ru_id": 2659722
+    },
+    {
+     "en_id": 3118272,
+     "ru_id": 12468529
+    }
+   ]
+  },
+  {
+   "id": "w.century",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "век, столетие",
+     "hint": "сто лет"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the twenty-first century",
+     "ru": "двадцать первый век"
+    },
+    {
+     "en": "once in a century",
+     "ru": "раз в сто лет"
+    },
+    {
+     "en": "last century",
+     "ru": "прошлый век"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1821144,
+     "ru_id": 6001290
+    },
+    {
+     "en_id": 10617573,
+     "ru_id": 10617574
+    }
+   ]
+  },
+  {
+   "id": "w.evidence",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "доказательства",
+     "hint": "факты, подтверждающие что-то"
+    },
+    {
+     "ru": "улики",
+     "hint": "при расследовании, в суде"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "enough evidence",
+     "ru": "достаточно доказательств"
+    },
+    {
+     "en": "no evidence",
+     "ru": "никаких доказательств"
+    },
+    {
+     "en": "evidence of",
+     "ru": "доказательство чего-то"
+    }
+   ],
+   "synonyms": [
+    "proof"
+   ],
+   "examples": [
+    {
+     "en_id": 2953634,
+     "ru_id": 4588791
+    },
+    {
+     "en_id": 8946007,
+     "ru_id": 8955353
+    }
+   ]
+  },
+  {
+   "id": "w.exist",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "существовать",
+     "hint": "быть на самом деле"
+    },
+    {
+     "ru": "жить, выживать",
+     "hint": "в трудных условиях"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "doesn't exist",
+     "ru": "не существует"
+    },
+    {
+     "en": "cease to exist",
+     "ru": "перестать существовать"
+    },
+    {
+     "en": "exist for years",
+     "ru": "существовать годами"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 41437,
+     "ru_id": 5659149
+    },
+    {
+     "en_id": 3513524,
+     "ru_id": 3514157
+    }
+   ]
+  },
+  {
+   "id": "w.similar",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "похожий, сходный",
+     "hint": "почти такой же"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "similar to",
+     "ru": "похожий на"
+    },
+    {
+     "en": "a similar case",
+     "ru": "похожий случай"
+    },
+    {
+     "en": "very similar",
+     "ru": "очень похожий"
+    }
+   ],
+   "synonyms": [
+    "alike"
+   ],
+   "examples": [
+    {
+     "en_id": 55963,
+     "ru_id": 3613732
+    },
+    {
+     "en_id": 9454492,
+     "ru_id": 9471247
+    }
+   ]
+  },
+  {
+   "id": "w.fight",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "драка",
+     "hint": "когда бьют друг друга"
+    },
+    {
+     "ru": "драться",
+     "hint": "бить друг друга"
+    },
+    {
+     "ru": "бороться",
+     "hint": "за что-то, против чего-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "get into a fight",
+     "ru": "ввязаться в драку"
+    },
+    {
+     "en": "fight for",
+     "ru": "бороться за"
+    },
+    {
+     "en": "a fight with",
+     "ru": "ссора с"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2014274,
+     "ru_id": 2561387
+    },
+    {
+     "en_id": 1951695,
+     "ru_id": 2418817
+    }
+   ]
+  },
+  {
+   "id": "w.leader",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "лидер, руководитель",
+     "hint": "тот, кто ведёт группу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "team leader",
+     "ru": "руководитель группы"
+    },
+    {
+     "en": "a natural leader",
+     "ru": "прирождённый лидер"
+    },
+    {
+     "en": "world leaders",
+     "ru": "мировые лидеры"
+    }
+   ],
+   "synonyms": [
+    "head"
+   ],
+   "examples": [
+    {
+     "en_id": 3288675,
+     "ru_id": 3288710
+    },
+    {
+     "en_id": 2542704,
+     "ru_id": 4119182
+    }
+   ]
+  },
+  {
+   "id": "w.fine",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "хороший, в порядке",
+     "hint": "всё нормально: «I'm fine»"
+    },
+    {
+     "ru": "прекрасный, отличный",
+     "hint": "высокого качества"
+    },
+    {
+     "ru": "штраф",
+     "hint": "за нарушение правил"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "I'm fine",
+     "ru": "я в порядке"
+    },
+    {
+     "en": "fine weather",
+     "ru": "хорошая погода"
+    },
+    {
+     "en": "pay a fine",
+     "ru": "заплатить штраф"
+    }
+   ],
+   "synonyms": [
+    "okay",
+    "good"
+   ],
+   "examples": [
+    {
+     "en_id": 5933526,
+     "ru_id": 5933527
+    },
+    {
+     "en_id": 6349597,
+     "ru_id": 6629406
+    }
+   ]
+  },
+  {
+   "id": "w.street",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "улица",
+     "hint": "в городе, с домами"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on the street",
+     "ru": "на улице"
+    },
+    {
+     "en": "cross the street",
+     "ru": "перейти улицу"
+    },
+    {
+     "en": "a main street",
+     "ru": "главная улица"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 244033,
+     "ru_id": 4066403
+    },
+    {
+     "en_id": 2140580,
+     "ru_id": 351799
+    }
+   ]
+  },
+  {
+   "id": "w.former",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "бывший",
+     "hint": "тот, кем был раньше"
+    },
+    {
+     "ru": "прежний",
+     "hint": "о времени, месте"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a former student",
+     "ru": "бывший ученик"
+    },
+    {
+     "en": "my former boss",
+     "ru": "мой бывший начальник"
+    },
+    {
+     "en": "a former home",
+     "ru": "прежний дом"
+    }
+   ],
+   "synonyms": [
+    "previous"
+   ],
+   "examples": [
+    {
+     "en_id": 2253203,
+     "ru_id": 3556124
+    },
+    {
+     "en_id": 681006,
+     "ru_id": 5600304
+    }
+   ]
+  },
+  {
+   "id": "w.contact",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "связываться с",
+     "hint": "позвонить или написать"
+    },
+    {
+     "ru": "контакт, связь",
+     "hint": "общение с кем-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "contact me",
+     "ru": "связаться со мной"
+    },
+    {
+     "en": "stay in contact",
+     "ru": "поддерживать связь"
+    },
+    {
+     "en": "contact information",
+     "ru": "контактные данные"
+    }
+   ],
+   "synonyms": [
+    "get in touch with"
+   ],
+   "examples": [
+    {
+     "en_id": 2318224,
+     "ru_id": 2411054
+    },
+    {
+     "en_id": 2737305,
+     "ru_id": 3438876
+    }
+   ]
+  }
+ ]
+}

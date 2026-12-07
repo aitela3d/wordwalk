@@ -1,0 +1,2109 @@
+{
+ "batch": 42,
+ "items": [
+  {
+   "id": "w.enterprise",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "предприятие, компания",
+     "hint": "бизнес, организация"
+    },
+    {
+     "ru": "затея, начинание",
+     "hint": "новое дело, проект"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a private enterprise",
+     "ru": "частное предприятие"
+    },
+    {
+     "en": "start a new enterprise",
+     "ru": "начать новое дело"
+    },
+    {
+     "en": "small enterprises",
+     "ru": "малые предприятия"
+    }
+   ],
+   "synonyms": [
+    "business",
+    "company"
+   ],
+   "examples": [
+    {
+     "en_id": 38311,
+     "ru_id": 443825
+    },
+    {
+     "en_id": 2867329,
+     "ru_id": 14110556
+    }
+   ]
+  },
+  {
+   "id": "w.elderly",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "пожилой",
+     "hint": "вежливо о возрасте людей"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "elderly people",
+     "ru": "пожилые люди"
+    },
+    {
+     "en": "an elderly woman",
+     "ru": "пожилая женщина"
+    },
+    {
+     "en": "care for the elderly",
+     "ru": "уход за пожилыми"
+    }
+   ],
+   "synonyms": [
+    "old"
+   ],
+   "examples": [
+    {
+     "en_id": 931506,
+     "ru_id": 407970
+    },
+    {
+     "en_id": 424884,
+     "ru_id": 1580498
+    }
+   ]
+  },
+  {
+   "id": "w.owe",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "быть должным, задолжать",
+     "hint": "деньги"
+    },
+    {
+     "ru": "быть обязанным",
+     "hint": "чем-то кому-то: owe thanks"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "owe someone money",
+     "ru": "быть должным кому-то денег"
+    },
+    {
+     "en": "owe you a favor",
+     "ru": "быть у тебя в долгу"
+    },
+    {
+     "en": "owe an apology",
+     "ru": "задолжать извинения"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 887323,
+     "ru_id": 7459923
+    },
+    {
+     "en_id": 1103243,
+     "ru_id": 8555269
+    }
+   ]
+  },
+  {
+   "id": "w.governor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "губернатор",
+     "hint": "глава штата или области"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the governor of Texas",
+     "ru": "губернатор Техаса"
+    },
+    {
+     "en": "state governor",
+     "ru": "губернатор штата"
+    },
+    {
+     "en": "a new governor",
+     "ru": "новый губернатор"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 266325,
+     "ru_id": 12127240
+    },
+    {
+     "en_id": 807332,
+     "ru_id": 8347777
+    }
+   ]
+  },
+  {
+   "id": "w.uniform",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "форма, униформа",
+     "hint": "одежда школы или работы"
+    },
+    {
+     "ru": "одинаковый, единый",
+     "hint": "без изменений, везде одинаковый"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "school uniform",
+     "ru": "школьная форма"
+    },
+    {
+     "en": "wear a uniform",
+     "ru": "носить форму"
+    },
+    {
+     "en": "a police uniform",
+     "ru": "полицейская форма"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2333277,
+     "ru_id": 4971378
+    },
+    {
+     "en_id": 271257,
+     "ru_id": 4476157
+    }
+   ]
+  },
+  {
+   "id": "w.port",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "порт",
+     "hint": "место, куда приходят корабли"
+    },
+    {
+     "ru": "порт, разъём",
+     "hint": "в компьютере или телефоне"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a port city",
+     "ru": "портовый город"
+    },
+    {
+     "en": "reach the port",
+     "ru": "добраться до порта"
+    },
+    {
+     "en": "a charging port",
+     "ru": "порт для зарядки"
+    }
+   ],
+   "synonyms": [
+    "harbor"
+   ],
+   "examples": [
+    {
+     "en_id": 931491,
+     "ru_id": 407947
+    },
+    {
+     "en_id": 13864371,
+     "ru_id": 12236200
+    }
+   ]
+  },
+  {
+   "id": "w.pitch",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "высота звука",
+     "hint": "голоса, музыки"
+    },
+    {
+     "ru": "бросать, подавать",
+     "hint": "мяч, например в бейсболе"
+    },
+    {
+     "ru": "разбивать",
+     "hint": "палатку: pitch a tent"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "perfect pitch",
+     "ru": "абсолютный слух"
+    },
+    {
+     "en": "pitch a tent",
+     "ru": "разбить палатку"
+    },
+    {
+     "en": "pitch a ball",
+     "ru": "бросить мяч"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The pitch of this sound is too low.",
+     "ru": "Высота этого звука слишком низкая."
+    },
+    {
+     "en": "He pitched the ball and Tom hit it.",
+     "ru": "Он подал мяч, и Том его отбил."
+    }
+   ]
+  },
+  {
+   "id": "w.arrival",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "прибытие, приезд",
+     "hint": "в какое-то место"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "time of arrival",
+     "ru": "время прибытия"
+    },
+    {
+     "en": "on arrival",
+     "ru": "по прибытии"
+    },
+    {
+     "en": "await his arrival",
+     "ru": "ждать его приезда"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 280090,
+     "ru_id": 444260
+    },
+    {
+     "en_id": 64181,
+     "ru_id": 4754714
+    }
+   ]
+  },
+  {
+   "id": "w.contemporary",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "современный",
+     "hint": "сегодняшнего времени"
+    },
+    {
+     "ru": "современник",
+     "hint": "живший в то же время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "contemporary art",
+     "ru": "современное искусство"
+    },
+    {
+     "en": "contemporary music",
+     "ru": "современная музыка"
+    },
+    {
+     "en": "a contemporary of Shakespeare",
+     "ru": "современник Шекспира"
+    }
+   ],
+   "synonyms": [
+    "modern"
+   ],
+   "examples": [
+    {
+     "en_id": 11249191,
+     "ru_id": 8444898
+    },
+    {
+     "en_id": 1144598,
+     "ru_id": 3546101
+    }
+   ]
+  },
+  {
+   "id": "w.gate",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ворота, калитка",
+     "hint": "в заборе, у входа во двор"
+    },
+    {
+     "ru": "выход",
+     "hint": "в аэропорту: gate 5"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "open the gate",
+     "ru": "открыть ворота"
+    },
+    {
+     "en": "the front gate",
+     "ru": "главные ворота"
+    },
+    {
+     "en": "a boarding gate",
+     "ru": "выход на посадку"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 261985,
+     "ru_id": 5910848
+    },
+    {
+     "en_id": 4665730,
+     "ru_id": 5960195
+    }
+   ]
+  },
+  {
+   "id": "w.ease",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "лёгкость, непринуждённость",
+     "hint": "без труда, свободно"
+    },
+    {
+     "ru": "облегчать, ослаблять",
+     "hint": "боль, напряжение, проблему"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "with ease",
+     "ru": "с лёгкостью"
+    },
+    {
+     "en": "feel at ease",
+     "ru": "чувствовать себя свободно"
+    },
+    {
+     "en": "ease the pain",
+     "ru": "облегчить боль"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 18074,
+     "ru_id": 9889415
+    },
+    {
+     "en_id": 497596,
+     "ru_id": 2269178
+    }
+   ]
+  },
+  {
+   "id": "w.beer",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пиво",
+     "hint": "напиток"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a bottle of beer",
+     "ru": "бутылка пива"
+    },
+    {
+     "en": "cold beer",
+     "ru": "холодное пиво"
+    },
+    {
+     "en": "a glass of beer",
+     "ru": "стакан пива"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "They sell beer at that store.",
+     "ru": "В том магазине продают пиво."
+    },
+    {
+     "en": "A bottle of beer is on the table.",
+     "ru": "Бутылка пива стоит на столе."
+    }
+   ]
+  },
+  {
+   "id": "w.specialist",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "специалист",
+     "hint": "эксперт в какой-то области"
+    },
+    {
+     "ru": "врач-специалист",
+     "hint": "узкий врач"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "see a specialist",
+     "ru": "обратиться к специалисту"
+    },
+    {
+     "en": "a medical specialist",
+     "ru": "врач-специалист"
+    },
+    {
+     "en": "a computer specialist",
+     "ru": "специалист по компьютерам"
+    }
+   ],
+   "synonyms": [
+    "expert"
+   ],
+   "examples": [
+    {
+     "en_id": 3820630,
+     "ru_id": 4566642
+    },
+    {
+     "en_id": 8976979,
+     "ru_id": 8976988
+    }
+   ]
+  },
+  {
+   "id": "w.assure",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "уверять, заверять",
+     "hint": "говорить, что это правда"
+    },
+    {
+     "ru": "обеспечивать",
+     "hint": "успех, результат"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "I assure you",
+     "ru": "уверяю вас"
+    },
+    {
+     "en": "assure success",
+     "ru": "обеспечить успех"
+    },
+    {
+     "en": "be assured of",
+     "ru": "быть уверенным в"
+    }
+   ],
+   "synonyms": [
+    "promise"
+   ],
+   "examples": [
+    {
+     "en_id": 2293455,
+     "ru_id": 5722154
+    },
+    {
+     "en_id": 7397836,
+     "ru_id": 7931893
+    }
+   ]
+  },
+  {
+   "id": "w.profile",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "профиль, анкета",
+     "hint": "в соцсети или на сайте"
+    },
+    {
+     "ru": "профиль",
+     "hint": "лицо сбоку"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a profile picture",
+     "ru": "фото профиля"
+    },
+    {
+     "en": "create a profile",
+     "ru": "создать профиль"
+    },
+    {
+     "en": "keep a low profile",
+     "ru": "не привлекать внимания"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2629784,
+     "ru_id": 2629785
+    },
+    {
+     "en": "He turned his head and I saw his profile.",
+     "ru": "Он повернул голову, и я увидела его профиль."
+    }
+   ]
+  },
+  {
+   "id": "w.mood",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "настроение",
+     "hint": "как ты себя чувствуешь"
+    },
+    {
+     "ru": "желание",
+     "hint": "когда хочется что-то делать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in a good mood",
+     "ru": "в хорошем настроении"
+    },
+    {
+     "en": "in a bad mood",
+     "ru": "в плохом настроении"
+    },
+    {
+     "en": "in the mood for",
+     "ru": "в настроении для"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1208118,
+     "ru_id": 4796971
+    },
+    {
+     "en_id": 2361888,
+     "ru_id": 4542736
+    }
+   ]
+  },
+  {
+   "id": "w.episode",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "серия",
+     "hint": "сериала или передачи"
+    },
+    {
+     "ru": "эпизод, случай",
+     "hint": "событие в жизни"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "watch an episode",
+     "ru": "посмотреть серию"
+    },
+    {
+     "en": "the first episode",
+     "ru": "первая серия"
+    },
+    {
+     "en": "a new episode",
+     "ru": "новая серия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 13233554,
+     "ru_id": 12642679
+    },
+    {
+     "en_id": 8064001,
+     "ru_id": 8090386
+    }
+   ]
+  },
+  {
+   "id": "w.crack",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "трескаться, давать трещину",
+     "hint": "стекло, лёд, чашка"
+    },
+    {
+     "ru": "трещина",
+     "hint": "в стене, в стекле"
+    },
+    {
+     "ru": "разбивать, раскалывать",
+     "hint": "яйцо, орех"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "crack an egg",
+     "ru": "разбить яйцо"
+    },
+    {
+     "en": "a crack in the wall",
+     "ru": "трещина в стене"
+    },
+    {
+     "en": "crack a code",
+     "ru": "взломать код"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The glass cracked when I dropped it.",
+     "ru": "Стакан треснул, когда я его уронил."
+    },
+    {
+     "en": "There is a crack in the wall.",
+     "ru": "В стене есть трещина."
+    }
+   ]
+  },
+  {
+   "id": "w.numerous",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "многочисленный",
+     "hint": "очень много, чаще в письме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "numerous times",
+     "ru": "много раз"
+    },
+    {
+     "en": "numerous examples",
+     "ru": "множество примеров"
+    },
+    {
+     "en": "numerous reasons",
+     "ru": "множество причин"
+    }
+   ],
+   "synonyms": [
+    "many"
+   ],
+   "examples": [
+    {
+     "en_id": 4635421,
+     "ru_id": 4639147
+    },
+    {
+     "en_id": 4042148,
+     "ru_id": 2178772
+    }
+   ]
+  },
+  {
+   "id": "w.submit",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "подавать, сдавать",
+     "hint": "документ, заявку, работу"
+    },
+    {
+     "ru": "подчиняться",
+     "hint": "силе, власти, приказу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "submit a form",
+     "ru": "отправить форму"
+    },
+    {
+     "en": "submit an application",
+     "ru": "подать заявку"
+    },
+    {
+     "en": "submit a report",
+     "ru": "сдать отчёт"
+    }
+   ],
+   "synonyms": [
+    "hand in",
+    "turn in"
+   ],
+   "examples": [
+    {
+     "en_id": 12065578,
+     "ru_id": 12070027
+    },
+    {
+     "en_id": 306112,
+     "ru_id": 1678868
+    }
+   ]
+  },
+  {
+   "id": "w.symptom",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "симптом, признак",
+     "hint": "болезни"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "cold symptoms",
+     "ru": "симптомы простуды"
+    },
+    {
+     "en": "a common symptom",
+     "ru": "частый симптом"
+    },
+    {
+     "en": "show symptoms",
+     "ru": "проявлять симптомы"
+    }
+   ],
+   "synonyms": [
+    "sign"
+   ],
+   "examples": [
+    {
+     "en_id": 36602,
+     "ru_id": 1677158
+    },
+    {
+     "en_id": 4890072,
+     "ru_id": 10717909
+    }
+   ]
+  },
+  {
+   "id": "w.virtually",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "практически, почти",
+     "hint": "почти полностью"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "virtually impossible",
+     "ru": "практически невозможно"
+    },
+    {
+     "en": "virtually nothing",
+     "ru": "практически ничего"
+    },
+    {
+     "en": "virtually everyone",
+     "ru": "почти все"
+    }
+   ],
+   "synonyms": [
+    "almost",
+    "practically"
+   ],
+   "examples": [
+    {
+     "en_id": 1869880,
+     "ru_id": 2553012
+    },
+    {
+     "en_id": 7811014,
+     "ru_id": 7819279
+    }
+   ]
+  },
+  {
+   "id": "w.era",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "эпоха, эра",
+     "hint": "долгий период в истории"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a new era",
+     "ru": "новая эра"
+    },
+    {
+     "en": "the modern era",
+     "ru": "современная эпоха"
+    },
+    {
+     "en": "the end of an era",
+     "ru": "конец эпохи"
+    }
+   ],
+   "synonyms": [
+    "age"
+   ],
+   "examples": [
+    {
+     "en_id": 5747440,
+     "ru_id": 12320579
+    },
+    {
+     "en_id": 3007072,
+     "ru_id": 3007083
+    }
+   ]
+  },
+  {
+   "id": "w.coverage",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "освещение",
+     "hint": "в новостях, в СМИ"
+    },
+    {
+     "ru": "покрытие, зона сети",
+     "hint": "мобильной связи"
+    },
+    {
+     "ru": "страховое покрытие",
+     "hint": "что оплачивает страховка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "news coverage",
+     "ru": "освещение в новостях"
+    },
+    {
+     "en": "media coverage",
+     "ru": "освещение в СМИ"
+    },
+    {
+     "en": "insurance coverage",
+     "ru": "страховое покрытие"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The event got a lot of news coverage.",
+     "ru": "Об этом событии много писали в новостях."
+    },
+    {
+     "en": "I have no cell phone coverage here.",
+     "ru": "Здесь у меня нет сети."
+    }
+   ]
+  },
+  {
+   "id": "w.tension",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "напряжённость",
+     "hint": "между людьми или странами"
+    },
+    {
+     "ru": "напряжение",
+     "hint": "нервное или в мышцах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "feel the tension",
+     "ru": "чувствовать напряжение"
+    },
+    {
+     "en": "ease the tension",
+     "ru": "ослабить напряжение"
+    },
+    {
+     "en": "tension between friends",
+     "ru": "напряжённость между друзьями"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1488730,
+     "ru_id": 2848463
+    },
+    {
+     "en_id": 2929367,
+     "ru_id": 2934446
+    }
+   ]
+  },
+  {
+   "id": "w.cable",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "кабель",
+     "hint": "электрический, для интернета"
+    },
+    {
+     "ru": "кабельное ТВ",
+     "hint": "кабельное телевидение"
+    },
+    {
+     "ru": "трос",
+     "hint": "толстая стальная верёвка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a charging cable",
+     "ru": "зарядный кабель"
+    },
+    {
+     "en": "cable TV",
+     "ru": "кабельное ТВ"
+    },
+    {
+     "en": "a long cable",
+     "ru": "длинный кабель"
+    }
+   ],
+   "synonyms": [
+    "wire",
+    "cord"
+   ],
+   "examples": [
+    {
+     "en": "I need a longer cable for my phone.",
+     "ru": "Мне нужен кабель подлиннее для телефона."
+    },
+    {
+     "en_id": 8817540,
+     "ru_id": 8820787
+    }
+   ]
+  },
+  {
+   "id": "w.sensitive",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "чувствительный",
+     "hint": "легко реагирует или обижается"
+    },
+    {
+     "ru": "щекотливый, деликатный",
+     "hint": "о теме или вопросе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sensitive skin",
+     "ru": "чувствительная кожа"
+    },
+    {
+     "en": "a sensitive topic",
+     "ru": "щекотливая тема"
+    },
+    {
+     "en": "sensitive to light",
+     "ru": "чувствительный к свету"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 292111,
+     "ru_id": 1190907
+    },
+    {
+     "en_id": 10811072,
+     "ru": "Постарайтесь не задавать мне деликатных вопросов."
+    }
+   ]
+  },
+  {
+   "id": "w.nervous",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "нервничающий, встревоженный",
+     "hint": "когда переживаешь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "feel nervous",
+     "ru": "нервничать"
+    },
+    {
+     "en": "nervous about the test",
+     "ru": "волноваться из-за теста"
+    },
+    {
+     "en": "a nervous smile",
+     "ru": "нервная улыбка"
+    }
+   ],
+   "synonyms": [
+    "anxious",
+    "worried"
+   ],
+   "examples": [
+    {
+     "en_id": 3183679,
+     "ru_id": 3266992
+    },
+    {
+     "en_id": 7397401,
+     "ru_id": 7928923
+    }
+   ]
+  },
+  {
+   "id": "w.input",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вводить",
+     "hint": "данные в компьютер"
+    },
+    {
+     "ru": "вклад, мнение",
+     "hint": "идеи, советы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "input data",
+     "ru": "вводить данные"
+    },
+    {
+     "en": "your input",
+     "ru": "ваше мнение"
+    },
+    {
+     "en": "user input",
+     "ru": "ввод пользователя"
+    }
+   ],
+   "synonyms": [
+    "enter",
+    "type in"
+   ],
+   "examples": [
+    {
+     "en_id": 28408,
+     "ru_id": 4777256
+    },
+    {
+     "en_id": 11696451,
+     "ru_id": 11745889
+    }
+   ]
+  },
+  {
+   "id": "w.isolate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "изолировать, отделять",
+     "hint": "от других людей или вещей"
+    },
+    {
+     "ru": "выделять, обособлять",
+     "hint": "найти отдельно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "isolate a patient",
+     "ru": "изолировать больного"
+    },
+    {
+     "en": "feel isolated",
+     "ru": "чувствовать себя изолированным"
+    },
+    {
+     "en": "an isolated case",
+     "ru": "единичный случай"
+    }
+   ],
+   "synonyms": [
+    "separate"
+   ],
+   "examples": [
+    {
+     "en_id": 10495951,
+     "ru_id": 11104132
+    },
+    {
+     "en_id": 13855264,
+     "ru_id": 13473686
+    }
+   ]
+  },
+  {
+   "id": "w.prisoner",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "заключённый",
+     "hint": "человек в тюрьме"
+    },
+    {
+     "ru": "пленник",
+     "hint": "в плену"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a prisoner of war",
+     "ru": "военнопленный"
+    },
+    {
+     "en": "free a prisoner",
+     "ru": "освободить заключённого"
+    },
+    {
+     "en": "an escaped prisoner",
+     "ru": "сбежавший заключённый"
+    }
+   ],
+   "synonyms": [
+    "inmate"
+   ],
+   "examples": [
+    {
+     "en_id": 4013663,
+     "ru_id": 5434169
+    },
+    {
+     "en_id": 2540467,
+     "ru_id": 4394876
+    }
+   ]
+  },
+  {
+   "id": "w.eliminate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "устранять, ликвидировать",
+     "hint": "полностью убрать"
+    },
+    {
+     "ru": "исключать",
+     "hint": "из соревнования или списка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "eliminate waste",
+     "ru": "устранить отходы"
+    },
+    {
+     "en": "eliminate errors",
+     "ru": "устранить ошибки"
+    },
+    {
+     "en": "eliminate the risk",
+     "ru": "исключить риск"
+    }
+   ],
+   "synonyms": [
+    "remove",
+    "get rid of"
+   ],
+   "examples": [
+    {
+     "en_id": 2780372,
+     "ru_id": 9458747
+    },
+    {
+     "en_id": 2252955,
+     "ru": "Он выбыл до финала."
+    }
+   ]
+  },
+  {
+   "id": "w.tight",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "тесный, тугой",
+     "hint": "об одежде, обуви, узле"
+    },
+    {
+     "ru": "ограниченный",
+     "hint": "о деньгах, времени"
+    },
+    {
+     "ru": "крепко",
+     "hint": "держать: hold tight"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "tight jeans",
+     "ru": "узкие джинсы"
+    },
+    {
+     "en": "a tight schedule",
+     "ru": "плотный график"
+    },
+    {
+     "en": "hold tight",
+     "ru": "держаться крепко"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "These shoes are too tight for me.",
+     "ru": "Эти туфли мне слишком тесные."
+    },
+    {
+     "en_id": 5043245,
+     "ru_id": 5046286
+    }
+   ]
+  },
+  {
+   "id": "w.wet",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "мокрый",
+     "hint": "не сухой"
+    },
+    {
+     "ru": "дождливый, сырой",
+     "hint": "о погоде, дне"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "wet hair",
+     "ru": "мокрые волосы"
+    },
+    {
+     "en": "get wet",
+     "ru": "промокнуть"
+    },
+    {
+     "en": "wet weather",
+     "ru": "сырая погода"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 301165,
+     "ru_id": 1980284
+    },
+    {
+     "en_id": 5667691,
+     "ru_id": 5667811
+    }
+   ]
+  },
+  {
+   "id": "w.secondary",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "второстепенный",
+     "hint": "менее важный"
+    },
+    {
+     "ru": "средний",
+     "hint": "о школе: secondary school"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "secondary school",
+     "ru": "средняя школа"
+    },
+    {
+     "en": "of secondary importance",
+     "ru": "второстепенной важности"
+    },
+    {
+     "en": "secondary education",
+     "ru": "среднее образование"
+    }
+   ],
+   "synonyms": [
+    "minor"
+   ],
+   "examples": [
+    {
+     "en_id": 975668,
+     "ru_id": 2027075
+    },
+    {
+     "en_id": 6897135,
+     "ru_id": 13268253
+    }
+   ]
+  },
+  {
+   "id": "w.welfare",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "социальное пособие",
+     "hint": "помощь от государства"
+    },
+    {
+     "ru": "благополучие",
+     "hint": "здоровье и счастье людей"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on welfare",
+     "ru": "на пособии"
+    },
+    {
+     "en": "child welfare",
+     "ru": "защита детей"
+    },
+    {
+     "en": "the welfare system",
+     "ru": "система соцзащиты"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11744984,
+     "ru_id": 9041188
+    },
+    {
+     "en_id": 240466,
+     "ru_id": 2870109
+    }
+   ]
+  },
+  {
+   "id": "w.recruit",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "нанимать, набирать",
+     "hint": "сотрудников, участников"
+    },
+    {
+     "ru": "новобранец",
+     "hint": "в армии"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "recruit new staff",
+     "ru": "набирать новых сотрудников"
+    },
+    {
+     "en": "recruit volunteers",
+     "ru": "привлекать добровольцев"
+    },
+    {
+     "en": "a new recruit",
+     "ru": "новобранец"
+    }
+   ],
+   "synonyms": [
+    "hire"
+   ],
+   "examples": [
+    {
+     "en_id": 1663469,
+     "ru_id": 2083782
+    },
+    {
+     "en_id": 10815224,
+     "ru_id": 6458623
+    }
+   ]
+  },
+  {
+   "id": "w.exclude",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "исключать",
+     "hint": "не включать, не учитывать"
+    },
+    {
+     "ru": "не допускать",
+     "hint": "не пускать в группу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "exclude from",
+     "ru": "исключить из"
+    },
+    {
+     "en": "exclude the possibility",
+     "ru": "исключить возможность"
+    },
+    {
+     "en": "feel excluded",
+     "ru": "чувствовать себя исключённым"
+    }
+   ],
+   "synonyms": [
+    "leave out"
+   ],
+   "examples": [
+    {
+     "en_id": 4498379,
+     "ru_id": 7861790
+    },
+    {
+     "en_id": 290506,
+     "ru_id": 3964380
+    }
+   ]
+  },
+  {
+   "id": "w.string",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "верёвка, бечёвка",
+     "hint": "тонкая"
+    },
+    {
+     "ru": "струна",
+     "hint": "гитары, скрипки"
+    },
+    {
+     "ru": "ряд, цепочка",
+     "hint": "о событиях, фактах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a piece of string",
+     "ru": "кусок бечёвки"
+    },
+    {
+     "en": "a guitar string",
+     "ru": "гитарная струна"
+    },
+    {
+     "en": "pull some strings",
+     "ru": "использовать связи"
+    }
+   ],
+   "synonyms": [
+    "cord"
+   ],
+   "examples": [
+    {
+     "en_id": 3060674,
+     "ru": "Я ищу кусок бечёвки."
+    },
+    {
+     "en": "One string on my guitar is broken.",
+     "ru": "На моей гитаре порвалась струна."
+    }
+   ]
+  },
+  {
+   "id": "w.cloud",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "облако",
+     "hint": "на небе"
+    },
+    {
+     "ru": "облачное хранилище",
+     "hint": "файлы в интернете"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "dark clouds",
+     "ru": "тёмные тучи"
+    },
+    {
+     "en": "a cloud of smoke",
+     "ru": "облако дыма"
+    },
+    {
+     "en": "store in the cloud",
+     "ru": "хранить в облаке"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 51951,
+     "ru_id": 12552776
+    },
+    {
+     "en_id": 13143099,
+     "ru_id": 13143109
+    }
+   ]
+  },
+  {
+   "id": "w.persuade",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "убеждать, уговаривать",
+     "hint": "заставить согласиться"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "persuade someone to",
+     "ru": "убедить кого-то"
+    },
+    {
+     "en": "hard to persuade",
+     "ru": "трудно убедить"
+    },
+    {
+     "en": "persuade him to stay",
+     "ru": "уговорить его остаться"
+    }
+   ],
+   "synonyms": [
+    "convince"
+   ],
+   "examples": [
+    {
+     "en_id": 254772,
+     "ru_id": 415824
+    },
+    {
+     "en_id": 4011536,
+     "ru_id": 4626086
+    }
+   ]
+  },
+  {
+   "id": "w.inspire",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "вдохновлять",
+     "hint": "дать идею или желание"
+    },
+    {
+     "ru": "внушать, вызывать",
+     "hint": "доверие, уважение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "inspire people",
+     "ru": "вдохновлять людей"
+    },
+    {
+     "en": "inspired by",
+     "ru": "вдохновлённый"
+    },
+    {
+     "en": "an inspiring story",
+     "ru": "вдохновляющая история"
+    }
+   ],
+   "synonyms": [
+    "motivate"
+   ],
+   "examples": [
+    {
+     "en_id": 1417213,
+     "ru_id": 4617469
+    },
+    {
+     "en_id": 7868722,
+     "ru_id": 8235263
+    }
+   ]
+  },
+  {
+   "id": "w.grand",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "величественный, грандиозный",
+     "hint": "очень большой и впечатляющий"
+    },
+    {
+     "ru": "общий, итоговый",
+     "hint": "о сумме: итоговый"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "grand total",
+     "ru": "итоговая сумма"
+    },
+    {
+     "en": "a grand plan",
+     "ru": "грандиозный план"
+    },
+    {
+     "en": "a grand piano",
+     "ru": "рояль"
+    }
+   ],
+   "synonyms": [
+    "great",
+    "impressive"
+   ],
+   "examples": [
+    {
+     "en": "They live in a grand old house.",
+     "ru": "Они живут в величественном старом доме."
+    },
+    {
+     "en_id": 2711715,
+     "ru_id": 2711716
+    }
+   ]
+  },
+  {
+   "id": "w.hence",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "следовательно, поэтому",
+     "hint": "формально, вывод"
+    },
+    {
+     "ru": "с этого момента",
+     "hint": "через какое-то время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hence the name",
+     "ru": "отсюда название"
+    },
+    {
+     "en": "three years hence",
+     "ru": "через три года"
+    },
+    {
+     "en": "and hence",
+     "ru": "и поэтому"
+    }
+   ],
+   "synonyms": [
+    "therefore"
+   ],
+   "examples": [
+    {
+     "en_id": 42024,
+     "ru_id": 3191735
+    },
+    {
+     "en": "It was raining, hence we stayed home.",
+     "ru": "Шёл дождь, поэтому мы остались дома."
+    }
+   ]
+  },
+  {
+   "id": "w.crew",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "экипаж, команда",
+     "hint": "корабля или самолёта"
+    },
+    {
+     "ru": "съёмочная группа, бригада",
+     "hint": "люди, работающие вместе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a crew member",
+     "ru": "член экипажа"
+    },
+    {
+     "en": "flight crew",
+     "ru": "лётный экипаж"
+    },
+    {
+     "en": "a film crew",
+     "ru": "съёмочная группа"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3732008,
+     "ru_id": 13581792
+    },
+    {
+     "en_id": 3131978,
+     "ru_id": 4904623
+    }
+   ]
+  },
+  {
+   "id": "w.phenomenon",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "явление",
+     "hint": "то, что можно наблюдать"
+    },
+    {
+     "ru": "феномен",
+     "hint": "что-то необычное"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a natural phenomenon",
+     "ru": "природное явление"
+    },
+    {
+     "en": "a rare phenomenon",
+     "ru": "редкое явление"
+    },
+    {
+     "en": "a new phenomenon",
+     "ru": "новое явление"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1847635,
+     "ru_id": 1847647
+    },
+    {
+     "en_id": 11440967,
+     "ru_id": 10178089
+    }
+   ]
+  },
+  {
+   "id": "w.pupil",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ученик, школьник",
+     "hint": "в школе"
+    },
+    {
+     "ru": "зрачок",
+     "hint": "часть глаза"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a school pupil",
+     "ru": "школьник"
+    },
+    {
+     "en": "pupils and teachers",
+     "ru": "ученики и учителя"
+    },
+    {
+     "en": "the pupil of the eye",
+     "ru": "зрачок глаза"
+    }
+   ],
+   "synonyms": [
+    "student"
+   ],
+   "examples": [
+    {
+     "en_id": 463046,
+     "ru_id": 2435799
+    },
+    {
+     "en_id": 17284,
+     "ru_id": 2498939
+    }
+   ]
+  },
+  {
+   "id": "w.false",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "ложный, неверный",
+     "hint": "не соответствует правде"
+    },
+    {
+     "ru": "фальшивый, поддельный",
+     "hint": "не настоящий"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a false alarm",
+     "ru": "ложная тревога"
+    },
+    {
+     "en": "false information",
+     "ru": "ложная информация"
+    },
+    {
+     "en": "true or false",
+     "ru": "верно или неверно"
+    }
+   ],
+   "synonyms": [
+    "untrue"
+   ],
+   "examples": [
+    {
+     "en_id": 283599,
+     "ru_id": 5427819
+    },
+    {
+     "en_id": 9235795,
+     "ru_id": 13257409
+    }
+   ]
+  },
+  {
+   "id": "w.assist",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "помогать, содействовать",
+     "hint": "формально, в работе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "assist with",
+     "ru": "помогать с"
+    },
+    {
+     "en": "assist the police",
+     "ru": "помогать полиции"
+    },
+    {
+     "en": "assist customers",
+     "ru": "помогать клиентам"
+    }
+   ],
+   "synonyms": [
+    "help"
+   ],
+   "examples": [
+    {
+     "en_id": 3329540,
+     "ru_id": 7940946
+    },
+    {
+     "en_id": 297864,
+     "ru_id": 3281958
+    }
+   ]
+  },
+  {
+   "id": "w.restore",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "восстанавливать",
+     "hint": "вернуть порядок, данные, работу"
+    },
+    {
+     "ru": "реставрировать",
+     "hint": "здание, картину"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "restore order",
+     "ru": "восстановить порядок"
+    },
+    {
+     "en": "restore power",
+     "ru": "восстановить электричество"
+    },
+    {
+     "en": "restore a painting",
+     "ru": "отреставрировать картину"
+    }
+   ],
+   "synonyms": [
+    "bring back"
+   ],
+   "examples": [
+    {
+     "en_id": 2645477,
+     "ru_id": 4048659
+    },
+    {
+     "en_id": 10770495,
+     "ru_id": 7330973
+    }
+   ]
+  }
+ ]
+}

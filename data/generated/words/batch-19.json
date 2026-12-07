@@ -1,0 +1,2075 @@
+{
+ "batch": 19,
+ "items": [
+  {
+   "id": "w.guess",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "угадывать, догадываться",
+     "hint": "не зная точно"
+    },
+    {
+     "ru": "думать, полагать",
+     "hint": "I guess: наверное, пожалуй"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "guess what",
+     "ru": "угадай, что"
+    },
+    {
+     "en": "I guess so",
+     "ru": "наверное, да"
+    },
+    {
+     "en": "a good guess",
+     "ru": "хорошая догадка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2014635,
+     "ru_id": 2620171
+    },
+    {
+     "en_id": 2330089,
+     "ru_id": 5010689
+    }
+   ]
+  },
+  {
+   "id": "w.fun",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "веселье, развлечение",
+     "hint": "приятное времяпрепровождение"
+    },
+    {
+     "ru": "весёлый, интересный",
+     "hint": "приятный, радует"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "have fun",
+     "ru": "веселиться"
+    },
+    {
+     "en": "make fun of",
+     "ru": "смеяться над"
+    },
+    {
+     "en": "a lot of fun",
+     "ru": "очень весело"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2407946,
+     "ru_id": 2496609
+    },
+    {
+     "en_id": 2253460,
+     "ru_id": 4760952
+    }
+   ]
+  },
+  {
+   "id": "w.protect",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "защищать",
+     "hint": "от опасности, вреда"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "protect your family",
+     "ru": "защищать семью"
+    },
+    {
+     "en": "protect from",
+     "ru": "защищать от"
+    },
+    {
+     "en": "protect the environment",
+     "ru": "охранять природу"
+    }
+   ],
+   "synonyms": [
+    "defend",
+    "keep safe"
+   ],
+   "examples": [
+    {
+     "en_id": 2670839,
+     "ru_id": 4594484
+    },
+    {
+     "en_id": 70287,
+     "ru_id": 12214446
+    }
+   ]
+  },
+  {
+   "id": "w.resource",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ресурс",
+     "hint": "то, что можно использовать"
+    },
+    {
+     "ru": "источник информации",
+     "hint": "книга, сайт, справка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "natural resources",
+     "ru": "природные ресурсы"
+    },
+    {
+     "en": "limited resources",
+     "ru": "ограниченные ресурсы"
+    },
+    {
+     "en": "human resources",
+     "ru": "отдел кадров"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4494187,
+     "ru_id": 5784488
+    },
+    {
+     "en_id": 681918,
+     "ru_id": 3354322
+    }
+   ]
+  },
+  {
+   "id": "w.science",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "наука",
+     "hint": "изучение мира с помощью фактов"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "science fiction",
+     "ru": "научная фантастика"
+    },
+    {
+     "en": "computer science",
+     "ru": "информатика"
+    },
+    {
+     "en": "science museum",
+     "ru": "музей науки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2358929,
+     "ru_id": 3652331
+    },
+    {
+     "en_id": 6130474,
+     "ru_id": 7129161
+    }
+   ]
+  },
+  {
+   "id": "w.disease",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "болезнь, заболевание",
+     "hint": "серьёзная, у людей и животных"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "heart disease",
+     "ru": "болезнь сердца"
+    },
+    {
+     "en": "a rare disease",
+     "ru": "редкая болезнь"
+    },
+    {
+     "en": "spread a disease",
+     "ru": "распространять болезнь"
+    }
+   ],
+   "synonyms": [
+    "illness"
+   ],
+   "examples": [
+    {
+     "en_id": 8911683,
+     "ru_id": 8914342
+    },
+    {
+     "en_id": 2648087,
+     "ru_id": 3532626
+    }
+   ]
+  },
+  {
+   "id": "w.balance",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "равновесие, баланс",
+     "hint": "не терять устойчивость"
+    },
+    {
+     "ru": "остаток на счёте",
+     "hint": "в банке, на телефоне"
+    },
+    {
+     "ru": "совмещать, уравновешивать",
+     "hint": "делать равным"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "lose your balance",
+     "ru": "потерять равновесие"
+    },
+    {
+     "en": "keep your balance",
+     "ru": "сохранять равновесие"
+    },
+    {
+     "en": "account balance",
+     "ru": "остаток на счёте"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 293499,
+     "ru_id": 2422748
+    },
+    {
+     "en_id": 2457378,
+     "ru_id": 2457379
+    }
+   ]
+  },
+  {
+   "id": "w.damage",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "повреждение, ущерб",
+     "hint": "то, что сломано, испорчено"
+    },
+    {
+     "ru": "повредить, испортить",
+     "hint": "нанести вред вещи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "cause damage",
+     "ru": "причинить ущерб"
+    },
+    {
+     "en": "water damage",
+     "ru": "повреждение водой"
+    },
+    {
+     "en": "damage the car",
+     "ru": "повредить машину"
+    }
+   ],
+   "synonyms": [
+    "harm"
+   ],
+   "examples": [
+    {
+     "en_id": 259253,
+     "ru_id": 7857914
+    },
+    {
+     "en_id": 2276189,
+     "ru_id": 4942102
+    }
+   ]
+  },
+  {
+   "id": "w.basis",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "основа",
+     "hint": "на чём всё строится"
+    },
+    {
+     "ru": "основание, причина",
+     "hint": "on the basis of: на основании"
+    },
+    {
+     "ru": "порядок",
+     "hint": "on a daily basis: каждый день"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on a regular basis",
+     "ru": "регулярно"
+    },
+    {
+     "en": "on a daily basis",
+     "ru": "ежедневно"
+    },
+    {
+     "en": "the basis of",
+     "ru": "основа"
+    }
+   ],
+   "synonyms": [
+    "foundation"
+   ],
+   "examples": [
+    {
+     "en_id": 12717181,
+     "ru_id": 12716491
+    },
+    {
+     "en_id": 2459515,
+     "ru_id": 2459516
+    }
+   ]
+  },
+  {
+   "id": "w.author",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "автор, писатель",
+     "hint": "тот, кто написал книгу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the author of",
+     "ru": "автор чего-то"
+    },
+    {
+     "en": "a famous author",
+     "ru": "известный автор"
+    },
+    {
+     "en": "a popular author",
+     "ru": "популярный писатель"
+    }
+   ],
+   "synonyms": [
+    "writer"
+   ],
+   "examples": [
+    {
+     "en_id": 57068,
+     "ru_id": 668888
+    },
+    {
+     "en_id": 57069,
+     "ru_id": 6933333
+    }
+   ]
+  },
+  {
+   "id": "w.basic",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "основной, базовый",
+     "hint": "самый важный и простой"
+    },
+    {
+     "ru": "основы",
+     "hint": "the basics: азы, простые знания"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "basic English",
+     "ru": "базовый английский"
+    },
+    {
+     "en": "basic needs",
+     "ru": "основные потребности"
+    },
+    {
+     "en": "the basics",
+     "ru": "основы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I only know basic English.",
+     "ru": "Я знаю только базовый английский."
+    },
+    {
+     "en_id": 2508036,
+     "ru_id": 4979837
+    }
+   ]
+  },
+  {
+   "id": "w.encourage",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ободрять, подбадривать",
+     "hint": "добавлять уверенности"
+    },
+    {
+     "ru": "поощрять, побуждать",
+     "hint": "склонять к чему-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "encourage someone to",
+     "ru": "побуждать кого-то"
+    },
+    {
+     "en": "encourage a child",
+     "ru": "подбадривать ребёнка"
+    },
+    {
+     "en": "encourage reading",
+     "ru": "поощрять чтение"
+    }
+   ],
+   "synonyms": [
+    "support"
+   ],
+   "examples": [
+    {
+     "en_id": 297545,
+     "ru_id": 3607579
+    },
+    {
+     "en_id": 254489,
+     "ru_id": 6024253
+    }
+   ]
+  },
+  {
+   "id": "w.hair",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "волосы",
+     "hint": "на голове"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "brush your hair",
+     "ru": "расчёсывать волосы"
+    },
+    {
+     "en": "short hair",
+     "ru": "короткие волосы"
+    },
+    {
+     "en": "cut your hair",
+     "ru": "постричься"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1579484,
+     "ru_id": 2176345
+    },
+    {
+     "en_id": 2436372,
+     "ru_id": 4973735
+    }
+   ]
+  },
+  {
+   "id": "w.male",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мужской, мужского пола",
+     "hint": "о людях и животных"
+    },
+    {
+     "ru": "самец, мужчина",
+     "hint": "существо мужского пола"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "male and female",
+     "ru": "мужской и женский"
+    },
+    {
+     "en": "a male student",
+     "ru": "студент-мужчина"
+    },
+    {
+     "en": "a male voice",
+     "ru": "мужской голос"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 680729,
+     "ru_id": 4688406
+    },
+    {
+     "en_id": 13651547,
+     "ru_id": 13651861
+    }
+   ]
+  },
+  {
+   "id": "w.operate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "работать, действовать",
+     "hint": "о машине, компании"
+    },
+    {
+     "ru": "управлять, пользоваться",
+     "hint": "машиной, прибором"
+    },
+    {
+     "ru": "оперировать",
+     "hint": "в больнице: operate on"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "operate a machine",
+     "ru": "управлять машиной"
+    },
+    {
+     "en": "operating system",
+     "ru": "операционная система"
+    },
+    {
+     "en": "operate on a patient",
+     "ru": "оперировать пациента"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 54570,
+     "ru_id": 1434369
+    },
+    {
+     "en_id": 6011140,
+     "ru_id": 6017878
+    }
+   ]
+  },
+  {
+   "id": "w.reflect",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "отражать",
+     "hint": "свет, изображение"
+    },
+    {
+     "ru": "размышлять",
+     "hint": "обдумывать: reflect on"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "reflect light",
+     "ru": "отражать свет"
+    },
+    {
+     "en": "reflect on",
+     "ru": "размышлять о"
+    },
+    {
+     "en": "reflect the sun",
+     "ru": "отражать солнце"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2958882,
+     "ru_id": 2958883
+    },
+    {
+     "en_id": 294284,
+     "ru_id": 446839
+    }
+   ]
+  },
+  {
+   "id": "w.exercise",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "заниматься спортом",
+     "hint": "тренироваться ради здоровья"
+    },
+    {
+     "ru": "упражнение",
+     "hint": "в учебнике или в спорте"
+    },
+    {
+     "ru": "зарядка, нагрузка",
+     "hint": "физическая активность"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "get some exercise",
+     "ru": "подвигаться"
+    },
+    {
+     "en": "morning exercise",
+     "ru": "утренняя зарядка"
+    },
+    {
+     "en": "exercise every day",
+     "ru": "заниматься каждый день"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7785634,
+     "ru_id": 7808764
+    },
+    {
+     "en_id": 13854834,
+     "ru_id": 13858249
+    }
+   ]
+  },
+  {
+   "id": "w.useful",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "полезный",
+     "hint": "помогает, пригождается"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "useful information",
+     "ru": "полезная информация"
+    },
+    {
+     "en": "a useful tool",
+     "ru": "полезный инструмент"
+    },
+    {
+     "en": "very useful",
+     "ru": "очень полезный"
+    }
+   ],
+   "synonyms": [
+    "helpful"
+   ],
+   "examples": [
+    {
+     "en_id": 2300738,
+     "ru_id": 4219543
+    },
+    {
+     "en_id": 2480929,
+     "ru_id": 4528709
+    }
+   ]
+  },
+  {
+   "id": "w.restaurant",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ресторан",
+     "hint": "где едят и платят"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a good restaurant",
+     "ru": "хороший ресторан"
+    },
+    {
+     "en": "go to a restaurant",
+     "ru": "пойти в ресторан"
+    },
+    {
+     "en": "restaurant menu",
+     "ru": "меню ресторана"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 57198,
+     "ru_id": 7500421
+    },
+    {
+     "en_id": 68596,
+     "ru_id": 4616489
+    }
+   ]
+  },
+  {
+   "id": "w.income",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "доход",
+     "hint": "деньги, которые получаешь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a high income",
+     "ru": "высокий доход"
+    },
+    {
+     "en": "low income",
+     "ru": "низкий доход"
+    },
+    {
+     "en": "monthly income",
+     "ru": "ежемесячный доход"
+    }
+   ],
+   "synonyms": [
+    "earnings"
+   ],
+   "examples": [
+    {
+     "en_id": 13960218,
+     "ru_id": 13960769
+    },
+    {
+     "en_id": 267797,
+     "ru_id": 3687278
+    }
+   ]
+  },
+  {
+   "id": "w.property",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "собственность, имущество",
+     "hint": "то, что кому-то принадлежит"
+    },
+    {
+     "ru": "недвижимость",
+     "hint": "дом, земля"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "private property",
+     "ru": "частная собственность"
+    },
+    {
+     "en": "a property owner",
+     "ru": "владелец недвижимости"
+    },
+    {
+     "en": "property tax",
+     "ru": "налог на имущество"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 895085,
+     "ru_id": 5422794
+    },
+    {
+     "en_id": 2796918,
+     "ru_id": 2796919
+    }
+   ]
+  },
+  {
+   "id": "w.previous",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "предыдущий, прежний",
+     "hint": "тот, что был до этого"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a previous job",
+     "ru": "прежняя работа"
+    },
+    {
+     "en": "the previous day",
+     "ru": "предыдущий день"
+    },
+    {
+     "en": "previous experience",
+     "ru": "предыдущий опыт"
+    }
+   ],
+   "synonyms": [
+    "earlier",
+    "former"
+   ],
+   "examples": [
+    {
+     "en_id": 2890344,
+     "ru_id": 2890345
+    },
+    {
+     "en_id": 7869633,
+     "ru_id": 6109947
+    }
+   ]
+  },
+  {
+   "id": "w.dark",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тёмный",
+     "hint": "мало света или совсем нет"
+    },
+    {
+     "ru": "тёмный",
+     "hint": "о цвете: не светлый"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "dark hair",
+     "ru": "тёмные волосы"
+    },
+    {
+     "en": "after dark",
+     "ru": "после наступления темноты"
+    },
+    {
+     "en": "get dark",
+     "ru": "темнеть"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4015258,
+     "ru_id": 11890112
+    },
+    {
+     "en_id": 28472,
+     "ru_id": 2575328
+    }
+   ]
+  },
+  {
+   "id": "w.imagine",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "представлять, воображать",
+     "hint": "в уме, фантазировать"
+    },
+    {
+     "ru": "полагать, думать",
+     "hint": "I imagine: наверное"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "imagine a world",
+     "ru": "представить мир"
+    },
+    {
+     "en": "can't imagine",
+     "ru": "не могу представить"
+    },
+    {
+     "en": "just imagine",
+     "ru": "только представь"
+    }
+   ],
+   "synonyms": [
+    "picture"
+   ],
+   "examples": [
+    {
+     "en_id": 2439960,
+     "ru_id": 2440526
+    },
+    {
+     "en_id": 64612,
+     "ru_id": 1933435
+    }
+   ]
+  },
+  {
+   "id": "w.okay",
+   "pos": [
+    "interjection",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "хорошо, ладно",
+     "hint": "согласие в ответ"
+    },
+    {
+     "ru": "нормально, в порядке",
+     "hint": "не плохо и не отлично"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "be okay",
+     "ru": "быть в порядке"
+    },
+    {
+     "en": "that's okay",
+     "ru": "ничего страшного"
+    },
+    {
+     "en": "okay, let's go",
+     "ru": "ладно, пойдём"
+    }
+   ],
+   "synonyms": [
+    "all right",
+    "fine"
+   ],
+   "examples": [
+    {
+     "en_id": 9628297,
+     "ru_id": 12412982
+    },
+    {
+     "en_id": 5640051,
+     "ru_id": 5640077
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.earn",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "зарабатывать",
+     "hint": "получать деньги за работу"
+    },
+    {
+     "ru": "заслуживать",
+     "hint": "уважение, награду"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "earn money",
+     "ru": "зарабатывать деньги"
+    },
+    {
+     "en": "earn a living",
+     "ru": "зарабатывать на жизнь"
+    },
+    {
+     "en": "earn respect",
+     "ru": "заслужить уважение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 289561,
+     "ru_id": 1621810
+    },
+    {
+     "en_id": 8503499,
+     "ru_id": 13920309
+    }
+   ]
+  },
+  {
+   "id": "w.daughter",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "дочь",
+     "hint": "ребёнок женского пола"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "my daughter",
+     "ru": "моя дочь"
+    },
+    {
+     "en": "mother and daughter",
+     "ru": "мать и дочь"
+    },
+    {
+     "en": "his youngest daughter",
+     "ru": "его младшая дочь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5806780,
+     "ru_id": 5806885
+    },
+    {
+     "en_id": 5521166,
+     "ru_id": 5521188
+    }
+   ]
+  },
+  {
+   "id": "w.post",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "публиковать, размещать",
+     "hint": "в интернете, соцсетях"
+    },
+    {
+     "ru": "пост, запись",
+     "hint": "в соцсети, блоге"
+    },
+    {
+     "ru": "отправлять по почте",
+     "hint": "письмо, посылку"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "post office",
+     "ru": "почта"
+    },
+    {
+     "en": "post a photo",
+     "ru": "опубликовать фото"
+    },
+    {
+     "en": "blog post",
+     "ru": "запись в блоге"
+    }
+   ],
+   "synonyms": [
+    "publish"
+   ],
+   "examples": [
+    {
+     "en_id": 4031581,
+     "ru_id": 4045484
+    },
+    {
+     "en_id": 10033958,
+     "ru_id": 11485143
+    }
+   ]
+  },
+  {
+   "id": "w.newspaper",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "газета",
+     "hint": "печатные новости"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "read a newspaper",
+     "ru": "читать газету"
+    },
+    {
+     "en": "a daily newspaper",
+     "ru": "ежедневная газета"
+    },
+    {
+     "en": "in the newspaper",
+     "ru": "в газете"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 254832,
+     "ru_id": 1465461
+    },
+    {
+     "en_id": 3259212,
+     "ru_id": 3298977
+    }
+   ]
+  },
+  {
+   "id": "w.define",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "давать определение",
+     "hint": "объяснить точное значение слова"
+    },
+    {
+     "ru": "определять, задавать",
+     "hint": "что-то делает человека таким"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "define a word",
+     "ru": "дать определение слову"
+    },
+    {
+     "en": "clearly defined",
+     "ru": "чётко определённый"
+    },
+    {
+     "en": "define success",
+     "ru": "определять успех"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4809779,
+     "ru_id": 4822572
+    },
+    {
+     "en_id": 59336,
+     "ru_id": 12316882
+    }
+   ]
+  },
+  {
+   "id": "w.conclusion",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вывод, заключение",
+     "hint": "к чему пришёл после раздумий"
+    },
+    {
+     "ru": "конец, завершение",
+     "hint": "последняя часть: in conclusion"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "come to a conclusion",
+     "ru": "прийти к выводу"
+    },
+    {
+     "en": "draw a conclusion",
+     "ru": "сделать вывод"
+    },
+    {
+     "en": "in conclusion",
+     "ru": "в заключение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 6795002,
+     "ru_id": 6795242
+    },
+    {
+     "en_id": 6247046,
+     "ru_id": 9051320
+    }
+   ]
+  },
+  {
+   "id": "w.clock",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "часы",
+     "hint": "на стене, на столе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "alarm clock",
+     "ru": "будильник"
+    },
+    {
+     "en": "a wall clock",
+     "ru": "настенные часы"
+    },
+    {
+     "en": "around the clock",
+     "ru": "круглосуточно"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 58926,
+     "ru_id": 1484462
+    },
+    {
+     "en_id": 48156,
+     "ru_id": 7987990
+    }
+   ]
+  },
+  {
+   "id": "w.everybody",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "все",
+     "hint": "каждый человек"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "everybody knows",
+     "ru": "все знают"
+    },
+    {
+     "en": "tell everybody",
+     "ru": "сказать всем"
+    },
+    {
+     "en": "hello, everybody",
+     "ru": "всем привет"
+    }
+   ],
+   "synonyms": [
+    "everyone"
+   ],
+   "examples": [
+    {
+     "en_id": 5813890,
+     "ru_id": 7588341
+    },
+    {
+     "en_id": 3178414,
+     "ru_id": 5999305
+    }
+   ]
+  },
+  {
+   "id": "w.weekend",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "выходные",
+     "hint": "суббота и воскресенье"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "this weekend",
+     "ru": "в эти выходные"
+    },
+    {
+     "en": "on the weekend",
+     "ru": "в выходные"
+    },
+    {
+     "en": "a long weekend",
+     "ru": "длинные выходные"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2072336,
+     "ru_id": 1073850
+    },
+    {
+     "en_id": 2768934,
+     "ru_id": 4995239
+    }
+   ]
+  },
+  {
+   "id": "w.perform",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "выполнять, совершать",
+     "hint": "работу, операцию, действие"
+    },
+    {
+     "ru": "выступать",
+     "hint": "на сцене, перед публикой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "perform a task",
+     "ru": "выполнить задачу"
+    },
+    {
+     "en": "perform on stage",
+     "ru": "выступать на сцене"
+    },
+    {
+     "en": "perform well",
+     "ru": "хорошо себя показать"
+    }
+   ],
+   "synonyms": [
+    "carry out"
+   ],
+   "examples": [
+    {
+     "en_id": 49637,
+     "ru_id": 2602039
+    },
+    {
+     "en_id": 4500085,
+     "ru_id": 12217305
+    }
+   ]
+  },
+  {
+   "id": "w.professional",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "профессиональный",
+     "hint": "как у настоящего специалиста"
+    },
+    {
+     "ru": "профессионал, специалист",
+     "hint": "человек, знающий своё дело"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "professional help",
+     "ru": "помощь специалиста"
+    },
+    {
+     "en": "a professional athlete",
+     "ru": "профессиональный спортсмен"
+    },
+    {
+     "en": "professional advice",
+     "ru": "профессиональный совет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5276028,
+     "ru_id": 5276047
+    },
+    {
+     "en_id": 2643020,
+     "ru_id": 2868838
+    }
+   ]
+  },
+  {
+   "id": "w.mine",
+   "pos": [
+    "pronoun",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мой, моё",
+     "hint": "принадлежит мне: It's mine"
+    },
+    {
+     "ru": "шахта",
+     "hint": "где добывают уголь, золото"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a friend of mine",
+     "ru": "мой друг"
+    },
+    {
+     "en": "it's mine",
+     "ru": "это моё"
+    },
+    {
+     "en": "a coal mine",
+     "ru": "угольная шахта"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 489227,
+     "ru_id": 1686626
+    },
+    {
+     "en_id": 314361,
+     "ru_id": 11468590
+    }
+   ]
+  },
+  {
+   "id": "w.debate",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "дебаты, дискуссия",
+     "hint": "публичное обсуждение"
+    },
+    {
+     "ru": "обсуждать, спорить",
+     "hint": "взвешивать за и против"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a heated debate",
+     "ru": "горячая дискуссия"
+    },
+    {
+     "en": "public debate",
+     "ru": "общественная дискуссия"
+    },
+    {
+     "en": "debate a question",
+     "ru": "обсуждать вопрос"
+    }
+   ],
+   "synonyms": [
+    "discussion"
+   ],
+   "examples": [
+    {
+     "en_id": 6817300,
+     "ru_id": 6817671
+    },
+    {
+     "en_id": 5161311,
+     "ru_id": 7245432
+    }
+   ]
+  },
+  {
+   "id": "w.memory",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "память",
+     "hint": "способность помнить"
+    },
+    {
+     "ru": "воспоминание",
+     "hint": "то, что помнишь"
+    },
+    {
+     "ru": "память",
+     "hint": "в телефоне, компьютере"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a good memory",
+     "ru": "хорошая память"
+    },
+    {
+     "en": "childhood memories",
+     "ru": "детские воспоминания"
+    },
+    {
+     "en": "memory card",
+     "ru": "карта памяти"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2358840,
+     "ru_id": 3066627
+    },
+    {
+     "en_id": 10973815,
+     "ru_id": 10973817
+    }
+   ]
+  },
+  {
+   "id": "w.green",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "зелёный",
+     "hint": "цвет травы, листьев"
+    },
+    {
+     "ru": "экологичный",
+     "hint": "бережёт природу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "green tea",
+     "ru": "зелёный чай"
+    },
+    {
+     "en": "a green light",
+     "ru": "зелёный свет"
+    },
+    {
+     "en": "green energy",
+     "ru": "экологичная энергия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11231975,
+     "ru_id": 8648182
+    },
+    {
+     "en": "The grass is green after the rain.",
+     "ru": "После дождя трава зелёная."
+    }
+   ]
+  },
+  {
+   "id": "w.song",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "песня",
+     "hint": "музыка со словами"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sing a song",
+     "ru": "спеть песню"
+    },
+    {
+     "en": "a love song",
+     "ru": "песня о любви"
+    },
+    {
+     "en": "a favorite song",
+     "ru": "любимая песня"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 60102,
+     "ru_id": 6805117
+    },
+    {
+     "en_id": 3573785,
+     "ru_id": 14091749
+    }
+   ]
+  },
+  {
+   "id": "w.object",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "предмет, объект",
+     "hint": "вещь, которую можно увидеть"
+    },
+    {
+     "ru": "возражать",
+     "hint": "быть против: object to"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a small object",
+     "ru": "маленький предмет"
+    },
+    {
+     "en": "object to",
+     "ru": "возражать против"
+    },
+    {
+     "en": "a strange object",
+     "ru": "странный предмет"
+    }
+   ],
+   "synonyms": [
+    "thing"
+   ],
+   "examples": [
+    {
+     "en_id": 681597,
+     "ru_id": 1585992
+    },
+    {
+     "en_id": 257100,
+     "ru_id": 2611214
+    }
+   ]
+  },
+  {
+   "id": "w.maintain",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "поддерживать, сохранять",
+     "hint": "не давать измениться"
+    },
+    {
+     "ru": "обслуживать, содержать",
+     "hint": "машину, дорогу, дом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "maintain peace",
+     "ru": "поддерживать мир"
+    },
+    {
+     "en": "maintain a car",
+     "ru": "обслуживать машину"
+    },
+    {
+     "en": "maintain a relationship",
+     "ru": "поддерживать отношения"
+    }
+   ],
+   "synonyms": [
+    "keep"
+   ],
+   "examples": [
+    {
+     "en_id": 4353287,
+     "ru_id": 4383914
+    },
+    {
+     "en_id": 22835,
+     "ru_id": 2550138
+    }
+   ]
+  },
+  {
+   "id": "w.credit",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "кредит",
+     "hint": "купить сейчас, платить потом"
+    },
+    {
+     "ru": "заслуга, признание",
+     "hint": "кто-то сделал, и его хвалят"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on credit",
+     "ru": "в кредит"
+    },
+    {
+     "en": "credit card",
+     "ru": "кредитная карта"
+    },
+    {
+     "en": "take the credit",
+     "ru": "присвоить заслугу"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 62762,
+     "ru_id": 426814
+    },
+    {
+     "en_id": 3838735,
+     "ru_id": 3838801
+    }
+   ]
+  },
+  {
+   "id": "w.ring",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "звонить, звенеть",
+     "hint": "телефон, звонок, будильник"
+    },
+    {
+     "ru": "кольцо",
+     "hint": "носят на пальце"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the phone rings",
+     "ru": "телефон звонит"
+    },
+    {
+     "en": "ring the bell",
+     "ru": "позвонить в звонок"
+    },
+    {
+     "en": "a wedding ring",
+     "ru": "обручальное кольцо"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The phone is ringing.",
+     "ru": "Телефон звонит."
+    },
+    {
+     "en_id": 47341,
+     "ru_id": 6386800
+    }
+   ]
+  },
+  {
+   "id": "w.discover",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "открывать, обнаруживать",
+     "hint": "что-то новое, неизвестное"
+    },
+    {
+     "ru": "узнавать, выяснять",
+     "hint": "вдруг понять правду"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "discover the truth",
+     "ru": "узнать правду"
+    },
+    {
+     "en": "discover a secret",
+     "ru": "раскрыть секрет"
+    },
+    {
+     "en": "discover new places",
+     "ru": "открывать новые места"
+    }
+   ],
+   "synonyms": [
+    "find out"
+   ],
+   "examples": [
+    {
+     "en_id": 13261100,
+     "ru_id": 13264566
+    },
+    {
+     "en_id": 3763362,
+     "ru_id": 4646879
+    }
+   ]
+  },
+  {
+   "id": "w.dead",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "мёртвый",
+     "hint": "не живой"
+    },
+    {
+     "ru": "севший, неработающий",
+     "hint": "о батарее, телефоне"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "dead end",
+     "ru": "тупик"
+    },
+    {
+     "en": "a dead battery",
+     "ru": "севшая батарея"
+    },
+    {
+     "en": "dead flowers",
+     "ru": "засохшие цветы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The plant is dead.",
+     "ru": "Растение засохло."
+    },
+    {
+     "en": "My phone is dead.",
+     "ru": "Мой телефон разрядился."
+    }
+   ]
+  },
+  {
+   "id": "w.afternoon",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вторая половина дня",
+     "hint": "после обеда и до вечера"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "this afternoon",
+     "ru": "сегодня днём"
+    },
+    {
+     "en": "in the afternoon",
+     "ru": "днём"
+    },
+    {
+     "en": "good afternoon",
+     "ru": "добрый день"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 22490,
+     "ru_id": 7975901
+    },
+    {
+     "en_id": 2259918,
+     "ru_id": 5196007
+    }
+   ]
+  },
+  {
+   "id": "w.prefer",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "предпочитать",
+     "hint": "любить больше, чем другое"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "prefer to stay",
+     "ru": "предпочесть остаться"
+    },
+    {
+     "en": "prefer tea",
+     "ru": "предпочитать чай"
+    },
+    {
+     "en": "prefer something else",
+     "ru": "предпочесть другое"
+    }
+   ],
+   "synonyms": [
+    "like better"
+   ],
+   "examples": [
+    {
+     "en_id": 1801664,
+     "ru_id": 2242896
+    },
+    {
+     "en_id": 2657441,
+     "ru_id": 7245090
+    }
+   ]
+  },
+  {
+   "id": "w.extend",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "продлевать",
+     "hint": "срок, пребывание"
+    },
+    {
+     "ru": "расширять, удлинять",
+     "hint": "дорогу, здание"
+    },
+    {
+     "ru": "вытягивать",
+     "hint": "руку, ногу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "extend a visa",
+     "ru": "продлить визу"
+    },
+    {
+     "en": "extend your stay",
+     "ru": "продлить пребывание"
+    },
+    {
+     "en": "extend a hand",
+     "ru": "протянуть руку"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 327389,
+     "ru_id": 3567322
+    },
+    {
+     "en_id": 680906,
+     "ru_id": 12731320
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3244 @@
+{
+ "schema": 1,
+ "level": "B1",
+ "topics": [
+  {
+   "id": "g.b1.perfect-vs-past",
+   "level": "B1",
+   "order": 35,
+   "title": {
+    "en": "Present Perfect vs Past Simple",
+    "ru": "Present Perfect или Past Simple"
+   },
+   "summary": "Past Simple — действие в законченном прошлом; Present Perfect — прошлое, которое связано с настоящим.",
+   "explanation": [
+    "В русском нет Present Perfect, поэтому выбор бывает трудным. Past Simple говорит о конкретном моменте в прошлом, который уже закончился: I lost my keys yesterday. Present Perfect говорит о результате или опыте сейчас: I have lost my keys — и их до сих пор нет.",
+    "Если есть точное время (yesterday, last week, in 2020, two days ago, when I was a child) — только Past Simple. С Present Perfect такие слова не употребляются: нельзя сказать I have seen him yesterday.",
+    "Present Perfect строится так: have / has + третья форма глагола (done, seen, been). Его любят слова ever, never, already, yet, just, so far, recently, this week, today (если день ещё идёт).",
+    "Вопрос «Ты когда-нибудь был в Лондоне?» — Have you ever been to London? А когда спрашиваем про конкретный раз — переходим на Past Simple: When did you go there? Did you like it?"
+   ],
+   "table": {
+    "columns": [
+     "Present Perfect",
+     "Past Simple"
+    ],
+    "rows": [
+     [
+      "have / has + done",
+      "did / глагол + -ed"
+     ],
+     [
+      "опыт, результат сейчас",
+      "законченное прошлое"
+     ],
+     [
+      "ever, never, already, yet, just",
+      "yesterday, last year, ago, in 2019"
+     ],
+     [
+      "this week, today, so far",
+      "when? (в вопросе о времени)"
+     ],
+     [
+      "I have lost my phone.",
+      "I lost my phone yesterday."
+     ]
+    ],
+    "caption": "Есть точное время в прошлом — Past Simple. Важен результат или опыт — Present Perfect."
+   },
+   "examples": [
+    {
+     "en": "I have lost my keys.",
+     "ru": "Я потерял ключи."
+    },
+    {
+     "en": "I lost my keys yesterday.",
+     "ru": "Вчера я потерял ключи."
+    },
+    {
+     "en": "Have you ever been to Spain?",
+     "ru": "Ты когда-нибудь был в Испании?"
+    },
+    {
+     "en": "We went to Spain last summer.",
+     "ru": "Прошлым летом мы ездили в Испанию."
+    },
+    {
+     "en": "She has already finished her work.",
+     "ru": "Она уже закончила работу."
+    },
+    {
+     "en": "I haven't seen that movie yet.",
+     "ru": "Я ещё не смотрел этот фильм."
+    },
+    {
+     "en": "Did you see Tom this morning?",
+     "ru": "Ты видел Тома сегодня утром?"
+    },
+    {
+     "en": "I have had three cups of coffee today.",
+     "ru": "Сегодня я выпил уже три чашки кофе."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "note": "Со словом yesterday нужно Past Simple: время названо точно."
+    },
+    {
+     "wrong": "When have you arrived?",
+     "right": "When did you arrive?",
+     "note": "Вопрос when? спрашивает о точном времени, поэтому Past Simple."
+    },
+    {
+     "wrong": "I live here since 2020.",
+     "right": "I have lived here since 2020.",
+     "note": "Действие началось в прошлом и идёт сейчас — нужен Present Perfect, а не Present Simple."
+    },
+    {
+     "wrong": "Did you ever try sushi?",
+     "right": "Have you ever tried sushi?",
+     "note": "Про жизненный опыт без точного времени естественнее Present Perfect."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ my phone. Can you help me look for it?",
+     "options": [
+      "lost",
+      "have lost",
+      "was losing"
+     ],
+     "answer": 1,
+     "ru": "Я потерял телефон. Поможешь мне его поискать?",
+     "explain": "Телефона нет сейчас — результат важен, поэтому Present Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ to the beach last weekend.",
+     "options": [
+      "have gone",
+      "went",
+      "have been going"
+     ],
+     "answer": 1,
+     "ru": "В прошлые выходные мы ездили на пляж.",
+     "explain": "Last weekend — точное время в прошлом, нужен Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "Have you ___ eaten Mexican food?",
+     "options": [
+      "ever",
+      "yesterday",
+      "ago"
+     ],
+     "answer": 0,
+     "ru": "Ты когда-нибудь ел мексиканскую кухню?",
+     "explain": "Ever — «когда-нибудь», типичное слово для Present Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "When ___ you buy this jacket?",
+     "options": [
+      "have",
+      "did",
+      "do"
+     ],
+     "answer": 1,
+     "ru": "Когда ты купил эту куртку?",
+     "explain": "Вопрос when? о конкретном моменте — Past Simple: did."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ just left, so you can still catch her.",
+     "options": [
+      "has",
+      "did",
+      "had"
+     ],
+     "answer": 0,
+     "ru": "Она только что ушла, так что ты ещё можешь её догнать.",
+     "explain": "Just — «только что»: has just left, Present Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ to Paris in 2018.",
+     "options": [
+      "have been",
+      "was",
+      "went"
+     ],
+     "answer": 2,
+     "ru": "Я ездил в Париж в 2018 году.",
+     "explain": "Время названо (in 2018), нужен Past Simple. Went — единственный подходящий вариант: was in Paris не про поездку."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have seen her yesterday.",
+     "accepted": [
+      "I saw her yesterday."
+     ],
+     "ru": "Я видел её вчера.",
+     "explain": "Yesterday требует Past Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "When have you moved here?",
+     "accepted": [
+      "When did you move here?"
+     ],
+     "ru": "Когда ты сюда переехал?",
+     "explain": "С when? в вопросе о прошлом — Past Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "I didn't finish my homework yet.",
+     "accepted": [
+      "I haven't finished my homework yet."
+     ],
+     "ru": "Я ещё не закончил домашнее задание.",
+     "explain": "Yet с результатом к настоящему моменту — Present Perfect."
+    },
+    {
+     "type": "fix",
+     "wrong": "We have visited our friends two days ago.",
+     "accepted": [
+      "We visited our friends two days ago."
+     ],
+     "ru": "Мы навещали друзей два дня назад.",
+     "explain": "Ago — точное время, поэтому Past Simple."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.for-since",
+   "level": "B1",
+   "order": 36,
+   "title": {
+    "en": "for / since and Present Perfect Continuous",
+    "ru": "for, since и Present Perfect Continuous"
+   },
+   "summary": "Как сказать, что действие или состояние длится с прошлого до сих пор: for, since и have been doing.",
+   "explanation": [
+    "По-русски мы говорим «Я живу здесь пять лет» — настоящее время. В английском так нельзя: действие началось в прошлом и продолжается сейчас, поэтому нужен Present Perfect: I have lived here for five years.",
+    "For + период времени (for two hours, for a week, for years). Since + точка начала (since Monday, since 2019, since I was a child). Как и ответ на вопрос How long…?, они ставятся с Present Perfect.",
+    "Present Perfect Continuous: have / has + been + глагол с -ing. Он подчёркивает, что действие шло и идёт непрерывно: I have been waiting for an hour. Часто он показывает и результат: Your eyes are red. Have you been crying?",
+    "Глаголы состояния (know, like, have в значении «иметь», be, want) обычно не стоят в Continuous. Говорим: I have known her for years, а не I have been knowing."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Как строится",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Present Perfect",
+      "have / has + done",
+      "I have lived here for 3 years."
+     ],
+     [
+      "Present Perfect Continuous",
+      "have / has + been + -ing",
+      "I have been working since 8."
+     ],
+     [
+      "for + период",
+      "for two hours, for a week",
+      "for a long time"
+     ],
+     [
+      "since + начало",
+      "since Monday, since 2020",
+      "since I was ten"
+     ],
+     [
+      "Вопрос",
+      "How long have you ...?",
+      "How long have you been here?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I have lived here for five years.",
+     "ru": "Я живу здесь пять лет."
+    },
+    {
+     "en": "She has worked at the bank since 2021.",
+     "ru": "Она работает в банке с 2021 года."
+    },
+    {
+     "en": "How long have you known Tom?",
+     "ru": "Как давно ты знаешь Тома?"
+    },
+    {
+     "en": "We have been waiting for an hour.",
+     "ru": "Мы ждём уже час."
+    },
+    {
+     "en": "It has been raining since morning.",
+     "ru": "Дождь идёт с самого утра."
+    },
+    {
+     "en": "He has been learning English for two years.",
+     "ru": "Он учит английский уже два года."
+    },
+    {
+     "en": "I have had this phone since last winter.",
+     "ru": "Этот телефон у меня с прошлой зимы."
+    },
+    {
+     "en": "Why are you tired? Have you been running?",
+     "ru": "Почему ты такой усталый? Ты бегал?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I live here for five years.",
+     "right": "I have lived here for five years.",
+     "note": "По-русски настоящее время, но в английском действие с прошлого до сейчас требует Present Perfect."
+    },
+    {
+     "wrong": "I have lived here since five years.",
+     "right": "I have lived here for five years.",
+     "note": "Since — начало (since 2020), for — период (for five years)."
+    },
+    {
+     "wrong": "I have been knowing him for years.",
+     "right": "I have known him for years.",
+     "note": "Глаголы состояния, например know, не употребляются в Continuous."
+    },
+    {
+     "wrong": "How long do you study English?",
+     "right": "How long have you been studying English?",
+     "note": "Вопрос «Как давно?» об идущем действии — Present Perfect (Continuous)."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I have worked here ___ three years.",
+     "options": [
+      "for",
+      "since",
+      "ago"
+     ],
+     "answer": 0,
+     "ru": "Я работаю здесь три года.",
+     "explain": "Three years — период, поэтому for."
+    },
+    {
+     "type": "choose",
+     "prompt": "She has been sick ___ Monday.",
+     "options": [
+      "for",
+      "since",
+      "from"
+     ],
+     "answer": 1,
+     "ru": "Она больна с понедельника.",
+     "explain": "Monday — точка начала, поэтому since."
+    },
+    {
+     "type": "choose",
+     "prompt": "How long ___ you lived in this city?",
+     "options": [
+      "do",
+      "did",
+      "have"
+     ],
+     "answer": 2,
+     "ru": "Как давно ты живёшь в этом городе?",
+     "explain": "Действие продолжается до сих пор — have you lived."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ been walking for two hours.",
+     "options": [
+      "are",
+      "have",
+      "had"
+     ],
+     "answer": 1,
+     "ru": "Мы идём уже два часа.",
+     "explain": "Действие идёт до сих пор: have + been + глагол с -ing, то есть Present Perfect Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ my best friend since we were kids.",
+     "options": [
+      "know",
+      "am knowing",
+      "have known"
+     ],
+     "answer": 2,
+     "ru": "Я знаю своего лучшего друга с детства.",
+     "explain": "Know — глагол состояния, форма Continuous не нужна: have known."
+    },
+    {
+     "type": "choose",
+     "prompt": "He is out of breath. He ___ been running.",
+     "options": [
+      "has",
+      "is",
+      "did"
+     ],
+     "answer": 0,
+     "ru": "Он запыхался. Он бегал.",
+     "explain": "Видим результат недавнего действия: has been running."
+    },
+    {
+     "type": "fix",
+     "wrong": "I live in this house for ten years.",
+     "accepted": [
+      "I have lived in this house for ten years.",
+      "I've lived in this house for ten years."
+     ],
+     "ru": "Я живу в этом доме десять лет.",
+     "explain": "Для действия до сих пор нужен Present Perfect."
+    },
+    {
+     "type": "fix",
+     "wrong": "She has studied English since three years.",
+     "accepted": [
+      "She has studied English for three years."
+     ],
+     "ru": "Она учит английский три года.",
+     "explain": "Three years — период, нужен for."
+    },
+    {
+     "type": "fix",
+     "wrong": "We have been having this car since 2019.",
+     "accepted": [
+      "We have had this car since 2019."
+     ],
+     "ru": "Эта машина у нас с 2019 года.",
+     "explain": "Have в значении «иметь» не ставят в Continuous."
+    },
+    {
+     "type": "fix",
+     "wrong": "How long you have been waiting?",
+     "accepted": [
+      "How long have you been waiting?"
+     ],
+     "ru": "Как давно ты ждёшь?",
+     "explain": "В вопросе have стоит перед подлежащим."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.past-perfect",
+   "level": "B1",
+   "order": 37,
+   "title": {
+    "en": "Past Perfect",
+    "ru": "Past Perfect"
+   },
+   "summary": "Past Perfect показывает действие, которое произошло раньше другого действия в прошлом.",
+   "explanation": [
+    "Когда рассказываешь о прошлом и нужно сказать, что одно действие случилось раньше другого, раннее ставят в Past Perfect: When I arrived, the movie had already started. Сначала фильм начался, потом я пришёл.",
+    "Строится просто: had + третья форма глагола (done, seen, been). Для всех лиц одинаково: I had, she had, they had. В речи: I'd finished. Отрицание: hadn't finished. Вопрос: Had you finished?",
+    "В русском время глагола не меняется: «Когда я пришёл, фильм уже начался». В английском это обычно подчёркивают: порядок событий нужно показать формой. Если события идут по порядку, достаточно Past Simple: I came home and made dinner.",
+    "Частые слова: already, just, before, by the time, after, when. Они помогают, но решает всё порядок событий, а не слово."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "+  had + done",
+      "She had left before I came."
+     ],
+     [
+      "−  had not (hadn't) + done",
+      "I hadn't eaten, so I was hungry."
+     ],
+     [
+      "?  Had + подлежащее + done?",
+      "Had you seen it before?"
+     ],
+     [
+      "by the time + Past Simple",
+      "By the time we got there, it had closed."
+     ],
+     [
+      "after / before / when",
+      "After he had eaten, he left."
+     ]
+    ],
+    "caption": "Раньше — had done. Позже — Past Simple."
+   },
+   "examples": [
+    {
+     "en": "When I got home, my sister had cooked dinner.",
+     "ru": "Когда я пришёл домой, сестра уже приготовила ужин."
+    },
+    {
+     "en": "The movie had already started when we arrived.",
+     "ru": "Когда мы пришли, фильм уже начался."
+    },
+    {
+     "en": "I was hungry because I hadn't eaten all day.",
+     "ru": "Я был голоден, потому что весь день ничего не ел."
+    },
+    {
+     "en": "She told me she had lost her wallet.",
+     "ru": "Она сказала мне, что потеряла кошелёк."
+    },
+    {
+     "en": "Had you met Anna before the party?",
+     "ru": "Ты встречал Анну до вечеринки?"
+    },
+    {
+     "en": "By the time I called, he had gone to bed.",
+     "ru": "К тому времени, как я позвонил, он уже лёг спать."
+    },
+    {
+     "en": "After we had finished lunch, we went for a walk.",
+     "ru": "Пообедав, мы пошли гулять."
+    },
+    {
+     "en": "I couldn't open the door because I had forgotten my key.",
+     "ru": "Я не смог открыть дверь, потому что забыл ключ."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "When I arrived, the train already left.",
+     "right": "When I arrived, the train had already left.",
+     "note": "Поезд ушёл раньше моего прихода — нужен Past Perfect."
+    },
+    {
+     "wrong": "I had seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "note": "Past Perfect нужен только рядом с другим действием в прошлом. Одно прошлое действие — Past Simple."
+    },
+    {
+     "wrong": "She had went home before we came.",
+     "right": "She had gone home before we came.",
+     "note": "После had нужна третья форма: gone, а не went."
+    },
+    {
+     "wrong": "After I had finished, I had gone home.",
+     "right": "After I had finished, I went home.",
+     "note": "Раньше — Past Perfect, а позднее действие — обычный Past Simple."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "When we got to the station, the train ___ left.",
+     "options": [
+      "has",
+      "had",
+      "was"
+     ],
+     "answer": 1,
+     "ru": "Когда мы дошли до станции, поезд уже ушёл.",
+     "explain": "Поезд ушёл раньше, чем мы пришли: had left."
+    },
+    {
+     "type": "choose",
+     "prompt": "I was tired because I ___ well the night before.",
+     "options": [
+      "didn't sleep",
+      "hadn't slept",
+      "haven't slept"
+     ],
+     "answer": 1,
+     "ru": "Я устал, потому что накануне плохо спал.",
+     "explain": "Не спал раньше, чем устал: hadn't slept."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you finished your work before you left?",
+     "options": [
+      "Did",
+      "Have",
+      "Had"
+     ],
+     "answer": 2,
+     "ru": "Ты закончил работу до ухода?",
+     "explain": "Оба действия в прошлом, раннее — Had you finished?"
+    },
+    {
+     "type": "choose",
+     "prompt": "She said she ___ Spanish before.",
+     "options": [
+      "never had studied",
+      "had never studied",
+      "has never studied"
+     ],
+     "answer": 1,
+     "ru": "Она сказала, что раньше никогда не изучала испанский.",
+     "explain": "Never стоит между had и третьей формой: had never studied."
+    },
+    {
+     "type": "choose",
+     "prompt": "After he ___ his coffee, he went to work.",
+     "options": [
+      "drank",
+      "had drunk",
+      "has drunk"
+     ],
+     "answer": 1,
+     "ru": "Выпив кофе, он пошёл на работу.",
+     "explain": "Кофе выпит раньше, чем он пошёл: had drunk."
+    },
+    {
+     "type": "choose",
+     "prompt": "I opened the window and ___ the room.",
+     "options": [
+      "cleaned",
+      "had cleaned",
+      "have cleaned"
+     ],
+     "answer": 0,
+     "ru": "Я открыл окно и убрал комнату.",
+     "explain": "Действия идут по порядку, достаточно Past Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "When I came, the party already finished.",
+     "accepted": [
+      "When I came, the party had already finished."
+     ],
+     "ru": "Когда я пришёл, вечеринка уже закончилась.",
+     "explain": "Раннее действие — Past Perfect: had finished."
+    },
+    {
+     "type": "fix",
+     "wrong": "He had took my umbrella before I woke up.",
+     "accepted": [
+      "He had taken my umbrella before I woke up."
+     ],
+     "ru": "Он взял мой зонт до того, как я проснулся.",
+     "explain": "После had — третья форма: taken."
+    },
+    {
+     "type": "fix",
+     "wrong": "I had eaten breakfast and then I had left the house.",
+     "accepted": [
+      "I had eaten breakfast and then I left the house.",
+      "I ate breakfast and then I left the house."
+     ],
+     "ru": "Я позавтракал, а потом вышел из дома.",
+     "explain": "Второе действие — обычное прошлое: left."
+    },
+    {
+     "type": "fix",
+     "wrong": "Had you ever saw this movie before?",
+     "accepted": [
+      "Had you ever seen this movie before?"
+     ],
+     "ru": "Ты видел этот фильм раньше?",
+     "explain": "После had нужна третья форма: seen."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.used-to",
+   "level": "B1",
+   "order": 38,
+   "title": {
+    "en": "used to / would",
+    "ru": "used to и would о прошлом"
+   },
+   "summary": "Used to и would рассказывают о привычках и состояниях в прошлом, которых больше нет.",
+   "explanation": [
+    "Used to + глагол — это «раньше я делал / был», когда сейчас уже не так: I used to play football every day. Подходит и для привычек, и для состояний: She used to have long hair.",
+    "Would + глагол тоже описывает повторяющиеся привычки в прошлом: When I was a kid, we would visit my grandma every summer. Но would нельзя употреблять для состояний (be, have, know, like): нельзя сказать I would be shy.",
+    "Отрицание и вопрос — с did: I didn't use to like fish. Did you use to live here? Здесь -d пропадает: use to, а не used to. Русское «раньше» часто переводится именно так.",
+    "Не путай с be used to + -ing («привыкнуть к чему-то»): I'm used to getting up early — «Я привык рано вставать». Это уже про настоящее."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "used to + глагол",
+      "I used to walk to school."
+     ],
+     [
+      "didn't use to + глагол",
+      "He didn't use to drink coffee."
+     ],
+     [
+      "Did ... use to ...?",
+      "Did you use to play chess?"
+     ],
+     [
+      "would + глагол (привычка)",
+      "We would play outside all day."
+     ],
+     [
+      "be used to + -ing (привык)",
+      "I'm used to living alone."
+     ]
+    ],
+    "caption": "Used to — привычки и состояния; would — только повторяющиеся действия."
+   },
+   "examples": [
+    {
+     "en": "I used to live in a small town.",
+     "ru": "Раньше я жил в маленьком городе."
+    },
+    {
+     "en": "She used to have long hair.",
+     "ru": "Раньше у неё были длинные волосы."
+    },
+    {
+     "en": "We used to play cards every Friday.",
+     "ru": "Раньше мы играли в карты каждую пятницу."
+    },
+    {
+     "en": "He didn't use to like vegetables.",
+     "ru": "Раньше он не любил овощи."
+    },
+    {
+     "en": "Did you use to walk to school?",
+     "ru": "Ты раньше ходил в школу пешком?"
+    },
+    {
+     "en": "Every summer we would go to the lake.",
+     "ru": "Каждое лето мы ездили на озеро."
+    },
+    {
+     "en": "My dad would read to me every night.",
+     "ru": "Папа каждый вечер читал мне книги."
+    },
+    {
+     "en": "I'm used to getting up early now.",
+     "ru": "Теперь я привык рано вставать."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I use to play tennis every week.",
+     "right": "I used to play tennis every week.",
+     "note": "Про прошлое нужна форма used to. Use to без -d бывает только в отрицании и вопросе."
+    },
+    {
+     "wrong": "Did you used to live here?",
+     "right": "Did you use to live here?",
+     "note": "После did глагол стоит в начальной форме: use to."
+    },
+    {
+     "wrong": "When I was young, I would be shy.",
+     "right": "When I was young, I used to be shy.",
+     "note": "Для состояний (be, have, know) would не подходит, только used to."
+    },
+    {
+     "wrong": "I used to getting up early.",
+     "right": "I'm used to getting up early.",
+     "note": "«Привык» — be used to + -ing. Used to + глагол — «раньше делал»."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "When I was a child, I ___ play outside all day.",
+     "options": [
+      "use to",
+      "used to",
+      "am used to"
+     ],
+     "answer": 1,
+     "ru": "В детстве я целыми днями играл на улице.",
+     "explain": "Привычка в прошлом: used to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Did you ___ have a dog?",
+     "options": [
+      "used to",
+      "use to",
+      "would"
+     ],
+     "answer": 1,
+     "ru": "У тебя раньше была собака?",
+     "explain": "После did — use to."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ be afraid of the dark, but now she is fine.",
+     "options": [
+      "would",
+      "used to",
+      "is used to"
+     ],
+     "answer": 1,
+     "ru": "Раньше она боялась темноты, а теперь всё в порядке.",
+     "explain": "Be — состояние, would не подходит. Нужен used to."
+    },
+    {
+     "type": "choose",
+     "prompt": "Every Sunday my grandfather ___ make pancakes.",
+     "options": [
+      "would",
+      "is used to",
+      "has"
+     ],
+     "answer": 0,
+     "ru": "Каждое воскресенье дедушка пёк блины.",
+     "explain": "Повторяющееся действие в прошлом — would."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ to working at night, so I'm not tired.",
+     "options": [
+      "used",
+      "am used",
+      "would"
+     ],
+     "answer": 1,
+     "ru": "Я привык работать по ночам, поэтому не устаю.",
+     "explain": "«Привык» — be used to + -ing: am used to working."
+    },
+    {
+     "type": "choose",
+     "prompt": "We didn't ___ to have a car.",
+     "options": [
+      "used",
+      "use",
+      "using"
+     ],
+     "answer": 1,
+     "ru": "У нас раньше не было машины.",
+     "explain": "После didn't — начальная форма: use to."
+    },
+    {
+     "type": "fix",
+     "wrong": "I use to live near the sea.",
+     "accepted": [
+      "I used to live near the sea."
+     ],
+     "ru": "Раньше я жил у моря.",
+     "explain": "О прошлом нужно used to."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did you used to play the piano?",
+     "accepted": [
+      "Did you use to play the piano?"
+     ],
+     "ru": "Ты раньше играл на пианино?",
+     "explain": "После did — use to."
+    },
+    {
+     "type": "fix",
+     "wrong": "He would have a beard when he was young.",
+     "accepted": [
+      "He used to have a beard when he was young."
+     ],
+     "ru": "В молодости у него была борода.",
+     "explain": "Have — состояние, поэтому used to, а не would."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm used to get up at six.",
+     "accepted": [
+      "I'm used to getting up at six.",
+      "I am used to getting up at six."
+     ],
+     "ru": "Я привык вставать в шесть.",
+     "explain": "После be used to нужна форма -ing."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.future-forms",
+   "level": "B1",
+   "order": 39,
+   "title": {
+    "en": "Future forms compared",
+    "ru": "Будущее время: что выбрать"
+   },
+   "summary": "Will, going to и Present Continuous — три способа говорить о будущем, и у каждого своя задача.",
+   "explanation": [
+    "В русском «буду делать» подходит почти всегда. В английском выбор зависит от ситуации. Will используем для решений в момент речи, обещаний и предположений: «Oh, it's cold. I'll close the window.» — решил сейчас.",
+    "Be going to — планы и намерения, которые уже были в голове до разговора, а также прогноз по признакам: I'm going to visit my parents next week. Look at the clouds! It's going to rain.",
+    "Present Continuous (am / is / are + -ing) — уже договорённый план с временем и местом: I'm meeting Anna at 7. Обычно есть конкретное время или человек.",
+    "Present Simple используем для расписания: The train leaves at 6. А после when, if, as soon as, before говорим о будущем в настоящем времени: I'll call you when I get home — не when I will get."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Когда",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "will + глагол",
+      "решение сейчас, обещание, предположение",
+      "I'll help you."
+     ],
+     [
+      "be going to + глагол",
+      "план, намерение, прогноз по признакам",
+      "I'm going to learn French."
+     ],
+     [
+      "am / is / are + -ing",
+      "договорённость с временем",
+      "I'm seeing the dentist at 5."
+     ],
+     [
+      "Present Simple",
+      "расписание",
+      "The movie starts at 8."
+     ],
+     [
+      "when / if + Present Simple",
+      "условие или время в будущем",
+      "I'll call when I arrive."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It's hot. I'll open the window.",
+     "ru": "Жарко. Я открою окно."
+    },
+    {
+     "en": "I'll call you tonight, I promise.",
+     "ru": "Я позвоню тебе вечером, обещаю."
+    },
+    {
+     "en": "I'm going to study medicine.",
+     "ru": "Я собираюсь изучать медицину."
+    },
+    {
+     "en": "Look at those clouds! It's going to rain.",
+     "ru": "Посмотри на эти тучи! Сейчас пойдёт дождь."
+    },
+    {
+     "en": "We're having dinner with Mia at seven.",
+     "ru": "Мы ужинаем с Мией в семь."
+    },
+    {
+     "en": "The bus leaves at 9:30 tomorrow.",
+     "ru": "Автобус отправляется завтра в 9:30."
+    },
+    {
+     "en": "I think she will like the gift.",
+     "ru": "Думаю, ей понравится подарок."
+    },
+    {
+     "en": "I'll tell you when I know more.",
+     "ru": "Я скажу тебе, когда узнаю больше."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I will call you when I will get home.",
+     "right": "I will call you when I get home.",
+     "note": "После when, if, as soon as будущее выражается настоящим временем."
+    },
+    {
+     "wrong": "I'm going to answer the phone.",
+     "right": "I'll answer the phone.",
+     "note": "Телефон зазвонил, решение принято только что — это will, а не going to."
+    },
+    {
+     "wrong": "I will meet Anna tomorrow at five.",
+     "right": "I'm meeting Anna tomorrow at five.",
+     "note": "Для заранее договорённого плана с временем лучше Present Continuous."
+    },
+    {
+     "wrong": "The movie will start at eight.",
+     "right": "The movie starts at eight.",
+     "note": "Расписание и график передают Present Simple."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I'm cold. I think I ___ close the window.",
+     "options": [
+      "will",
+      "am going",
+      "am closing"
+     ],
+     "answer": 0,
+     "ru": "Мне холодно. Пожалуй, я закрою окно.",
+     "explain": "Решение принято в момент речи — will."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ to buy a new laptop next month.",
+     "options": [
+      "will",
+      "am going",
+      "go"
+     ],
+     "answer": 1,
+     "ru": "В следующем месяце я собираюсь купить новый ноутбук.",
+     "explain": "Это заранее продуманный план: am going to buy."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ lunch with our friends on Saturday.",
+     "options": [
+      "will have",
+      "are having",
+      "have"
+     ],
+     "answer": 1,
+     "ru": "В субботу мы обедаем с друзьями.",
+     "explain": "Договорённость с названным временем — Present Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "The store ___ at 9 a.m. tomorrow.",
+     "options": [
+      "will open",
+      "is going to open",
+      "opens"
+     ],
+     "answer": 2,
+     "ru": "Магазин открывается завтра в 9 утра.",
+     "explain": "Расписание передаёт Present Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "Look at him! He ___ fall!",
+     "options": [
+      "is going to",
+      "will",
+      "is falling to"
+     ],
+     "answer": 0,
+     "ru": "Посмотри на него! Он сейчас упадёт!",
+     "explain": "Прогноз по признакам, которые видны сейчас: is going to."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'll text you as soon as I ___ there.",
+     "options": [
+      "will get",
+      "get",
+      "am getting"
+     ],
+     "answer": 1,
+     "ru": "Я напишу тебе, как только доберусь.",
+     "explain": "После as soon as будущее выражается Present Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "If it will rain, we will stay home.",
+     "accepted": [
+      "If it rains, we will stay home.",
+      "If it rains, we'll stay home."
+     ],
+     "ru": "Если пойдёт дождь, мы останемся дома.",
+     "explain": "После if не ставим will."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm going to get you some water.",
+     "accepted": [
+      "I'll get you some water.",
+      "I will get you some water."
+     ],
+     "ru": "Я принесу тебе воды.",
+     "explain": "Решение в момент речи — will."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'll call you when I will arrive.",
+     "accepted": [
+      "I'll call you when I arrive.",
+      "I will call you when I arrive."
+     ],
+     "ru": "Я позвоню тебе, когда приеду.",
+     "explain": "После when будущее — Present Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "The train will leave at six tomorrow.",
+     "accepted": [
+      "The train leaves at six tomorrow."
+     ],
+     "ru": "Поезд отправляется завтра в шесть.",
+     "explain": "Расписание — Present Simple."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.conditionals-0-2",
+   "level": "B1",
+   "order": 40,
+   "title": {
+    "en": "Zero and second conditionals",
+    "ru": "Условные предложения нулевого и второго типа"
+   },
+   "summary": "Zero conditional — общие правила и факты; second conditional — нереальные или маловероятные ситуации.",
+   "explanation": [
+    "Нулевой тип: if + Present Simple, Present Simple. Это то, что всегда верно: If you heat ice, it melts. Здесь if почти равно when («если» = «всякий раз, когда»). По-русски — тоже настоящее время.",
+    "Второй тип: if + Past Simple, would + глагол. Так говорим о нереальном или маловероятном: If I had more money, I would buy a house. Прошедшее время тут не про прошлое — оно показывает, что ситуация сейчас нереальна.",
+    "В русском для этого есть «бы»: «Если бы у меня было больше денег, я бы купил дом». В английском would уже стоит в главной части, а в if-части «бы» нет — не говори if I would have.",
+    "С глаголом be в if-части в разговоре часто используют were для всех лиц: If I were you, I would call her. Это устойчивый совет — «на твоём месте…». Would можно сократить: I'd."
+   ],
+   "table": {
+    "columns": [
+     "Тип",
+     "If-часть",
+     "Главная часть"
+    ],
+    "rows": [
+     [
+      "Zero (факт)",
+      "If + Present Simple",
+      "Present Simple"
+     ],
+     [
+      "Second (нереальное)",
+      "If + Past Simple",
+      "would + глагол"
+     ],
+     [
+      "Zero — пример",
+      "If it rains, ",
+      "the streets get wet."
+     ],
+     [
+      "Second — пример",
+      "If I won the lottery, ",
+      "I would travel the world."
+     ],
+     [
+      "Совет",
+      "If I were you, ",
+      "I would talk to him."
+     ]
+    ],
+    "caption": "Would не ставим в if-часть: if I had, а не if I would have."
+   },
+   "examples": [
+    {
+     "en": "If you heat water, it boils.",
+     "ru": "Если нагреть воду, она закипает."
+    },
+    {
+     "en": "If I'm tired, I go to bed early.",
+     "ru": "Когда я устаю, я рано ложусь спать."
+    },
+    {
+     "en": "If I had a car, I would drive to work.",
+     "ru": "Если бы у меня была машина, я ездил бы на работу."
+    },
+    {
+     "en": "If she knew the answer, she would tell us.",
+     "ru": "Если бы она знала ответ, она бы нам сказала."
+    },
+    {
+     "en": "What would you do if you were rich?",
+     "ru": "Что бы ты делал, если бы был богатым?"
+    },
+    {
+     "en": "If I were you, I would take the job.",
+     "ru": "На твоём месте я бы взял эту работу."
+    },
+    {
+     "en": "We would go out if the weather was better.",
+     "ru": "Мы бы пошли гулять, если бы погода была лучше."
+    },
+    {
+     "en": "If people don't sleep enough, they feel bad.",
+     "ru": "Если люди мало спят, они плохо себя чувствуют."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have time, I would help you.",
+     "right": "If I had time, I would help you.",
+     "note": "В if-части не ставим would — только Past Simple."
+    },
+    {
+     "wrong": "If I will see him, I tell him.",
+     "right": "If I see him, I tell him.",
+     "note": "В if-части нет will; для общих правил — Present Simple в обеих частях."
+    },
+    {
+     "wrong": "If I had more money, I will buy a boat.",
+     "right": "If I had more money, I would buy a boat.",
+     "note": "К Past Simple в if-части подходит would, а не will."
+    },
+    {
+     "wrong": "If I was you, I would go.",
+     "right": "If I were you, I would go.",
+     "note": "В советах «на твоём месте» нормой считается were."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "If you mix red and blue, you ___ purple.",
+     "options": [
+      "get",
+      "would get",
+      "got"
+     ],
+     "answer": 0,
+     "ru": "Если смешать красный и синий, получится фиолетовый.",
+     "explain": "Общий факт — Present Simple в обеих частях."
+    },
+    {
+     "type": "choose",
+     "prompt": "If I ___ more time, I would learn Spanish.",
+     "options": [
+      "have",
+      "had",
+      "would have"
+     ],
+     "answer": 1,
+     "ru": "Если бы у меня было больше времени, я бы учил испанский.",
+     "explain": "Нереальная ситуация: if + Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "She would be happier if she ___ a different job.",
+     "options": [
+      "will have",
+      "would have",
+      "had"
+     ],
+     "answer": 2,
+     "ru": "Она была бы счастливее, если бы у неё была другая работа.",
+     "explain": "После if — Past Simple: had."
+    },
+    {
+     "type": "choose",
+     "prompt": "What ___ you do if you lost your phone?",
+     "options": [
+      "will",
+      "would",
+      "did"
+     ],
+     "answer": 1,
+     "ru": "Что бы ты делал, если бы потерял телефон?",
+     "explain": "Нереальная ситуация: would в главной части."
+    },
+    {
+     "type": "choose",
+     "prompt": "If I ___ you, I would say sorry.",
+     "options": [
+      "am",
+      "was",
+      "were"
+     ],
+     "answer": 2,
+     "ru": "На твоём месте я бы извинился.",
+     "explain": "Для совета «на твоём месте» — устойчивое if I were you."
+    },
+    {
+     "type": "choose",
+     "prompt": "If it ___ cold, the lake freezes.",
+     "options": [
+      "is",
+      "would be",
+      "were"
+     ],
+     "answer": 0,
+     "ru": "Если холодно, озеро замерзает.",
+     "explain": "Общее правило, поэтому Present Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I would know the answer, I would tell you.",
+     "accepted": [
+      "If I knew the answer, I would tell you.",
+      "If I knew the answer, I'd tell you."
+     ],
+     "ru": "Если бы я знал ответ, я бы тебе сказал.",
+     "explain": "В if-части would не нужен: knew."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I had a lot of money, I will travel more.",
+     "accepted": [
+      "If I had a lot of money, I would travel more.",
+      "If I had a lot of money, I'd travel more."
+     ],
+     "ru": "Если бы у меня было много денег, я бы больше путешествовал.",
+     "explain": "Второй тип требует would."
+    },
+    {
+     "type": "fix",
+     "wrong": "If you will heat ice, it melts.",
+     "accepted": [
+      "If you heat ice, it melts."
+     ],
+     "ru": "Если нагреть лёд, он тает.",
+     "explain": "В if-части нулевого типа будущее не нужно."
+    },
+    {
+     "type": "fix",
+     "wrong": "If he lived closer, he comes more often.",
+     "accepted": [
+      "If he lived closer, he would come more often.",
+      "If he lived closer, he'd come more often."
+     ],
+     "ru": "Если бы он жил ближе, он приходил бы чаще.",
+     "explain": "Во втором типе главная часть — would + глагол."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.passive",
+   "level": "B1",
+   "order": 41,
+   "title": {
+    "en": "Passive: present and past",
+    "ru": "Страдательный залог: настоящее и прошедшее"
+   },
+   "summary": "Пассив нужен, когда важно, что произошло с предметом, а не кто это сделал.",
+   "explanation": [
+    "В русском «Дом построен в 1990 году» или «Здесь говорят по-английски». В английском есть похожая конструкция: be + третья форма глагола. English is spoken here. The house was built in 1990.",
+    "Время показывает глагол be. Настоящее: am / is / are + done (The room is cleaned every day). Прошедшее: was / were + done (The window was broken yesterday).",
+    "Пассив используем, когда исполнитель неизвестен, неважен или очевиден: My bike was stolen. Если нужно назвать, кто сделал, добавляем by: The book was written by a student.",
+    "Отрицание и вопрос образуем через be: The door isn't locked. Was the car repaired? Помни: англичане любят пассив в новостях, инструкциях и объявлениях, а в обычной речи чаще строят активные предложения."
+   ],
+   "table": {
+    "columns": [
+     "Время",
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Present Simple",
+      "am / is / are + done",
+      "Rice is grown in Asia."
+     ],
+     [
+      "Past Simple",
+      "was / were + done",
+      "The cake was made by Mia."
+     ],
+     [
+      "Отрицание",
+      "isn't / wasn't + done",
+      "It wasn't finished."
+     ],
+     [
+      "Вопрос",
+      "Is / Was + подлежащее + done?",
+      "Was it sold?"
+     ],
+     [
+      "Исполнитель",
+      "by + кто",
+      "painted by my brother"
+     ]
+    ],
+    "caption": "Третья форма: made, built, sold, taken, written."
+   },
+   "examples": [
+    {
+     "en": "English is spoken in many countries.",
+     "ru": "На английском говорят во многих странах."
+    },
+    {
+     "en": "The room is cleaned every day.",
+     "ru": "Комнату убирают каждый день."
+    },
+    {
+     "en": "My phone was stolen yesterday.",
+     "ru": "Вчера у меня украли телефон."
+    },
+    {
+     "en": "This house was built in 1995.",
+     "ru": "Этот дом построили в 1995 году."
+    },
+    {
+     "en": "The letters were sent last week.",
+     "ru": "Письма отправили на прошлой неделе."
+    },
+    {
+     "en": "The door isn't locked.",
+     "ru": "Дверь не заперта."
+    },
+    {
+     "en": "Was the car repaired?",
+     "ru": "Машину починили?"
+    },
+    {
+     "en": "This song was written by my friend.",
+     "ru": "Эту песню написал мой друг."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The window broken yesterday.",
+     "right": "The window was broken yesterday.",
+     "note": "Нельзя пропускать be: нужна форма was / were + третья форма."
+    },
+    {
+     "wrong": "The letter was wrote by Tom.",
+     "right": "The letter was written by Tom.",
+     "note": "После be нужна третья форма: written, а не wrote."
+    },
+    {
+     "wrong": "Many cars are make in Japan.",
+     "right": "Many cars are made in Japan.",
+     "note": "Глагол в пассиве — третья форма: made."
+    },
+    {
+     "wrong": "My bag was stolen by somebody.",
+     "right": "My bag was stolen.",
+     "note": "Если исполнитель неизвестен, by somebody не добавляем."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Coffee ___ in Brazil.",
+     "options": [
+      "grows",
+      "is grown",
+      "was growing"
+     ],
+     "answer": 1,
+     "ru": "Кофе выращивают в Бразилии.",
+     "explain": "Кофе не растёт «сам» по задаче — его выращивают: is grown."
+    },
+    {
+     "type": "choose",
+     "prompt": "The museum ___ in 1950.",
+     "options": [
+      "is opened",
+      "was opened",
+      "opened to"
+     ],
+     "answer": 1,
+     "ru": "Музей открыли в 1950 году.",
+     "explain": "Прошлое время и пассив: was opened."
+    },
+    {
+     "type": "choose",
+     "prompt": "My keys ___ found yesterday.",
+     "options": [
+      "is",
+      "were",
+      "are"
+     ],
+     "answer": 1,
+     "ru": "Мои ключи нашли вчера.",
+     "explain": "Keys — множественное число, прошедшее: were found."
+    },
+    {
+     "type": "choose",
+     "prompt": "The tickets ___ sold out.",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 1,
+     "ru": "Билеты были распроданы.",
+     "explain": "Tickets — множественное число: were sold."
+    },
+    {
+     "type": "choose",
+     "prompt": "These pictures ___ by a famous artist.",
+     "options": [
+      "painted",
+      "were painted",
+      "are painting"
+     ],
+     "answer": 1,
+     "ru": "Эти картины написал известный художник.",
+     "explain": "Картины написаны кем-то: were painted + by."
+    },
+    {
+     "type": "choose",
+     "prompt": "The store ___ closed on Sundays.",
+     "options": [
+      "is",
+      "does",
+      "has"
+     ],
+     "answer": 0,
+     "ru": "По воскресеньям магазин закрыт.",
+     "explain": "Be + closed — состояние: is closed."
+    },
+    {
+     "type": "fix",
+     "wrong": "The bridge built in 1970.",
+     "accepted": [
+      "The bridge was built in 1970."
+     ],
+     "ru": "Мост построили в 1970 году.",
+     "explain": "Нужен глагол be: was built."
+    },
+    {
+     "type": "fix",
+     "wrong": "The cake was ate by the kids.",
+     "accepted": [
+      "The cake was eaten by the kids."
+     ],
+     "ru": "Торт съели дети.",
+     "explain": "Третья форма — eaten."
+    },
+    {
+     "type": "fix",
+     "wrong": "French is speak in many countries.",
+     "accepted": [
+      "French is spoken in many countries."
+     ],
+     "ru": "На французском говорят во многих странах.",
+     "explain": "Третья форма — spoken."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did the car repaired yesterday?",
+     "accepted": [
+      "Was the car repaired yesterday?"
+     ],
+     "ru": "Машину отремонтировали вчера?",
+     "explain": "В пассиве вопрос строится с be: Was the car repaired?"
+    }
+   ]
+  },
+  {
+   "id": "g.b1.reported-statements",
+   "level": "B1",
+   "order": 42,
+   "title": {
+    "en": "Reported statements",
+    "ru": "Косвенная речь: утверждения"
+   },
+   "summary": "Как пересказать чужие слова: время глагола «отодвигается» назад, а местоимения меняются.",
+   "explanation": [
+    "Когда пересказываешь слова, если вводный глагол в прошедшем (said, told), время обычно сдвигается на шаг назад. «I am tired» → She said she was tired. В русском так не бывает: «Она сказала, что она устала» — настоящее время сохраняется.",
+    "Сдвиги: am / is / are → was / were; do / does → did; did → had done; have done → had done; will → would; can → could. Местоимения тоже меняются по смыслу: «I like it» → He said he liked it.",
+    "Say и tell: say (that) …, но tell + кому: She told me that she was busy. Нельзя сказать She said me. Слово that можно опустить.",
+    "Если факт всё ещё верен, сдвиг можно не делать: She said she lives in Boston. Слова места и времени тоже меняются: now → then, today → that day, tomorrow → the next day, here → there."
+   ],
+   "table": {
+    "columns": [
+     "Прямая речь",
+     "Косвенная речь"
+    ],
+    "rows": [
+     [
+      "Present Simple: I work.",
+      "Past Simple: he said he worked."
+     ],
+     [
+      "Present Continuous: I am working.",
+      "Past Continuous: he said he was working."
+     ],
+     [
+      "Past Simple: I worked.",
+      "Past Perfect: he said he had worked."
+     ],
+     [
+      "Present Perfect: I have worked.",
+      "Past Perfect: he said he had worked."
+     ],
+     [
+      "will / can",
+      "would / could"
+     ],
+     [
+      "now / today / tomorrow",
+      "then / that day / the next day"
+     ]
+    ],
+    "caption": "Say без объекта; tell всегда с объектом: told me, told her."
+   },
+   "examples": [
+    {
+     "en": "She said she was tired.",
+     "ru": "Она сказала, что устала."
+    },
+    {
+     "en": "Tom told me he liked the movie.",
+     "ru": "Том сказал мне, что ему понравился фильм."
+    },
+    {
+     "en": "They said they were waiting outside.",
+     "ru": "Они сказали, что ждут на улице."
+    },
+    {
+     "en": "He said he had lost his keys.",
+     "ru": "Он сказал, что потерял ключи."
+    },
+    {
+     "en": "Mia told us she would come later.",
+     "ru": "Мия сказала нам, что придёт позже."
+    },
+    {
+     "en": "I said I couldn't help him.",
+     "ru": "Я сказал, что не могу ему помочь."
+    },
+    {
+     "en": "My boss said he was busy that day.",
+     "ru": "Начальник сказал, что занят в тот день."
+    },
+    {
+     "en": "She told me that she had finished.",
+     "ru": "Она сказала мне, что закончила."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She said me that she was tired.",
+     "right": "She told me that she was tired.",
+     "note": "После say не ставят кого; для «сказал кому-то» нужен tell."
+    },
+    {
+     "wrong": "He said he is busy.",
+     "right": "He said he was busy.",
+     "note": "В русском время не меняется, в английском обычно сдвигается назад."
+    },
+    {
+     "wrong": "She told that she was ready.",
+     "right": "She told me that she was ready.",
+     "note": "После tell всегда нужно слово «кому»: me, us, him."
+    },
+    {
+     "wrong": "He said he will come.",
+     "right": "He said he would come.",
+     "note": "Will после said меняется на would."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "He said he ___ hungry.",
+     "options": [
+      "is",
+      "was",
+      "has been"
+     ],
+     "answer": 1,
+     "ru": "Он сказал, что голоден.",
+     "explain": "Am / is после said сдвигается в was."
+    },
+    {
+     "type": "choose",
+     "prompt": "She told ___ that she was late.",
+     "options": [
+      "to me",
+      "me",
+      "I"
+     ],
+     "answer": 1,
+     "ru": "Она сказала мне, что опаздывает.",
+     "explain": "После told идёт объект без предлога: told me."
+    },
+    {
+     "type": "choose",
+     "prompt": "They said they ___ come tomorrow.",
+     "options": [
+      "will",
+      "would",
+      "do"
+     ],
+     "answer": 1,
+     "ru": "Они сказали, что придут завтра.",
+     "explain": "Will после said становится would."
+    },
+    {
+     "type": "choose",
+     "prompt": "He said he ___ late.",
+     "options": [
+      "worked",
+      "had worked",
+      "works"
+     ],
+     "answer": 1,
+     "ru": "Он сказал, что работал допоздна.",
+     "explain": "Past Simple сдвигается в Past Perfect: had worked."
+    },
+    {
+     "type": "choose",
+     "prompt": "Anna said she ___ speak Spanish.",
+     "options": [
+      "can",
+      "could",
+      "will"
+     ],
+     "answer": 1,
+     "ru": "Анна сказала, что умеет говорить по-испански.",
+     "explain": "Can после said становится could."
+    },
+    {
+     "type": "choose",
+     "prompt": "He ___ me he was sick.",
+     "options": [
+      "said",
+      "told",
+      "spoke"
+     ],
+     "answer": 1,
+     "ru": "Он сказал мне, что болен.",
+     "explain": "С объектом me нужен tell."
+    },
+    {
+     "type": "fix",
+     "wrong": "She said me she was happy.",
+     "accepted": [
+      "She told me she was happy.",
+      "She said she was happy."
+     ],
+     "ru": "Она сказала мне, что счастлива.",
+     "explain": "Say без объекта, tell — с объектом."
+    },
+    {
+     "type": "fix",
+     "wrong": "Tom said he is tired yesterday.",
+     "accepted": [
+      "Tom said he was tired yesterday.",
+      "Tom said he was tired."
+     ],
+     "ru": "Том вчера сказал, что устал.",
+     "explain": "После said время сдвигается: is → was."
+    },
+    {
+     "type": "fix",
+     "wrong": "They said they will call us later.",
+     "accepted": [
+      "They said they would call us later."
+     ],
+     "ru": "Они сказали, что позвонят нам позже.",
+     "explain": "Will после said становится would."
+    },
+    {
+     "type": "fix",
+     "wrong": "He told that he had no time.",
+     "accepted": [
+      "He told me that he had no time.",
+      "He said that he had no time."
+     ],
+     "ru": "Он сказал, что у него нет времени.",
+     "explain": "Tell требует слова «кому»; или используй say."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.deduction",
+   "level": "B1",
+   "order": 43,
+   "title": {
+    "en": "Modals of deduction: must / might / can't",
+    "ru": "Модальные глаголы предположения: must, might, can't"
+   },
+   "summary": "Must, might и can't помогают сказать, насколько ты уверен в том, что происходит сейчас или было раньше.",
+   "explanation": [
+    "Когда мы не знаем точно, но можем догадаться, мы используем модальные глаголы. Must — «наверняка, должно быть» (почти уверены). Might или may — «может быть» (не уверены). Can't — «не может быть» (почти уверены, что нет).",
+    "Для настоящего: модальный глагол + обычная форма глагола. She must be tired. He might be at home. They can't know the answer. Обрати внимание: couldn't в этом смысле тоже возможно, но can't звучит увереннее.",
+    "Для прошлого: модальный глагол + have + третья форма глагола. He must have forgotten. She might have missed the bus. You can't have seen him, he was out of town. Мы так догадываемся о том, что уже случилось.",
+    "Не путай с другим must. В смысле «обязан» (I must go) отрицание — mustn't («нельзя»). А в смысле догадки отрицание — can't («не может быть»). Mustn't для догадки не используют."
+   ],
+   "table": {
+    "columns": [
+     "Уверенность",
+     "Сейчас",
+     "В прошлом"
+    ],
+    "rows": [
+     [
+      "Почти 100% да: must",
+      "He must be at work.",
+      "He must have left."
+     ],
+     [
+      "Возможно: might / may / could",
+      "He might be at work.",
+      "He might have left."
+     ],
+     [
+      "Почти 100% нет: can't",
+      "He can't be at work.",
+      "He can't have left."
+     ]
+    ],
+    "caption": "Форма для прошлого: modal + have + третья форма глагола."
+   },
+   "examples": [
+    {
+     "en": "You must be hungry after that long walk.",
+     "ru": "Ты, наверное, голоден после такой долгой прогулки."
+    },
+    {
+     "en": "She isn't answering. She might be busy.",
+     "ru": "Она не отвечает. Может быть, она занята."
+    },
+    {
+     "en": "That can't be Tom's car. His is blue.",
+     "ru": "Это не может быть машина Тома. Его машина синяя."
+    },
+    {
+     "en": "The lights are on, so someone must be home.",
+     "ru": "Свет горит, значит, кто-то наверняка дома."
+    },
+    {
+     "en": "He didn't call. He must have lost his phone.",
+     "ru": "Он не позвонил. Должно быть, он потерял телефон."
+    },
+    {
+     "en": "They might have gone to the store.",
+     "ru": "Возможно, они пошли в магазин."
+    },
+    {
+     "en": "She can't have finished already. It was a hard test.",
+     "ru": "Она не могла уже закончить. Это был трудный тест."
+    },
+    {
+     "en": "It's very cold outside. It might snow tonight.",
+     "ru": "На улице очень холодно. Сегодня ночью может пойти снег."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He must to be tired.",
+     "right": "He must be tired.",
+     "note": "После must нет to. В русском «должен быть» — но в английском только must + глагол."
+    },
+    {
+     "wrong": "She mustn't be at home, her car is gone.",
+     "right": "She can't be at home, her car is gone.",
+     "note": "Для «не может быть» используй can't, а не mustn't."
+    },
+    {
+     "wrong": "He must forget his keys yesterday.",
+     "right": "He must have forgotten his keys.",
+     "note": "Для прошлого нужна форма have + третья форма глагола."
+    },
+    {
+     "wrong": "They might be went home.",
+     "right": "They might have gone home.",
+     "note": "Прошлое: might have gone, а не might be went."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "You've worked all day. You ___ be tired.",
+     "options": [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 0,
+     "ru": "Ты работал весь день. Ты, наверное, устал.",
+     "explain": "Мы почти уверены, что это правда, поэтому must."
+    },
+    {
+     "type": "choose",
+     "prompt": "That ___ be Anna. She is in Paris this week.",
+     "options": [
+      "must",
+      "can't",
+      "might to"
+     ],
+     "answer": 1,
+     "ru": "Это не может быть Анна. Она на этой неделе в Париже.",
+     "explain": "Мы почти уверены, что это неправда, поэтому can't."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm not sure, but he ___ know the answer.",
+     "options": [
+      "must",
+      "might",
+      "can't"
+     ],
+     "answer": 1,
+     "ru": "Я не уверен, но, возможно, он знает ответ.",
+     "explain": "Не уверены — значит, might."
+    },
+    {
+     "type": "choose",
+     "prompt": "The floor is wet. It ___ rained last night.",
+     "options": [
+      "must have",
+      "must",
+      "must has"
+     ],
+     "answer": 0,
+     "ru": "Пол мокрый. Наверное, ночью шёл дождь.",
+     "explain": "Прошлое: must have + третья форма (rained)."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ have seen us. She didn't wave.",
+     "options": [
+      "must",
+      "can't",
+      "mustn't"
+     ],
+     "answer": 1,
+     "ru": "Она не могла нас видеть. Она не помахала.",
+     "explain": "Почти уверены, что нет: can't have + третья форма."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ben isn't here. He ___ have missed the train.",
+     "options": [
+      "might",
+      "might be",
+      "might to"
+     ],
+     "answer": 0,
+     "ru": "Бена нет. Возможно, он опоздал на поезд.",
+     "explain": "Прошлое: might have + третья форма."
+    },
+    {
+     "type": "fix",
+     "wrong": "He must to be at home now.",
+     "accepted": [
+      "He must be at home now."
+     ],
+     "ru": "Он, наверное, сейчас дома.",
+     "explain": "После must нет to."
+    },
+    {
+     "type": "fix",
+     "wrong": "She mustn't be a doctor. She is too young.",
+     "accepted": [
+      "She can't be a doctor. She is too young."
+     ],
+     "ru": "Она не может быть врачом. Она слишком молода.",
+     "explain": "Для догадки «не может быть» нужен can't."
+    },
+    {
+     "type": "fix",
+     "wrong": "They must forget the meeting.",
+     "accepted": [
+      "They must have forgotten the meeting.",
+      "They might have forgotten the meeting."
+     ],
+     "ru": "Они, должно быть, забыли про встречу.",
+     "explain": "Прошлое: have + третья форма (forgotten)."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.gerund-infinitive",
+   "level": "B1",
+   "order": 44,
+   "title": {
+    "en": "Gerund vs infinitive",
+    "ru": "Герундий или инфинитив"
+   },
+   "summary": "После одних глаголов нужна форма -ing, после других — to + глагол, а после некоторых возможны обе.",
+   "explanation": [
+    "Когда два глагола стоят рядом, второй глагол принимает особую форму. Какую — зависит от первого. Это нужно запомнить: правила «по смыслу» почти нет. Форма -ing называется герундием, а to + глагол — инфинитивом.",
+    "Только -ing: enjoy, finish, avoid, mind, keep, suggest, practice. I enjoy cooking. She finished working. Только to: want, need, decide, hope, plan, promise, learn, agree. I want to go. We decided to wait.",
+    "После предлогов всегда -ing: I'm interested in learning English. Thanks for helping. А после would like, would love — to: I'd like to sit here.",
+    "Некоторые глаголы допускают обе формы с тем же смыслом: like, love, hate, start, begin. Но есть слова со сменой смысла. Stop doing — перестать делать (He stopped smoking). Stop to do — остановиться, чтобы сделать (He stopped to answer the phone). Remember и forget работают похоже: remember to lock — не забыть запереть, remember locking — помнить, что запер."
+   ],
+   "table": {
+    "columns": [
+     "После глагола",
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "enjoy, finish, avoid, mind, keep",
+      "-ing",
+      "I enjoy reading."
+     ],
+     [
+      "want, need, decide, hope, plan",
+      "to + глагол",
+      "I need to leave."
+     ],
+     [
+      "like, love, hate, start",
+      "обе формы",
+      "I love swimming / to swim."
+     ],
+     [
+      "предлог (in, for, of, about)",
+      "-ing",
+      "She's good at drawing."
+     ],
+     [
+      "stop + -ing / stop + to",
+      "разный смысл",
+      "He stopped to rest."
+     ],
+     [
+      "would like / would love",
+      "to + глагол",
+      "I'd like to go home."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I enjoy walking in the park.",
+     "ru": "Я люблю гулять в парке."
+    },
+    {
+     "en": "We decided to take a taxi.",
+     "ru": "Мы решили взять такси."
+    },
+    {
+     "en": "She finished doing her homework at nine.",
+     "ru": "Она закончила делать уроки в девять."
+    },
+    {
+     "en": "I hope to see you again soon.",
+     "ru": "Надеюсь скоро увидеть тебя снова."
+    },
+    {
+     "en": "Thanks for waiting for me.",
+     "ru": "Спасибо, что подождал меня."
+    },
+    {
+     "en": "He stopped to buy some water.",
+     "ru": "Он остановился, чтобы купить воды."
+    },
+    {
+     "en": "I don't mind waiting a little.",
+     "ru": "Я не против немного подождать."
+    },
+    {
+     "en": "Remember to call your mother tonight.",
+     "ru": "Не забудь позвонить маме сегодня вечером."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I enjoy to cook dinner.",
+     "right": "I enjoy cooking dinner.",
+     "note": "После enjoy всегда -ing, хотя по-русски мы говорим «люблю готовить»."
+    },
+    {
+     "wrong": "I want going home.",
+     "right": "I want to go home.",
+     "note": "После want нужен to + глагол."
+    },
+    {
+     "wrong": "She is interested in to learn music.",
+     "right": "She is interested in learning music.",
+     "note": "После предлога всегда -ing."
+    },
+    {
+     "wrong": "We decided going by bus.",
+     "right": "We decided to go by bus.",
+     "note": "После decide — to + глагол."
+    },
+    {
+     "wrong": "He avoided to talk about it.",
+     "right": "He avoided talking about it.",
+     "note": "После avoid — только -ing."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "She enjoys ___ new places.",
+     "options": [
+      "to visit",
+      "visiting",
+      "visit"
+     ],
+     "answer": 1,
+     "ru": "Ей нравится посещать новые места.",
+     "explain": "После enjoy — форма -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "We need ___ more milk.",
+     "options": [
+      "buying",
+      "buy",
+      "to buy"
+     ],
+     "answer": 2,
+     "ru": "Нам нужно купить ещё молока.",
+     "explain": "После need — to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Are you good at ___ cars?",
+     "options": [
+      "fix",
+      "fixing",
+      "to fix"
+     ],
+     "answer": 1,
+     "ru": "Ты хорошо чинишь машины?",
+     "explain": "После предлога at — форма -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "He promised ___ me tomorrow.",
+     "options": [
+      "to call",
+      "calling",
+      "call"
+     ],
+     "answer": 0,
+     "ru": "Он пообещал позвонить мне завтра.",
+     "explain": "После promise — to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "I stopped ___ because I was tired.",
+     "options": [
+      "to run",
+      "running",
+      "run"
+     ],
+     "answer": 1,
+     "ru": "Я перестал бегать, потому что устал.",
+     "explain": "Stop + -ing — перестать что-то делать."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'd like ___ a cup of tea.",
+     "options": [
+      "having",
+      "have",
+      "to have"
+     ],
+     "answer": 2,
+     "ru": "Я бы хотел выпить чашку чая.",
+     "explain": "После would like — to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Please keep ___ until I come back.",
+     "options": [
+      "to work",
+      "working",
+      "work"
+     ],
+     "answer": 1,
+     "ru": "Пожалуйста, продолжай работать, пока я не вернусь.",
+     "explain": "После keep — форма -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "I finished to read the book.",
+     "accepted": [
+      "I finished reading the book."
+     ],
+     "ru": "Я закончил читать книгу.",
+     "explain": "После finish — только -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "They plan going to Spain in July.",
+     "accepted": [
+      "They plan to go to Spain in July."
+     ],
+     "ru": "Они планируют поехать в Испанию в июле.",
+     "explain": "После plan — to + глагол."
+    },
+    {
+     "type": "fix",
+     "wrong": "Thank you for to help me.",
+     "accepted": [
+      "Thank you for helping me."
+     ],
+     "ru": "Спасибо, что помог мне.",
+     "explain": "После предлога for — форма -ing."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.relative-clauses",
+   "level": "B1",
+   "order": 45,
+   "title": {
+    "en": "Defining vs non-defining relative clauses",
+    "ru": "Определительные придаточные: с запятыми и без"
+   },
+   "summary": "Придаточные с who, which, that уточняют или дополняют слово; запятые показывают, какая это информация.",
+   "explanation": [
+    "Придаточное с who, which, that, where стоит после существительного и рассказывает о нём. Для людей — who, для вещей — which или that, для места — where, для принадлежности — whose. The man who lives next door is a doctor.",
+    "Определительное придаточное (defining) нужно, чтобы понять, о ком или о чём речь. Запятых нет, можно использовать that: The book that I bought is great. Если убрать придаточное, смысл потеряется.",
+    "Дополнительное придаточное (non-defining) только добавляет информацию. Оно отделяется запятыми, и that здесь нельзя: My brother, who lives in Texas, is a teacher. Мы и так знаем, о каком брате речь.",
+    "В определительном придаточном слово who, which или that можно убрать, если оно не подлежащее: The movie (that) we saw was good. А если оно подлежащее — убирать нельзя: The man who called me was nice. В русском запятые ставят всегда, а в английском они меняют смысл."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Что заменяет",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "who",
+      "человек",
+      "The woman who called is my aunt."
+     ],
+     [
+      "which / that",
+      "вещь",
+      "The bag which I lost was new."
+     ],
+     [
+      "where",
+      "место",
+      "This is the town where I grew up."
+     ],
+     [
+      "whose",
+      "чей",
+      "He's the man whose car was stolen."
+     ],
+     [
+      "non-defining: , who / , which",
+      "дополнение, запятые",
+      "Anna, who is my friend, lives here."
+     ]
+    ],
+    "caption": "В non-defining придаточных that не используется, и запятые обязательны."
+   },
+   "examples": [
+    {
+     "en": "The girl who sits next to me is very kind.",
+     "ru": "Девушка, которая сидит рядом со мной, очень добрая."
+    },
+    {
+     "en": "This is the book that I told you about.",
+     "ru": "Это та книга, о которой я тебе рассказывал."
+    },
+    {
+     "en": "My sister, who lives in Boston, is a nurse.",
+     "ru": "Моя сестра, которая живёт в Бостоне, работает медсестрой."
+    },
+    {
+     "en": "I like the restaurant where we had lunch.",
+     "ru": "Мне нравится ресторан, где мы обедали."
+    },
+    {
+     "en": "The phone, which was expensive, broke in a week.",
+     "ru": "Телефон, который стоил дорого, сломался за неделю."
+    },
+    {
+     "en": "That's the man whose dog barks all night.",
+     "ru": "Это тот человек, чья собака лает всю ночь."
+    },
+    {
+     "en": "The shirt I bought yesterday is too small.",
+     "ru": "Рубашка, которую я купил вчера, мне мала."
+    },
+    {
+     "en": "Paris, which I visited last year, is beautiful.",
+     "ru": "Париж, где я был в прошлом году, прекрасен."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "My mother, that works at a school, is tired.",
+     "right": "My mother, who works at a school, is tired.",
+     "note": "В придаточном с запятыми that не используется — только who или which."
+    },
+    {
+     "wrong": "The man which called me is my boss.",
+     "right": "The man who called me is my boss.",
+     "note": "Для людей — who (или that), а не which."
+    },
+    {
+     "wrong": "The book that I read it was boring.",
+     "right": "The book that I read was boring.",
+     "note": "Лишнее it: that уже заменяет книгу."
+    },
+    {
+     "wrong": "My phone which I bought last week doesn't work, it's new.",
+     "right": "My phone, which I bought last week, doesn't work.",
+     "note": "Это дополнительная информация, значит, нужны запятые."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "The woman ___ lives upstairs is a teacher.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 0,
+     "ru": "Женщина, которая живёт наверху, учительница.",
+     "explain": "О человеке — who."
+    },
+    {
+     "type": "choose",
+     "prompt": "This is the store ___ I buy my bread.",
+     "options": [
+      "who",
+      "where",
+      "whose"
+     ],
+     "answer": 1,
+     "ru": "Это магазин, где я покупаю хлеб.",
+     "explain": "О месте — where."
+    },
+    {
+     "type": "choose",
+     "prompt": "My boss, ___ is very nice, gave me a day off.",
+     "options": [
+      "that",
+      "who",
+      "which"
+     ],
+     "answer": 1,
+     "ru": "Мой начальник, который очень добр, дал мне выходной.",
+     "explain": "Запятые, человек — who. That после запятой нельзя."
+    },
+    {
+     "type": "choose",
+     "prompt": "The car ___ I rented was small.",
+     "options": [
+      "who",
+      "where",
+      "that"
+     ],
+     "answer": 2,
+     "ru": "Машина, которую я взял напрокат, была маленькой.",
+     "explain": "О вещи в определительном придаточном — that (или which)."
+    },
+    {
+     "type": "choose",
+     "prompt": "He's the boy ___ bike was stolen.",
+     "options": [
+      "whose",
+      "who",
+      "which"
+     ],
+     "answer": 0,
+     "ru": "Это мальчик, чей велосипед украли.",
+     "explain": "Принадлежность — whose."
+    },
+    {
+     "type": "choose",
+     "prompt": "My laptop, ___ I use every day, is old.",
+     "options": [
+      "that",
+      "which",
+      "who"
+     ],
+     "answer": 1,
+     "ru": "Мой ноутбук, которым я пользуюсь каждый день, старый.",
+     "explain": "После запятой о вещи — which, не that."
+    },
+    {
+     "type": "fix",
+     "wrong": "The girl which I met was funny.",
+     "accepted": [
+      "The girl who I met was funny.",
+      "The girl that I met was funny.",
+      "The girl I met was funny."
+     ],
+     "ru": "Девушка, с которой я познакомился, была смешной.",
+     "explain": "О человеке — who или that, не which."
+    },
+    {
+     "type": "fix",
+     "wrong": "My brother, that lives in Ohio, is a chef.",
+     "accepted": [
+      "My brother, who lives in Ohio, is a chef."
+     ],
+     "ru": "Мой брат, который живёт в Огайо, повар.",
+     "explain": "После запятой нельзя that, нужен who."
+    },
+    {
+     "type": "fix",
+     "wrong": "The movie that we saw it was great.",
+     "accepted": [
+      "The movie that we saw was great.",
+      "The movie we saw was great."
+     ],
+     "ru": "Фильм, который мы смотрели, был отличным.",
+     "explain": "Лишнее it. That уже заменяет фильм."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.question-tags",
+   "level": "B1",
+   "order": 46,
+   "title": {
+    "en": "Question tags",
+    "ru": "Разделительные вопросы: isn't it?"
+   },
+   "summary": "Короткий вопрос в конце фразы — isn't it? don't you? — просит подтвердить сказанное или проверить его.",
+   "explanation": [
+    "Question tag — это короткий вопрос в конце предложения. По-русски похоже на «не так ли?», «правда?», «да?». Мы говорим: It's cold today, isn't it? — и ждём, что собеседник согласится.",
+    "Главное правило: если предложение утвердительное, хвост отрицательный. Если предложение отрицательное, хвост утвердительный. She likes tea, doesn't she? She doesn't like tea, does she? После хвоста идёт местоимение (he, she, it, they), а не имя.",
+    "Хвост повторяет вспомогательный глагол из предложения. Is → isn't, can → can't, have → haven't. Если вспомогательного глагола нет (Present Simple, Past Simple), берём do, does или did: You live here, don't you? He called, didn't he?",
+    "Особые случаи: I am → aren't I? (I'm late, aren't I?). Let's → shall we? Приказы: Open the door, will you? Интонация: если голос идёт вниз, мы почти уверены. Если вверх — правда спрашиваем."
+   ],
+   "table": {
+    "columns": [
+     "Предложение",
+     "Хвост",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "+ (is / are / was)",
+      "– (isn't / aren't / wasn't)",
+      "It's nice, isn't it?"
+     ],
+     [
+      "– (isn't / aren't)",
+      "+ (is / are)",
+      "You aren't tired, are you?"
+     ],
+     [
+      "+ (Present Simple)",
+      "don't / doesn't",
+      "You work here, don't you?"
+     ],
+     [
+      "+ (Past Simple)",
+      "didn't",
+      "She left, didn't she?"
+     ],
+     [
+      "+ (can / will / have)",
+      "can't / won't / haven't",
+      "You can swim, can't you?"
+     ],
+     [
+      "I am / Let's",
+      "aren't I? / shall we?",
+      "I'm right, aren't I?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It's a beautiful day, isn't it?",
+     "ru": "Прекрасный день, правда?"
+    },
+    {
+     "en": "You live near here, don't you?",
+     "ru": "Ты живёшь неподалёку, да?"
+    },
+    {
+     "en": "She doesn't eat meat, does she?",
+     "ru": "Она ведь не ест мясо, так?"
+    },
+    {
+     "en": "They were late again, weren't they?",
+     "ru": "Они снова опоздали, не так ли?"
+    },
+    {
+     "en": "You can help me, can't you?",
+     "ru": "Ты же можешь мне помочь, да?"
+    },
+    {
+     "en": "Tom hasn't called yet, has he?",
+     "ru": "Том ещё не звонил, да?"
+    },
+    {
+     "en": "I'm too loud, aren't I?",
+     "ru": "Я слишком шумный, правда?"
+    },
+    {
+     "en": "Let's go for a walk, shall we?",
+     "ru": "Давай прогуляемся, хорошо?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "You like coffee, aren't you?",
+     "right": "You like coffee, don't you?",
+     "note": "В Present Simple без вспомогательного глагола хвост строится с do / does."
+    },
+    {
+     "wrong": "She isn't home, isn't she?",
+     "right": "She isn't home, is she?",
+     "note": "После отрицательного предложения хвост утвердительный."
+    },
+    {
+     "wrong": "Tom is late, isn't Tom?",
+     "right": "Tom is late, isn't he?",
+     "note": "В хвосте нужно местоимение, а не имя."
+    },
+    {
+     "wrong": "I'm right, amn't I?",
+     "right": "I'm right, aren't I?",
+     "note": "Для I am хвост всегда aren't I?"
+    },
+    {
+     "wrong": "They went home, weren't they?",
+     "right": "They went home, didn't they?",
+     "note": "Went — это Past Simple, поэтому didn't."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "It's very hot, ___?",
+     "options": [
+      "is it",
+      "isn't it",
+      "doesn't it"
+     ],
+     "answer": 1,
+     "ru": "Очень жарко, правда?",
+     "explain": "Предложение утвердительное, хвост отрицательный: isn't it."
+    },
+    {
+     "type": "choose",
+     "prompt": "You don't smoke, ___?",
+     "options": [
+      "do you",
+      "don't you",
+      "are you"
+     ],
+     "answer": 0,
+     "ru": "Ты ведь не куришь, да?",
+     "explain": "Отрицательное предложение — утвердительный хвост: do you."
+    },
+    {
+     "type": "choose",
+     "prompt": "She works here, ___?",
+     "options": [
+      "isn't she",
+      "doesn't she",
+      "didn't she"
+     ],
+     "answer": 1,
+     "ru": "Она ведь здесь работает, да?",
+     "explain": "Это Present Simple, подлежащее she — значит, doesn't she."
+    },
+    {
+     "type": "choose",
+     "prompt": "They moved last year, ___?",
+     "options": [
+      "didn't they",
+      "don't they",
+      "weren't they"
+     ],
+     "answer": 0,
+     "ru": "Они переехали в прошлом году, да?",
+     "explain": "Moved — Past Simple, хвост didn't they."
+    },
+    {
+     "type": "choose",
+     "prompt": "You can drive, ___?",
+     "options": [
+      "don't you",
+      "can you",
+      "can't you"
+     ],
+     "answer": 2,
+     "ru": "Ты же умеешь водить, да?",
+     "explain": "Повторяем can: can't you."
+    },
+    {
+     "type": "choose",
+     "prompt": "Let's order pizza, ___?",
+     "options": [
+      "shall we",
+      "will we",
+      "don't we"
+     ],
+     "answer": 0,
+     "ru": "Давай закажем пиццу, хорошо?",
+     "explain": "После Let's хвост — shall we."
+    },
+    {
+     "type": "fix",
+     "wrong": "You are tired, are you?",
+     "accepted": [
+      "You are tired, aren't you?",
+      "You're tired, aren't you?"
+     ],
+     "ru": "Ты устал, да?",
+     "explain": "Утвердительное предложение — отрицательный хвост."
+    },
+    {
+     "type": "fix",
+     "wrong": "He likes jazz, isn't he?",
+     "accepted": [
+      "He likes jazz, doesn't he?"
+     ],
+     "ru": "Он любит джаз, да?",
+     "explain": "Для Present Simple хвост строится с doesn't."
+    },
+    {
+     "type": "fix",
+     "wrong": "Anna is here, isn't Anna?",
+     "accepted": [
+      "Anna is here, isn't she?"
+     ],
+     "ru": "Анна здесь, да?",
+     "explain": "В хвосте нужно местоимение she."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.so-such",
+   "level": "B1",
+   "order": 47,
+   "title": {
+    "en": "so / such",
+    "ru": "so и such"
+   },
+   "summary": "So и such усиливают смысл: so стоит перед прилагательным, such — перед существительным.",
+   "explanation": [
+    "So и such значат «такой, так, настолько». Разница в том, что идёт дальше. So + прилагательное или наречие: so tired, so fast. Such + (a/an) + прилагательное + существительное: such a nice day, such good friends.",
+    "Если нет прилагательного, но есть существительное, нужно such: It was such a surprise. Если слово во множественном числе или неисчисляемое, артикль не нужен: such nice people, such good news. С a/an: such a long day.",
+    "Часто после so и such идёт that — получается результат: The bag was so heavy that I couldn't carry it. It was such a good movie that I watched it twice. «Настолько..., что...».",
+    "Для количества: so much (с неисчисляемыми) и so many (с исчисляемыми во множественном числе): so much time, so many people. Not so + прилагательное = «не такой, как»: It's not so cold today. Многие русские ошибаются в выборе между so и such."
+   ],
+   "table": {
+    "columns": [
+     "Конструкция",
+     "Образец",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "so + adj / adv",
+      "so + хороший / быстро",
+      "The soup is so good."
+     ],
+     [
+      "such + a/an + adj + noun",
+      "such a + adj + noun",
+      "He's such a nice man."
+     ],
+     [
+      "such + adj + plural noun",
+      "such + adj + noun (мн. ч.)",
+      "They are such kind people."
+     ],
+     [
+      "so much + неисчисл.",
+      "so much + noun",
+      "I have so much work."
+     ],
+     [
+      "so many + мн. ч.",
+      "so many + noun",
+      "There are so many cars."
+     ],
+     [
+      "so / such ... that",
+      "результат",
+      "It was so cold that we stayed in."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'm so happy to see you!",
+     "ru": "Я так рад тебя видеть!"
+    },
+    {
+     "en": "That was such a long day.",
+     "ru": "Это был такой длинный день."
+    },
+    {
+     "en": "She speaks so fast that I can't understand her.",
+     "ru": "Она говорит так быстро, что я её не понимаю."
+    },
+    {
+     "en": "It was such a good book that I read it in one day.",
+     "ru": "Это была такая хорошая книга, что я прочитал её за день."
+    },
+    {
+     "en": "We have such nice neighbors.",
+     "ru": "У нас такие хорошие соседи."
+    },
+    {
+     "en": "There are so many people here today.",
+     "ru": "Сегодня здесь так много людей."
+    },
+    {
+     "en": "I have so much homework tonight.",
+     "ru": "У меня сегодня так много домашнего задания."
+    },
+    {
+     "en": "The room was so dark that I couldn't see anything.",
+     "ru": "В комнате было так темно, что я ничего не видел."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She is such tall.",
+     "right": "She is so tall.",
+     "note": "Перед одним прилагательным без существительного нужен so, а не such."
+    },
+    {
+     "wrong": "It was so a nice day.",
+     "right": "It was such a nice day.",
+     "note": "Если дальше идёт существительное (day), нужно such a."
+    },
+    {
+     "wrong": "I have so many work.",
+     "right": "I have so much work.",
+     "note": "Work неисчисляемое, поэтому so much."
+    },
+    {
+     "wrong": "They are so nice people.",
+     "right": "They are such nice people.",
+     "note": "Есть существительное people, значит, such."
+    },
+    {
+     "wrong": "He is such a tired that he fell asleep.",
+     "right": "He is so tired that he fell asleep.",
+     "note": "Tired — прилагательное без существительного, значит, so."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I'm ___ hungry!",
+     "options": [
+      "so",
+      "such",
+      "such a"
+     ],
+     "answer": 0,
+     "ru": "Я так голоден!",
+     "explain": "Прилагательное без существительного — so."
+    },
+    {
+     "type": "choose",
+     "prompt": "It was ___ a hot day.",
+     "options": [
+      "so",
+      "such",
+      "very so"
+     ],
+     "answer": 1,
+     "ru": "Это был такой жаркий день.",
+     "explain": "Перед a + существительное — such."
+    },
+    {
+     "type": "choose",
+     "prompt": "We have ___ many friends here.",
+     "options": [
+      "so",
+      "such",
+      "much"
+     ],
+     "answer": 0,
+     "ru": "У нас здесь так много друзей.",
+     "explain": "So many + исчисляемое во множественном числе."
+    },
+    {
+     "type": "choose",
+     "prompt": "She has ___ interesting ideas.",
+     "options": [
+      "so",
+      "such",
+      "such an"
+     ],
+     "answer": 1,
+     "ru": "У неё такие интересные идеи.",
+     "explain": "Существительное во мн. числе: such без артикля."
+    },
+    {
+     "type": "choose",
+     "prompt": "The test was ___ easy that everyone finished early.",
+     "options": [
+      "so",
+      "such",
+      "such an"
+     ],
+     "answer": 0,
+     "ru": "Тест был настолько лёгким, что все закончили рано.",
+     "explain": "Прилагательное без существительного — so."
+    },
+    {
+     "type": "choose",
+     "prompt": "There is ___ much noise here.",
+     "options": [
+      "so",
+      "such",
+      "many"
+     ],
+     "answer": 0,
+     "ru": "Здесь так много шума.",
+     "explain": "Noise неисчисляемое: so much."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was so nice day.",
+     "accepted": [
+      "It was such a nice day.",
+      "It was so nice a day."
+     ],
+     "ru": "Это был такой хороший день.",
+     "explain": "Перед существительным используют such a."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is such funny.",
+     "accepted": [
+      "He is so funny.",
+      "He is such a funny guy.",
+      "He is such a funny man."
+     ],
+     "ru": "Он такой смешной.",
+     "explain": "Без существительного нужен so."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have so many money.",
+     "accepted": [
+      "I have so much money."
+     ],
+     "ru": "У меня так много денег.",
+     "explain": "Money неисчисляемое, поэтому so much."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.phrasal-verbs",
+   "level": "B1",
+   "order": 48,
+   "title": {
+    "en": "Phrasal verbs: separable and inseparable",
+    "ru": "Фразовые глаголы: разделяемые и неразделяемые"
+   },
+   "summary": "Фразовый глагол — это глагол с частицей (up, off, out), у которого свой смысл; некоторые можно разделять.",
+   "explanation": [
+    "Фразовый глагол состоит из глагола и частицы: turn on, give up, look after. Смысл часто не угадать по отдельным словам: give up — «сдаться», а не «дать вверх». Поэтому такие глаголы лучше учить целиком, как отдельные слова.",
+    "Разделяемые (separable): объект можно поставить в середину. Turn off the light = Turn the light off. Но если объект — местоимение, оно обязательно стоит в середине: Turn it off. Не говорят «Turn off it».",
+    "Неразделяемые (inseparable): объект всегда после частицы. Look after the kids. Run into a friend. Get over a cold. Даже местоимение стоит после: Look after them. Некоторые фразовые глаголы вообще без объекта: Wake up! Sit down. Come in.",
+    "В словаре смотри, как ведёт себя глагол. Многие имеют несколько значений: pick up — поднять, забрать (pick up a friend), выучить (pick up English). Мало знать частицу — нужно знать, можно ли разделять."
+   ],
+   "table": {
+    "columns": [
+     "Тип",
+     "С существительным",
+     "С местоимением"
+    ],
+    "rows": [
+     [
+      "Separable: turn off",
+      "turn off the TV / turn the TV off",
+      "turn it off"
+     ],
+     [
+      "Separable: pick up",
+      "pick up the box / pick the box up",
+      "pick it up"
+     ],
+     [
+      "Separable: put on",
+      "put on a coat / put a coat on",
+      "put it on"
+     ],
+     [
+      "Inseparable: look after",
+      "look after the dog",
+      "look after him"
+     ],
+     [
+      "Inseparable: run into",
+      "run into a friend",
+      "run into her"
+     ],
+     [
+      "Без объекта: wake up",
+      "I woke up early.",
+      "—"
+     ]
+    ],
+    "caption": "С разделяемыми глаголами местоимение всегда стоит в середине."
+   },
+   "examples": [
+    {
+     "en": "Please turn off the lights.",
+     "ru": "Пожалуйста, выключи свет."
+    },
+    {
+     "en": "Please turn them off.",
+     "ru": "Пожалуйста, выключи его."
+    },
+    {
+     "en": "I picked the kids up from school.",
+     "ru": "Я забрал детей из школы."
+    },
+    {
+     "en": "She looks after her little brother.",
+     "ru": "Она присматривает за младшим братом."
+    },
+    {
+     "en": "I ran into an old friend yesterday.",
+     "ru": "Вчера я случайно встретил старого друга."
+    },
+    {
+     "en": "Don't give up. You can do it!",
+     "ru": "Не сдавайся. Ты справишься!"
+    },
+    {
+     "en": "He took off his shoes at the door.",
+     "ru": "Он снял обувь у двери."
+    },
+    {
+     "en": "Can you fill this form out, please?",
+     "ru": "Вы можете заполнить эту форму, пожалуйста?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Turn off it, please.",
+     "right": "Turn it off, please.",
+     "note": "Если объект — местоимение, оно стоит между глаголом и частицей."
+    },
+    {
+     "wrong": "She looks the baby after.",
+     "right": "She looks after the baby.",
+     "note": "Look after неразделяемый, частицу от глагола не отрываем."
+    },
+    {
+     "wrong": "I ran a friend into.",
+     "right": "I ran into a friend.",
+     "note": "Run into — неразделяемый глагол."
+    },
+    {
+     "wrong": "Put on it.",
+     "right": "Put it on.",
+     "note": "Местоимение it всегда между put и on."
+    },
+    {
+     "wrong": "He gave up it.",
+     "right": "He gave it up.",
+     "note": "Give up разделяемый: с it — give it up."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I can't find my keys. Can you help me look ___ them?",
+     "options": [
+      "for",
+      "at",
+      "after"
+     ],
+     "answer": 0,
+     "ru": "Я не могу найти ключи. Ты поможешь мне их поискать?",
+     "explain": "Look for — искать."
+    },
+    {
+     "type": "choose",
+     "prompt": "It's dark. Please turn ___ the light.",
+     "options": [
+      "on",
+      "off",
+      "up"
+     ],
+     "answer": 0,
+     "ru": "Темно. Пожалуйста, включи свет.",
+     "explain": "Turn on — включить."
+    },
+    {
+     "type": "choose",
+     "prompt": "Here's your coat. Put ___.",
+     "options": [
+      "on it",
+      "it on",
+      "it in on"
+     ],
+     "answer": 1,
+     "ru": "Вот твоё пальто. Надень его.",
+     "explain": "Местоимение it стоит между put и on."
+    },
+    {
+     "type": "choose",
+     "prompt": "Who is going to look ___ your cat while you're away?",
+     "options": [
+      "after",
+      "up",
+      "out"
+     ],
+     "answer": 0,
+     "ru": "Кто будет присматривать за твоей кошкой, пока тебя нет?",
+     "explain": "Look after — присматривать."
+    },
+    {
+     "type": "choose",
+     "prompt": "I don't know this word. I'll look it ___.",
+     "options": [
+      "out",
+      "up",
+      "after"
+     ],
+     "answer": 1,
+     "ru": "Я не знаю это слово. Я посмотрю его в словаре.",
+     "explain": "Look up — искать информацию."
+    },
+    {
+     "type": "choose",
+     "prompt": "I woke ___ at six this morning.",
+     "options": [
+      "up",
+      "on",
+      "after"
+     ],
+     "answer": 0,
+     "ru": "Сегодня я проснулся в шесть.",
+     "explain": "Wake up — проснуться."
+    },
+    {
+     "type": "fix",
+     "wrong": "Please turn off it.",
+     "accepted": [
+      "Please turn it off."
+     ],
+     "ru": "Пожалуйста, выключи его.",
+     "explain": "Местоимение между глаголом и частицей."
+    },
+    {
+     "type": "fix",
+     "wrong": "She ran a teacher into at the store.",
+     "accepted": [
+      "She ran into a teacher at the store."
+     ],
+     "ru": "Она столкнулась с учителем в магазине.",
+     "explain": "Run into неразделяемый."
+    },
+    {
+     "type": "fix",
+     "wrong": "I took off them at the door.",
+     "accepted": [
+      "I took them off at the door."
+     ],
+     "ru": "Я снял их у двери.",
+     "explain": "Take off разделяемый: с them — take them off."
+    }
+   ]
+  },
+  {
+   "id": "g.b1.articles-general",
+   "level": "B1",
+   "order": 49,
+   "title": {
+    "en": "Articles in general statements",
+    "ru": "Артикли в общих утверждениях"
+   },
+   "summary": "Когда мы говорим о чём-то вообще, артикль the обычно не нужен: Dogs are friendly, Life is hard.",
+   "explanation": [
+    "Когда мы говорим обо всех предметах сразу, а не об одном конкретном, артикль не нужен. Для исчисляемых вещей берём множественное число: Cats like milk. Children need sleep. Для неисчисляемых — просто слово: Music is fun. Water is important.",
+    "Не говори the, если речь о чём-то в целом. I love the music — это конкретная музыка, которую мы слышим. I love music — любая музыка вообще. Russian-speakers часто ставят the по аналогии с «этот» — но в английском the значит «конкретный, известный».",
+    "Можно использовать a/an для общего утверждения об одном типичном представителе: A dog is a loyal animal. Но в разговоре чаще говорят во множественном числе: Dogs are loyal.",
+    "Не используем the с большинством стран, городов, языков и приёмов пищи: I speak Spanish. We had dinner. He lives in Canada. Но есть исключения: the United States, the UK. И the с уникальными вещами: the sun, the internet."
+   ],
+   "table": {
+    "columns": [
+     "Тип",
+     "Правило",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Мн. число в общем смысле",
+      "без артикля",
+      "Birds can fly."
+     ],
+     [
+      "Неисчисляемое в общем смысле",
+      "без артикля",
+      "Coffee keeps me awake."
+     ],
+     [
+      "Конкретная вещь",
+      "the",
+      "The coffee at this café is great."
+     ],
+     [
+      "Один типичный пример",
+      "a / an",
+      "A dog needs exercise."
+     ],
+     [
+      "Приёмы пищи, языки, виды спорта",
+      "без артикля",
+      "We play soccer after lunch."
+     ],
+     [
+      "Уникальные вещи",
+      "the",
+      "The sun is hot."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Children need a lot of sleep.",
+     "ru": "Детям нужно много спать."
+    },
+    {
+     "en": "I love music, especially jazz.",
+     "ru": "Я люблю музыку, особенно джаз."
+    },
+    {
+     "en": "Life is easier with good friends.",
+     "ru": "С хорошими друзьями жить легче."
+    },
+    {
+     "en": "The music at the party was too loud.",
+     "ru": "Музыка на вечеринке была слишком громкой."
+    },
+    {
+     "en": "Dogs are usually friendly.",
+     "ru": "Собаки обычно дружелюбны."
+    },
+    {
+     "en": "Money can't buy everything.",
+     "ru": "Деньги не могут купить всё."
+    },
+    {
+     "en": "I usually have breakfast at seven.",
+     "ru": "Обычно я завтракаю в семь."
+    },
+    {
+     "en": "She plays tennis every weekend.",
+     "ru": "Она играет в теннис каждые выходные."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The life is beautiful.",
+     "right": "Life is beautiful.",
+     "note": "Мы говорим о жизни вообще, поэтому артикль не нужен."
+    },
+    {
+     "wrong": "I like the cats.",
+     "right": "I like cats.",
+     "note": "Если речь обо всех кошках в целом, the не нужно."
+    },
+    {
+     "wrong": "The coffee is bad for you.",
+     "right": "Coffee is bad for you.",
+     "note": "Общее утверждение о кофе, а не о конкретной чашке."
+    },
+    {
+     "wrong": "We had the dinner at eight.",
+     "right": "We had dinner at eight.",
+     "note": "С приёмами пищи артикль обычно не нужен."
+    },
+    {
+     "wrong": "She plays the tennis.",
+     "right": "She plays tennis.",
+     "note": "С видами спорта артикль не нужен."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ are very smart animals.",
+     "options": [
+      "Dolphins",
+      "The dolphins",
+      "A dolphins"
+     ],
+     "answer": 0,
+     "ru": "Дельфины — очень умные животные.",
+     "explain": "Общее утверждение о множественном числе — без артикля."
+    },
+    {
+     "type": "choose",
+     "prompt": "I don't like ___ in the morning.",
+     "options": [
+      "the coffee",
+      "a coffee",
+      "coffee"
+     ],
+     "answer": 2,
+     "ru": "Я не люблю кофе по утрам.",
+     "explain": "Кофе вообще — без артикля."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ coffee you made yesterday was great.",
+     "options": [
+      "The",
+      "A",
+      "—"
+     ],
+     "answer": 0,
+     "ru": "Кофе, который ты сделал вчера, был отличным.",
+     "explain": "Конкретный кофе — нужен the."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ is important for your health.",
+     "options": [
+      "The sleep",
+      "Sleep",
+      "A sleep"
+     ],
+     "answer": 1,
+     "ru": "Сон важен для твоего здоровья.",
+     "explain": "Сон вообще, неисчисляемое — без артикля."
+    },
+    {
+     "type": "choose",
+     "prompt": "We usually have ___ at noon.",
+     "options": [
+      "a lunch",
+      "the lunch",
+      "lunch"
+     ],
+     "answer": 2,
+     "ru": "Мы обычно обедаем в полдень.",
+     "explain": "С приёмами пищи артикль обычно не нужен."
+    },
+    {
+     "type": "choose",
+     "prompt": "I think ___ is more important than money.",
+     "options": [
+      "the health",
+      "health",
+      "a health"
+     ],
+     "answer": 1,
+     "ru": "Я думаю, здоровье важнее денег.",
+     "explain": "Здоровье вообще — без артикля."
+    },
+    {
+     "type": "fix",
+     "wrong": "The people are often kind.",
+     "accepted": [
+      "People are often kind."
+     ],
+     "ru": "Люди часто добры.",
+     "explain": "Люди вообще — без артикля."
+    },
+    {
+     "type": "fix",
+     "wrong": "My brother plays the soccer.",
+     "accepted": [
+      "My brother plays soccer."
+     ],
+     "ru": "Мой брат играет в футбол.",
+     "explain": "С видами спорта артикль не нужен."
+    },
+    {
+     "type": "fix",
+     "wrong": "The time is money.",
+     "accepted": [
+      "Time is money."
+     ],
+     "ru": "Время — деньги.",
+     "explain": "Общее утверждение — без артикля."
+    }
+   ]
+  }
+ ]
+}

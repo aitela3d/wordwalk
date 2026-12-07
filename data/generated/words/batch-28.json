@@ -1,0 +1,2037 @@
+{
+ "batch": 28,
+ "items": [
+  {
+   "id": "w.revenue",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "доход, выручка",
+     "hint": "деньги, которые получает бизнес"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "annual revenue",
+     "ru": "годовой доход"
+    },
+    {
+     "en": "tax revenue",
+     "ru": "налоговые поступления"
+    },
+    {
+     "en": "a source of revenue",
+     "ru": "источник дохода"
+    }
+   ],
+   "synonyms": [
+    "income"
+   ],
+   "examples": [
+    {
+     "en_id": 5687413,
+     "ru_id": 14058232
+    },
+    {
+     "en_id": 508355,
+     "ru_id": 500086
+    }
+   ]
+  },
+  {
+   "id": "w.enable",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "позволять, давать возможность",
+     "hint": "делать что-то возможным"
+    },
+    {
+     "ru": "включать",
+     "hint": "функцию в программе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "enable us to",
+     "ru": "позволить нам"
+    },
+    {
+     "en": "enable a function",
+     "ru": "включить функцию"
+    },
+    {
+     "en": "enable notifications",
+     "ru": "включить уведомления"
+    }
+   ],
+   "synonyms": [
+    "allow"
+   ],
+   "examples": [
+    {
+     "en_id": 39230,
+     "ru_id": 2187724
+    },
+    {
+     "en_id": 18853,
+     "ru_id": 4672465
+    }
+   ]
+  },
+  {
+   "id": "w.afraid",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "бояться, испуганный",
+     "hint": "чего-то страшного: afraid of"
+    },
+    {
+     "ru": "боюсь, что",
+     "hint": "вежливо: I'm afraid"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "afraid of dogs",
+     "ru": "бояться собак"
+    },
+    {
+     "en": "don't be afraid",
+     "ru": "не бойся"
+    },
+    {
+     "en": "I'm afraid so",
+     "ru": "боюсь, что так"
+    }
+   ],
+   "synonyms": [
+    "scared"
+   ],
+   "examples": [
+    {
+     "en_id": 269230,
+     "ru_id": 3609008
+    },
+    {
+     "en_id": 41697,
+     "ru_id": 1051969
+    }
+   ]
+  },
+  {
+   "id": "w.active",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "активный",
+     "hint": "много двигается или делает"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an active life",
+     "ru": "активная жизнь"
+    },
+    {
+     "en": "stay active",
+     "ru": "оставаться активным"
+    },
+    {
+     "en": "an active member",
+     "ru": "активный участник"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2264222,
+     "ru_id": 2264223
+    },
+    {
+     "en_id": 3826959,
+     "ru_id": 3870091
+    }
+   ]
+  },
+  {
+   "id": "w.conclude",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "завершать, заканчивать",
+     "hint": "довести до конца"
+    },
+    {
+     "ru": "делать вывод",
+     "hint": "прийти к мнению после размышлений"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "conclude that",
+     "ru": "прийти к выводу, что"
+    },
+    {
+     "en": "conclude a deal",
+     "ru": "заключить сделку"
+    },
+    {
+     "en": "to conclude",
+     "ru": "в заключение"
+    }
+   ],
+   "synonyms": [
+    "finish",
+    "end"
+   ],
+   "examples": [
+    {
+     "en": "The meeting concluded at five.",
+     "ru": "Встреча закончилась в пять часов."
+    },
+    {
+     "en_id": 307321,
+     "ru_id": 3861268
+    }
+   ]
+  },
+  {
+   "id": "w.religious",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "религиозный",
+     "hint": "связанный с верой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a religious family",
+     "ru": "религиозная семья"
+    },
+    {
+     "en": "religious beliefs",
+     "ru": "религиозные убеждения"
+    },
+    {
+     "en": "a religious holiday",
+     "ru": "религиозный праздник"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8294901,
+     "ru_id": 10203783
+    },
+    {
+     "en_id": 8397346,
+     "ru_id": 10358214
+    }
+   ]
+  },
+  {
+   "id": "w.cancer",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "рак",
+     "hint": "тяжёлая болезнь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "lung cancer",
+     "ru": "рак лёгких"
+    },
+    {
+     "en": "cancer treatment",
+     "ru": "лечение рака"
+    },
+    {
+     "en": "a cancer patient",
+     "ru": "онкологический больной"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3422129,
+     "ru_id": 4214370
+    },
+    {
+     "en_id": 2271860,
+     "ru_id": 2557882
+    }
+   ]
+  },
+  {
+   "id": "w.convince",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "убеждать, убедить",
+     "hint": "заставить поверить"
+    },
+    {
+     "ru": "уговаривать, уговорить",
+     "hint": "заставить что-то сделать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "convince someone to",
+     "ru": "уговорить кого-то"
+    },
+    {
+     "en": "be convinced that",
+     "ru": "быть убеждённым, что"
+    },
+    {
+     "en": "hard to convince",
+     "ru": "трудно убедить"
+    }
+   ],
+   "synonyms": [
+    "persuade"
+   ],
+   "examples": [
+    {
+     "en_id": 3157424,
+     "ru_id": 4626086
+    },
+    {
+     "en_id": 887050,
+     "ru_id": 2569871
+    }
+   ]
+  },
+  {
+   "id": "w.vary",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "различаться, отличаться",
+     "hint": "быть разным в разных случаях"
+    },
+    {
+     "ru": "меняться",
+     "hint": "в зависимости от чего-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "vary in size",
+     "ru": "отличаться по размеру"
+    },
+    {
+     "en": "prices vary",
+     "ru": "цены разнятся"
+    },
+    {
+     "en": "vary from person to person",
+     "ru": "меняться от человека к человеку"
+    }
+   ],
+   "synonyms": [
+    "differ",
+    "change"
+   ],
+   "examples": [
+    {
+     "en_id": 57718,
+     "ru_id": 4435996
+    },
+    {
+     "en_id": 24421,
+     "ru_id": 10773765
+    }
+   ]
+  },
+  {
+   "id": "w.environmental",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "экологический",
+     "hint": "связанный с природой и окружающей средой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "environmental protection",
+     "ru": "охрана окружающей среды"
+    },
+    {
+     "en": "environmental problems",
+     "ru": "экологические проблемы"
+    },
+    {
+     "en": "environmental pollution",
+     "ru": "загрязнение окружающей среды"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 954480,
+     "ru_id": 3008513
+    },
+    {
+     "en_id": 13791019,
+     "ru_id": 13791025
+    }
+   ]
+  },
+  {
+   "id": "w.sun",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "солнце",
+     "hint": "звезда, которая светит днём"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the sun rises",
+     "ru": "солнце встаёт"
+    },
+    {
+     "en": "in the sun",
+     "ru": "на солнце"
+    },
+    {
+     "en": "the setting sun",
+     "ru": "заходящее солнце"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2343024,
+     "ru_id": 2788080
+    },
+    {
+     "en_id": 7269642,
+     "ru_id": 7269651
+    }
+   ]
+  },
+  {
+   "id": "w.healthy",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "здоровый",
+     "hint": "не больной"
+    },
+    {
+     "ru": "полезный",
+     "hint": "для здоровья: healthy food"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "healthy food",
+     "ru": "здоровая еда"
+    },
+    {
+     "en": "a healthy diet",
+     "ru": "здоровое питание"
+    },
+    {
+     "en": "stay healthy",
+     "ru": "оставаться здоровым"
+    }
+   ],
+   "synonyms": [
+    "well"
+   ],
+   "examples": [
+    {
+     "en_id": 1315802,
+     "ru_id": 2334015
+    },
+    {
+     "en_id": 2895081,
+     "ru_id": 7133866
+    }
+   ]
+  },
+  {
+   "id": "w.blow",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "дуть",
+     "hint": "ветер или ртом"
+    },
+    {
+     "ru": "удар",
+     "hint": "сильный или неприятная неожиданность"
+    },
+    {
+     "ru": "взрывать",
+     "hint": "blow up: разрушить взрывом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "blow out a candle",
+     "ru": "задуть свечу"
+    },
+    {
+     "en": "blow your nose",
+     "ru": "высморкаться"
+    },
+    {
+     "en": "a heavy blow",
+     "ru": "тяжёлый удар"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The wind blows from the sea.",
+     "ru": "Ветер дует с моря."
+    },
+    {
+     "en_id": 42548,
+     "ru_id": 5530656
+    }
+   ]
+  },
+  {
+   "id": "w.volume",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "громкость",
+     "hint": "уровень звука"
+    },
+    {
+     "ru": "объём",
+     "hint": "сколько места занимает"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "turn up the volume",
+     "ru": "сделать громче"
+    },
+    {
+     "en": "turn down the volume",
+     "ru": "сделать тише"
+    },
+    {
+     "en": "the volume of water",
+     "ru": "объём воды"
+    }
+   ],
+   "synonyms": [
+    "loudness"
+   ],
+   "examples": [
+    {
+     "en_id": 500019,
+     "ru_id": 2398449
+    },
+    {
+     "en_id": 13264440,
+     "ru_id": 6014267
+    }
+   ]
+  },
+  {
+   "id": "w.location",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "местоположение, место",
+     "hint": "где что-то находится"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a convenient location",
+     "ru": "удобное расположение"
+    },
+    {
+     "en": "a great location",
+     "ru": "отличное место"
+    },
+    {
+     "en": "share your location",
+     "ru": "поделиться местоположением"
+    }
+   ],
+   "synonyms": [
+    "place",
+    "position"
+   ],
+   "examples": [
+    {
+     "en_id": 311159,
+     "ru_id": 3982569
+    },
+    {
+     "en_id": 11715277,
+     "ru_id": 8408707
+    }
+   ]
+  },
+  {
+   "id": "w.invest",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "инвестировать, вкладывать деньги",
+     "hint": "чтобы получить прибыль"
+    },
+    {
+     "ru": "вкладывать",
+     "hint": "время, силы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "invest in",
+     "ru": "вкладывать в"
+    },
+    {
+     "en": "invest money",
+     "ru": "вкладывать деньги"
+    },
+    {
+     "en": "invest time",
+     "ru": "вкладывать время"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2267214,
+     "ru_id": 3923183
+    },
+    {
+     "en_id": 12118192,
+     "ru_id": 14114927
+    }
+   ]
+  },
+  {
+   "id": "w.proceed",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "продолжать, приступать",
+     "hint": "идти дальше"
+    },
+    {
+     "ru": "продвигаться",
+     "hint": "о ходе дела"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "proceed with",
+     "ru": "приступить к"
+    },
+    {
+     "en": "proceed to the next",
+     "ru": "перейти к следующему"
+    },
+    {
+     "en": "proceed with caution",
+     "ru": "действовать осторожно"
+    }
+   ],
+   "synonyms": [
+    "continue",
+    "go on"
+   ],
+   "examples": [
+    {
+     "en_id": 264334,
+     "ru_id": 1994858
+    },
+    {
+     "en_id": 48535,
+     "ru_id": 7466466
+    }
+   ]
+  },
+  {
+   "id": "w.wash",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "мыть, умываться",
+     "hint": "тело, посуду"
+    },
+    {
+     "ru": "стирать",
+     "hint": "одежду"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "wash your hands",
+     "ru": "мыть руки"
+    },
+    {
+     "en": "wash the dishes",
+     "ru": "мыть посуду"
+    },
+    {
+     "en": "wash clothes",
+     "ru": "стирать одежду"
+    }
+   ],
+   "synonyms": [
+    "clean"
+   ],
+   "examples": [
+    {
+     "en_id": 20755,
+     "ru_id": 1570571
+    },
+    {
+     "en_id": 8360835,
+     "ru_id": 12247934
+    }
+   ]
+  },
+  {
+   "id": "w.actor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "актёр",
+     "hint": "играет в театре и кино"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a famous actor",
+     "ru": "известный актёр"
+    },
+    {
+     "en": "a movie actor",
+     "ru": "киноактёр"
+    },
+    {
+     "en": "a great actor",
+     "ru": "великий актёр"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 727740,
+     "ru_id": 1533205
+    },
+    {
+     "en_id": 2267939,
+     "ru_id": 5303320
+    }
+   ]
+  },
+  {
+   "id": "w.glad",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "рад, довольный",
+     "hint": "когда что-то хорошо"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "glad to see you",
+     "ru": "рад вас видеть"
+    },
+    {
+     "en": "glad to help",
+     "ru": "рад помочь"
+    },
+    {
+     "en": "I'm glad that",
+     "ru": "я рад, что"
+    }
+   ],
+   "synonyms": [
+    "happy",
+    "pleased"
+   ],
+   "examples": [
+    {
+     "en_id": 71079,
+     "ru_id": 852373
+    },
+    {
+     "en_id": 20673,
+     "ru_id": 2345297
+    }
+   ]
+  },
+  {
+   "id": "w.tape",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "скотч, лента",
+     "hint": "чтобы склеивать"
+    },
+    {
+     "ru": "плёнка, кассета",
+     "hint": "для записи звука"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a roll of tape",
+     "ru": "рулон скотча"
+    },
+    {
+     "en": "a tape measure",
+     "ru": "рулетка"
+    },
+    {
+     "en": "on tape",
+     "ru": "на плёнке"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I need some tape to close the box.",
+     "ru": "Мне нужен скотч, чтобы заклеить коробку."
+    },
+    {
+     "en_id": 323329,
+     "ru_id": 1398876
+    }
+   ]
+  },
+  {
+   "id": "w.whereas",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "в то время как, тогда как",
+     "hint": "для противопоставления"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "whereas I prefer",
+     "ru": "тогда как я предпочитаю"
+    },
+    {
+     "en": "whereas others",
+     "ru": "в то время как другие"
+    },
+    {
+     "en": "whereas he thinks",
+     "ru": "тогда как он думает"
+    }
+   ],
+   "synonyms": [
+    "while"
+   ],
+   "examples": [
+    {
+     "en_id": 462372,
+     "ru_id": 5259664
+    },
+    {
+     "en_id": 11984835,
+     "ru_id": 12001223
+    }
+   ]
+  },
+  {
+   "id": "w.opposite",
+   "pos": [
+    "adjective",
+    "preposition",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "противоположный, обратный",
+     "hint": "совсем другой"
+    },
+    {
+     "ru": "напротив",
+     "hint": "через дорогу"
+    },
+    {
+     "ru": "противоположность",
+     "hint": "полностью другое"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the opposite side",
+     "ru": "противоположная сторона"
+    },
+    {
+     "en": "opposite the bank",
+     "ru": "напротив банка"
+    },
+    {
+     "en": "the opposite of",
+     "ru": "противоположность"
+    }
+   ],
+   "synonyms": [
+    "reverse"
+   ],
+   "examples": [
+    {
+     "en_id": 3251020,
+     "ru_id": 7964575
+    },
+    {
+     "en_id": 10263444,
+     "ru_id": 5572345
+    }
+   ]
+  },
+  {
+   "id": "w.stone",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "камень",
+     "hint": "твёрдый кусок породы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "made of stone",
+     "ru": "сделанный из камня"
+    },
+    {
+     "en": "throw a stone",
+     "ru": "бросить камень"
+    },
+    {
+     "en": "a stone wall",
+     "ru": "каменная стена"
+    }
+   ],
+   "synonyms": [
+    "rock"
+   ],
+   "examples": [
+    {
+     "en_id": 55856,
+     "ru_id": 412085
+    },
+    {
+     "en_id": 59441,
+     "ru_id": 2798079
+    }
+   ]
+  },
+  {
+   "id": "w.sum",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "сумма",
+     "hint": "результат сложения; деньги"
+    },
+    {
+     "ru": "подводить итог",
+     "hint": "в сочетании sum up"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a large sum of money",
+     "ru": "большая сумма денег"
+    },
+    {
+     "en": "sum up",
+     "ru": "подвести итог"
+    },
+    {
+     "en": "the sum of",
+     "ru": "сумма"
+    }
+   ],
+   "synonyms": [
+    "total"
+   ],
+   "examples": [
+    {
+     "en_id": 54642,
+     "ru_id": 896958
+    },
+    {
+     "en_id": 10819642,
+     "ru_id": 5360252
+    }
+   ]
+  },
+  {
+   "id": "w.murder",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "убийство",
+     "hint": "тяжкое преступление"
+    },
+    {
+     "ru": "убивать",
+     "hint": "умышленно лишать жизни"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a murder case",
+     "ru": "дело об убийстве"
+    },
+    {
+     "en": "a murder trial",
+     "ru": "суд по делу об убийстве"
+    },
+    {
+     "en": "a murder mystery",
+     "ru": "детектив об убийстве"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I read a murder mystery last week.",
+     "ru": "На прошлой неделе я прочитал детектив про убийство."
+    },
+    {
+     "en_id": 5664797,
+     "ru_id": 6164847
+    }
+   ]
+  },
+  {
+   "id": "w.monitor",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "монитор",
+     "hint": "экран компьютера"
+    },
+    {
+     "ru": "следить, контролировать",
+     "hint": "наблюдать за процессом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a computer monitor",
+     "ru": "монитор компьютера"
+    },
+    {
+     "en": "monitor progress",
+     "ru": "следить за прогрессом"
+    },
+    {
+     "en": "monitor the situation",
+     "ru": "следить за ситуацией"
+    }
+   ],
+   "synonyms": [
+    "screen",
+    "display"
+   ],
+   "examples": [
+    {
+     "en_id": 13247077,
+     "ru_id": 13247138
+    },
+    {
+     "en_id": 5924067,
+     "ru_id": 8158350
+    }
+   ]
+  },
+  {
+   "id": "w.soldier",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "солдат",
+     "hint": "человек в армии"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a young soldier",
+     "ru": "молодой солдат"
+    },
+    {
+     "en": "a toy soldier",
+     "ru": "игрушечный солдатик"
+    },
+    {
+     "en": "a brave soldier",
+     "ru": "храбрый солдат"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 9011002,
+     "ru_id": 9011013
+    },
+    {
+     "en_id": 2099930,
+     "ru_id": 6103774
+    }
+   ]
+  },
+  {
+   "id": "w.finance",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "финансы",
+     "hint": "деньги и управление ими"
+    },
+    {
+     "ru": "финансировать",
+     "hint": "оплачивать проект"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "personal finance",
+     "ru": "личные финансы"
+    },
+    {
+     "en": "a finance company",
+     "ru": "финансовая компания"
+    },
+    {
+     "en": "finance a project",
+     "ru": "финансировать проект"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4905007,
+     "ru_id": 4914194
+    },
+    {
+     "en_id": 5674230,
+     "ru_id": 5682784
+    }
+   ]
+  },
+  {
+   "id": "w.hate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ненавидеть, терпеть не мочь",
+     "hint": "очень не любить"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hate waiting",
+     "ru": "ненавидеть ждать"
+    },
+    {
+     "en": "I hate it when",
+     "ru": "терпеть не могу, когда"
+    },
+    {
+     "en": "hate to say it",
+     "ru": "не хочется этого говорить"
+    }
+   ],
+   "synonyms": [
+    "can't stand"
+   ],
+   "examples": [
+    {
+     "en": "I hate waiting in line.",
+     "ru": "Терпеть не могу стоять в очереди."
+    },
+    {
+     "en_id": 23596,
+     "ru_id": 13574784
+    }
+   ]
+  },
+  {
+   "id": "w.egg",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "яйцо",
+     "hint": "еда или у птицы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "boil an egg",
+     "ru": "сварить яйцо"
+    },
+    {
+     "en": "fried eggs",
+     "ru": "яичница"
+    },
+    {
+     "en": "scrambled eggs",
+     "ru": "яичница-болтунья"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 325223,
+     "ru_id": 384736
+    },
+    {
+     "en_id": 8363051,
+     "ru_id": 8371714
+    }
+   ]
+  },
+  {
+   "id": "w.concert",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "концерт",
+     "hint": "музыка перед публикой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to a concert",
+     "ru": "пойти на концерт"
+    },
+    {
+     "en": "a rock concert",
+     "ru": "рок-концерт"
+    },
+    {
+     "en": "a live concert",
+     "ru": "живой концерт"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 253822,
+     "ru_id": 668916
+    },
+    {
+     "en_id": 54845,
+     "ru_id": 2228880
+    }
+   ]
+  },
+  {
+   "id": "w.shock",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "шок, потрясение",
+     "hint": "неожиданное сильное чувство"
+    },
+    {
+     "ru": "шокировать, потрясать",
+     "hint": "сильно удивить"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a great shock",
+     "ru": "сильный шок"
+    },
+    {
+     "en": "in shock",
+     "ru": "в шоке"
+    },
+    {
+     "en": "shocked to hear",
+     "ru": "потрясён, услышав"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 42105,
+     "ru_id": 423786
+    },
+    {
+     "en_id": 70057,
+     "ru_id": 1821652
+    }
+   ]
+  },
+  {
+   "id": "w.comfortable",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "удобный, комфортный",
+     "hint": "о мебели, доме, одежде"
+    },
+    {
+     "ru": "спокойный, уверенный",
+     "hint": "не чувствовать неловкости"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a comfortable chair",
+     "ru": "удобный стул"
+    },
+    {
+     "en": "feel comfortable",
+     "ru": "чувствовать себя комфортно"
+    },
+    {
+     "en": "comfortable shoes",
+     "ru": "удобная обувь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 263091,
+     "ru_id": 11925116
+    },
+    {
+     "en_id": 49356,
+     "ru_id": 7822124
+    }
+   ]
+  },
+  {
+   "id": "w.usual",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "обычный",
+     "hint": "как всегда, чаще всего"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "as usual",
+     "ru": "как обычно"
+    },
+    {
+     "en": "than usual",
+     "ru": "чем обычно"
+    },
+    {
+     "en": "the usual place",
+     "ru": "обычное место"
+    }
+   ],
+   "synonyms": [
+    "normal",
+    "regular"
+   ],
+   "examples": [
+    {
+     "en_id": 1555734,
+     "ru_id": 4608463
+    },
+    {
+     "en_id": 5850975,
+     "ru_id": 6287451
+    }
+   ]
+  },
+  {
+   "id": "w.carefully",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "осторожно, внимательно",
+     "hint": "не торопясь, без ошибок"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "listen carefully",
+     "ru": "слушать внимательно"
+    },
+    {
+     "en": "drive carefully",
+     "ru": "ехать осторожно"
+    },
+    {
+     "en": "think carefully",
+     "ru": "хорошо подумать"
+    }
+   ],
+   "synonyms": [
+    "with care"
+   ],
+   "examples": [
+    {
+     "en_id": 4079243,
+     "ru_id": 4079260
+    },
+    {
+     "en_id": 792703,
+     "ru_id": 2472059
+    }
+   ]
+  },
+  {
+   "id": "w.pack",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "собирать вещи",
+     "hint": "в чемодан перед поездкой"
+    },
+    {
+     "ru": "упаковывать",
+     "hint": "в коробку, пакет"
+    },
+    {
+     "ru": "пачка, упаковка",
+     "hint": "несколько штук вместе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pack a suitcase",
+     "ru": "собрать чемодан"
+    },
+    {
+     "en": "pack your bags",
+     "ru": "собрать вещи"
+    },
+    {
+     "en": "a pack of gum",
+     "ru": "пачка жвачки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2547750,
+     "ru_id": 5471590
+    },
+    {
+     "en_id": 6931029,
+     "ru_id": 6952834
+    }
+   ]
+  },
+  {
+   "id": "w.recall",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "вспоминать, припоминать",
+     "hint": "вызвать в памяти"
+    },
+    {
+     "ru": "отзывать",
+     "hint": "товар с рынка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "as far as I recall",
+     "ru": "насколько я помню"
+    },
+    {
+     "en": "can't recall",
+     "ru": "не могу вспомнить"
+    },
+    {
+     "en": "recall the details",
+     "ru": "вспомнить детали"
+    }
+   ],
+   "synonyms": [
+    "remember"
+   ],
+   "examples": [
+    {
+     "en_id": 1954756,
+     "ru_id": 4688798
+    },
+    {
+     "en_id": 2361382,
+     "ru_id": 6329140
+    }
+   ]
+  },
+  {
+   "id": "w.wine",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вино",
+     "hint": "напиток из винограда"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a glass of wine",
+     "ru": "бокал вина"
+    },
+    {
+     "en": "red wine",
+     "ru": "красное вино"
+    },
+    {
+     "en": "a bottle of wine",
+     "ru": "бутылка вина"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 36679,
+     "ru_id": 3286353
+    },
+    {
+     "en_id": 2911955,
+     "ru_id": 2912131
+    }
+   ]
+  },
+  {
+   "id": "w.camera",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "фотоаппарат, камера",
+     "hint": "снимает фото или видео"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a digital camera",
+     "ru": "цифровая камера"
+    },
+    {
+     "en": "a video camera",
+     "ru": "видеокамера"
+    },
+    {
+     "en": "a security camera",
+     "ru": "камера наблюдения"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 61216,
+     "ru_id": 3079688
+    },
+    {
+     "en_id": 70139,
+     "ru_id": 3613377
+    }
+   ]
+  },
+  {
+   "id": "w.swim",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "плавать",
+     "hint": "в воде"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "swim in the sea",
+     "ru": "плавать в море"
+    },
+    {
+     "en": "go for a swim",
+     "ru": "пойти поплавать"
+    },
+    {
+     "en": "swim across",
+     "ru": "переплыть"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 321763,
+     "ru_id": 3400992
+    },
+    {
+     "en_id": 253461,
+     "ru_id": 1655931
+    }
+   ]
+  },
+  {
+   "id": "w.manufacture",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "производить, изготавливать",
+     "hint": "на фабрике, заводе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "manufactured in",
+     "ru": "произведено в"
+    },
+    {
+     "en": "manufacture cars",
+     "ru": "производить автомобили"
+    },
+    {
+     "en": "a manufacturing company",
+     "ru": "производственная компания"
+    }
+   ],
+   "synonyms": [
+    "produce",
+    "make"
+   ],
+   "examples": [
+    {
+     "en_id": 57457,
+     "ru_id": 3695837
+    },
+    {
+     "en_id": 59312,
+     "ru_id": 808243
+    }
+   ]
+  },
+  {
+   "id": "w.theater",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "театр",
+     "hint": "где ставят спектакли"
+    },
+    {
+     "ru": "кинотеатр",
+     "hint": "где показывают фильмы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to the theater",
+     "ru": "пойти в театр"
+    },
+    {
+     "en": "a movie theater",
+     "ru": "кинотеатр"
+    },
+    {
+     "en": "theater tickets",
+     "ru": "билеты в театр"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11856576,
+     "ru_id": 11857196
+    },
+    {
+     "en_id": 48424,
+     "ru_id": 14105281
+    }
+   ]
+  },
+  {
+   "id": "w.cycle",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "цикл",
+     "hint": "повторяющийся круг событий"
+    },
+    {
+     "ru": "ездить на велосипеде",
+     "hint": "как глагол"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a vicious cycle",
+     "ru": "порочный круг"
+    },
+    {
+     "en": "the life cycle",
+     "ru": "жизненный цикл"
+    },
+    {
+     "en": "cycle to work",
+     "ru": "ездить на работу на велосипеде"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5740715,
+     "ru_id": 7845947
+    },
+    {
+     "en_id": 1211488,
+     "ru_id": 850847
+    }
+   ]
+  },
+  {
+   "id": "w.coffee",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "кофе",
+     "hint": "коричневый горячий напиток"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a cup of coffee",
+     "ru": "чашка кофе"
+    },
+    {
+     "en": "make coffee",
+     "ru": "готовить кофе"
+    },
+    {
+     "en": "coffee with milk",
+     "ru": "кофе с молоком"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 314073,
+     "ru_id": 3590534
+    },
+    {
+     "en_id": 62252,
+     "ru_id": 8733661
+    }
+   ]
+  },
+  {
+   "id": "w.totally",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "совершенно, полностью",
+     "hint": "в самой полной степени"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "totally different",
+     "ru": "совершенно другой"
+    },
+    {
+     "en": "totally agree",
+     "ru": "полностью согласен"
+    },
+    {
+     "en": "totally wrong",
+     "ru": "совершенно неправ"
+    }
+   ],
+   "synonyms": [
+    "completely",
+    "absolutely"
+   ],
+   "examples": [
+    {
+     "en_id": 4493905,
+     "ru_id": 4793495
+    },
+    {
+     "en_id": 13180978,
+     "ru_id": 13193338
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.museum",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "музей",
+     "hint": "где выставляют искусство и историю"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to a museum",
+     "ru": "пойти в музей"
+    },
+    {
+     "en": "an art museum",
+     "ru": "художественный музей"
+    },
+    {
+     "en": "the museum is open",
+     "ru": "музей открыт"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 454452,
+     "ru_id": 895401
+    },
+    {
+     "en_id": 518961,
+     "ru_id": 520817
+    }
+   ]
+  },
+  {
+   "id": "w.visitor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "посетитель, гость",
+     "hint": "тот, кто приходит в место или к человеку"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "have visitors",
+     "ru": "принимать гостей"
+    },
+    {
+     "en": "a frequent visitor",
+     "ru": "частый гость"
+    },
+    {
+     "en": "a regular visitor",
+     "ru": "постоянный посетитель"
+    }
+   ],
+   "synonyms": [
+    "guest"
+   ],
+   "examples": [
+    {
+     "en_id": 10799257,
+     "ru_id": 7762448
+    },
+    {
+     "en_id": 13187324,
+     "ru_id": 6292302
+    }
+   ]
+  },
+  {
+   "id": "w.freedom",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "свобода",
+     "hint": "возможность делать что хочешь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "freedom of speech",
+     "ru": "свобода слова"
+    },
+    {
+     "en": "the freedom to choose",
+     "ru": "свобода выбора"
+    },
+    {
+     "en": "fight for freedom",
+     "ru": "бороться за свободу"
+    }
+   ],
+   "synonyms": [
+    "liberty"
+   ],
+   "examples": [
+    {
+     "en_id": 10620842,
+     "ru_id": 12125683
+    },
+    {
+     "en_id": 3879889,
+     "ru_id": 5301371
+    }
+   ]
+  },
+  {
+   "id": "w.construction",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "строительство, стройка",
+     "hint": "процесс постройки"
+    },
+    {
+     "ru": "конструкция",
+     "hint": "то, что построено"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "under construction",
+     "ru": "строится"
+    },
+    {
+     "en": "a construction site",
+     "ru": "стройплощадка"
+    },
+    {
+     "en": "construction work",
+     "ru": "строительные работы"
+    }
+   ],
+   "synonyms": [
+    "building"
+   ],
+   "examples": [
+    {
+     "en_id": 6633513,
+     "ru_id": 6634378
+    },
+    {
+     "en_id": 10014568,
+     "ru_id": 10014584
+    }
+   ]
+  }
+ ]
+}

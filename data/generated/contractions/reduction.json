@@ -1,0 +1,951 @@
+{
+ "category": "reduction",
+ "items": [
+  {
+   "lemma": "gonna",
+   "full": [
+    "going to"
+   ],
+   "meanings": [
+    {
+     "ru": "собираться",
+     "hint": "I'm gonna = я собираюсь"
+    }
+   ],
+   "register": "informal",
+   "note": "Только в речи и в чатах. Не заменяет going to в значении «идти куда-то»: I'm going to school.",
+   "examples": [
+    {
+     "en": "I'm gonna call you later.",
+     "ru": "Я позвоню тебе позже."
+    },
+    {
+     "en": "It's gonna rain soon.",
+     "ru": "Скоро пойдёт дождь."
+    }
+   ]
+  },
+  {
+   "lemma": "wanna",
+   "full": [
+    "want to",
+    "want a"
+   ],
+   "meanings": [
+    {
+     "ru": "хотеть",
+     "hint": "I wanna = я хочу"
+    }
+   ],
+   "register": "informal",
+   "note": "Только в речи. Нельзя в he wanna: пишут he wants to. Только I, you, we, they.",
+   "examples": [
+    {
+     "en": "I wanna go home.",
+     "ru": "Я хочу домой."
+    },
+    {
+     "en": "Do you wanna eat now?",
+     "ru": "Ты хочешь поесть сейчас?"
+    }
+   ]
+  },
+  {
+   "lemma": "gotta",
+   "full": [
+    "got to",
+    "got a"
+   ],
+   "meanings": [
+    {
+     "ru": "надо, должен",
+     "hint": "I gotta = мне надо"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо have got to. Не пиши в школьных работах и письмах.",
+   "examples": [
+    {
+     "en": "I gotta go now.",
+     "ru": "Мне пора идти."
+    },
+    {
+     "en": "We gotta hurry.",
+     "ru": "Нам надо спешить."
+    }
+   ]
+  },
+  {
+   "lemma": "hafta",
+   "full": [
+    "have to"
+   ],
+   "meanings": [
+    {
+     "ru": "надо, должен",
+     "hint": "I hafta = мне нужно"
+    }
+   ],
+   "register": "informal",
+   "note": "Редко пишется, больше слышно в речи. Для he/she говорят hasta или has to.",
+   "examples": [
+    {
+     "en": "I hafta work tomorrow.",
+     "ru": "Мне завтра нужно работать."
+    },
+    {
+     "en": "We hafta leave soon.",
+     "ru": "Нам скоро нужно уходить."
+    }
+   ]
+  },
+  {
+   "lemma": "kinda",
+   "full": [
+    "kind of"
+   ],
+   "meanings": [
+    {
+     "ru": "вроде, немного",
+     "hint": "kinda cold = прохладно"
+    }
+   ],
+   "register": "informal",
+   "note": "Смягчает слово: kinda tired = «немного устал». Для письма лучше a bit или kind of.",
+   "examples": [
+    {
+     "en": "It's kinda cold today.",
+     "ru": "Сегодня довольно прохладно."
+    },
+    {
+     "en": "I'm kinda hungry.",
+     "ru": "Я немного голоден."
+    }
+   ]
+  },
+  {
+   "lemma": "sorta",
+   "full": [
+    "sort of"
+   ],
+   "meanings": [
+    {
+     "ru": "вроде, в некотором роде",
+     "hint": "sorta = вроде того"
+    }
+   ],
+   "register": "informal",
+   "note": "Как kinda, но реже. Смягчает слово: sorta funny.",
+   "examples": [
+    {
+     "en": "It's sorta funny.",
+     "ru": "Это вроде как смешно."
+    },
+    {
+     "en": "I sorta like it.",
+     "ru": "Мне это вроде как нравится."
+    }
+   ]
+  },
+  {
+   "lemma": "lemme",
+   "full": [
+    "let me"
+   ],
+   "meanings": [
+    {
+     "ru": "дай мне, позволь мне",
+     "hint": "lemme see = дай посмотреть"
+    }
+   ],
+   "register": "informal",
+   "note": "В разговоре с друзьями: lemme know = «дай знать». На письме пиши let me.",
+   "examples": [
+    {
+     "en": "Lemme help you with that.",
+     "ru": "Давай я тебе помогу."
+    },
+    {
+     "en": "Lemme know when you're ready.",
+     "ru": "Дай знать, когда будешь готов."
+    }
+   ]
+  },
+  {
+   "lemma": "gimme",
+   "full": [
+    "give me"
+   ],
+   "meanings": [
+    {
+     "ru": "дай мне",
+     "hint": "gimme = дай мне"
+    }
+   ],
+   "register": "informal",
+   "note": "Просьба в разговоре с близкими. Звучит грубо без please, если вы не знакомы.",
+   "examples": [
+    {
+     "en": "Gimme your hand.",
+     "ru": "Дай мне руку."
+    },
+    {
+     "en": "Gimme a minute, please.",
+     "ru": "Дай мне минуту, пожалуйста."
+    }
+   ]
+  },
+  {
+   "lemma": "dunno",
+   "full": [
+    "don't know",
+    "do not know"
+   ],
+   "meanings": [
+    {
+     "ru": "не знаю",
+     "hint": "I dunno = не знаю"
+    }
+   ],
+   "register": "informal",
+   "note": "Ответ в разговоре. Dunno = don't know; «I dunno» тоже говорят, как и просто «dunno».",
+   "examples": [
+    {
+     "en": "I dunno what to do.",
+     "ru": "Я не знаю, что делать."
+    },
+    {
+     "en": "Dunno, ask Tom.",
+     "ru": "Не знаю, спроси Тома."
+    }
+   ]
+  },
+  {
+   "lemma": "'cause",
+   "full": [
+    "because"
+   ],
+   "meanings": [
+    {
+     "ru": "потому что",
+     "hint": "'cause = потому что"
+    }
+   ],
+   "register": "informal",
+   "note": "Пишут с апострофом в начале. Это просто короткое because. Не путай с cause — «причина».",
+   "examples": [
+    {
+     "en": "I'm tired 'cause I woke up early.",
+     "ru": "Я устал, потому что рано проснулся."
+    },
+    {
+     "en": "Call me 'cause I'm worried.",
+     "ru": "Позвони мне, я волнуюсь."
+    }
+   ]
+  },
+  {
+   "lemma": "ain't",
+   "full": [
+    "am not",
+    "is not",
+    "are not",
+    "has not",
+    "have not"
+   ],
+   "meanings": [
+    {
+     "ru": "не есть, не",
+     "hint": "ain't = не"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Очень разговорное. Может заменять am/is/are/has/have not. Ain't звучит небрежно, в письме и на работе не используй.",
+   "examples": [
+    {
+     "en": "It ain't easy.",
+     "ru": "Это непросто."
+    },
+    {
+     "en": "You ain't seen nothing yet.",
+     "ru": "Ты ещё ничего не видел."
+    }
+   ]
+  },
+  {
+   "lemma": "y'all",
+   "full": [
+    "you all"
+   ],
+   "meanings": [
+    {
+     "ru": "вы все",
+     "hint": "y'all = вы все"
+    }
+   ],
+   "register": "informal",
+   "note": "Юг США. Говорят группе людей. Для одного человека не годится.",
+   "examples": [
+    {
+     "en": "Y'all are welcome here.",
+     "ru": "Вам всем здесь рады."
+    },
+    {
+     "en": "Are y'all ready?",
+     "ru": "Вы все готовы?"
+    }
+   ]
+  },
+  {
+   "lemma": "outta",
+   "full": [
+    "out of"
+   ],
+   "meanings": [
+    {
+     "ru": "из, за пределами",
+     "hint": "outta here = отсюда"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи и песнях: get outta here. На письме пиши out of.",
+   "examples": [
+    {
+     "en": "Let's get outta here.",
+     "ru": "Давай уйдём отсюда."
+    },
+    {
+     "en": "I'm outta milk.",
+     "ru": "У меня закончилось молоко."
+    }
+   ]
+  },
+  {
+   "lemma": "gotcha",
+   "full": [
+    "got you"
+   ],
+   "meanings": [
+    {
+     "ru": "понял, понятно",
+     "hint": "gotcha = понял"
+    }
+   ],
+   "register": "informal",
+   "note": "Часто как «понял, ясно». Также «поймал!» или «я тебя прикрою».",
+   "examples": [
+    {
+     "en": "Gotcha, thanks.",
+     "ru": "Понял, спасибо."
+    },
+    {
+     "en": "Gotcha! You can't hide.",
+     "ru": "Попался! Не спрячешься."
+    }
+   ]
+  },
+  {
+   "lemma": "c'mon",
+   "full": [
+    "come on"
+   ],
+   "meanings": [
+    {
+     "ru": "ну давай, пошли",
+     "hint": "c'mon = ну давай"
+    }
+   ],
+   "register": "informal",
+   "note": "Подбадривание или просьба поторопиться. Не путай с come on в значении «приходи».",
+   "examples": [
+    {
+     "en": "C'mon, let's go.",
+     "ru": "Ну давай, пошли."
+    },
+    {
+     "en": "C'mon, you can do it.",
+     "ru": "Давай, у тебя получится."
+    }
+   ]
+  },
+  {
+   "lemma": "'em",
+   "full": [
+    "them"
+   ],
+   "meanings": [
+    {
+     "ru": "их, им",
+     "hint": "'em = их"
+    }
+   ],
+   "register": "informal",
+   "note": "Короткое them. Пишут с апострофом. В письме лучше them.",
+   "examples": [
+    {
+     "en": "Tell 'em to wait.",
+     "ru": "Скажи им подождать."
+    },
+    {
+     "en": "I like 'em a lot.",
+     "ru": "Они мне очень нравятся."
+    }
+   ]
+  },
+  {
+   "lemma": "tryna",
+   "full": [
+    "trying to"
+   ],
+   "meanings": [
+    {
+     "ru": "пытаться",
+     "hint": "I'm tryna = я пытаюсь"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Только в чатах и песнях. В письме пиши trying to.",
+   "examples": [
+    {
+     "en": "I'm tryna sleep.",
+     "ru": "Я пытаюсь уснуть."
+    },
+    {
+     "en": "What are you tryna say?",
+     "ru": "Что ты пытаешься сказать?"
+    }
+   ]
+  },
+  {
+   "lemma": "lotta",
+   "full": [
+    "lot of"
+   ],
+   "meanings": [
+    {
+     "ru": "много",
+     "hint": "lotta = много"
+    }
+   ],
+   "register": "informal",
+   "note": "Только в речи: a lotta people = a lot of people.",
+   "examples": [
+    {
+     "en": "That's a lotta money.",
+     "ru": "Это много денег."
+    },
+    {
+     "en": "I got a lotta work.",
+     "ru": "У меня много работы."
+    }
+   ]
+  },
+  {
+   "lemma": "whatcha",
+   "full": [
+    "what are you",
+    "what do you"
+   ],
+   "meanings": [
+    {
+     "ru": "что ты (делаешь), что ты",
+     "hint": "whatcha doing = что делаешь"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Только в речи. Обычно whatcha doing? = what are you doing?",
+   "examples": [
+    {
+     "en": "Whatcha doing tonight?",
+     "ru": "Что делаешь сегодня вечером?"
+    },
+    {
+     "en": "Whatcha want for lunch?",
+     "ru": "Что хочешь на обед?"
+    }
+   ]
+  },
+  {
+   "lemma": "ya",
+   "full": [
+    "you",
+    "your"
+   ],
+   "meanings": [
+    {
+     "ru": "ты, тебя",
+     "hint": "see ya = пока"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи и чатах: see ya = see you. Редко как your: take ya time.",
+   "examples": [
+    {
+     "en": "See ya tomorrow!",
+     "ru": "Увидимся завтра!"
+    },
+    {
+     "en": "Thank ya very much.",
+     "ru": "Большое тебе спасибо."
+    }
+   ]
+  },
+  {
+   "lemma": "yep",
+   "full": [
+    "yes"
+   ],
+   "meanings": [
+    {
+     "ru": "да, ага",
+     "hint": "yep = ага"
+    }
+   ],
+   "register": "informal",
+   "note": "Неформальное yes. Дружеская беседа, чат. Вежливее сказать yes.",
+   "examples": [
+    {
+     "en": "Yep, I'm ready.",
+     "ru": "Да, я готов."
+    },
+    {
+     "en": "Yep, that's mine.",
+     "ru": "Ага, это моё."
+    }
+   ]
+  },
+  {
+   "lemma": "nope",
+   "full": [
+    "no"
+   ],
+   "meanings": [
+    {
+     "ru": "нет, неа",
+     "hint": "nope = неа"
+    }
+   ],
+   "register": "informal",
+   "note": "Неформальное no. С друзьями ok, в вежливой беседе лучше no.",
+   "examples": [
+    {
+     "en": "Nope, I don't want any.",
+     "ru": "Неа, мне не надо."
+    },
+    {
+     "en": "Nope, not today.",
+     "ru": "Нет, не сегодня."
+    }
+   ]
+  },
+  {
+   "lemma": "sup",
+   "full": [
+    "what's up"
+   ],
+   "meanings": [
+    {
+     "ru": "как дела",
+     "hint": "sup = как дела"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Короткое приветствие между друзьями. Ответ: nothing much — «ничего особенного».",
+   "examples": [
+    {
+     "en": "Sup, Tom?",
+     "ru": "Как дела, Том?"
+    },
+    {
+     "en": "Hey, sup?",
+     "ru": "Привет, как жизнь?"
+    }
+   ]
+  },
+  {
+   "lemma": "didja",
+   "full": [
+    "did you"
+   ],
+   "meanings": [
+    {
+     "ru": "ты (сделал) ли",
+     "hint": "didja = ты … ли"
+    }
+   ],
+   "register": "very-informal",
+   "note": "В быстрой речи: didja eat? = did you eat? На письме не используй.",
+   "examples": [
+    {
+     "en": "Didja see that?",
+     "ru": "Ты это видел?"
+    },
+    {
+     "en": "Didja get my text?",
+     "ru": "Ты получил моё сообщение?"
+    }
+   ]
+  },
+  {
+   "lemma": "'til",
+   "full": [
+    "until"
+   ],
+   "meanings": [
+    {
+     "ru": "до (какого-то времени)",
+     "hint": "'til = до"
+    }
+   ],
+   "register": "informal",
+   "note": "Короткое until. Пишут 'til или till. Нормально и в письме.",
+   "examples": [
+    {
+     "en": "Wait here 'til I come back.",
+     "ru": "Подожди здесь, пока я вернусь."
+    },
+    {
+     "en": "I work 'til six.",
+     "ru": "Я работаю до шести."
+    }
+   ]
+  },
+  {
+   "lemma": "'bout",
+   "full": [
+    "about"
+   ],
+   "meanings": [
+    {
+     "ru": "о, про",
+     "hint": "'bout = про"
+    }
+   ],
+   "register": "informal",
+   "note": "Короткое about. How 'bout you? = «а ты?». Только разговорное.",
+   "examples": [
+    {
+     "en": "How 'bout some pizza?",
+     "ru": "Как насчёт пиццы?"
+    },
+    {
+     "en": "What 'bout you?",
+     "ru": "А ты как?"
+    }
+   ]
+  },
+  {
+   "lemma": "coulda",
+   "full": [
+    "could have"
+   ],
+   "meanings": [
+    {
+     "ru": "мог бы",
+     "hint": "I coulda = я мог бы"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо could have. Не пиши «could of».",
+   "examples": [
+    {
+     "en": "I coulda stayed longer.",
+     "ru": "Я мог бы остаться дольше."
+    },
+    {
+     "en": "She coulda won.",
+     "ru": "Она могла выиграть."
+    }
+   ]
+  },
+  {
+   "lemma": "shoulda",
+   "full": [
+    "should have"
+   ],
+   "meanings": [
+    {
+     "ru": "надо было",
+     "hint": "I shoulda = надо было"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо should have: I shoulda called.",
+   "examples": [
+    {
+     "en": "I shoulda called you.",
+     "ru": "Мне надо было тебе позвонить."
+    },
+    {
+     "en": "We shoulda left earlier.",
+     "ru": "Нам надо было уйти раньше."
+    }
+   ]
+  },
+  {
+   "lemma": "woulda",
+   "full": [
+    "would have"
+   ],
+   "meanings": [
+    {
+     "ru": "бы (сделал)",
+     "hint": "I woulda = я бы …"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо would have. Часто: I woulda helped.",
+   "examples": [
+    {
+     "en": "I woulda helped you.",
+     "ru": "Я бы тебе помог."
+    },
+    {
+     "en": "He woulda come.",
+     "ru": "Он бы пришёл."
+    }
+   ]
+  },
+  {
+   "lemma": "musta",
+   "full": [
+    "must have"
+   ],
+   "meanings": [
+    {
+     "ru": "должно быть",
+     "hint": "he musta = он, наверное"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо must have: you musta been tired.",
+   "examples": [
+    {
+     "en": "You musta been tired.",
+     "ru": "Ты, наверное, устал."
+    },
+    {
+     "en": "It musta rained.",
+     "ru": "Наверное, шёл дождь."
+    }
+   ]
+  },
+  {
+   "lemma": "oughta",
+   "full": [
+    "ought to"
+   ],
+   "meanings": [
+    {
+     "ru": "следует",
+     "hint": "you oughta = тебе стоит"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо ought to: совет. Так же мягко, как should.",
+   "examples": [
+    {
+     "en": "You oughta rest.",
+     "ru": "Тебе стоит отдохнуть."
+    },
+    {
+     "en": "We oughta go now.",
+     "ru": "Нам пора идти."
+    }
+   ]
+  },
+  {
+   "lemma": "lotsa",
+   "full": [
+    "lots of"
+   ],
+   "meanings": [
+    {
+     "ru": "много",
+     "hint": "lotsa = много"
+    }
+   ],
+   "register": "informal",
+   "note": "Как lotta, но без a. Только в речи: lotsa fun.",
+   "examples": [
+    {
+     "en": "We had lotsa fun.",
+     "ru": "Нам было очень весело."
+    },
+    {
+     "en": "There's lotsa food.",
+     "ru": "Еды много."
+    }
+   ]
+  },
+  {
+   "lemma": "betcha",
+   "full": [
+    "bet you"
+   ],
+   "meanings": [
+    {
+     "ru": "спорим, уверен",
+     "hint": "betcha = спорим"
+    }
+   ],
+   "register": "informal",
+   "note": "Для шутки: betcha can't = «спорим, ты не сможешь». Только в речи.",
+   "examples": [
+    {
+     "en": "Betcha can't do it.",
+     "ru": "Спорим, у тебя не получится."
+    },
+    {
+     "en": "I betcha it's true.",
+     "ru": "Спорим, это правда."
+    }
+   ]
+  },
+  {
+   "lemma": "dontcha",
+   "full": [
+    "don't you"
+   ],
+   "meanings": [
+    {
+     "ru": "разве ты не",
+     "hint": "dontcha = разве ты не"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Чаще в песнях и быстрой речи: dontcha know? Не пиши в письме.",
+   "examples": [
+    {
+     "en": "Dontcha like it?",
+     "ru": "Разве тебе не нравится?"
+    },
+    {
+     "en": "Dontcha think so?",
+     "ru": "Разве ты так не думаешь?"
+    }
+   ]
+  },
+  {
+   "lemma": "d'you",
+   "full": [
+    "do you"
+   ],
+   "meanings": [
+    {
+     "ru": "ты (делаешь) ли",
+     "hint": "d'you = ты … ли"
+    }
+   ],
+   "register": "informal",
+   "note": "В быстрой речи вместо do you. Чаще в британском, но американцы тоже слышат.",
+   "examples": [
+    {
+     "en": "D'you want some tea?",
+     "ru": "Хочешь чаю?"
+    },
+    {
+     "en": "D'you know him?",
+     "ru": "Ты его знаешь?"
+    }
+   ]
+  },
+  {
+   "lemma": "y'know",
+   "full": [
+    "you know"
+   ],
+   "meanings": [
+    {
+     "ru": "знаешь, понимаешь",
+     "hint": "y'know = знаешь"
+    }
+   ],
+   "register": "informal",
+   "note": "Слово-паразит и просто связка в разговоре. Пишут y'know или ya know.",
+   "examples": [
+    {
+     "en": "It's hard, y'know.",
+     "ru": "Это трудно, знаешь."
+    },
+    {
+     "en": "Y'know what I mean?",
+     "ru": "Понимаешь, о чём я?"
+    }
+   ]
+  },
+  {
+   "lemma": "mighta",
+   "full": [
+    "might have"
+   ],
+   "meanings": [
+    {
+     "ru": "возможно",
+     "hint": "mighta = возможно, это было"
+    }
+   ],
+   "register": "informal",
+   "note": "В речи вместо might have: he mighta forgotten.",
+   "examples": [
+    {
+     "en": "He mighta forgotten.",
+     "ru": "Он мог забыть."
+    },
+    {
+     "en": "I mighta lost it.",
+     "ru": "Возможно, я это потерял."
+    }
+   ]
+  },
+  {
+   "lemma": "whaddya",
+   "full": [
+    "what do you",
+    "what did you"
+   ],
+   "meanings": [
+    {
+     "ru": "что ты",
+     "hint": "whaddya want = чего хочешь"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Только в речи: whaddya mean? = what do you mean?",
+   "examples": [
+    {
+     "en": "Whaddya want for dinner?",
+     "ru": "Что хочешь на ужин?"
+    },
+    {
+     "en": "Whaddya mean?",
+     "ru": "Что ты имеешь в виду?"
+    }
+   ]
+  },
+  {
+   "lemma": "wassup",
+   "full": [
+    "what's up"
+   ],
+   "meanings": [
+    {
+     "ru": "как дела",
+     "hint": "wassup = как дела"
+    }
+   ],
+   "register": "very-informal",
+   "note": "Как sup: дружеское «как дела?». Ответ: nothing much.",
+   "examples": [
+    {
+     "en": "Wassup, my friend?",
+     "ru": "Как дела, друг?"
+    },
+    {
+     "en": "Hey, wassup?",
+     "ru": "Привет, как дела?"
+    }
+   ]
+  }
+ ]
+}

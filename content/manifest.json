@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "description": "Static learning content bundled with Wordwalk. Generated during development; never at runtime.",
+  "files": [
+    {
+      "path": "contractions/contractions.json",
+      "kind": "contractions"
+    },
+    {
+      "path": "grammar/a1.json",
+      "kind": "grammar"
+    },
+    {
+      "path": "grammar/a2.json",
+      "kind": "grammar"
+    },
+    {
+      "path": "grammar/b1.json",
+      "kind": "grammar"
+    },
+    {
+      "path": "grammar/b2.json",
+      "kind": "grammar"
+    },
+    {
+      "path": "phrases/phrases.json",
+      "kind": "phrases"
+    },
+    {
+      "path": "stories/a1.json",
+      "kind": "stories"
+    },
+    {
+      "path": "stories/a2.json",
+      "kind": "stories"
+    },
+    {
+      "path": "stories/b1.json",
+      "kind": "stories"
+    },
+    {
+      "path": "stories/b2.json",
+      "kind": "stories"
+    },
+    {
+      "path": "words/ngsl.json",
+      "kind": "words"
+    },
+    {
+      "path": "words/spoken.json",
+      "kind": "words"
+    }
+  ]
+}

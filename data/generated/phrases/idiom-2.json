@@ -1,0 +1,1416 @@
+{
+ "category": "idiom",
+ "items": [
+  {
+   "lemma": "kill two birds with one stone",
+   "meanings": [
+    {
+     "ru": "убить двух зайцев",
+     "hint": "решить две задачи сразу"
+    }
+   ],
+   "forms": [
+    "kill two birds with one stone",
+    "kills two birds with one stone",
+    "killed two birds with one stone",
+    "killing two birds with one stone"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to solve two problems with one action",
+   "examples": [
+    {
+     "en": "I can kill two birds with one stone and shop on the way home.",
+     "ru": "Я убью двух зайцев и зайду в магазин по дороге домой."
+    },
+    {
+     "en": "She killed two birds with one stone on that trip.",
+     "ru": "Той поездкой она убила двух зайцев."
+    }
+   ]
+  },
+  {
+   "lemma": "leave no stone unturned",
+   "meanings": [
+    {
+     "ru": "перепробовать всё",
+     "hint": "искать всеми способами"
+    }
+   ],
+   "forms": [
+    "leave no stone unturned",
+    "leaves no stone unturned",
+    "left no stone unturned",
+    "leaving no stone unturned"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to try every possible way",
+   "examples": [
+    {
+     "en": "We left no stone unturned to find the keys.",
+     "ru": "Мы перерыли всё, чтобы найти ключи."
+    },
+    {
+     "en": "The team will leave no stone unturned.",
+     "ru": "Команда перепробует всё."
+    }
+   ]
+  },
+  {
+   "lemma": "let off steam",
+   "meanings": [
+    {
+     "ru": "выпустить пар",
+     "hint": "снять напряжение, выплеснуть злость"
+    }
+   ],
+   "forms": [
+    "let off steam",
+    "lets off steam",
+    "letting off steam"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to get rid of anger or stress",
+   "examples": [
+    {
+     "en": "I go running to let off steam.",
+     "ru": "Я бегаю, чтобы выпустить пар."
+    },
+    {
+     "en": "He needed to let off steam after work.",
+     "ru": "Ему нужно было выпустить пар после работы."
+    }
+   ]
+  },
+  {
+   "lemma": "make ends meet",
+   "meanings": [
+    {
+     "ru": "сводить концы с концами",
+     "hint": "едва хватает денег"
+    }
+   ],
+   "forms": [
+    "make ends meet",
+    "makes ends meet",
+    "made ends meet",
+    "making ends meet"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to have just enough money to live",
+   "examples": [
+    {
+     "en": "It's hard to make ends meet in this city.",
+     "ru": "В этом городе трудно сводить концы с концами."
+    },
+    {
+     "en": "She works two jobs to make ends meet.",
+     "ru": "Она работает на двух работах, чтобы сводить концы с концами."
+    }
+   ]
+  },
+  {
+   "lemma": "no strings attached",
+   "meanings": [
+    {
+     "ru": "без всяких условий",
+     "hint": "без подвоха, ни к чему не обязывает"
+    }
+   ],
+   "forms": [
+    "no strings attached"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "with no hidden rules or conditions",
+   "examples": [
+    {
+     "en": "It's a free gift, no strings attached.",
+     "ru": "Это бесплатный подарок, без всяких условий."
+    },
+    {
+     "en": "He offered help with no strings attached.",
+     "ru": "Он предложил помощь без всяких условий."
+    }
+   ]
+  },
+  {
+   "lemma": "on cloud nine",
+   "meanings": [
+    {
+     "ru": "на седьмом небе",
+     "hint": "безумно счастливый"
+    }
+   ],
+   "forms": [
+    "on cloud nine"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "extremely happy",
+   "examples": [
+    {
+     "en": "She was on cloud nine after the news.",
+     "ru": "После этой новости она была на седьмом небе."
+    },
+    {
+     "en": "I'm on cloud nine today!",
+     "ru": "Сегодня я на седьмом небе!"
+    }
+   ],
+   "note": "По-русски седьмое небо, а в английском — девятое облако."
+  },
+  {
+   "lemma": "on thin ice",
+   "meanings": [
+    {
+     "ru": "ходить по тонкому льду",
+     "hint": "рисковать, быть в опасном положении"
+    }
+   ],
+   "forms": [
+    "on thin ice"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "in a risky situation",
+   "examples": [
+    {
+     "en": "You're on thin ice with the boss.",
+     "ru": "С начальником ты ходишь по тонкому льду."
+    },
+    {
+     "en": "Be careful, we're on thin ice here.",
+     "ru": "Осторожно, мы тут ходим по тонкому льду."
+    }
+   ]
+  },
+  {
+   "lemma": "over the moon",
+   "meanings": [
+    {
+     "ru": "в полном восторге",
+     "hint": "очень рад, счастлив"
+    }
+   ],
+   "forms": [
+    "over the moon"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "very happy",
+   "examples": [
+    {
+     "en": "Mia was over the moon about her new job.",
+     "ru": "Миа была в полном восторге от новой работы."
+    },
+    {
+     "en": "We're over the moon for you!",
+     "ru": "Мы за тебя безумно рады!"
+    }
+   ]
+  },
+  {
+   "lemma": "pay through the nose",
+   "meanings": [
+    {
+     "ru": "переплатить втридорога",
+     "hint": "заплатить слишком много"
+    }
+   ],
+   "forms": [
+    "pay through the nose",
+    "pays through the nose",
+    "paid through the nose",
+    "paying through the nose"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to pay far too much money",
+   "examples": [
+    {
+     "en": "We paid through the nose for the tickets.",
+     "ru": "За билеты мы заплатили втридорога."
+    },
+    {
+     "en": "Don't pay through the nose for coffee at the airport.",
+     "ru": "Не переплачивай за кофе в аэропорту."
+    }
+   ]
+  },
+  {
+   "lemma": "put your foot in your mouth",
+   "meanings": [
+    {
+     "ru": "ляпнуть лишнее",
+     "hint": "сказать неловкую глупость"
+    }
+   ],
+   "forms": [
+    "put your foot in your mouth",
+    "put my foot in my mouth",
+    "puts his foot in his mouth",
+    "put his foot in his mouth",
+    "putting my foot in my mouth",
+    "put her foot in her mouth"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to say something embarrassing by mistake",
+   "examples": [
+    {
+     "en": "I really put my foot in my mouth at dinner.",
+     "ru": "За ужином я ляпнул лишнее."
+    },
+    {
+     "en": "Ben put his foot in his mouth again.",
+     "ru": "Бен снова ляпнул лишнее."
+    }
+   ],
+   "note": "Вместо your ставится my, his, her и т. д."
+  },
+  {
+   "lemma": "take a rain check",
+   "meanings": [
+    {
+     "ru": "перенести на потом",
+     "hint": "вежливо отказаться, но не навсегда"
+    }
+   ],
+   "forms": [
+    "take a rain check",
+    "takes a rain check",
+    "took a rain check",
+    "taken a rain check",
+    "taking a rain check"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "variants": [
+    "rain check"
+   ],
+   "definition": "to say no now but maybe yes later",
+   "examples": [
+    {
+     "en": "Can I take a rain check on dinner?",
+     "ru": "Можно перенести ужин на потом?"
+    },
+    {
+     "en": "Tom took a rain check on the movie.",
+     "ru": "Том отказался от кино, но обещал в другой раз."
+    }
+   ]
+  },
+  {
+   "lemma": "rock the boat",
+   "meanings": [
+    {
+     "ru": "раскачивать лодку",
+     "hint": "портить спокойную обстановку"
+    }
+   ],
+   "forms": [
+    "rock the boat",
+    "rocks the boat",
+    "rocked the boat",
+    "rocking the boat"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to cause trouble in a calm situation",
+   "examples": [
+    {
+     "en": "Please don't rock the boat now.",
+     "ru": "Пожалуйста, не раскачивай лодку сейчас."
+    },
+    {
+     "en": "She didn't want to rock the boat at work.",
+     "ru": "Она не хотела создавать проблемы на работе."
+    }
+   ]
+  },
+  {
+   "lemma": "run out of steam",
+   "meanings": [
+    {
+     "ru": "выдохнуться",
+     "hint": "потерять силы и запал"
+    }
+   ],
+   "forms": [
+    "run out of steam",
+    "runs out of steam",
+    "ran out of steam",
+    "running out of steam"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to lose energy or interest",
+   "examples": [
+    {
+     "en": "I ran out of steam around noon.",
+     "ru": "Около полудня я выдохся."
+    },
+    {
+     "en": "The project is running out of steam.",
+     "ru": "Проект выдыхается."
+    }
+   ]
+  },
+  {
+   "lemma": "save the day",
+   "meanings": [
+    {
+     "ru": "спасти положение",
+     "hint": "помочь в трудный момент"
+    }
+   ],
+   "forms": [
+    "save the day",
+    "saves the day",
+    "saved the day",
+    "saving the day"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to fix a bad situation at the last moment",
+   "examples": [
+    {
+     "en": "Your idea saved the day!",
+     "ru": "Твоя идея спасла положение!"
+    },
+    {
+     "en": "Anna saved the day with extra food.",
+     "ru": "Анна спасла положение, принеся ещё еды."
+    }
+   ]
+  },
+  {
+   "lemma": "sit on the fence",
+   "meanings": [
+    {
+     "ru": "занимать выжидательную позицию",
+     "hint": "не выбирать ни одну сторону"
+    }
+   ],
+   "forms": [
+    "sit on the fence",
+    "sits on the fence",
+    "sat on the fence",
+    "sitting on the fence"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to not choose a side",
+   "examples": [
+    {
+     "en": "Stop sitting on the fence and decide.",
+     "ru": "Хватит выжидать, решай уже."
+    },
+    {
+     "en": "He sat on the fence during the argument.",
+     "ru": "Во время спора он не занял ничью сторону."
+    }
+   ]
+  },
+  {
+   "lemma": "sleep on it",
+   "meanings": [
+    {
+     "ru": "утро вечера мудренее",
+     "hint": "обдумать решение до завтра"
+    }
+   ],
+   "forms": [
+    "sleep on it",
+    "sleeps on it",
+    "slept on it",
+    "sleeping on it"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to wait until tomorrow to decide",
+   "examples": [
+    {
+     "en": "Let me sleep on it and call you tomorrow.",
+     "ru": "Дай мне подумать до завтра, и я позвоню."
+    },
+    {
+     "en": "I slept on it and said yes.",
+     "ru": "Я переспал с этой мыслью и согласился."
+    }
+   ]
+  },
+  {
+   "lemma": "split the bill",
+   "meanings": [
+    {
+     "ru": "разделить счёт",
+     "hint": "заплатить за ужин поровну"
+    }
+   ],
+   "forms": [
+    "split the bill",
+    "splits the bill",
+    "splitting the bill"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "go dutch"
+   ],
+   "definition": "to share the cost of a meal",
+   "examples": [
+    {
+     "en": "Let's split the bill.",
+     "ru": "Давай разделим счёт."
+    },
+    {
+     "en": "We split the bill four ways.",
+     "ru": "Мы разделили счёт на четверых."
+    }
+   ]
+  },
+  {
+   "lemma": "steal the show",
+   "meanings": [
+    {
+     "ru": "затмить всех",
+     "hint": "быть главной звездой вечера"
+    }
+   ],
+   "forms": [
+    "steal the show",
+    "steals the show",
+    "stole the show",
+    "stolen the show",
+    "stealing the show"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to get more attention than everyone else",
+   "examples": [
+    {
+     "en": "The little dog stole the show.",
+     "ru": "Маленькая собачка затмила всех."
+    },
+    {
+     "en": "Her dress stole the show at the party.",
+     "ru": "Её платье затмило всё на вечеринке."
+    }
+   ]
+  },
+  {
+   "lemma": "take it easy",
+   "meanings": [
+    {
+     "ru": "не напрягаться",
+     "hint": "отдыхать, не переутомляться"
+    },
+    {
+     "ru": "пока, удачи",
+     "hint": "дружеское прощание"
+    }
+   ],
+   "forms": [
+    "take it easy",
+    "takes it easy",
+    "took it easy",
+    "taken it easy",
+    "taking it easy"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "relax"
+   ],
+   "definition": "to relax and not work too hard",
+   "examples": [
+    {
+     "en": "You're sick, so take it easy today.",
+     "ru": "Ты болеешь, так что сегодня не напрягайся."
+    },
+    {
+     "en": "See you later, take it easy!",
+     "ru": "Пока, удачи!"
+    }
+   ]
+  },
+  {
+   "lemma": "take it for granted",
+   "meanings": [
+    {
+     "ru": "считать само собой разумеющимся",
+     "hint": "не ценить то, что имеешь"
+    }
+   ],
+   "forms": [
+    "take it for granted",
+    "takes it for granted",
+    "took it for granted",
+    "taken it for granted",
+    "taking it for granted"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to not value something because you always have it",
+   "examples": [
+    {
+     "en": "Don't take it for granted.",
+     "ru": "Не считай это само собой разумеющимся."
+    },
+    {
+     "en": "We took it for granted that he would come.",
+     "ru": "Мы считали само собой разумеющимся, что он придёт."
+    }
+   ],
+   "note": "Часто: take someone for granted — «не ценить кого-то»."
+  },
+  {
+   "lemma": "the tip of the iceberg",
+   "meanings": [
+    {
+     "ru": "верхушка айсберга",
+     "hint": "лишь малая видимая часть проблемы"
+    }
+   ],
+   "forms": [
+    "the tip of the iceberg"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "a small part of a much bigger problem",
+   "examples": [
+    {
+     "en": "This mistake is just the tip of the iceberg.",
+     "ru": "Эта ошибка — лишь верхушка айсберга."
+    },
+    {
+     "en": "The problems we see are the tip of the iceberg.",
+     "ru": "Видимые нам проблемы — верхушка айсберга."
+    }
+   ]
+  },
+  {
+   "lemma": "throw in the towel",
+   "meanings": [
+    {
+     "ru": "сдаться",
+     "hint": "бросить попытки, признать поражение"
+    }
+   ],
+   "forms": [
+    "throw in the towel",
+    "throws in the towel",
+    "threw in the towel",
+    "thrown in the towel",
+    "throwing in the towel"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "give up"
+   ],
+   "definition": "to stop trying because you cannot win",
+   "examples": [
+    {
+     "en": "I almost threw in the towel last year.",
+     "ru": "В прошлом году я чуть не сдался."
+    },
+    {
+     "en": "Don't throw in the towel yet!",
+     "ru": "Не сдавайся пока!"
+    }
+   ]
+  },
+  {
+   "lemma": "time flies",
+   "meanings": [
+    {
+     "ru": "время летит",
+     "hint": "оно проходит очень быстро"
+    }
+   ],
+   "forms": [
+    "time flies",
+    "time flew"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "time seems to pass very fast",
+   "examples": [
+    {
+     "en": "Wow, it's June already. Time flies!",
+     "ru": "Ух ты, уже июнь. Время летит!"
+    },
+    {
+     "en": "Time flies when you're having fun.",
+     "ru": "Время летит, когда веселишься."
+    }
+   ]
+  },
+  {
+   "lemma": "touch base",
+   "meanings": [
+    {
+     "ru": "быть на связи",
+     "hint": "коротко связаться, обсудить"
+    }
+   ],
+   "forms": [
+    "touch base",
+    "touches base",
+    "touched base",
+    "touching base"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to talk briefly with someone to share news",
+   "examples": [
+    {
+     "en": "Let's touch base on Friday.",
+     "ru": "Давайте свяжемся в пятницу."
+    },
+    {
+     "en": "I touched base with my boss this morning.",
+     "ru": "Утром я связался с начальником."
+    }
+   ],
+   "note": "Часто в рабочей переписке."
+  },
+  {
+   "lemma": "turn a blind eye",
+   "meanings": [
+    {
+     "ru": "закрывать глаза на",
+     "hint": "делать вид, что не замечаешь"
+    }
+   ],
+   "forms": [
+    "turn a blind eye",
+    "turns a blind eye",
+    "turned a blind eye",
+    "turning a blind eye"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to pretend you don't see something wrong",
+   "examples": [
+    {
+     "en": "The teacher turned a blind eye to it.",
+     "ru": "Учитель закрыл на это глаза."
+    },
+    {
+     "en": "You can't turn a blind eye to the problem.",
+     "ru": "Нельзя закрывать глаза на эту проблему."
+    }
+   ]
+  },
+  {
+   "lemma": "up in the air",
+   "meanings": [
+    {
+     "ru": "пока не решено",
+     "hint": "всё ещё неясно, в подвешенном состоянии"
+    }
+   ],
+   "forms": [
+    "up in the air"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "not decided yet",
+   "examples": [
+    {
+     "en": "Our travel plans are still up in the air.",
+     "ru": "Наши планы на поездку всё ещё не определены."
+    },
+    {
+     "en": "Everything is up in the air right now.",
+     "ru": "Сейчас всё пока неясно."
+    }
+   ]
+  },
+  {
+   "lemma": "water under the bridge",
+   "meanings": [
+    {
+     "ru": "дело прошлое",
+     "hint": "старая обида давно забыта"
+    }
+   ],
+   "forms": [
+    "water under the bridge"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "something bad in the past that no longer matters",
+   "examples": [
+    {
+     "en": "Forget it, that's water under the bridge.",
+     "ru": "Забудь, это дело прошлое."
+    },
+    {
+     "en": "Our fight is water under the bridge now.",
+     "ru": "Наша ссора теперь дело прошлое."
+    }
+   ]
+  },
+  {
+   "lemma": "wrap your head around",
+   "meanings": [
+    {
+     "ru": "уложить в голове",
+     "hint": "с трудом понять что-то"
+    }
+   ],
+   "forms": [
+    "wrap your head around",
+    "wrap my head around",
+    "wraps his head around",
+    "wrapped my head around",
+    "wrapping my head around",
+    "wrap his head around",
+    "wrap her head around",
+    "wrapped her head around"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to understand something hard or strange",
+   "examples": [
+    {
+     "en": "I can't wrap my head around this rule.",
+     "ru": "Я никак не могу уложить это правило в голове."
+    },
+    {
+     "en": "It took Tom a while to wrap his head around it.",
+     "ru": "Тому потребовалось время, чтобы это осознать."
+    }
+   ],
+   "note": "Вместо your ставится my, his, her и т. д."
+  },
+  {
+   "lemma": "your call",
+   "meanings": [
+    {
+     "ru": "тебе решать",
+     "hint": "решение остаётся за тобой"
+    }
+   ],
+   "forms": [
+    "your call",
+    "my call",
+    "his call",
+    "her call",
+    "their call"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "it is your decision",
+   "examples": [
+    {
+     "en": "We can go or stay. It's your call.",
+     "ru": "Можем пойти или остаться. Тебе решать."
+    },
+    {
+     "en": "It's my call, and I say yes.",
+     "ru": "Решаю я, и я говорю да."
+    }
+   ]
+  },
+  {
+   "lemma": "a blessing in disguise",
+   "meanings": [
+    {
+     "ru": "не было бы счастья, да несчастье помогло",
+     "hint": "плохое оказалось к лучшему"
+    }
+   ],
+   "forms": [
+    "a blessing in disguise"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "variants": [
+    "blessing in disguise"
+   ],
+   "definition": "something bad that turns out good",
+   "examples": [
+    {
+     "en": "Losing that job was a blessing in disguise.",
+     "ru": "Потеря той работы обернулась удачей."
+    },
+    {
+     "en": "The rain was a blessing in disguise.",
+     "ru": "Дождь оказался к лучшему."
+    }
+   ]
+  },
+  {
+   "lemma": "add insult to injury",
+   "meanings": [
+    {
+     "ru": "подлить масла в огонь",
+     "hint": "сделать плохое ещё хуже"
+    }
+   ],
+   "forms": [
+    "add insult to injury",
+    "adds insult to injury",
+    "added insult to injury",
+    "adding insult to injury"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to make a bad situation even worse",
+   "examples": [
+    {
+     "en": "He was late, and to add insult to injury, he forgot the gift.",
+     "ru": "Он опоздал, а в довершение ещё и забыл подарок."
+    },
+    {
+     "en": "The rain added insult to injury.",
+     "ru": "Дождь усугубил и без того плохое положение."
+    }
+   ],
+   "note": "Буквально: «добавить оскорбление к травме»."
+  },
+  {
+   "lemma": "all ears",
+   "meanings": [
+    {
+     "ru": "весь внимание",
+     "hint": "готов внимательно слушать"
+    }
+   ],
+   "forms": [
+    "all ears"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "ready to listen with full attention",
+   "examples": [
+    {
+     "en": "Go ahead, I'm all ears.",
+     "ru": "Давай, я весь внимание."
+    },
+    {
+     "en": "Tell me more. We're all ears!",
+     "ru": "Расскажи подробнее. Мы вся внимание!"
+    }
+   ]
+  },
+  {
+   "lemma": "at the end of the day",
+   "meanings": [
+    {
+     "ru": "в конце концов",
+     "hint": "если подвести итог"
+    }
+   ],
+   "forms": [
+    "at the end of the day"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "ultimately"
+   ],
+   "definition": "when everything is considered",
+   "examples": [
+    {
+     "en": "At the end of the day, it's your life.",
+     "ru": "В конце концов, это твоя жизнь."
+    },
+    {
+     "en": "At the end of the day, we all want the same thing.",
+     "ru": "В итоге мы все хотим одного и того же."
+    }
+   ]
+  },
+  {
+   "lemma": "bend over backwards",
+   "meanings": [
+    {
+     "ru": "расшибиться в лепёшку",
+     "hint": "очень стараться ради кого-то"
+    }
+   ],
+   "forms": [
+    "bend over backwards",
+    "bends over backwards",
+    "bent over backwards",
+    "bending over backwards"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to try very hard to help someone",
+   "examples": [
+    {
+     "en": "She bent over backwards to help us.",
+     "ru": "Она расшиблась в лепёшку, чтобы нам помочь."
+    },
+    {
+     "en": "I bend over backwards for my clients.",
+     "ru": "Я расшибаюсь в лепёшку ради клиентов."
+    }
+   ]
+  },
+  {
+   "lemma": "break the bank",
+   "meanings": [
+    {
+     "ru": "разориться",
+     "hint": "потратить слишком много денег"
+    }
+   ],
+   "forms": [
+    "break the bank",
+    "breaks the bank",
+    "broke the bank",
+    "broken the bank",
+    "breaking the bank"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to cost too much money",
+   "examples": [
+    {
+     "en": "A cheap dinner won't break the bank.",
+     "ru": "Недорогой ужин нас не разорит."
+    },
+    {
+     "en": "This trip didn't break the bank.",
+     "ru": "Эта поездка не разорила нас."
+    }
+   ],
+   "note": "Обычно в отрицании: won't break the bank — «не разорит»."
+  },
+  {
+   "lemma": "cut to the chase",
+   "meanings": [
+    {
+     "ru": "перейти к делу",
+     "hint": "хватит вступлений, говори главное"
+    }
+   ],
+   "forms": [
+    "cut to the chase",
+    "cuts to the chase",
+    "cutting to the chase"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to start talking about the main point",
+   "examples": [
+    {
+     "en": "Let's cut to the chase.",
+     "ru": "Давайте перейдём к делу."
+    },
+    {
+     "en": "I'll cut to the chase: we need more time.",
+     "ru": "Перейду к делу: нам нужно больше времени."
+    }
+   ]
+  },
+  {
+   "lemma": "don't judge a book by its cover",
+   "meanings": [
+    {
+     "ru": "внешность обманчива",
+     "hint": "не суди по первому впечатлению"
+    }
+   ],
+   "forms": [
+    "don't judge a book by its cover",
+    "judge a book by its cover",
+    "judged a book by its cover"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "don't decide about something by how it looks",
+   "examples": [
+    {
+     "en": "He looks scary, but don't judge a book by its cover.",
+     "ru": "Он выглядит страшно, но внешность обманчива."
+    },
+    {
+     "en": "I judged a book by its cover and was wrong.",
+     "ru": "Я судил по обложке и ошибся."
+    }
+   ]
+  },
+  {
+   "lemma": "every cloud has a silver lining",
+   "meanings": [
+    {
+     "ru": "нет худа без добра",
+     "hint": "в плохом есть что-то хорошее"
+    }
+   ],
+   "forms": [
+    "every cloud has a silver lining"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "every bad thing has something good in it",
+   "examples": [
+    {
+     "en": "Cheer up, every cloud has a silver lining.",
+     "ru": "Не грусти, нет худа без добра."
+    },
+    {
+     "en": "My mom says every cloud has a silver lining.",
+     "ru": "Мама говорит, что нет худа без добра."
+    }
+   ]
+  },
+  {
+   "lemma": "get something off your chest",
+   "meanings": [
+    {
+     "ru": "выговориться",
+     "hint": "наконец сказать то, что тяготит"
+    }
+   ],
+   "forms": [
+    "get something off your chest",
+    "get it off my chest",
+    "got it off my chest",
+    "getting it off my chest",
+    "get it off your chest",
+    "get this off my chest",
+    "got it off her chest",
+    "got it off his chest"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to tell someone what worries you",
+   "examples": [
+    {
+     "en": "I need to get this off my chest.",
+     "ru": "Мне нужно выговориться."
+    },
+    {
+     "en": "She got it off her chest and felt better.",
+     "ru": "Она выговорилась и ей стало легче."
+    }
+   ]
+  },
+  {
+   "lemma": "give it a shot",
+   "meanings": [
+    {
+     "ru": "попытать удачу",
+     "hint": "попробовать, хоть и не уверен"
+    }
+   ],
+   "forms": [
+    "give it a shot",
+    "gives it a shot",
+    "gave it a shot",
+    "given it a shot",
+    "giving it a shot"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "give it a try"
+   ],
+   "definition": "to try something",
+   "examples": [
+    {
+     "en": "I've never skied, but I'll give it a shot.",
+     "ru": "Я никогда не катался на лыжах, но попробую."
+    },
+    {
+     "en": "Mia gave it a shot and won.",
+     "ru": "Миа попробовала и выиграла."
+    }
+   ]
+  },
+  {
+   "lemma": "go back to the drawing board",
+   "meanings": [
+    {
+     "ru": "начать с чистого листа",
+     "hint": "план не сработал, придумай заново"
+    }
+   ],
+   "forms": [
+    "go back to the drawing board",
+    "goes back to the drawing board",
+    "went back to the drawing board",
+    "going back to the drawing board",
+    "gone back to the drawing board"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to start again with a new plan",
+   "examples": [
+    {
+     "en": "It didn't work, so we must go back to the drawing board.",
+     "ru": "Не получилось, так что начинаем с чистого листа."
+    },
+    {
+     "en": "We went back to the drawing board.",
+     "ru": "Мы начали заново с чистого листа."
+    }
+   ]
+  },
+  {
+   "lemma": "have a lot on your plate",
+   "meanings": [
+    {
+     "ru": "быть очень занятым",
+     "hint": "куча дел и забот"
+    }
+   ],
+   "forms": [
+    "have a lot on your plate",
+    "have a lot on my plate",
+    "has a lot on his plate",
+    "has a lot on her plate",
+    "had a lot on my plate",
+    "have a lot on his plate",
+    "have a lot on her plate",
+    "had a lot on her plate"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to have many things to do",
+   "examples": [
+    {
+     "en": "I have a lot on my plate this week.",
+     "ru": "На этой неделе у меня куча дел."
+    },
+    {
+     "en": "Anna has a lot on her plate right now.",
+     "ru": "У Анны сейчас много забот."
+    }
+   ],
+   "note": "Вместо your ставится my, his, her и т. д."
+  },
+  {
+   "lemma": "in a nutshell",
+   "meanings": [
+    {
+     "ru": "в двух словах",
+     "hint": "коротко, самое главное"
+    }
+   ],
+   "forms": [
+    "in a nutshell"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "briefly"
+   ],
+   "definition": "using only a few words",
+   "examples": [
+    {
+     "en": "In a nutshell, we need more money.",
+     "ru": "В двух словах, нам нужно больше денег."
+    },
+    {
+     "en": "Tell me in a nutshell what happened.",
+     "ru": "Расскажи в двух словах, что случилось."
+    }
+   ]
+  },
+  {
+   "lemma": "in the loop",
+   "meanings": [
+    {
+     "ru": "быть в курсе",
+     "hint": "знать последние новости по делу"
+    }
+   ],
+   "forms": [
+    "in the loop"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "knowing what is going on",
+   "examples": [
+    {
+     "en": "Keep me in the loop, please.",
+     "ru": "Держи меня в курсе, пожалуйста."
+    },
+    {
+     "en": "I wasn't in the loop about the change.",
+     "ru": "Я не был в курсе этих изменений."
+    }
+   ],
+   "note": "Противоположное: out of the loop — «не в курсе»."
+  },
+  {
+   "lemma": "not rocket science",
+   "meanings": [
+    {
+     "ru": "ничего сложного",
+     "hint": "это не высшая математика"
+    }
+   ],
+   "forms": [
+    "not rocket science",
+    "isn't rocket science",
+    "it's not rocket science",
+    "is not rocket science",
+    "wasn't rocket science"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "not difficult to understand",
+   "examples": [
+    {
+     "en": "Cooking pasta isn't rocket science.",
+     "ru": "Приготовить пасту — ничего сложного."
+    },
+    {
+     "en": "Come on, it's not rocket science!",
+     "ru": "Да ладно, это же не высшая математика!"
+    }
+   ]
+  },
+  {
+   "lemma": "keep your chin up",
+   "meanings": [
+    {
+     "ru": "не вешать нос",
+     "hint": "подбодрить, не падать духом"
+    }
+   ],
+   "forms": [
+    "keep your chin up",
+    "keep my chin up",
+    "keeps her chin up",
+    "kept his chin up",
+    "keeping my chin up",
+    "keep her chin up",
+    "keep his chin up",
+    "kept her chin up"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to stay positive in a hard time",
+   "examples": [
+    {
+     "en": "Keep your chin up, it will be fine.",
+     "ru": "Не вешай нос, всё будет хорошо."
+    },
+    {
+     "en": "She kept her chin up through the bad week.",
+     "ru": "Всю тяжёлую неделю она не вешала нос."
+    }
+   ],
+   "note": "Вместо your ставится my, his, her и т. д."
+  },
+  {
+   "lemma": "learn the ropes",
+   "meanings": [
+    {
+     "ru": "войти в курс дела",
+     "hint": "освоить азы новой работы"
+    }
+   ],
+   "forms": [
+    "learn the ropes",
+    "learns the ropes",
+    "learned the ropes",
+    "learnt the ropes",
+    "learning the ropes"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to learn how a new job works",
+   "examples": [
+    {
+     "en": "It takes a month to learn the ropes.",
+     "ru": "Нужен месяц, чтобы войти в курс дела."
+    },
+    {
+     "en": "Ben is still learning the ropes at work.",
+     "ru": "Бен всё ещё осваивается на работе."
+    }
+   ]
+  },
+  {
+   "lemma": "on the right track",
+   "meanings": [
+    {
+     "ru": "на верном пути",
+     "hint": "делать всё правильно"
+    }
+   ],
+   "forms": [
+    "on the right track"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "doing the right thing to reach a goal",
+   "examples": [
+    {
+     "en": "I think we're on the right track.",
+     "ru": "Думаю, мы на верном пути."
+    },
+    {
+     "en": "Keep going, you're on the right track.",
+     "ru": "Продолжай, ты на верном пути."
+    }
+   ]
+  },
+  {
+   "lemma": "the elephant in the room",
+   "meanings": [
+    {
+     "ru": "неудобная тема, которую обходят",
+     "hint": "очевидная тема, о которой молчат"
+    }
+   ],
+   "forms": [
+    "the elephant in the room"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "a big problem that nobody wants to talk about",
+   "examples": [
+    {
+     "en": "Money is the elephant in the room.",
+     "ru": "Деньги — это слон в комнате."
+    },
+    {
+     "en": "Let's talk about the elephant in the room.",
+     "ru": "Давайте поговорим о слоне в комнате."
+    }
+   ],
+   "note": "Все видят проблему, но делают вид, что её нет."
+  },
+  {
+   "lemma": "think outside the box",
+   "meanings": [
+    {
+     "ru": "мыслить нестандартно",
+     "hint": "искать необычные решения"
+    }
+   ],
+   "forms": [
+    "think outside the box",
+    "thinks outside the box",
+    "thought outside the box",
+    "thinking outside the box"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to think in a new and different way",
+   "examples": [
+    {
+     "en": "We need to think outside the box.",
+     "ru": "Нам нужно мыслить нестандартно."
+    },
+    {
+     "en": "Mia thinks outside the box at work.",
+     "ru": "Миа на работе мыслит нестандартно."
+    }
+   ]
+  }
+ ]
+}

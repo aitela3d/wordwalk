@@ -1,0 +1,1607 @@
+{
+ "category": "chunk",
+ "items": [
+  {
+   "lemma": "by the way",
+   "meanings": [
+    {
+     "ru": "кстати",
+     "hint": "когда добавляешь побочную мысль"
+    }
+   ],
+   "forms": [
+    "by the way"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "incidentally"
+   ],
+   "definition": "used to add something that is not about the main topic",
+   "examples": [
+    {
+     "en": "By the way, Anna called you this morning.",
+     "ru": "Кстати, Анна звонила тебе сегодня утром."
+    },
+    {
+     "en": "I love this place. By the way, where did you park?",
+     "ru": "Мне нравится это место. Кстати, где ты припарковался?"
+    }
+   ]
+  },
+  {
+   "lemma": "in fact",
+   "meanings": [
+    {
+     "ru": "на самом деле",
+     "hint": "уточнение или усиление сказанного"
+    }
+   ],
+   "forms": [
+    "in fact"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "actually"
+   ],
+   "definition": "used to give more exact or surprising information",
+   "examples": [
+    {
+     "en": "I like my job. In fact, I love it.",
+     "ru": "Мне нравится моя работа. На самом деле, я её обожаю."
+    },
+    {
+     "en": "He is not rude. In fact, he is very kind.",
+     "ru": "Он не грубый. Наоборот, он очень добрый."
+    }
+   ]
+  },
+  {
+   "lemma": "of course",
+   "meanings": [
+    {
+     "ru": "конечно",
+     "hint": "уверенное согласие, само собой"
+    }
+   ],
+   "forms": [
+    "of course"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "certainly"
+   ],
+   "definition": "used to say yes or that something is clear to everyone",
+   "examples": [
+    {
+     "en": "Of course you can come with us.",
+     "ru": "Конечно, ты можешь пойти с нами."
+    },
+    {
+     "en": "Of course I remember your birthday!",
+     "ru": "Конечно, я помню твой день рождения!"
+    }
+   ],
+   "note": "Сказанное с нажимом может звучать так: «а как же иначе, это же очевидно»."
+  },
+  {
+   "lemma": "at least",
+   "meanings": [
+    {
+     "ru": "по крайней мере",
+     "hint": "хотя бы минимум"
+    }
+   ],
+   "forms": [
+    "at least"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "not less than; used for the smallest good thing",
+   "examples": [
+    {
+     "en": "At least it is not raining today.",
+     "ru": "По крайней мере, сегодня нет дождя."
+    },
+    {
+     "en": "You should sleep at least seven hours.",
+     "ru": "Нужно спать хотя бы семь часов."
+    }
+   ]
+  },
+  {
+   "lemma": "on the other hand",
+   "meanings": [
+    {
+     "ru": "с другой стороны",
+     "hint": "противопоставление второй мысли"
+    }
+   ],
+   "forms": [
+    "on the other hand"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to give a different point of view",
+   "examples": [
+    {
+     "en": "The car is cheap. On the other hand, it is very old.",
+     "ru": "Машина дешёвая. С другой стороны, она очень старая."
+    },
+    {
+     "en": "I like cities. On the other hand, I miss nature.",
+     "ru": "Я люблю города. С другой стороны, мне не хватает природы."
+    }
+   ]
+  },
+  {
+   "lemma": "I mean",
+   "meanings": [
+    {
+     "ru": "я имею в виду",
+     "hint": "уточняешь или поправляешь себя"
+    }
+   ],
+   "forms": [
+    "I mean"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to explain or fix what you just said",
+   "examples": [
+    {
+     "en": "It is too hot, I mean, I cannot sleep.",
+     "ru": "Слишком жарко, то есть я не могу спать."
+    },
+    {
+     "en": "I like him, I mean, as a friend.",
+     "ru": "Он мне нравится, ну, как друг."
+    }
+   ],
+   "note": "Часто просто пауза в речи, как «ну», «в смысле»."
+  },
+  {
+   "lemma": "you know",
+   "meanings": [
+    {
+     "ru": "знаешь",
+     "hint": "вставка в разговоре, ищешь слова"
+    }
+   ],
+   "forms": [
+    "you know"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used when you think or want the listener to understand",
+   "examples": [
+    {
+     "en": "It is, you know, a bit expensive for me.",
+     "ru": "Это, знаешь, для меня немного дороговато."
+    },
+    {
+     "en": "We met at that coffee shop, you know, near the park.",
+     "ru": "Мы встретились в том кафе, ну, рядом с парком."
+    }
+   ],
+   "note": "Слово-паразит: не злоупотребляйте им в формальной речи."
+  },
+  {
+   "lemma": "kind of",
+   "meanings": [
+    {
+     "ru": "вроде как",
+     "hint": "смягчает: немного, в некотором роде"
+    }
+   ],
+   "forms": [
+    "kind of",
+    "kinda"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "sort of"
+   ],
+   "definition": "a little; in some way but not completely",
+   "examples": [
+    {
+     "en": "I am kind of tired today.",
+     "ru": "Я сегодня как-то устал."
+    },
+    {
+     "en": "The movie was kind of boring.",
+     "ru": "Фильм был скучноватый."
+    }
+   ],
+   "note": "Часто произносят «kinda»."
+  },
+  {
+   "lemma": "sort of",
+   "meanings": [
+    {
+     "ru": "вроде как",
+     "hint": "смягчает: типа, отчасти"
+    }
+   ],
+   "forms": [
+    "sort of"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "kind of"
+   ],
+   "definition": "a little; in some way but not completely",
+   "examples": [
+    {
+     "en": "It is sort of a small restaurant.",
+     "ru": "Это что-то вроде небольшого ресторана."
+    },
+    {
+     "en": "I sort of like this song.",
+     "ru": "Эта песня мне вроде как нравится."
+    }
+   ]
+  },
+  {
+   "lemma": "as far as I know",
+   "meanings": [
+    {
+     "ru": "насколько я знаю",
+     "hint": "говоришь с оговоркой о знаниях"
+    }
+   ],
+   "forms": [
+    "as far as I know"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used when you are not completely sure",
+   "examples": [
+    {
+     "en": "As far as I know, the store opens at nine.",
+     "ru": "Насколько я знаю, магазин открывается в девять."
+    },
+    {
+     "en": "She is, as far as I know, still at work.",
+     "ru": "Она, насколько я знаю, всё ещё на работе."
+    }
+   ]
+  },
+  {
+   "lemma": "to be honest",
+   "meanings": [
+    {
+     "ru": "честно говоря",
+     "hint": "говоришь прямо, без прикрас"
+    }
+   ],
+   "forms": [
+    "to be honest"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "honestly"
+   ],
+   "definition": "used when you say what you really think",
+   "examples": [
+    {
+     "en": "To be honest, I did not like the food.",
+     "ru": "Честно говоря, мне не понравилась еда."
+    },
+    {
+     "en": "I do not know, to be honest.",
+     "ru": "Я не знаю, честно говоря."
+    }
+   ]
+  },
+  {
+   "lemma": "in my opinion",
+   "meanings": [
+    {
+     "ru": "по-моему",
+     "hint": "выражаешь своё мнение"
+    }
+   ],
+   "forms": [
+    "in my opinion"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say what you think",
+   "examples": [
+    {
+     "en": "In my opinion, this is the best cafe in town.",
+     "ru": "По-моему, это лучшее кафе в городе."
+    },
+    {
+     "en": "In my opinion, we should leave early.",
+     "ru": "По-моему, нам стоит выйти пораньше."
+    }
+   ]
+  },
+  {
+   "lemma": "after all",
+   "meanings": [
+    {
+     "ru": "в конце концов",
+     "hint": "довод: ведь, как-никак"
+    }
+   ],
+   "forms": [
+    "after all"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to remind someone of an important fact",
+   "examples": [
+    {
+     "en": "Let him rest. He is tired, after all.",
+     "ru": "Дай ему отдохнуть. Он ведь устал."
+    },
+    {
+     "en": "I came after all, even though it rained.",
+     "ru": "Я всё-таки пришёл, хотя шёл дождь."
+    }
+   ],
+   "note": "Может значить и «всё-таки, в итоге»: We went after all."
+  },
+  {
+   "lemma": "as well",
+   "meanings": [
+    {
+     "ru": "тоже",
+     "hint": "добавляешь ещё одно, в конце фразы"
+    }
+   ],
+   "forms": [
+    "as well"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "too"
+   ],
+   "definition": "also; in addition",
+   "examples": [
+    {
+     "en": "I want some coffee as well.",
+     "ru": "Я тоже хочу кофе."
+    },
+    {
+     "en": "She speaks French as well.",
+     "ru": "Она ещё и говорит по-французски."
+    }
+   ],
+   "note": "Стоит в конце фразы; «as well» в начале предложения не ставят."
+  },
+  {
+   "lemma": "at first",
+   "meanings": [
+    {
+     "ru": "сначала",
+     "hint": "в начале, потом было иначе"
+    }
+   ],
+   "forms": [
+    "at first"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "in the beginning, before things changed",
+   "examples": [
+    {
+     "en": "At first I did not understand him.",
+     "ru": "Сначала я его не понял."
+    },
+    {
+     "en": "At first the work was hard.",
+     "ru": "Сначала работа была трудной."
+    }
+   ],
+   "note": "Обычно потом идёт «but later» или «then»."
+  },
+  {
+   "lemma": "in the end",
+   "meanings": [
+    {
+     "ru": "в конце концов",
+     "hint": "чем всё закончилось"
+    }
+   ],
+   "forms": [
+    "in the end"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "finally"
+   ],
+   "definition": "after a long time or a lot of things",
+   "examples": [
+    {
+     "en": "In the end, we took a taxi.",
+     "ru": "В конце концов мы взяли такси."
+    },
+    {
+     "en": "We argued, but in the end he agreed.",
+     "ru": "Мы поспорили, но в итоге он согласился."
+    }
+   ]
+  },
+  {
+   "lemma": "for example",
+   "meanings": [
+    {
+     "ru": "например",
+     "hint": "приводишь пример"
+    }
+   ],
+   "forms": [
+    "for example"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "for instance"
+   ],
+   "definition": "used to give one case that shows what you mean",
+   "examples": [
+    {
+     "en": "I like sports, for example, tennis.",
+     "ru": "Я люблю спорт, например теннис."
+    },
+    {
+     "en": "Try something new, for example, a cooking class.",
+     "ru": "Попробуй что-нибудь новое, например кулинарные курсы."
+    }
+   ],
+   "note": "Сокращённо пишут «e.g.»."
+  },
+  {
+   "lemma": "in other words",
+   "meanings": [
+    {
+     "ru": "другими словами",
+     "hint": "объясняешь иначе, проще"
+    }
+   ],
+   "forms": [
+    "in other words"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that is to say"
+   ],
+   "definition": "used to say the same thing in a simpler way",
+   "examples": [
+    {
+     "en": "It is free. In other words, you pay nothing.",
+     "ru": "Это бесплатно. Другими словами, ты ничего не платишь."
+    },
+    {
+     "en": "He is shy. In other words, he talks very little.",
+     "ru": "Он стеснительный. Иначе говоря, он мало говорит."
+    }
+   ]
+  },
+  {
+   "lemma": "as a matter of fact",
+   "meanings": [
+    {
+     "ru": "вообще-то",
+     "hint": "уточняешь, часто с неожиданным фактом"
+    }
+   ],
+   "forms": [
+    "as a matter of fact"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "in fact"
+   ],
+   "definition": "used to give more exact or surprising information",
+   "examples": [
+    {
+     "en": "As a matter of fact, I live next door.",
+     "ru": "Вообще-то, я живу по соседству."
+    },
+    {
+     "en": "As a matter of fact, I was just there.",
+     "ru": "Вообще-то, я как раз там был."
+    }
+   ]
+  },
+  {
+   "lemma": "the thing is",
+   "meanings": [
+    {
+     "ru": "дело в том, что",
+     "hint": "вводишь главную причину"
+    }
+   ],
+   "forms": [
+    "the thing is"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to explain the main problem or reason",
+   "examples": [
+    {
+     "en": "The thing is, I have no time today.",
+     "ru": "Дело в том, что у меня сегодня нет времени."
+    },
+    {
+     "en": "The thing is, we have only one car.",
+     "ru": "Дело в том, что у нас только одна машина."
+    }
+   ]
+  },
+  {
+   "lemma": "I guess",
+   "meanings": [
+    {
+     "ru": "наверное",
+     "hint": "не совсем уверен, предполагаешь"
+    }
+   ],
+   "forms": [
+    "I guess"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used when you think something is probably true",
+   "examples": [
+    {
+     "en": "I guess we can go now.",
+     "ru": "Наверное, мы можем идти."
+    },
+    {
+     "en": "I guess you are right.",
+     "ru": "Пожалуй, ты прав."
+    }
+   ],
+   "note": "Как и в русском, часто значит «ну ладно, согласен»."
+  },
+  {
+   "lemma": "it turns out",
+   "meanings": [
+    {
+     "ru": "оказывается",
+     "hint": "выяснилось неожиданное"
+    }
+   ],
+   "forms": [
+    "it turns out",
+    "it turned out"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used when you find a fact that you did not know",
+   "examples": [
+    {
+     "en": "It turns out she lives in my building.",
+     "ru": "Оказывается, она живёт в моём доме."
+    },
+    {
+     "en": "It turns out the store was closed.",
+     "ru": "Оказалось, что магазин был закрыт."
+    }
+   ]
+  },
+  {
+   "lemma": "no matter what",
+   "meanings": [
+    {
+     "ru": "что бы ни случилось",
+     "hint": "несмотря ни на что"
+    }
+   ],
+   "forms": [
+    "no matter what"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "in any situation; whatever happens",
+   "examples": [
+    {
+     "en": "I will help you no matter what.",
+     "ru": "Я помогу тебе, что бы ни случилось."
+    },
+    {
+     "en": "No matter what, call me tonight.",
+     "ru": "Что бы ни было, позвони мне вечером."
+    }
+   ],
+   "note": "Есть и модели «no matter how / when / where»."
+  },
+  {
+   "lemma": "more or less",
+   "meanings": [
+    {
+     "ru": "более или менее",
+     "hint": "примерно, почти"
+    }
+   ],
+   "forms": [
+    "more or less"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "roughly"
+   ],
+   "definition": "almost; not exactly",
+   "examples": [
+    {
+     "en": "The work is more or less done.",
+     "ru": "Работа более-менее сделана."
+    },
+    {
+     "en": "It costs more or less ten dollars.",
+     "ru": "Это стоит примерно десять долларов."
+    }
+   ]
+  },
+  {
+   "lemma": "so far",
+   "meanings": [
+    {
+     "ru": "пока что",
+     "hint": "до настоящего момента"
+    }
+   ],
+   "forms": [
+    "so far"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "until now"
+   ],
+   "definition": "until now",
+   "examples": [
+    {
+     "en": "So far, the trip has been great.",
+     "ru": "Пока что поездка была отличной."
+    },
+    {
+     "en": "I have two emails so far.",
+     "ru": "Пока у меня два письма."
+    }
+   ]
+  },
+  {
+   "lemma": "at the same time",
+   "meanings": [
+    {
+     "ru": "в то же время",
+     "hint": "одновременно или при этом"
+    }
+   ],
+   "forms": [
+    "at the same time"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "meanwhile"
+   ],
+   "definition": "in the same moment; also",
+   "examples": [
+    {
+     "en": "She laughed and cried at the same time.",
+     "ru": "Она смеялась и плакала одновременно."
+    },
+    {
+     "en": "It is hard work, but at the same time it is fun.",
+     "ru": "Это тяжёлая работа, но в то же время весёлая."
+    }
+   ]
+  },
+  {
+   "lemma": "in addition",
+   "meanings": [
+    {
+     "ru": "кроме того",
+     "hint": "добавляешь ещё один довод"
+    }
+   ],
+   "forms": [
+    "in addition"
+   ],
+   "register": "formal",
+   "synonyms": [
+    "moreover"
+   ],
+   "definition": "used to add one more thing",
+   "examples": [
+    {
+     "en": "In addition, the hotel has a free pool.",
+     "ru": "Кроме того, в отеле есть бесплатный бассейн."
+    },
+    {
+     "en": "He is kind. In addition, he is very smart.",
+     "ru": "Он добрый. К тому же он очень умный."
+    }
+   ],
+   "note": "Звучит более формально, чем «also» или «plus»."
+  },
+  {
+   "lemma": "as long as",
+   "meanings": [
+    {
+     "ru": "при условии, что",
+     "hint": "пока или если только"
+    }
+   ],
+   "forms": [
+    "as long as"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "provided that"
+   ],
+   "definition": "if; only if",
+   "examples": [
+    {
+     "en": "You can go out as long as you are home by ten.",
+     "ru": "Ты можешь гулять, если будешь дома к десяти."
+    },
+    {
+     "en": "I do not mind as long as it is cheap.",
+     "ru": "Мне всё равно, лишь бы было дёшево."
+    }
+   ]
+  },
+  {
+   "lemma": "even though",
+   "meanings": [
+    {
+     "ru": "хотя",
+     "hint": "несмотря на то, что"
+    }
+   ],
+   "forms": [
+    "even though"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "although"
+   ],
+   "definition": "in spite of the fact that",
+   "examples": [
+    {
+     "en": "I went to work even though I was sick.",
+     "ru": "Я пошёл на работу, хотя был болен."
+    },
+    {
+     "en": "She smiled even though she was sad.",
+     "ru": "Она улыбалась, хотя ей было грустно."
+    }
+   ],
+   "note": "Не путайте с «even if» (даже если)."
+  },
+  {
+   "lemma": "rather than",
+   "meanings": [
+    {
+     "ru": "а не",
+     "hint": "выбор одного вместо другого"
+    }
+   ],
+   "forms": [
+    "rather than"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "instead of"
+   ],
+   "definition": "used to show what you do not choose",
+   "examples": [
+    {
+     "en": "I want tea rather than coffee.",
+     "ru": "Я хочу чай, а не кофе."
+    },
+    {
+     "en": "She walks rather than takes the bus.",
+     "ru": "Она ходит пешком, а не ездит на автобусе."
+    }
+   ]
+  },
+  {
+   "lemma": "all in all",
+   "meanings": [
+    {
+     "ru": "в общем и целом",
+     "hint": "подводишь итог"
+    }
+   ],
+   "forms": [
+    "all in all"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "overall"
+   ],
+   "definition": "used when you sum up what you think",
+   "examples": [
+    {
+     "en": "All in all, it was a good day.",
+     "ru": "В общем и целом, это был хороший день."
+    },
+    {
+     "en": "All in all, I like the new office.",
+     "ru": "В целом новый офис мне нравится."
+    }
+   ]
+  },
+  {
+   "lemma": "first of all",
+   "meanings": [
+    {
+     "ru": "прежде всего",
+     "hint": "начинаешь список или рассказ"
+    }
+   ],
+   "forms": [
+    "first of all"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "firstly"
+   ],
+   "definition": "used for the first and most important thing",
+   "examples": [
+    {
+     "en": "First of all, thank you for coming.",
+     "ru": "Прежде всего, спасибо, что пришли."
+    },
+    {
+     "en": "First of all, wash your hands.",
+     "ru": "Прежде всего, помой руки."
+    }
+   ]
+  },
+  {
+   "lemma": "by the time",
+   "meanings": [
+    {
+     "ru": "к тому времени как",
+     "hint": "к определённому моменту"
+    }
+   ],
+   "forms": [
+    "by the time"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "before or at the moment when something happens",
+   "examples": [
+    {
+     "en": "By the time I got home, it was dark.",
+     "ru": "К тому времени как я пришёл домой, стемнело."
+    },
+    {
+     "en": "By the time we arrived, the movie had started.",
+     "ru": "К нашему приходу фильм уже начался."
+    }
+   ]
+  },
+  {
+   "lemma": "for instance",
+   "meanings": [
+    {
+     "ru": "например",
+     "hint": "приводишь пример"
+    }
+   ],
+   "forms": [
+    "for instance"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "for example"
+   ],
+   "definition": "used to give one case that shows what you mean",
+   "examples": [
+    {
+     "en": "Some fruits, for instance, apples, are cheap now.",
+     "ru": "Некоторые фрукты, например яблоки, сейчас дешёвые."
+    },
+    {
+     "en": "Use simple words, for instance, short ones.",
+     "ru": "Используй простые слова, например короткие."
+    }
+   ]
+  },
+  {
+   "lemma": "on the one hand",
+   "meanings": [
+    {
+     "ru": "с одной стороны",
+     "hint": "первая из двух сторон вопроса"
+    }
+   ],
+   "forms": [
+    "on the one hand"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to start the first of two different points",
+   "examples": [
+    {
+     "en": "On the one hand, I want to travel.",
+     "ru": "С одной стороны, я хочу путешествовать."
+    },
+    {
+     "en": "On the one hand, it is cheap.",
+     "ru": "С одной стороны, это дёшево."
+    }
+   ],
+   "note": "Обычно дальше идёт «on the other hand»."
+  },
+  {
+   "lemma": "in general",
+   "meanings": [
+    {
+     "ru": "в целом",
+     "hint": "вообще, как правило"
+    }
+   ],
+   "forms": [
+    "in general"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "generally"
+   ],
+   "definition": "usually; not talking about details",
+   "examples": [
+    {
+     "en": "In general, people here are friendly.",
+     "ru": "В целом, люди здесь дружелюбные."
+    },
+    {
+     "en": "I like fruit in general.",
+     "ru": "Я вообще люблю фрукты."
+    }
+   ]
+  },
+  {
+   "lemma": "in particular",
+   "meanings": [
+    {
+     "ru": "в особенности",
+     "hint": "выделяешь одно из многих"
+    }
+   ],
+   "forms": [
+    "in particular"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "especially"
+   ],
+   "definition": "used to point to one special thing",
+   "examples": [
+    {
+     "en": "I like Italian food, pasta in particular.",
+     "ru": "Я люблю итальянскую кухню, особенно пасту."
+    },
+    {
+     "en": "Nothing in particular happened today.",
+     "ru": "Сегодня ничего особенного не случилось."
+    }
+   ]
+  },
+  {
+   "lemma": "as a result",
+   "meanings": [
+    {
+     "ru": "в результате",
+     "hint": "следствие предыдущего"
+    }
+   ],
+   "forms": [
+    "as a result"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "therefore"
+   ],
+   "definition": "because of what was just said",
+   "examples": [
+    {
+     "en": "It rained all day. As a result, we stayed home.",
+     "ru": "Весь день шёл дождь. В итоге мы остались дома."
+    },
+    {
+     "en": "He studied hard and, as a result, passed the test.",
+     "ru": "Он усердно учился и в итоге сдал тест."
+    }
+   ]
+  },
+  {
+   "lemma": "that is why",
+   "meanings": [
+    {
+     "ru": "вот почему",
+     "hint": "объясняешь следствие"
+    }
+   ],
+   "forms": [
+    "that is why",
+    "that's why"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "so"
+   ],
+   "definition": "used to give the reason for something",
+   "examples": [
+    {
+     "en": "I was tired. That is why I went to bed early.",
+     "ru": "Я устал. Вот почему я рано лёг спать."
+    },
+    {
+     "en": "That is why I love this city.",
+     "ru": "Вот почему я люблю этот город."
+    }
+   ],
+   "variants": [
+    "that's why"
+   ]
+  },
+  {
+   "lemma": "in case",
+   "meanings": [
+    {
+     "ru": "на случай, если",
+     "hint": "для подстраховки"
+    }
+   ],
+   "forms": [
+    "in case"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "because something might happen",
+   "examples": [
+    {
+     "en": "Take an umbrella in case it rains.",
+     "ru": "Возьми зонт на случай дождя."
+    },
+    {
+     "en": "I have a key in case you forget yours.",
+     "ru": "У меня есть ключ на случай, если ты забудешь свой."
+    }
+   ],
+   "note": "Не значит «если» в простых условиях: для этого есть «if»."
+  },
+  {
+   "lemma": "as soon as",
+   "meanings": [
+    {
+     "ru": "как только",
+     "hint": "сразу после момента"
+    }
+   ],
+   "forms": [
+    "as soon as"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "at the moment when something happens",
+   "examples": [
+    {
+     "en": "Call me as soon as you get home.",
+     "ru": "Позвони мне, как только придёшь домой."
+    },
+    {
+     "en": "I will eat as soon as I finish this.",
+     "ru": "Я поем, как только закончу это."
+    }
+   ]
+  },
+  {
+   "lemma": "as well as",
+   "meanings": [
+    {
+     "ru": "а также",
+     "hint": "и ещё, вдобавок к"
+    }
+   ],
+   "forms": [
+    "as well as"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "in addition to"
+   ],
+   "definition": "and also; in addition to",
+   "examples": [
+    {
+     "en": "She speaks English as well as Spanish.",
+     "ru": "Она говорит по-английски, а также по-испански."
+    },
+    {
+     "en": "We need milk as well as bread.",
+     "ru": "Нам нужны молоко и хлеб."
+    }
+   ]
+  },
+  {
+   "lemma": "instead of",
+   "meanings": [
+    {
+     "ru": "вместо",
+     "hint": "одно в замену другому"
+    }
+   ],
+   "forms": [
+    "instead of"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "in place of something",
+   "examples": [
+    {
+     "en": "Let's walk instead of taking the bus.",
+     "ru": "Давай пойдём пешком вместо автобуса."
+    },
+    {
+     "en": "I drink tea instead of coffee.",
+     "ru": "Я пью чай вместо кофе."
+    }
+   ],
+   "note": "После «instead of» глагол идёт с «-ing»."
+  },
+  {
+   "lemma": "apart from",
+   "meanings": [
+    {
+     "ru": "кроме",
+     "hint": "исключаешь или добавляешь"
+    }
+   ],
+   "forms": [
+    "apart from"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "except for"
+   ],
+   "definition": "except for; not counting",
+   "examples": [
+    {
+     "en": "Apart from the price, I like this phone.",
+     "ru": "Кроме цены, мне нравится этот телефон."
+    },
+    {
+     "en": "Everyone came, apart from Tom.",
+     "ru": "Пришли все, кроме Тома."
+    }
+   ]
+  },
+  {
+   "lemma": "in spite of",
+   "meanings": [
+    {
+     "ru": "несмотря на",
+     "hint": "вопреки чему-то"
+    }
+   ],
+   "forms": [
+    "in spite of"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "despite"
+   ],
+   "definition": "even though something is true",
+   "examples": [
+    {
+     "en": "We went out in spite of the rain.",
+     "ru": "Мы вышли, несмотря на дождь."
+    },
+    {
+     "en": "She smiled in spite of her headache.",
+     "ru": "Она улыбалась, несмотря на головную боль."
+    }
+   ],
+   "note": "После предлога идёт существительное или «-ing»."
+  },
+  {
+   "lemma": "according to",
+   "meanings": [
+    {
+     "ru": "согласно",
+     "hint": "по чьим-то словам или данным"
+    }
+   ],
+   "forms": [
+    "according to"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "as said by someone or shown by something",
+   "examples": [
+    {
+     "en": "According to Mia, the train is late.",
+     "ru": "По словам Мии, поезд опаздывает."
+    },
+    {
+     "en": "According to the map, the park is close.",
+     "ru": "Согласно карте, парк рядом."
+    }
+   ],
+   "note": "Нельзя говорить «according to me»: надо «in my opinion»."
+  },
+  {
+   "lemma": "because of",
+   "meanings": [
+    {
+     "ru": "из-за",
+     "hint": "называешь причину"
+    }
+   ],
+   "forms": [
+    "because of"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "due to"
+   ],
+   "definition": "used to give the reason for something",
+   "examples": [
+    {
+     "en": "We stayed home because of the snow.",
+     "ru": "Мы остались дома из-за снега."
+    },
+    {
+     "en": "She is late because of the traffic.",
+     "ru": "Она опаздывает из-за пробок."
+    }
+   ],
+   "note": "После «because of» идёт существительное, а после «because» — целое предложение."
+  },
+  {
+   "lemma": "in order to",
+   "meanings": [
+    {
+     "ru": "чтобы",
+     "hint": "цель действия"
+    }
+   ],
+   "forms": [
+    "in order to"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "to"
+   ],
+   "definition": "used to say why you do something",
+   "examples": [
+    {
+     "en": "I got up early in order to catch the bus.",
+     "ru": "Я встал рано, чтобы успеть на автобус."
+    },
+    {
+     "en": "He saves money in order to buy a car.",
+     "ru": "Он копит деньги, чтобы купить машину."
+    }
+   ]
+  },
+  {
+   "lemma": "so that",
+   "meanings": [
+    {
+     "ru": "чтобы",
+     "hint": "цель, с новым подлежащим"
+    }
+   ],
+   "forms": [
+    "so that"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say the purpose of an action",
+   "examples": [
+    {
+     "en": "I spoke slowly so that everyone could understand.",
+     "ru": "Я говорил медленно, чтобы все поняли."
+    },
+    {
+     "en": "Leave early so that you are not late.",
+     "ru": "Выйди пораньше, чтобы не опоздать."
+    }
+   ]
+  },
+  {
+   "lemma": "at all",
+   "meanings": [
+    {
+     "ru": "вообще",
+     "hint": "усиливает отрицание"
+    }
+   ],
+   "forms": [
+    "at all"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to make a negative sentence stronger",
+   "examples": [
+    {
+     "en": "I do not like fish at all.",
+     "ru": "Я совсем не люблю рыбу."
+    },
+    {
+     "en": "Is there any milk at all?",
+     "ru": "Молоко вообще есть?"
+    }
+   ],
+   "note": "Чаще всего стоит в отрицаниях и вопросах."
+  },
+  {
+   "lemma": "after that",
+   "meanings": [
+    {
+     "ru": "после этого",
+     "hint": "следующий шаг в рассказе"
+    }
+   ],
+   "forms": [
+    "after that"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "afterward"
+   ],
+   "definition": "later than something just said",
+   "examples": [
+    {
+     "en": "We had dinner. After that, we watched a movie.",
+     "ru": "Мы поужинали. После этого мы посмотрели фильм."
+    },
+    {
+     "en": "First I wash the car. After that, I clean it inside.",
+     "ru": "Сначала я мою машину. После этого убираюсь внутри."
+    }
+   ]
+  },
+  {
+   "lemma": "in the meantime",
+   "meanings": [
+    {
+     "ru": "тем временем",
+     "hint": "пока что-то другое идёт"
+    }
+   ],
+   "forms": [
+    "in the meantime"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "meanwhile"
+   ],
+   "definition": "during the time before something happens",
+   "examples": [
+    {
+     "en": "Dinner is not ready. In the meantime, have a snack.",
+     "ru": "Ужин не готов. А пока перекуси."
+    },
+    {
+     "en": "The bus comes at six. In the meantime, let's sit.",
+     "ru": "Автобус придёт в шесть. А пока давай посидим."
+    }
+   ]
+  },
+  {
+   "lemma": "sooner or later",
+   "meanings": [
+    {
+     "ru": "рано или поздно",
+     "hint": "обязательно когда-нибудь"
+    }
+   ],
+   "forms": [
+    "sooner or later"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "eventually"
+   ],
+   "definition": "at some time in the future, for sure",
+   "examples": [
+    {
+     "en": "Sooner or later, you will need a new phone.",
+     "ru": "Рано или поздно тебе понадобится новый телефон."
+    },
+    {
+     "en": "He will call us sooner or later.",
+     "ru": "Он рано или поздно нам позвонит."
+    }
+   ]
+  },
+  {
+   "lemma": "for now",
+   "meanings": [
+    {
+     "ru": "пока",
+     "hint": "на данный момент, временно"
+    }
+   ],
+   "forms": [
+    "for now"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "for the time being"
+   ],
+   "definition": "for the present time, not forever",
+   "examples": [
+    {
+     "en": "This is fine for now.",
+     "ru": "Пока этого достаточно."
+    },
+    {
+     "en": "Let's stay here for now.",
+     "ru": "Давай пока останемся здесь."
+    }
+   ]
+  },
+  {
+   "lemma": "most of the time",
+   "meanings": [
+    {
+     "ru": "большую часть времени",
+     "hint": "в большинстве случаев"
+    }
+   ],
+   "forms": [
+    "most of the time"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "usually"
+   ],
+   "definition": "almost always",
+   "examples": [
+    {
+     "en": "Most of the time, I walk to work.",
+     "ru": "Большую часть времени я хожу на работу пешком."
+    },
+    {
+     "en": "He is quiet most of the time.",
+     "ru": "Он по большей части молчит."
+    }
+   ]
+  },
+  {
+   "lemma": "on purpose",
+   "meanings": [
+    {
+     "ru": "нарочно",
+     "hint": "сделано специально"
+    }
+   ],
+   "forms": [
+    "on purpose"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "deliberately"
+   ],
+   "definition": "in a way that you plan, not by accident",
+   "examples": [
+    {
+     "en": "I did not break it on purpose.",
+     "ru": "Я сломал это не нарочно."
+    },
+    {
+     "en": "She came late on purpose.",
+     "ru": "Она нарочно пришла поздно."
+    }
+   ]
+  },
+  {
+   "lemma": "by accident",
+   "meanings": [
+    {
+     "ru": "случайно",
+     "hint": "без намерения"
+    }
+   ],
+   "forms": [
+    "by accident"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "accidentally"
+   ],
+   "definition": "not planned; by chance",
+   "examples": [
+    {
+     "en": "I deleted the file by accident.",
+     "ru": "Я случайно удалил файл."
+    },
+    {
+     "en": "We met by accident at the store.",
+     "ru": "Мы случайно встретились в магазине."
+    }
+   ]
+  },
+  {
+   "lemma": "as usual",
+   "meanings": [
+    {
+     "ru": "как обычно",
+     "hint": "всё как всегда"
+    }
+   ],
+   "forms": [
+    "as usual"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "in the same way as other times",
+   "examples": [
+    {
+     "en": "As usual, the bus was late.",
+     "ru": "Как обычно, автобус опоздал."
+    },
+    {
+     "en": "He was late as usual.",
+     "ru": "Он, как обычно, опоздал."
+    }
+   ]
+  },
+  {
+   "lemma": "in the first place",
+   "meanings": [
+    {
+     "ru": "во-первых",
+     "hint": "с самого начала, исходная причина"
+    }
+   ],
+   "forms": [
+    "in the first place"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "at the very start; as the main reason",
+   "examples": [
+    {
+     "en": "Why did you go there in the first place?",
+     "ru": "Зачем ты вообще туда пошёл?"
+    },
+    {
+     "en": "I should not have bought it in the first place.",
+     "ru": "Мне вообще не стоило это покупать."
+    }
+   ],
+   "note": "Часто означает «вообще, изначально», а не просто «во-первых»."
+  },
+  {
+   "lemma": "to tell the truth",
+   "meanings": [
+    {
+     "ru": "по правде говоря",
+     "hint": "признаёшься в чём-то"
+    }
+   ],
+   "forms": [
+    "to tell the truth"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "honestly"
+   ],
+   "definition": "used before you say what you really think",
+   "examples": [
+    {
+     "en": "To tell the truth, I forgot your name.",
+     "ru": "По правде говоря, я забыл твоё имя."
+    },
+    {
+     "en": "To tell the truth, I am a bit scared.",
+     "ru": "По правде говоря, мне немного страшно."
+    }
+   ]
+  }
+ ]
+}

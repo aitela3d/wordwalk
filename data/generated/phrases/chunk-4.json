@@ -1,0 +1,1608 @@
+{
+ "category": "chunk",
+ "items": [
+  {
+   "lemma": "no kidding",
+   "meanings": [
+    {
+     "ru": "да ну",
+     "hint": "удивление или подтверждение"
+    }
+   ],
+   "forms": [
+    "no kidding"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "really"
+   ],
+   "definition": "used to show surprise or to agree",
+   "examples": [
+    {
+     "en": "You ran ten miles? No kidding?",
+     "ru": "Ты пробежал десять миль? Да ну?"
+    },
+    {
+     "en": "No kidding, it's really cold today.",
+     "ru": "Правда, сегодня очень холодно."
+    }
+   ],
+   "note": "Может быть и ироничным: «неужели»."
+  },
+  {
+   "lemma": "I see",
+   "meanings": [
+    {
+     "ru": "понятно",
+     "hint": "показать, что вы поняли"
+    }
+   ],
+   "forms": [
+    "I see"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to show you understand",
+   "examples": [
+    {
+     "en": "Oh, I see, thank you.",
+     "ru": "А, понятно, спасибо."
+    },
+    {
+     "en": "I see what you mean.",
+     "ru": "Я понимаю, о чём ты."
+    }
+   ]
+  },
+  {
+   "lemma": "got it",
+   "meanings": [
+    {
+     "ru": "понял",
+     "hint": "подтвердить, что вы поняли"
+    }
+   ],
+   "forms": [
+    "got it"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "understood"
+   ],
+   "definition": "used to say you understand",
+   "examples": [
+    {
+     "en": "Got it, thanks!",
+     "ru": "Понял, спасибо!"
+    },
+    {
+     "en": "Okay, got it. I'll call him.",
+     "ru": "Ладно, понял. Я ему позвоню."
+    }
+   ],
+   "note": "Полная форма: I got it."
+  },
+  {
+   "lemma": "I don't get it",
+   "meanings": [
+    {
+     "ru": "я не понимаю",
+     "hint": "когда что-то непонятно"
+    }
+   ],
+   "forms": [
+    "I don't get it"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to say you do not understand",
+   "examples": [
+    {
+     "en": "I don't get it. Can you explain?",
+     "ru": "Я не понимаю. Можешь объяснить?"
+    },
+    {
+     "en": "Sorry, I don't get it.",
+     "ru": "Извини, я не понимаю."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm lost",
+   "meanings": [
+    {
+     "ru": "я потерялся",
+     "hint": "не знать дорогу или потерять нить"
+    }
+   ],
+   "forms": [
+    "I'm lost"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used when you don't know where you are or what is going on",
+   "examples": [
+    {
+     "en": "I'm lost. Where is the station?",
+     "ru": "Я заблудился. Где вокзал?"
+    },
+    {
+     "en": "Wait, I'm lost. What did you say?",
+     "ru": "Стой, я запутался. Что ты сказал?"
+    }
+   ]
+  },
+  {
+   "lemma": "say that again",
+   "meanings": [
+    {
+     "ru": "повтори",
+     "hint": "просьба повторить"
+    }
+   ],
+   "forms": [
+    "say that again"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "repeat that"
+   ],
+   "definition": "used to ask someone to repeat",
+   "examples": [
+    {
+     "en": "Can you say that again?",
+     "ru": "Можешь повторить?"
+    },
+    {
+     "en": "Sorry, say that again, please.",
+     "ru": "Извини, повтори, пожалуйста."
+    }
+   ]
+  },
+  {
+   "lemma": "count me in",
+   "meanings": [
+    {
+     "ru": "считай, что я с вами",
+     "hint": "согласие участвовать"
+    }
+   ],
+   "forms": [
+    "count me in"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to say you want to join",
+   "examples": [
+    {
+     "en": "A picnic on Sunday? Count me in!",
+     "ru": "Пикник в воскресенье? Я с вами!"
+    },
+    {
+     "en": "Count me in for the party.",
+     "ru": "Я иду на вечеринку."
+    }
+   ]
+  },
+  {
+   "lemma": "count me out",
+   "meanings": [
+    {
+     "ru": "я пас",
+     "hint": "отказ участвовать"
+    }
+   ],
+   "forms": [
+    "count me out"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to say you do not want to join",
+   "examples": [
+    {
+     "en": "It's too late for me. Count me out.",
+     "ru": "Для меня слишком поздно. Я пас."
+    },
+    {
+     "en": "Count me out this time.",
+     "ru": "В этот раз я пас."
+    }
+   ]
+  },
+  {
+   "lemma": "it's a deal",
+   "meanings": [
+    {
+     "ru": "договорились",
+     "hint": "согласие на условия"
+    }
+   ],
+   "forms": [
+    "it's a deal"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "agreed"
+   ],
+   "definition": "used to say you accept an offer",
+   "examples": [
+    {
+     "en": "Ten dollars? It's a deal!",
+     "ru": "Десять долларов? Договорились!"
+    },
+    {
+     "en": "You cook, I wash. It's a deal.",
+     "ru": "Ты готовишь, я мою. Договорились."
+    }
+   ]
+  },
+  {
+   "lemma": "that's a good idea",
+   "meanings": [
+    {
+     "ru": "хорошая мысль",
+     "hint": "одобрение предложения"
+    }
+   ],
+   "forms": [
+    "that's a good idea"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "good thinking"
+   ],
+   "definition": "used to say you like a plan",
+   "examples": [
+    {
+     "en": "Let's walk there. That's a good idea.",
+     "ru": "Давай пойдём пешком. Хорошая мысль."
+    },
+    {
+     "en": "That's a good idea, Anna.",
+     "ru": "Хорошая идея, Анна."
+    }
+   ]
+  },
+  {
+   "lemma": "I'd love to",
+   "meanings": [
+    {
+     "ru": "с удовольствием",
+     "hint": "согласие на приглашение"
+    }
+   ],
+   "forms": [
+    "I'd love to"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to accept an invitation warmly",
+   "examples": [
+    {
+     "en": "Want to come? I'd love to!",
+     "ru": "Хочешь пойти? С удовольствием!"
+    },
+    {
+     "en": "I'd love to see your new house.",
+     "ru": "С удовольствием посмотрел бы твой новый дом."
+    }
+   ]
+  },
+  {
+   "lemma": "I'd rather not",
+   "meanings": [
+    {
+     "ru": "лучше не надо",
+     "hint": "вежливый отказ"
+    }
+   ],
+   "forms": [
+    "I'd rather not"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to politely say you don't want to",
+   "examples": [
+    {
+     "en": "Want some more? I'd rather not.",
+     "ru": "Хочешь ещё? Лучше нет."
+    },
+    {
+     "en": "I'd rather not talk about it.",
+     "ru": "Я бы лучше не говорил об этом."
+    }
+   ]
+  },
+  {
+   "lemma": "if you say so",
+   "meanings": [
+    {
+     "ru": "раз ты так говоришь",
+     "hint": "сомнение, но согласие"
+    }
+   ],
+   "forms": [
+    "if you say so"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "if you think so"
+   ],
+   "definition": "used when you doubt but accept what someone says",
+   "examples": [
+    {
+     "en": "It's easy. If you say so.",
+     "ru": "Это легко. Раз ты так говоришь."
+    },
+    {
+     "en": "Okay, if you say so.",
+     "ru": "Ладно, раз ты так говоришь."
+    }
+   ]
+  },
+  {
+   "lemma": "I guess so",
+   "meanings": [
+    {
+     "ru": "наверное",
+     "hint": "осторожное согласие"
+    }
+   ],
+   "forms": [
+    "I guess so"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to agree without being sure",
+   "examples": [
+    {
+     "en": "Are you coming? I guess so.",
+     "ru": "Ты придёшь? Наверное."
+    },
+    {
+     "en": "Is it too late? I guess so.",
+     "ru": "Уже поздно? Наверное."
+    }
+   ]
+  },
+  {
+   "lemma": "I think so",
+   "meanings": [
+    {
+     "ru": "я думаю, да",
+     "hint": "мягкое «да»"
+    }
+   ],
+   "forms": [
+    "I think so"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "probably"
+   ],
+   "definition": "used to say yes without being sure",
+   "examples": [
+    {
+     "en": "Is the store open? I think so.",
+     "ru": "Магазин открыт? Думаю, да."
+    },
+    {
+     "en": "I think so, but let me check.",
+     "ru": "Думаю, да, но давай проверю."
+    }
+   ]
+  },
+  {
+   "lemma": "I hope so",
+   "meanings": [
+    {
+     "ru": "надеюсь на это",
+     "hint": "надежда на хороший ответ"
+    }
+   ],
+   "forms": [
+    "I hope so"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "let's hope so"
+   ],
+   "definition": "used to say you want something to be true",
+   "examples": [
+    {
+     "en": "Will it be sunny? I hope so.",
+     "ru": "Будет солнечно? Надеюсь на это."
+    },
+    {
+     "en": "I hope so, Mom.",
+     "ru": "Надеюсь, мам."
+    }
+   ]
+  },
+  {
+   "lemma": "I don't think so",
+   "meanings": [
+    {
+     "ru": "не думаю",
+     "hint": "мягкое «нет»"
+    }
+   ],
+   "forms": [
+    "I don't think so"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "probably not"
+   ],
+   "definition": "used to say no without being sure",
+   "examples": [
+    {
+     "en": "Is Tom home? I don't think so.",
+     "ru": "Том дома? Не думаю."
+    },
+    {
+     "en": "I don't think so, sorry.",
+     "ru": "Не думаю, извини."
+    }
+   ]
+  },
+  {
+   "lemma": "I doubt it",
+   "meanings": [
+    {
+     "ru": "сомневаюсь",
+     "hint": "когда вы почти уверены, что нет"
+    }
+   ],
+   "forms": [
+    "I doubt it"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "probably not"
+   ],
+   "definition": "used to say you think something is not true",
+   "examples": [
+    {
+     "en": "Will he call? I doubt it.",
+     "ru": "Он позвонит? Сомневаюсь."
+    },
+    {
+     "en": "It will be easy? I doubt it.",
+     "ru": "Это будет легко? Сомневаюсь."
+    }
+   ]
+  },
+  {
+   "lemma": "you never know",
+   "meanings": [
+    {
+     "ru": "мало ли",
+     "hint": "довод про неизвестное будущее"
+    }
+   ],
+   "forms": [
+    "you never know"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "who knows"
+   ],
+   "definition": "used to say that something can happen",
+   "examples": [
+    {
+     "en": "Take an umbrella. You never know.",
+     "ru": "Возьми зонт. Мало ли что."
+    },
+    {
+     "en": "You never know, it might work.",
+     "ru": "Мало ли, вдруг получится."
+    }
+   ]
+  },
+  {
+   "lemma": "who knows",
+   "meanings": [
+    {
+     "ru": "кто знает",
+     "hint": "когда никто не знает точно"
+    }
+   ],
+   "forms": [
+    "who knows"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "nobody knows"
+   ],
+   "definition": "used to say nobody is sure",
+   "examples": [
+    {
+     "en": "Who knows? Maybe he'll come.",
+     "ru": "Кто знает? Может, он придёт."
+    },
+    {
+     "en": "Will it work? Who knows.",
+     "ru": "Получится? Кто знает."
+    }
+   ]
+  },
+  {
+   "lemma": "why not",
+   "meanings": [
+    {
+     "ru": "почему бы и нет",
+     "hint": "согласие с лёгким удивлением"
+    }
+   ],
+   "forms": [
+    "why not"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "sure"
+   ],
+   "definition": "used to agree to a suggestion",
+   "examples": [
+    {
+     "en": "Want some cake? Why not!",
+     "ru": "Хочешь торт? Почему бы и нет!"
+    },
+    {
+     "en": "Let's go swimming. Why not?",
+     "ru": "Пойдём плавать. А почему бы и нет?"
+    }
+   ]
+  },
+  {
+   "lemma": "so what",
+   "meanings": [
+    {
+     "ru": "ну и что",
+     "hint": "когда вам всё равно"
+    }
+   ],
+   "forms": [
+    "so what"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "who cares"
+   ],
+   "definition": "used to say something is not important",
+   "examples": [
+    {
+     "en": "I'm late. So what?",
+     "ru": "Я опоздал. Ну и что?"
+    },
+    {
+     "en": "So what if it rains?",
+     "ru": "Ну и что, если пойдёт дождь?"
+    }
+   ],
+   "note": "Может прозвучать грубо."
+  },
+  {
+   "lemma": "what's wrong",
+   "meanings": [
+    {
+     "ru": "что не так",
+     "hint": "вопрос, когда человек расстроен"
+    }
+   ],
+   "forms": [
+    "what's wrong"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what's the matter"
+   ],
+   "definition": "used to ask why someone is upset",
+   "examples": [
+    {
+     "en": "You look sad. What's wrong?",
+     "ru": "Ты грустный. Что случилось?"
+    },
+    {
+     "en": "What's wrong with the car?",
+     "ru": "Что не так с машиной?"
+    }
+   ]
+  },
+  {
+   "lemma": "what happened",
+   "meanings": [
+    {
+     "ru": "что случилось",
+     "hint": "вопрос о событии"
+    }
+   ],
+   "forms": [
+    "what happened"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what's up"
+   ],
+   "definition": "used to ask about an event",
+   "examples": [
+    {
+     "en": "You're late. What happened?",
+     "ru": "Ты опоздал. Что случилось?"
+    },
+    {
+     "en": "What happened to your hand?",
+     "ru": "Что у тебя с рукой?"
+    }
+   ]
+  },
+  {
+   "lemma": "what's the matter",
+   "meanings": [
+    {
+     "ru": "в чём дело",
+     "hint": "вопрос о проблеме"
+    }
+   ],
+   "forms": [
+    "what's the matter"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what's wrong"
+   ],
+   "definition": "used to ask what the problem is",
+   "examples": [
+    {
+     "en": "What's the matter, Mia?",
+     "ru": "В чём дело, Миа?"
+    },
+    {
+     "en": "Hey, what's the matter?",
+     "ru": "Эй, что случилось?"
+    }
+   ]
+  },
+  {
+   "lemma": "are you okay",
+   "meanings": [
+    {
+     "ru": "ты в порядке",
+     "hint": "забота о самочувствии"
+    }
+   ],
+   "forms": [
+    "are you okay"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "are you all right"
+   ],
+   "definition": "used to ask if someone is fine",
+   "examples": [
+    {
+     "en": "You fell! Are you okay?",
+     "ru": "Ты упал! Ты в порядке?"
+    },
+    {
+     "en": "Are you okay, Mom?",
+     "ru": "Ты в порядке, мам?"
+    }
+   ]
+  },
+  {
+   "lemma": "are you sure",
+   "meanings": [
+    {
+     "ru": "ты уверен",
+     "hint": "сомнение в ответе собеседника"
+    }
+   ],
+   "forms": [
+    "are you sure"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "really"
+   ],
+   "definition": "used to check that someone is certain",
+   "examples": [
+    {
+     "en": "Are you sure it's here?",
+     "ru": "Ты уверен, что это здесь?"
+    },
+    {
+     "en": "Are you sure about that?",
+     "ru": "Ты в этом уверен?"
+    }
+   ]
+  },
+  {
+   "lemma": "are you serious",
+   "meanings": [
+    {
+     "ru": "ты серьёзно",
+     "hint": "недоверие к услышанному"
+    }
+   ],
+   "forms": [
+    "are you serious"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "are you kidding"
+   ],
+   "definition": "used to show you can't believe something",
+   "examples": [
+    {
+     "en": "Are you serious? We won?",
+     "ru": "Ты серьёзно? Мы выиграли?"
+    },
+    {
+     "en": "Are you serious right now?",
+     "ru": "Ты сейчас серьёзно?"
+    }
+   ]
+  },
+  {
+   "lemma": "don't worry",
+   "meanings": [
+    {
+     "ru": "не волнуйся",
+     "hint": "успокоить человека"
+    }
+   ],
+   "forms": [
+    "don't worry"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "relax"
+   ],
+   "definition": "used to tell someone not to be afraid",
+   "examples": [
+    {
+     "en": "Don't worry, it's okay.",
+     "ru": "Не волнуйся, всё нормально."
+    },
+    {
+     "en": "Don't worry about the money.",
+     "ru": "Не волнуйся о деньгах."
+    }
+   ]
+  },
+  {
+   "lemma": "hang in there",
+   "meanings": [
+    {
+     "ru": "держись",
+     "hint": "поддержка в трудный период"
+    }
+   ],
+   "forms": [
+    "hang in there"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "stay strong"
+   ],
+   "definition": "used to tell someone to keep trying",
+   "examples": [
+    {
+     "en": "Hang in there, it gets better.",
+     "ru": "Держись, станет лучше."
+    },
+    {
+     "en": "I know it's hard. Hang in there!",
+     "ru": "Знаю, это трудно. Держись!"
+    }
+   ]
+  },
+  {
+   "lemma": "good for you",
+   "meanings": [
+    {
+     "ru": "молодец",
+     "hint": "радость за чужой успех"
+    }
+   ],
+   "forms": [
+    "good for you"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "well done"
+   ],
+   "definition": "used to show you are happy for someone",
+   "examples": [
+    {
+     "en": "You got the job? Good for you!",
+     "ru": "Ты получил работу? Молодец!"
+    },
+    {
+     "en": "Good for you, Anna.",
+     "ru": "Здорово за тебя, Анна."
+    }
+   ],
+   "note": "С иронией может звучать язвительно."
+  },
+  {
+   "lemma": "lucky you",
+   "meanings": [
+    {
+     "ru": "тебе повезло",
+     "hint": "лёгкая зависть"
+    }
+   ],
+   "forms": [
+    "lucky you"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "you're lucky"
+   ],
+   "definition": "used to say someone is lucky",
+   "examples": [
+    {
+     "en": "You're going to Paris? Lucky you!",
+     "ru": "Ты едешь в Париж? Повезло тебе!"
+    },
+    {
+     "en": "Lucky you, you have a day off.",
+     "ru": "Повезло тебе, у тебя выходной."
+    }
+   ]
+  },
+  {
+   "lemma": "that's great",
+   "meanings": [
+    {
+     "ru": "это здорово",
+     "hint": "радость от новости"
+    }
+   ],
+   "forms": [
+    "that's great"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that's wonderful"
+   ],
+   "definition": "used to show you are happy about news",
+   "examples": [
+    {
+     "en": "You passed? That's great!",
+     "ru": "Ты сдал? Это здорово!"
+    },
+    {
+     "en": "That's great news, Mia.",
+     "ru": "Это отличная новость, Миа."
+    }
+   ]
+  },
+  {
+   "lemma": "that's awesome",
+   "meanings": [
+    {
+     "ru": "это круто",
+     "hint": "сильный восторг"
+    }
+   ],
+   "forms": [
+    "that's awesome"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "that's cool"
+   ],
+   "definition": "used to say something is very good",
+   "examples": [
+    {
+     "en": "You have a new bike? That's awesome!",
+     "ru": "У тебя новый велосипед? Это круто!"
+    },
+    {
+     "en": "That's awesome, Ben!",
+     "ru": "Это круто, Бен!"
+    }
+   ]
+  },
+  {
+   "lemma": "that's weird",
+   "meanings": [
+    {
+     "ru": "это странно",
+     "hint": "реакция на необычное"
+    }
+   ],
+   "forms": [
+    "that's weird"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "that's strange"
+   ],
+   "definition": "used when something seems strange",
+   "examples": [
+    {
+     "en": "My phone is off. That's weird.",
+     "ru": "Мой телефон выключен. Это странно."
+    },
+    {
+     "en": "That's weird, I locked the door.",
+     "ru": "Странно, я запер дверь."
+    }
+   ]
+  },
+  {
+   "lemma": "what a surprise",
+   "meanings": [
+    {
+     "ru": "какой сюрприз",
+     "hint": "радостная неожиданность"
+    }
+   ],
+   "forms": [
+    "what a surprise"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what an unexpected thing"
+   ],
+   "definition": "used when something is unexpected",
+   "examples": [
+    {
+     "en": "Oh, hi Tom! What a surprise!",
+     "ru": "О, привет, Том! Какой сюрприз!"
+    },
+    {
+     "en": "What a surprise to see you here.",
+     "ru": "Какой сюрприз встретить тебя здесь."
+    }
+   ],
+   "note": "Иногда с иронией: «ну надо же»."
+  },
+  {
+   "lemma": "welcome back",
+   "meanings": [
+    {
+     "ru": "с возвращением",
+     "hint": "приветствие вернувшегося"
+    }
+   ],
+   "forms": [
+    "welcome back"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "good to have you back"
+   ],
+   "definition": "used to greet someone who returns",
+   "examples": [
+    {
+     "en": "Welcome back! How was your trip?",
+     "ru": "С возвращением! Как поездка?"
+    },
+    {
+     "en": "Welcome back to work, Anna.",
+     "ru": "С возвращением на работу, Анна."
+    }
+   ]
+  },
+  {
+   "lemma": "make yourself at home",
+   "meanings": [
+    {
+     "ru": "чувствуй себя как дома",
+     "hint": "приглашение гостю"
+    }
+   ],
+   "forms": [
+    "make yourself at home"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "feel at home"
+   ],
+   "definition": "used to tell a guest to relax",
+   "examples": [
+    {
+     "en": "Come in and make yourself at home.",
+     "ru": "Проходи и чувствуй себя как дома."
+    },
+    {
+     "en": "Please make yourself at home.",
+     "ru": "Пожалуйста, чувствуйте себя как дома."
+    }
+   ]
+  },
+  {
+   "lemma": "help yourself",
+   "meanings": [
+    {
+     "ru": "угощайся",
+     "hint": "приглашение взять еду"
+    }
+   ],
+   "forms": [
+    "help yourself"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "go ahead"
+   ],
+   "definition": "used to tell someone to take what they want",
+   "examples": [
+    {
+     "en": "There's cake. Help yourself!",
+     "ru": "Есть торт. Угощайся!"
+    },
+    {
+     "en": "Help yourself to some coffee.",
+     "ru": "Налей себе кофе."
+    }
+   ]
+  },
+  {
+   "lemma": "after you",
+   "meanings": [
+    {
+     "ru": "после вас",
+     "hint": "вежливо пропустить вперёд"
+    }
+   ],
+   "forms": [
+    "after you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "you first"
+   ],
+   "definition": "used to let someone go first",
+   "examples": [
+    {
+     "en": "After you, please.",
+     "ru": "После вас, пожалуйста."
+    },
+    {
+     "en": "No, after you.",
+     "ru": "Нет, после вас."
+    }
+   ]
+  },
+  {
+   "lemma": "be careful",
+   "meanings": [
+    {
+     "ru": "будь осторожен",
+     "hint": "предупреждение об опасности"
+    }
+   ],
+   "forms": [
+    "be careful"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "watch out"
+   ],
+   "definition": "used to warn someone",
+   "examples": [
+    {
+     "en": "Be careful, the floor is wet.",
+     "ru": "Осторожно, пол мокрый."
+    },
+    {
+     "en": "Be careful on the road.",
+     "ru": "Будь осторожен на дороге."
+    }
+   ]
+  },
+  {
+   "lemma": "have fun",
+   "meanings": [
+    {
+     "ru": "веселись",
+     "hint": "пожелание хорошо провести время"
+    }
+   ],
+   "forms": [
+    "have fun"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "enjoy yourself"
+   ],
+   "definition": "used to wish someone a good time",
+   "examples": [
+    {
+     "en": "Have fun at the party!",
+     "ru": "Веселись на вечеринке!"
+    },
+    {
+     "en": "Have fun, kids.",
+     "ru": "Веселитесь, ребята."
+    }
+   ]
+  },
+  {
+   "lemma": "enjoy your meal",
+   "meanings": [
+    {
+     "ru": "приятного аппетита",
+     "hint": "пожелание за едой"
+    }
+   ],
+   "forms": [
+    "enjoy your meal"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "bon appetit"
+   ],
+   "definition": "said to someone who is going to eat",
+   "examples": [
+    {
+     "en": "Here is your pasta. Enjoy your meal!",
+     "ru": "Ваша паста. Приятного аппетита!"
+    },
+    {
+     "en": "Enjoy your meal, everyone.",
+     "ru": "Приятного аппетита всем."
+    }
+   ]
+  },
+  {
+   "lemma": "get well soon",
+   "meanings": [
+    {
+     "ru": "скорее выздоравливай",
+     "hint": "пожелание больному"
+    }
+   ],
+   "forms": [
+    "get well soon"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "feel better soon"
+   ],
+   "definition": "used to wish a sick person to feel better",
+   "examples": [
+    {
+     "en": "Get well soon, Mom!",
+     "ru": "Скорее выздоравливай, мам!"
+    },
+    {
+     "en": "I hope you get well soon.",
+     "ru": "Надеюсь, ты скоро поправишься."
+    }
+   ]
+  },
+  {
+   "lemma": "thank you so much",
+   "meanings": [
+    {
+     "ru": "огромное спасибо",
+     "hint": "сильная благодарность"
+    }
+   ],
+   "forms": [
+    "thank you so much"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "thanks a lot"
+   ],
+   "definition": "used to thank someone strongly",
+   "examples": [
+    {
+     "en": "Thank you so much for the gift.",
+     "ru": "Огромное спасибо за подарок."
+    },
+    {
+     "en": "Thank you so much, Ben!",
+     "ru": "Огромное спасибо, Бен!"
+    }
+   ]
+  },
+  {
+   "lemma": "don't mention it",
+   "meanings": [
+    {
+     "ru": "не за что",
+     "hint": "скромный ответ на благодарность"
+    }
+   ],
+   "forms": [
+    "don't mention it"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "you're welcome"
+   ],
+   "definition": "a polite answer to thanks",
+   "examples": [
+    {
+     "en": "Thanks for helping. Don't mention it!",
+     "ru": "Спасибо за помощь. Не стоит благодарности!"
+    },
+    {
+     "en": "Don't mention it, it was easy.",
+     "ru": "Не стоит, это было легко."
+    }
+   ]
+  },
+  {
+   "lemma": "it's on me",
+   "meanings": [
+    {
+     "ru": "я угощаю",
+     "hint": "когда вы платите"
+    }
+   ],
+   "forms": [
+    "it's on me"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "my treat"
+   ],
+   "definition": "used to say you will pay",
+   "examples": [
+    {
+     "en": "It's on me, don't worry.",
+     "ru": "Я плачу, не переживай."
+    },
+    {
+     "en": "Put your wallet away. It's on me.",
+     "ru": "Убери кошелёк. Я плачу."
+    }
+   ]
+  },
+  {
+   "lemma": "keep the change",
+   "meanings": [
+    {
+     "ru": "сдачи не надо",
+     "hint": "оставить сдачу"
+    }
+   ],
+   "forms": [
+    "keep the change"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "no change needed"
+   ],
+   "definition": "used to tell someone to keep extra money",
+   "examples": [
+    {
+     "en": "Here is ten dollars. Keep the change.",
+     "ru": "Вот десять долларов. Сдачи не надо."
+    },
+    {
+     "en": "Keep the change, thanks!",
+     "ru": "Сдачи не надо, спасибо!"
+    }
+   ]
+  },
+  {
+   "lemma": "I'll think about it",
+   "meanings": [
+    {
+     "ru": "я подумаю",
+     "hint": "вежливо отложить решение"
+    }
+   ],
+   "forms": [
+    "I'll think about it"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you will decide later",
+   "examples": [
+    {
+     "en": "I'll think about it and call you.",
+     "ru": "Я подумаю и позвоню тебе."
+    },
+    {
+     "en": "Okay, I'll think about it.",
+     "ru": "Хорошо, я подумаю."
+    }
+   ]
+  },
+  {
+   "lemma": "I'll let you know",
+   "meanings": [
+    {
+     "ru": "я дам тебе знать",
+     "hint": "обещание сообщить позже"
+    }
+   ],
+   "forms": [
+    "I'll let you know"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to promise to tell someone later",
+   "examples": [
+    {
+     "en": "I'll let you know tomorrow.",
+     "ru": "Я дам тебе знать завтра."
+    },
+    {
+     "en": "I'll let you know when I'm ready.",
+     "ru": "Я скажу тебе, когда буду готов."
+    }
+   ]
+  },
+  {
+   "lemma": "let's go",
+   "meanings": [
+    {
+     "ru": "пойдём",
+     "hint": "предложение отправиться"
+    }
+   ],
+   "forms": [
+    "let's go"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "come on"
+   ],
+   "definition": "used to say it is time to leave",
+   "examples": [
+    {
+     "en": "We're late. Let's go!",
+     "ru": "Мы опаздываем. Пойдём!"
+    },
+    {
+     "en": "Let's go to the park.",
+     "ru": "Пойдём в парк."
+    }
+   ]
+  },
+  {
+   "lemma": "let's see",
+   "meanings": [
+    {
+     "ru": "посмотрим",
+     "hint": "когда вы думаете или проверяете"
+    }
+   ],
+   "forms": [
+    "let's see"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "let me think"
+   ],
+   "definition": "used when you think or check something",
+   "examples": [
+    {
+     "en": "Let's see, what time is it?",
+     "ru": "Посмотрим, который час?"
+    },
+    {
+     "en": "Let's see what's in the fridge.",
+     "ru": "Посмотрим, что в холодильнике."
+    }
+   ]
+  },
+  {
+   "lemma": "let's do it",
+   "meanings": [
+    {
+     "ru": "давай сделаем это",
+     "hint": "призыв начать"
+    }
+   ],
+   "forms": [
+    "let's do it"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "let's start"
+   ],
+   "definition": "used to say you are ready to start",
+   "examples": [
+    {
+     "en": "Are you ready? Let's do it!",
+     "ru": "Ты готов? Давай сделаем это!"
+    },
+    {
+     "en": "Okay, let's do it together.",
+     "ru": "Хорошо, давай сделаем это вместе."
+    }
+   ]
+  },
+  {
+   "lemma": "how about you",
+   "meanings": [
+    {
+     "ru": "а как насчёт тебя",
+     "hint": "вернуть вопрос собеседнику"
+    }
+   ],
+   "forms": [
+    "how about you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what about you"
+   ],
+   "definition": "used to ask the same question back",
+   "examples": [
+    {
+     "en": "I'm fine. How about you?",
+     "ru": "У меня всё хорошо. А у тебя?"
+    },
+    {
+     "en": "I like tea. How about you?",
+     "ru": "Я люблю чай. А ты?"
+    }
+   ]
+  },
+  {
+   "lemma": "what about you",
+   "meanings": [
+    {
+     "ru": "а ты",
+     "hint": "вернуть вопрос собеседнику"
+    }
+   ],
+   "forms": [
+    "what about you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "how about you"
+   ],
+   "definition": "used to ask someone the same question",
+   "examples": [
+    {
+     "en": "I'm tired. What about you?",
+     "ru": "Я устал. А ты?"
+    },
+    {
+     "en": "I'm going home. What about you?",
+     "ru": "Я иду домой. А ты?"
+    }
+   ]
+  },
+  {
+   "lemma": "what time is it",
+   "meanings": [
+    {
+     "ru": "который час",
+     "hint": "вопрос о времени"
+    }
+   ],
+   "forms": [
+    "what time is it"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what's the time"
+   ],
+   "definition": "used to ask the time",
+   "examples": [
+    {
+     "en": "Excuse me, what time is it?",
+     "ru": "Извините, который час?"
+    },
+    {
+     "en": "What time is it now?",
+     "ru": "Который сейчас час?"
+    }
+   ]
+  },
+  {
+   "lemma": "can I help you",
+   "meanings": [
+    {
+     "ru": "вам помочь",
+     "hint": "вопрос продавца или помощника"
+    }
+   ],
+   "forms": [
+    "can I help you"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to offer help to someone",
+   "examples": [
+    {
+     "en": "Hello, can I help you?",
+     "ru": "Здравствуйте, вам помочь?"
+    },
+    {
+     "en": "Can I help you with that bag?",
+     "ru": "Помочь вам с этой сумкой?"
+    }
+   ]
+  },
+  {
+   "lemma": "do you mind",
+   "meanings": [
+    {
+     "ru": "вы не возражаете",
+     "hint": "вежливый вопрос перед просьбой"
+    }
+   ],
+   "forms": [
+    "do you mind"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "is it okay"
+   ],
+   "definition": "used to politely ask if something is okay",
+   "examples": [
+    {
+     "en": "Do you mind if I sit here?",
+     "ru": "Вы не возражаете, если я здесь сяду?"
+    },
+    {
+     "en": "Do you mind closing the window?",
+     "ru": "Вы не могли бы закрыть окно?"
+    }
+   ],
+   "note": "Ответ «Not at all» значит «не возражаю»."
+  },
+  {
+   "lemma": "I'm just looking",
+   "meanings": [
+    {
+     "ru": "я просто смотрю",
+     "hint": "ответ продавцу"
+    }
+   ],
+   "forms": [
+    "I'm just looking"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "just browsing"
+   ],
+   "definition": "used to tell a store worker you don't need help",
+   "examples": [
+    {
+     "en": "No thanks, I'm just looking.",
+     "ru": "Нет, спасибо, я просто смотрю."
+    },
+    {
+     "en": "I'm just looking, thank you.",
+     "ru": "Я просто смотрю, спасибо."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm done",
+   "meanings": [
+    {
+     "ru": "я закончил",
+     "hint": "работа или еда завершена"
+    }
+   ],
+   "forms": [
+    "I'm done"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you have finished",
+   "examples": [
+    {
+     "en": "I'm done with my homework.",
+     "ru": "Я закончил с домашней работой."
+    },
+    {
+     "en": "Are you done? I'm done.",
+     "ru": "Ты закончил? Я закончил."
+    }
+   ],
+   "note": "Об еде: «I'm done» значит «я наелся»."
+  }
+ ]
+}

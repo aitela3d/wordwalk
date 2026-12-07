@@ -1,0 +1,2073 @@
+{
+ "batch": 4,
+ "items": [
+  {
+   "id": "w.next",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "следующий",
+     "hint": "идущий сразу за этим"
+    },
+    {
+     "ru": "потом, дальше",
+     "hint": "что делать дальше"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "next week",
+     "ru": "на следующей неделе"
+    },
+    {
+     "en": "next to",
+     "ru": "рядом с"
+    },
+    {
+     "en": "next time",
+     "ru": "в следующий раз"
+    }
+   ],
+   "synonyms": [
+    "following"
+   ],
+   "examples": [
+    {
+     "en_id": 17630,
+     "ru_id": 1111173
+    },
+    {
+     "en_id": 258177,
+     "ru_id": 696635
+    }
+   ]
+  },
+  {
+   "id": "w.end",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "конец",
+     "hint": "последняя часть"
+    },
+    {
+     "ru": "заканчиваться, закончить",
+     "hint": "глагол"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at the end",
+     "ru": "в конце"
+    },
+    {
+     "en": "in the end",
+     "ru": "в итоге"
+    },
+    {
+     "en": "the end of the week",
+     "ru": "конец недели"
+    }
+   ],
+   "synonyms": [
+    "finish"
+   ],
+   "examples": [
+    {
+     "en_id": 291968,
+     "ru_id": 8709762
+    },
+    {
+     "en": "The movie ends at nine.",
+     "ru": "Фильм заканчивается в девять."
+    }
+   ]
+  },
+  {
+   "id": "w.live",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "жить, проживать",
+     "hint": "в каком-то месте"
+    },
+    {
+     "ru": "жить, существовать",
+     "hint": "быть живым"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "live in",
+     "ru": "жить в"
+    },
+    {
+     "en": "live alone",
+     "ru": "жить одному"
+    },
+    {
+     "en": "live with",
+     "ru": "жить с"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 38058,
+     "ru_id": 3872416
+    },
+    {
+     "en_id": 56203,
+     "ru_id": 2878123
+    }
+   ]
+  },
+  {
+   "id": "w.why",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "почему, зачем",
+     "hint": "вопрос о причине"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "why not",
+     "ru": "почему бы и нет"
+    },
+    {
+     "en": "that's why",
+     "ru": "вот почему"
+    },
+    {
+     "en": "why don't you",
+     "ru": "почему бы тебе не"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2333,
+     "ru_id": 2095963
+    },
+    {
+     "en_id": 36342,
+     "ru_id": 3282219
+    }
+   ]
+  },
+  {
+   "id": "w.while",
+   "pos": [
+    "conjunction",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пока, в то время как",
+     "hint": "одновременно"
+    },
+    {
+     "ru": "некоторое время",
+     "hint": "о времени: «for a while»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "for a while",
+     "ru": "на некоторое время"
+    },
+    {
+     "en": "after a while",
+     "ru": "через некоторое время"
+    },
+    {
+     "en": "in a while",
+     "ru": "через какое-то время"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 454462,
+     "ru_id": 895406
+    },
+    {
+     "en_id": 417014,
+     "ru_id": 2055702
+    }
+   ]
+  },
+  {
+   "id": "w.world",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мир",
+     "hint": "вся Земля и все люди"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "all over the world",
+     "ru": "по всему миру"
+    },
+    {
+     "en": "the whole world",
+     "ru": "весь мир"
+    },
+    {
+     "en": "around the world",
+     "ru": "вокруг света"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 247582,
+     "ru_id": 9516224
+    },
+    {
+     "en_id": 2055,
+     "ru_id": 507322
+    }
+   ]
+  },
+  {
+   "id": "w.week",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "неделя",
+     "hint": "семь дней"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "next week",
+     "ru": "на следующей неделе"
+    },
+    {
+     "en": "a week ago",
+     "ru": "неделю назад"
+    },
+    {
+     "en": "every week",
+     "ru": "каждую неделю"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 242085,
+     "ru_id": 793103
+    },
+    {
+     "en_id": 73140,
+     "ru_id": 11491464
+    }
+   ]
+  },
+  {
+   "id": "w.play",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "играть",
+     "hint": "в игру или спорт"
+    },
+    {
+     "ru": "играть",
+     "hint": "на музыкальном инструменте"
+    },
+    {
+     "ru": "пьеса",
+     "hint": "спектакль в театре"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "play football",
+     "ru": "играть в футбол"
+    },
+    {
+     "en": "play the piano",
+     "ru": "играть на пианино"
+    },
+    {
+     "en": "play a game",
+     "ru": "играть в игру"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 682289,
+     "ru_id": 2979908
+    },
+    {
+     "en_id": 2210863,
+     "ru_id": 4062725
+    }
+   ]
+  },
+  {
+   "id": "w.might",
+   "pos": [
+    "modal"
+   ],
+   "meanings": [
+    {
+     "ru": "может быть, возможно",
+     "hint": "небольшая вероятность"
+    },
+    {
+     "ru": "мог бы",
+     "hint": "вежливое предложение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "might be",
+     "ru": "может быть"
+    },
+    {
+     "en": "might not",
+     "ru": "может не"
+    },
+    {
+     "en": "might have",
+     "ru": "возможно, уже"
+    }
+   ],
+   "synonyms": [
+    "may"
+   ],
+   "examples": [
+    {
+     "en_id": 314062,
+     "ru_id": 479336
+    },
+    {
+     "en_id": 2387209,
+     "ru_id": 7429024
+    }
+   ]
+  },
+  {
+   "id": "w.must",
+   "pos": [
+    "modal"
+   ],
+   "meanings": [
+    {
+     "ru": "должен, обязан",
+     "hint": "необходимость"
+    },
+    {
+     "ru": "наверняка, должно быть",
+     "hint": "вывод: «must be tired»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "must be",
+     "ru": "должно быть"
+    },
+    {
+     "en": "must not",
+     "ru": "нельзя"
+    },
+    {
+     "en": "you must",
+     "ru": "ты должен"
+    }
+   ],
+   "synonyms": [
+    "have to"
+   ],
+   "examples": [
+    {
+     "en_id": 16083,
+     "ru_id": 3184111
+    },
+    {
+     "en": "You must be tired.",
+     "ru": "Ты, должно быть, устал."
+    }
+   ]
+  },
+  {
+   "id": "w.home",
+   "pos": [
+    "noun",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "дом",
+     "hint": "где человек живёт"
+    },
+    {
+     "ru": "домой",
+     "hint": "движение: «go home»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at home",
+     "ru": "дома"
+    },
+    {
+     "en": "go home",
+     "ru": "идти домой"
+    },
+    {
+     "en": "come home",
+     "ru": "вернуться домой"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 21530,
+     "ru_id": 12435689
+    },
+    {
+     "en_id": 31358,
+     "ru_id": 5066128
+    }
+   ]
+  },
+  {
+   "id": "w.never",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "никогда",
+     "hint": "ни разу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "never mind",
+     "ru": "не беспокойся"
+    },
+    {
+     "en": "never again",
+     "ru": "больше никогда"
+    },
+    {
+     "en": "never before",
+     "ru": "никогда раньше"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 41637,
+     "ru_id": 2513451
+    },
+    {
+     "en_id": 1494,
+     "ru_id": 2195573
+    }
+   ]
+  },
+  {
+   "id": "w.include",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "включать, включить",
+     "hint": "содержать как часть"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "include everything",
+     "ru": "включать всё"
+    },
+    {
+     "en": "included in the price",
+     "ru": "включено в цену"
+    },
+    {
+     "en": "including tax",
+     "ru": "включая налог"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 254150,
+     "ru_id": 8663909
+    },
+    {
+     "en_id": 1227604,
+     "ru_id": 14036436
+    }
+   ]
+  },
+  {
+   "id": "w.course",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "курс",
+     "hint": "обучение: «English course»"
+    },
+    {
+     "ru": "блюдо",
+     "hint": "в меню: «main course»"
+    },
+    {
+     "ru": "ход, направление",
+     "hint": "развитие событий"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "of course",
+     "ru": "конечно"
+    },
+    {
+     "en": "main course",
+     "ru": "основное блюдо"
+    },
+    {
+     "en": "an English course",
+     "ru": "курс английского"
+    }
+   ],
+   "synonyms": [
+    "class"
+   ],
+   "examples": [
+    {
+     "en": "I'm taking an English course.",
+     "ru": "Я хожу на курс английского."
+    },
+    {
+     "en": "The first course was soup.",
+     "ru": "Первым блюдом был суп."
+    }
+   ]
+  },
+  {
+   "id": "w.house",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "дом",
+     "hint": "здание, где живёт семья"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at my house",
+     "ru": "у меня дома"
+    },
+    {
+     "en": "a big house",
+     "ru": "большой дом"
+    },
+    {
+     "en": "buy a house",
+     "ru": "купить дом"
+    }
+   ],
+   "synonyms": [
+    "home"
+   ],
+   "examples": [
+    {
+     "en_id": 24156,
+     "ru_id": 4684281
+    },
+    {
+     "en_id": 66729,
+     "ru_id": 3661243
+    }
+   ]
+  },
+  {
+   "id": "w.report",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "отчёт, доклад",
+     "hint": "документ с фактами"
+    },
+    {
+     "ru": "сообщать, докладывать",
+     "hint": "глагол"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "write a report",
+     "ru": "написать отчёт"
+    },
+    {
+     "en": "news report",
+     "ru": "новостной репортаж"
+    },
+    {
+     "en": "report a problem",
+     "ru": "сообщить о проблеме"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 243008,
+     "ru_id": 468549
+    },
+    {
+     "en_id": 5179258,
+     "ru_id": 13057791
+    }
+   ]
+  },
+  {
+   "id": "w.group",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "группа",
+     "hint": "несколько людей или вещей вместе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a group of",
+     "ru": "группа"
+    },
+    {
+     "en": "in a group",
+     "ru": "в группе"
+    },
+    {
+     "en": "a group of friends",
+     "ru": "компания друзей"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 245695,
+     "ru_id": 7798112
+    },
+    {
+     "en_id": 4490303,
+     "ru_id": 2460365
+    }
+   ]
+  },
+  {
+   "id": "w.case",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "случай, ситуация",
+     "hint": "пример чего-то"
+    },
+    {
+     "ru": "дело",
+     "hint": "судебное или расследование"
+    },
+    {
+     "ru": "чемодан, футляр",
+     "hint": "для телефона: «phone case»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in case",
+     "ru": "на случай если"
+    },
+    {
+     "en": "in that case",
+     "ru": "в таком случае"
+    },
+    {
+     "en": "just in case",
+     "ru": "на всякий случай"
+    }
+   ],
+   "synonyms": [
+    "situation"
+   ],
+   "examples": [
+    {
+     "en_id": 5010116,
+     "ru_id": 5010383
+    },
+    {
+     "en": "This is a difficult case.",
+     "ru": "Это сложное дело."
+    }
+   ]
+  },
+  {
+   "id": "w.woman",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "женщина",
+     "hint": "взрослая особа женского пола"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a young woman",
+     "ru": "молодая женщина"
+    },
+    {
+     "en": "an old woman",
+     "ru": "пожилая женщина"
+    },
+    {
+     "en": "women and men",
+     "ru": "женщины и мужчины"
+    }
+   ],
+   "synonyms": [
+    "lady"
+   ],
+   "examples": [
+    {
+     "en_id": 816078,
+     "ru_id": 9850302
+    },
+    {
+     "en_id": 1690832,
+     "ru_id": 2802422
+    }
+   ]
+  },
+  {
+   "id": "w.around",
+   "pos": [
+    "preposition",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "вокруг",
+     "hint": "со всех сторон"
+    },
+    {
+     "ru": "около, примерно",
+     "hint": "о времени или числе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "look around",
+     "ru": "оглядеться"
+    },
+    {
+     "en": "around here",
+     "ru": "здесь поблизости"
+    },
+    {
+     "en": "turn around",
+     "ru": "повернуться"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 6257075,
+     "ru_id": 11857290
+    },
+    {
+     "en": "I'll be home around six.",
+     "ru": "Я буду дома около шести."
+    }
+   ]
+  },
+  {
+   "id": "w.book",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "книга",
+     "hint": "то, что читают"
+    },
+    {
+     "ru": "бронировать, заказать",
+     "hint": "отель, билет: «book a room»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "read a book",
+     "ru": "читать книгу"
+    },
+    {
+     "en": "a good book",
+     "ru": "хорошая книга"
+    },
+    {
+     "en": "book a table",
+     "ru": "заказать столик"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 17440,
+     "ru_id": 738358
+    },
+    {
+     "en_id": 39506,
+     "ru_id": 3471558
+    }
+   ]
+  },
+  {
+   "id": "w.family",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "семья",
+     "hint": "родные люди"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a big family",
+     "ru": "большая семья"
+    },
+    {
+     "en": "family members",
+     "ru": "члены семьи"
+    },
+    {
+     "en": "family name",
+     "ru": "фамилия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 248765,
+     "ru_id": 5219290
+    },
+    {
+     "en_id": 680459,
+     "ru_id": 2597666
+    }
+   ]
+  },
+  {
+   "id": "w.seem",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "казаться",
+     "hint": "производить впечатление"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "seem to be",
+     "ru": "казаться"
+    },
+    {
+     "en": "it seems",
+     "ru": "кажется"
+    },
+    {
+     "en": "seem happy",
+     "ru": "казаться счастливым"
+    }
+   ],
+   "synonyms": [
+    "appear"
+   ],
+   "examples": [
+    {
+     "en_id": 66729,
+     "ru_id": 3661243
+    },
+    {
+     "en_id": 18630,
+     "ru_id": 12836552
+    }
+   ]
+  },
+  {
+   "id": "w.let",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "позволять, разрешать",
+     "hint": "не мешать"
+    },
+    {
+     "ru": "давай(те)",
+     "hint": "«let's»: предложение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "let me",
+     "ru": "позволь мне"
+    },
+    {
+     "en": "let's go",
+     "ru": "пойдём"
+    },
+    {
+     "en": "let me know",
+     "ru": "дай мне знать"
+    }
+   ],
+   "synonyms": [
+    "allow"
+   ],
+   "examples": [
+    {
+     "en_id": 24156,
+     "ru_id": 4684281
+    },
+    {
+     "en_id": 31581,
+     "ru_id": 3247086
+    }
+   ]
+  },
+  {
+   "id": "w.again",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "снова, опять",
+     "hint": "ещё раз"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "try again",
+     "ru": "попробовать снова"
+    },
+    {
+     "en": "again and again",
+     "ru": "снова и снова"
+    },
+    {
+     "en": "once again",
+     "ru": "ещё раз"
+    }
+   ],
+   "synonyms": [
+    "once more"
+   ],
+   "examples": [
+    {
+     "en_id": 284887,
+     "ru_id": 2580274
+    },
+    {
+     "en_id": 242397,
+     "ru_id": 3542042
+    }
+   ]
+  },
+  {
+   "id": "w.kind",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "вид, сорт",
+     "hint": "«what kind of»: какой"
+    },
+    {
+     "ru": "добрый",
+     "hint": "о человеке"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "kind of",
+     "ru": "вроде, своего рода"
+    },
+    {
+     "en": "what kind of",
+     "ru": "какой"
+    },
+    {
+     "en": "be kind to",
+     "ru": "быть добрым к"
+    }
+   ],
+   "synonyms": [
+    "type",
+    "sort"
+   ],
+   "examples": [
+    {
+     "en_id": 36647,
+     "ru_id": 3661473
+    },
+    {
+     "en_id": 64130,
+     "ru_id": 4610927
+    }
+   ]
+  },
+  {
+   "id": "w.keep",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "держать, хранить",
+     "hint": "не отдавать"
+    },
+    {
+     "ru": "продолжать",
+     "hint": "с глаголом: «keep doing»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "keep going",
+     "ru": "продолжать"
+    },
+    {
+     "en": "keep in touch",
+     "ru": "поддерживать связь"
+    },
+    {
+     "en": "keep a secret",
+     "ru": "хранить секрет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 57008,
+     "ru_id": 1139056
+    },
+    {
+     "en_id": 45339,
+     "ru_id": 1563851
+    }
+   ]
+  },
+  {
+   "id": "w.hear",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "слышать",
+     "hint": "воспринимать звук ушами"
+    },
+    {
+     "ru": "узнавать, получать весть",
+     "hint": "получить новости: «hear from»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hear from",
+     "ru": "получить весточку от"
+    },
+    {
+     "en": "hear about",
+     "ru": "услышать о"
+    },
+    {
+     "en": "hear a noise",
+     "ru": "слышать шум"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I can't hear you.",
+     "ru": "Я тебя не слышу."
+    },
+    {
+     "en_id": 46997,
+     "ru_id": 1494773
+    }
+   ]
+  },
+  {
+   "id": "w.system",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "система",
+     "hint": "порядок, организация"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a new system",
+     "ru": "новая система"
+    },
+    {
+     "en": "computer system",
+     "ru": "компьютерная система"
+    },
+    {
+     "en": "the system works",
+     "ru": "система работает"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2375930,
+     "ru_id": 11894765
+    },
+    {
+     "en_id": 8598088,
+     "ru_id": 8598179
+    }
+   ]
+  },
+  {
+   "id": "w.every",
+   "pos": [
+    "determiner"
+   ],
+   "meanings": [
+    {
+     "ru": "каждый",
+     "hint": "все без исключения"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "every day",
+     "ru": "каждый день"
+    },
+    {
+     "en": "every time",
+     "ru": "каждый раз"
+    },
+    {
+     "en": "every other day",
+     "ru": "через день"
+    }
+   ],
+   "synonyms": [
+    "each"
+   ],
+   "examples": [
+    {
+     "en_id": 261822,
+     "ru_id": 4418475
+    },
+    {
+     "en_id": 322467,
+     "ru_id": 8075285
+    }
+   ]
+  },
+  {
+   "id": "w.question",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вопрос",
+     "hint": "то, о чём спрашивают"
+    },
+    {
+     "ru": "вопрос, тема",
+     "hint": "тема: «the question of money»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "ask a question",
+     "ru": "задать вопрос"
+    },
+    {
+     "en": "answer a question",
+     "ru": "ответить на вопрос"
+    },
+    {
+     "en": "a good question",
+     "ru": "хороший вопрос"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 31265,
+     "ru_id": 7042648
+    },
+    {
+     "en_id": 56731,
+     "ru_id": 9818903
+    }
+   ]
+  },
+  {
+   "id": "w.during",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "во время, в течение",
+     "hint": "в какой-то период"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "during the day",
+     "ru": "днём"
+    },
+    {
+     "en": "during the summer",
+     "ru": "летом"
+    },
+    {
+     "en": "during the week",
+     "ru": "в течение недели"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 10166739,
+     "ru_id": 5039575
+    },
+    {
+     "en_id": 13752929,
+     "ru_id": 13556428
+    }
+   ]
+  },
+  {
+   "id": "w.always",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "всегда",
+     "hint": "каждый раз"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "not always",
+     "ru": "не всегда"
+    },
+    {
+     "en": "as always",
+     "ru": "как всегда"
+    },
+    {
+     "en": "always the same",
+     "ru": "всегда одно и то же"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 289104,
+     "ru_id": 4959983
+    },
+    {
+     "en_id": 619822,
+     "ru_id": 3656294
+    }
+   ]
+  },
+  {
+   "id": "w.big",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "большой",
+     "hint": "по размеру"
+    },
+    {
+     "ru": "важный, серьёзный",
+     "hint": "о проблеме: «big problem»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a big house",
+     "ru": "большой дом"
+    },
+    {
+     "en": "a big problem",
+     "ru": "большая проблема"
+    },
+    {
+     "en": "a big city",
+     "ru": "большой город"
+    }
+   ],
+   "synonyms": [
+    "large"
+   ],
+   "examples": [
+    {
+     "en_id": 1737136,
+     "ru_id": 3011978
+    },
+    {
+     "en_id": 2358658,
+     "ru_id": 5119729
+    }
+   ]
+  },
+  {
+   "id": "w.set",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "набор, комплект",
+     "hint": "несколько вещей: «a set of tools»"
+    },
+    {
+     "ru": "устанавливать, назначать",
+     "hint": "время, правило, пример"
+    },
+    {
+     "ru": "накрывать, ставить",
+     "hint": "посуда: «set the table»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "set the table",
+     "ru": "накрыть на стол"
+    },
+    {
+     "en": "set an alarm",
+     "ru": "поставить будильник"
+    },
+    {
+     "en": "a set of",
+     "ru": "набор"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I bought a set of tools.",
+     "ru": "Я купил набор инструментов."
+    },
+    {
+     "en_id": 2331857,
+     "ru_id": 3985022
+    }
+   ]
+  },
+  {
+   "id": "w.small",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "маленький",
+     "hint": "небольшого размера"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a small town",
+     "ru": "маленький город"
+    },
+    {
+     "en": "small change",
+     "ru": "мелочь"
+    },
+    {
+     "en": "small talk",
+     "ru": "светская беседа"
+    }
+   ],
+   "synonyms": [
+    "little"
+   ],
+   "examples": [
+    {
+     "en_id": 57040,
+     "ru_id": 6116086
+    },
+    {
+     "en_id": 8025741,
+     "ru_id": 8569064
+    }
+   ]
+  },
+  {
+   "id": "w.study",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "учиться, заниматься",
+     "hint": "делать уроки и задания"
+    },
+    {
+     "ru": "изучать",
+     "hint": "узнавать подробно"
+    },
+    {
+     "ru": "исследование",
+     "hint": "существительное"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "study English",
+     "ru": "изучать английский"
+    },
+    {
+     "en": "study hard",
+     "ru": "усердно заниматься"
+    },
+    {
+     "en": "study for a test",
+     "ru": "готовиться к экзамену"
+    }
+   ],
+   "synonyms": [
+    "learn"
+   ],
+   "examples": [
+    {
+     "en_id": 261822,
+     "ru_id": 4418475
+    },
+    {
+     "en_id": 967761,
+     "ru_id": 938714
+    }
+   ]
+  },
+  {
+   "id": "w.follow",
+   "pos": [
+    "verb",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "идти следом",
+     "hint": "двигаться за кем-то"
+    },
+    {
+     "ru": "следовать",
+     "hint": "совету, правилу"
+    },
+    {
+     "ru": "следующий",
+     "hint": "прилагательное: «the following day»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "follow me",
+     "ru": "идите за мной"
+    },
+    {
+     "en": "follow the rules",
+     "ru": "соблюдать правила"
+    },
+    {
+     "en": "the following day",
+     "ru": "на следующий день"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3259103,
+     "ru_id": 3676871
+    },
+    {
+     "en_id": 2649694,
+     "ru_id": 2649695
+    }
+   ]
+  },
+  {
+   "id": "w.begin",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "начинать, начать",
+     "hint": "приступать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "begin with",
+     "ru": "начать с"
+    },
+    {
+     "en": "begin to",
+     "ru": "начать"
+    },
+    {
+     "en": "at the beginning",
+     "ru": "в начале"
+    }
+   ],
+   "synonyms": [
+    "start"
+   ],
+   "examples": [
+    {
+     "en_id": 245450,
+     "ru_id": 501076
+    },
+    {
+     "en_id": 1102304,
+     "ru_id": 8436679
+    }
+   ]
+  },
+  {
+   "id": "w.important",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "важный",
+     "hint": "имеет большое значение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "very important",
+     "ru": "очень важный"
+    },
+    {
+     "en": "an important meeting",
+     "ru": "важная встреча"
+    },
+    {
+     "en": "it is important to",
+     "ru": "важно"
+    }
+   ],
+   "synonyms": [
+    "significant"
+   ],
+   "examples": [
+    {
+     "en_id": 46186,
+     "ru_id": 3414502
+    },
+    {
+     "en_id": 267191,
+     "ru_id": 4688346
+    }
+   ]
+  },
+  {
+   "id": "w.since",
+   "pos": [
+    "preposition",
+    "conjunction",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "с, с тех пор как",
+     "hint": "с какого-то времени"
+    },
+    {
+     "ru": "так как, раз",
+     "hint": "причина"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "since then",
+     "ru": "с тех пор"
+    },
+    {
+     "en": "ever since",
+     "ru": "с тех самых пор"
+    },
+    {
+     "en": "since last year",
+     "ru": "с прошлого года"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 259044,
+     "ru_id": 3610943
+    },
+    {
+     "en": "Since it's raining, we are staying home.",
+     "ru": "Раз идёт дождь, мы остаёмся дома."
+    }
+   ]
+  },
+  {
+   "id": "w.run",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "бегать, бежать",
+     "hint": "быстро на ногах"
+    },
+    {
+     "ru": "управлять",
+     "hint": "бизнес, компания"
+    },
+    {
+     "ru": "работать",
+     "hint": "о технике или программе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "run away",
+     "ru": "убежать"
+    },
+    {
+     "en": "run out of",
+     "ru": "остаться без"
+    },
+    {
+     "en": "run a business",
+     "ru": "вести бизнес"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 300906,
+     "ru_id": 2327135
+    },
+    {
+     "en_id": 250983,
+     "ru_id": 1730043
+    }
+   ]
+  },
+  {
+   "id": "w.under",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "под",
+     "hint": "ниже чего-то"
+    },
+    {
+     "ru": "младше, меньше",
+     "hint": "о возрасте: «under 18»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "under the table",
+     "ru": "под столом"
+    },
+    {
+     "en": "under pressure",
+     "ru": "под давлением"
+    },
+    {
+     "en": "under 18",
+     "ru": "младше восемнадцати"
+    }
+   ],
+   "synonyms": [
+    "below"
+   ],
+   "examples": [
+    {
+     "en": "The cat is under the table.",
+     "ru": "Кошка под столом."
+    },
+    {
+     "en_id": 11895787,
+     "ru_id": 11897683
+    }
+   ]
+  },
+  {
+   "id": "w.turn",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "поворачивать, повернуть",
+     "hint": "менять направление"
+    },
+    {
+     "ru": "очередь",
+     "hint": "в игре: «it's your turn»"
+    },
+    {
+     "ru": "становиться, превращаться",
+     "hint": "изменение: «turn red»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "turn on",
+     "ru": "включить"
+    },
+    {
+     "en": "turn off",
+     "ru": "выключить"
+    },
+    {
+     "en": "turn left",
+     "ru": "повернуть налево"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Turn left at the corner.",
+     "ru": "На углу поверните налево."
+    },
+    {
+     "en": "It's your turn.",
+     "ru": "Твоя очередь."
+    }
+   ]
+  },
+  {
+   "id": "w.few",
+   "pos": [
+    "determiner",
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "несколько, немного",
+     "hint": "в утверждении: «a few»"
+    },
+    {
+     "ru": "мало, немногие",
+     "hint": "почти нет: «few people»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a few",
+     "ru": "несколько"
+    },
+    {
+     "en": "a few days",
+     "ru": "несколько дней"
+    },
+    {
+     "en": "quite a few",
+     "ru": "довольно много"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 283620,
+     "ru_id": 885125
+    },
+    {
+     "en_id": 47579,
+     "ru_id": 5434082
+    }
+   ]
+  },
+  {
+   "id": "w.bring",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "приносить, приводить",
+     "hint": "взять и доставить сюда"
+    },
+    {
+     "ru": "приводить к",
+     "hint": "стать причиной"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "bring back",
+     "ru": "вернуть"
+    },
+    {
+     "en": "bring up",
+     "ru": "вырастить"
+    },
+    {
+     "en": "bring me",
+     "ru": "принеси мне"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1687660,
+     "ru_id": 3222054
+    },
+    {
+     "en_id": 54497,
+     "ru_id": 3508182
+    }
+   ]
+  },
+  {
+   "id": "w.early",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "ранний, рано",
+     "hint": "раньше обычного"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "early morning",
+     "ru": "раннее утро"
+    },
+    {
+     "en": "too early",
+     "ru": "слишком рано"
+    },
+    {
+     "en": "get up early",
+     "ru": "рано вставать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 36488,
+     "ru_id": 1944329
+    },
+    {
+     "en_id": 16394,
+     "ru_id": 4344097
+    }
+   ]
+  },
+  {
+   "id": "w.hand",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "рука, кисть",
+     "hint": "часть тела"
+    },
+    {
+     "ru": "передавать, вручить",
+     "hint": "«hand in»: сдать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "by hand",
+     "ru": "вручную"
+    },
+    {
+     "en": "give a hand",
+     "ru": "помочь"
+    },
+    {
+     "en": "shake hands",
+     "ru": "пожать руки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 69234,
+     "ru_id": 1350893
+    },
+    {
+     "en_id": 263411,
+     "ru_id": 2131444
+    }
+   ]
+  },
+  {
+   "id": "w.state",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "штат",
+     "hint": "часть страны"
+    },
+    {
+     "ru": "государство",
+     "hint": "страна с правительством"
+    },
+    {
+     "ru": "состояние",
+     "hint": "в каком виде: «in a good state»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the United States",
+     "ru": "Соединённые Штаты"
+    },
+    {
+     "en": "state school",
+     "ru": "государственная школа"
+    },
+    {
+     "en": "in a good state",
+     "ru": "в хорошем состоянии"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1905856,
+     "ru_id": 10192865
+    },
+    {
+     "en_id": 2569542,
+     "ru_id": 4982453
+    }
+   ]
+  },
+  {
+   "id": "w.move",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "двигаться, передвигать",
+     "hint": "менять положение"
+    },
+    {
+     "ru": "переезжать, переехать",
+     "hint": "в другой дом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "move on",
+     "ru": "двигаться дальше"
+    },
+    {
+     "en": "move out",
+     "ru": "съехать"
+    },
+    {
+     "en": "move to",
+     "ru": "переехать в"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 256501,
+     "ru_id": 8082173
+    },
+    {
+     "en_id": 4513803,
+     "ru_id": 5464178
+    }
+   ]
+  }
+ ]
+}

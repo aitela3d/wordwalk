@@ -1,0 +1,1720 @@
+{
+ "part": "b2-1",
+ "topics": [
+  {
+   "id": "g.b2.third-conditional",
+   "title": {
+    "en": "Third conditional",
+    "ru": "Условные предложения третьего типа"
+   },
+   "summary": "Говорим о том, что могло бы произойти в прошлом, но не произошло: If I had known, I would have called.",
+   "explanation": [
+    "Третий тип условных — это сожаление или размышление о прошлом, которое уже нельзя изменить. По-русски: «Если бы я знал, я бы позвонил». Условие и результат относятся к прошлому и не сбылись.",
+    "Схема: if + had + третья форма глагола (V3), would have + V3. If we had left earlier, we would have caught the train. Главная часть может стоять первой, тогда запятая не нужна: We would have caught the train if we had left earlier.",
+    "Главная ловушка для русскоязычных: после if нельзя ставить would. Русское «бы» есть в обеих частях, а в английском would только в результате. Вместо would можно взять could или might: I could have helped you."
+   ],
+   "table": {
+    "columns": [
+     "Часть с if",
+     "Результат",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "if + had + V3",
+      "would have + V3",
+      "If I had known, I would have called."
+     ],
+     [
+      "if + hadn't + V3",
+      "would have + V3",
+      "If it hadn't rained, we would have gone."
+     ],
+     [
+      "if + had + V3",
+      "wouldn't have + V3",
+      "If you had asked, I wouldn't have said no."
+     ],
+     [
+      "if + had + V3",
+      "could have + V3",
+      "If I had had time, I could have helped."
+     ],
+     [
+      "if + had + V3",
+      "might have + V3",
+      "If she had come, we might have won."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If I had known, I would have called you.",
+     "ru": "Если бы я знал, я бы тебе позвонил."
+    },
+    {
+     "en": "If we had left earlier, we wouldn't have missed the train.",
+     "ru": "Если бы мы вышли пораньше, мы бы не опоздали на поезд."
+    },
+    {
+     "en": "She would have passed the test if she had studied more.",
+     "ru": "Она сдала бы экзамен, если бы больше занималась."
+    },
+    {
+     "en": "If it hadn't rained, we would have gone to the beach.",
+     "ru": "Если бы не дождь, мы бы поехали на пляж."
+    },
+    {
+     "en": "What would you have done if you had lost your job?",
+     "ru": "Что бы ты сделал, если бы потерял работу?"
+    },
+    {
+     "en": "I might have bought it if it had been cheaper.",
+     "ru": "Я, возможно, купил бы это, если бы оно было дешевле."
+    },
+    {
+     "en": "If he hadn't been so tired, he could have driven home.",
+     "ru": "Если бы он не так сильно устал, он смог бы доехать до дома."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I would have known, I would have called.",
+     "right": "If I had known, I would have called.",
+     "note": "После if не ставим would: условие выражаем через had + V3."
+    },
+    {
+     "wrong": "If I knew it, I would call you yesterday.",
+     "right": "If I had known it, I would have called you yesterday.",
+     "note": "Для прошлого нужны had + V3 и would have + V3, а не простое прошедшее."
+    },
+    {
+     "wrong": "She would have came if she had known.",
+     "right": "She would have come if she had known.",
+     "note": "После would have идёт третья форма глагола: come, а не came."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "If I ___ the news, I would have told you.",
+     "options": [
+      "knew",
+      "had known",
+      "would have known"
+     ],
+     "answer": 1,
+     "ru": "Если бы я знал новости, я бы тебе рассказал.",
+     "explain": "В условной части с if нужно had + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "We would have won if we ___ harder.",
+     "options": [
+      "had played",
+      "would have played",
+      "played"
+     ],
+     "answer": 0,
+     "ru": "Мы бы выиграли, если бы играли усерднее.",
+     "explain": "После if для прошлого: had played."
+    },
+    {
+     "type": "choose",
+     "prompt": "If you had asked me, I ___ you.",
+     "options": [
+      "would help",
+      "would have helped",
+      "had helped"
+     ],
+     "answer": 1,
+     "ru": "Если бы ты попросил меня, я бы тебе помог.",
+     "explain": "В результате используем would have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "She wouldn't have been late if she ___ the bus.",
+     "options": [
+      "hadn't missed",
+      "didn't miss",
+      "wouldn't have missed"
+     ],
+     "answer": 0,
+     "ru": "Она бы не опоздала, если бы не пропустила автобус.",
+     "explain": "После if: hadn't + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "If it ___ so cold, we would have stayed longer.",
+     "options": [
+      "hadn't been",
+      "wasn't",
+      "wouldn't have been"
+     ],
+     "answer": 0,
+     "ru": "Если бы не было так холодно, мы бы остались подольше.",
+     "explain": "Условие о прошлом: hadn't been."
+    },
+    {
+     "type": "choose",
+     "prompt": "What ___ if you had stayed home?",
+     "options": [
+      "would you have done",
+      "had you done",
+      "would you do"
+     ],
+     "answer": 0,
+     "ru": "Что бы ты сделал, если бы остался дома?",
+     "explain": "В вопросе результат: would you have + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I had known, I would call you.",
+     "accepted": [
+      "If I had known, I would have called you."
+     ],
+     "ru": "Если бы я знал, я бы тебе позвонил.",
+     "explain": "В результате нужно would have + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "If they would have left earlier, they would have arrived on time.",
+     "accepted": [
+      "If they had left earlier, they would have arrived on time."
+     ],
+     "ru": "Если бы они вышли раньше, они бы приехали вовремя.",
+     "explain": "После if — had left, а не would have left."
+    },
+    {
+     "type": "fix",
+     "wrong": "She would have came if she had known.",
+     "accepted": [
+      "She would have come if she had known."
+     ],
+     "ru": "Она бы пришла, если бы знала.",
+     "explain": "После would have — come."
+    },
+    {
+     "type": "fix",
+     "wrong": "If we had saved money, we can have bought a car.",
+     "accepted": [
+      "If we had saved money, we could have bought a car.",
+      "If we had saved money, we would have bought a car.",
+      "If we had saved money, we might have bought a car."
+     ],
+     "ru": "Если бы мы копили деньги, мы могли бы купить машину.",
+     "explain": "Can have не бывает: нужно could have + V3."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.mixed-conditionals",
+   "title": {
+    "en": "Mixed conditionals",
+    "ru": "Смешанные условные предложения"
+   },
+   "summary": "Условие из прошлого даёт результат сейчас, или условие из настоящего меняет прошлое.",
+   "explanation": [
+    "Иногда время условия и время результата не совпадают. Тогда мы смешиваем два типа условных предложений — отсюда название «смешанные».",
+    "Первый вариант: прошлое → настоящее. If + had + V3, would + глагол. If I had taken that job, I would be rich now. Поступок был в прошлом, а результат виден сейчас (now, today, these days).",
+    "Второй вариант: настоящее → прошлое. If + Past Simple, would have + V3. If I were braver, I would have told her the truth. Здесь речь о постоянном качестве или ситуации («я не такой смелый»), из-за которой что-то не случилось.",
+    "Смотри на слова-маркеры времени: now, today — результат в настоящем, yesterday, last year — в прошлом."
+   ],
+   "table": {
+    "columns": [
+     "Условие",
+     "Результат",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "if + had + V3 (прошлое)",
+      "would + V (сейчас)",
+      "If I had slept, I would feel better."
+     ],
+     [
+      "if + had + V3 (прошлое)",
+      "wouldn't + V (сейчас)",
+      "If we had booked, we wouldn't be here."
+     ],
+     [
+      "if + Past Simple (сейчас)",
+      "would have + V3 (прошлое)",
+      "If I spoke French, I would have got the job."
+     ],
+     [
+      "if + weren't (сейчас)",
+      "would have + V3 (прошлое)",
+      "If he weren't shy, he would have asked."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "If I had taken that job, I would be rich now.",
+     "ru": "Если бы я взял ту работу, я был бы сейчас богат."
+    },
+    {
+     "en": "If she had studied medicine, she would be a doctor now.",
+     "ru": "Если бы она училась на врача, она была бы сейчас врачом."
+    },
+    {
+     "en": "If we had left earlier, we would be at the beach now.",
+     "ru": "Если бы мы вышли пораньше, мы были бы сейчас на пляже."
+    },
+    {
+     "en": "I wouldn't be so tired if I had gone to bed earlier.",
+     "ru": "Я не был бы таким уставшим, если бы лёг спать пораньше."
+    },
+    {
+     "en": "If I were braver, I would have told him the truth.",
+     "ru": "Если бы я был смелее, я бы сказал ему правду."
+    },
+    {
+     "en": "If he didn't love his job, he would have quit years ago.",
+     "ru": "Если бы он не любил свою работу, он бы давно уволился."
+    },
+    {
+     "en": "If you spoke Spanish, you would have understood the sign.",
+     "ru": "Если бы ты говорил по-испански, ты бы понял эту табличку."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If I had taken that job, I would have been rich now.",
+     "right": "If I had taken that job, I would be rich now.",
+     "note": "Результат относится к «сейчас», поэтому would + глагол, без have + V3."
+    },
+    {
+     "wrong": "If I would speak better English, I would have got the job.",
+     "right": "If I spoke better English, I would have got the job.",
+     "note": "После if не ставим would. Для настоящего качества — Past Simple."
+    },
+    {
+     "wrong": "If we had left earlier, we would be late yesterday.",
+     "right": "If we had left earlier, we wouldn't have been late yesterday.",
+     "note": "Для прошлого результата — would have + V3, и смысл нужно сохранить: «не опоздали бы»."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "If I ___ more last night, I wouldn't be so tired now.",
+     "options": [
+      "slept",
+      "had slept",
+      "would sleep"
+     ],
+     "answer": 1,
+     "ru": "Если бы я больше спал прошлой ночью, я бы сейчас не так устал.",
+     "explain": "Условие в прошлом (last night): had slept."
+    },
+    {
+     "type": "choose",
+     "prompt": "If she spoke French, she ___ the job last year.",
+     "options": [
+      "would get",
+      "would have gotten",
+      "had gotten"
+     ],
+     "answer": 1,
+     "ru": "Если бы она говорила по-французски, она бы получила эту работу в прошлом году.",
+     "explain": "Результат в прошлом: would have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "If we had taken a taxi, we ___ here now.",
+     "options": [
+      "would be",
+      "would have been",
+      "will be"
+     ],
+     "answer": 0,
+     "ru": "Если бы мы взяли такси, мы были бы сейчас здесь.",
+     "explain": "Результат сейчас: would + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ here now if I had said no.",
+     "options": [
+      "wouldn't be",
+      "wouldn't have been",
+      "hadn't been"
+     ],
+     "answer": 0,
+     "ru": "Меня бы сейчас здесь не было, если бы я отказался.",
+     "explain": "Now — значит would + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "If he ___ so shy, he would have talked to her.",
+     "options": [
+      "weren't",
+      "isn't",
+      "wouldn't be"
+     ],
+     "answer": 0,
+     "ru": "Если бы он не был таким застенчивым, он бы с ней заговорил.",
+     "explain": "Постоянное качество сейчас: Past Simple (weren't)."
+    },
+    {
+     "type": "choose",
+     "prompt": "If I had listened to you, I ___ this problem now.",
+     "options": [
+      "wouldn't have",
+      "wouldn't have had",
+      "didn't have"
+     ],
+     "answer": 0,
+     "ru": "Если бы я тебя послушал, у меня не было бы сейчас этой проблемы.",
+     "explain": "Результат сейчас: wouldn't have (без V3)."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I would have studied harder, I would have a better job now.",
+     "accepted": [
+      "If I had studied harder, I would have a better job now."
+     ],
+     "ru": "Если бы я учился усерднее, у меня была бы сейчас работа получше.",
+     "explain": "После if нужно had + V3, не would have."
+    },
+    {
+     "type": "fix",
+     "wrong": "If we had booked a room, we would have been in a nice hotel now.",
+     "accepted": [
+      "If we had booked a room, we would be in a nice hotel now."
+     ],
+     "ru": "Если бы мы забронировали номер, мы были бы сейчас в хорошем отеле.",
+     "explain": "Now — результат в настоящем: would be."
+    },
+    {
+     "type": "fix",
+     "wrong": "If you listened to me yesterday, you wouldn't be late now.",
+     "accepted": [
+      "If you had listened to me yesterday, you wouldn't be late now."
+     ],
+     "ru": "Если бы ты вчера меня послушал, ты бы сейчас не опаздывал.",
+     "explain": "Условие во вчера: had listened."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I had a car, I would picked you up.",
+     "accepted": [
+      "If I had a car, I would have picked you up."
+     ],
+     "ru": "Если бы у меня была машина, я бы тебя забрал.",
+     "explain": "После would нужно have + V3: would have picked."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.wish",
+   "title": {
+    "en": "wish / if only",
+    "ru": "wish и if only"
+   },
+   "summary": "Выражаем сожаление и желание, чтобы что-то было иначе: I wish I had more time. If only I had known!",
+   "explanation": [
+    "Wish и if only — это «жаль, что...», «как бы я хотел, чтобы...». If only эмоциональнее, чем wish. После них время глагола «сдвигается» назад.",
+    "О настоящем: wish + Past Simple. I wish I had a car («Жаль, что у меня нет машины»). Для be часто используют were: I wish I were taller. В разговоре допустимо и was.",
+    "О прошлом: wish + Past Perfect. I wish I had called her («Жаль, что я не позвонил»). Для раздражения и перемен в будущем: wish + would. I wish it would stop raining.",
+    "Wish + would нельзя говорить о себе: не «I wish I would...», а I wish I could... или I wish I had... Wish + would — о чужом действии, которое тебя раздражает."
+   ],
+   "table": {
+    "columns": [
+     "О чём говорим",
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Настоящее",
+      "wish + Past Simple",
+      "I wish I had more time."
+     ],
+     [
+      "Настоящее (be)",
+      "wish + were / was",
+      "I wish I were younger."
+     ],
+     [
+      "Прошлое",
+      "wish + had + V3",
+      "I wish I had called you."
+     ],
+     [
+      "Возможность",
+      "wish + could",
+      "I wish I could play the piano."
+     ],
+     [
+      "Раздражение, перемена",
+      "wish + would",
+      "I wish it would stop raining."
+     ],
+     [
+      "Эмоциональнее",
+      "If only + та же форма",
+      "If only I hadn't said that!"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I wish I had more time.",
+     "ru": "Жаль, что у меня так мало времени."
+    },
+    {
+     "en": "I wish I lived closer to work.",
+     "ru": "Хотел бы я жить поближе к работе."
+    },
+    {
+     "en": "She wishes she could play the guitar.",
+     "ru": "Она бы хотела уметь играть на гитаре."
+    },
+    {
+     "en": "I wish I had called you yesterday.",
+     "ru": "Жаль, что я не позвонил тебе вчера."
+    },
+    {
+     "en": "If only I hadn't said that!",
+     "ru": "Если бы только я этого не говорил!"
+    },
+    {
+     "en": "I wish it would stop raining.",
+     "ru": "Хоть бы дождь поскорее закончился."
+    },
+    {
+     "en": "I wish you wouldn't leave your socks on the floor.",
+     "ru": "Не оставляй, пожалуйста, носки на полу, это раздражает."
+    },
+    {
+     "en": "He wishes he were taller.",
+     "ru": "Он хотел бы быть повыше."
+    },
+    {
+     "en": "If only we had more money!",
+     "ru": "Если бы у нас было больше денег!"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I wish I would have more time.",
+     "right": "I wish I had more time.",
+     "note": "О настоящем после wish — Past Simple. Would о себе не используем."
+    },
+    {
+     "wrong": "I wish I knew about it yesterday.",
+     "right": "I wish I had known about it yesterday.",
+     "note": "Сожаление о прошлом — Past Perfect: had known."
+    },
+    {
+     "wrong": "I wish it stops raining.",
+     "right": "I wish it would stop raining.",
+     "note": "После wish нельзя оставлять настоящее время. Для перемены — would + глагол."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I wish I ___ a bigger apartment.",
+     "options": [
+      "have",
+      "had",
+      "would have"
+     ],
+     "answer": 1,
+     "ru": "Жаль, что у меня нет квартиры побольше.",
+     "explain": "О настоящем после wish — Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "I wish I ___ yesterday's party.",
+     "options": [
+      "didn't miss",
+      "hadn't missed",
+      "wouldn't miss"
+     ],
+     "answer": 1,
+     "ru": "Жаль, что я пропустил вчерашнюю вечеринку.",
+     "explain": "Сожаление о прошлом: hadn't + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "I wish you ___ interrupting me.",
+     "options": [
+      "would stop",
+      "will stop",
+      "stops"
+     ],
+     "answer": 0,
+     "ru": "Хоть бы ты перестал меня перебивать.",
+     "explain": "Раздражение и просьба: wish + would."
+    },
+    {
+     "type": "choose",
+     "prompt": "If only I ___ the answer!",
+     "options": [
+      "knew",
+      "know",
+      "would know"
+     ],
+     "answer": 0,
+     "ru": "Если бы я знал ответ!",
+     "explain": "О настоящем: Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "She wishes she ___ the exam last week.",
+     "options": [
+      "passed",
+      "had passed",
+      "would pass"
+     ],
+     "answer": 1,
+     "ru": "Она жалеет, что не сдала экзамен на прошлой неделе.",
+     "explain": "Прошлое — Past Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "I wish I ___ swim.",
+     "options": [
+      "can",
+      "could",
+      "would"
+     ],
+     "answer": 1,
+     "ru": "Хотел бы я уметь плавать.",
+     "explain": "Вместо can после wish — could."
+    },
+    {
+     "type": "fix",
+     "wrong": "I wish I would be younger.",
+     "accepted": [
+      "I wish I were younger.",
+      "I wish I was younger."
+     ],
+     "ru": "Хотел бы я быть помоложе.",
+     "explain": "О себе в настоящем — Past Simple (were), не would."
+    },
+    {
+     "type": "fix",
+     "wrong": "I wish I didn't buy this phone.",
+     "accepted": [
+      "I wish I hadn't bought this phone."
+     ],
+     "ru": "Жаль, что я купил этот телефон.",
+     "explain": "Сожаление о прошлом — hadn't + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "If only I knew about the sale yesterday!",
+     "accepted": [
+      "If only I had known about the sale yesterday!"
+     ],
+     "ru": "Если бы я только знал вчера о распродаже!",
+     "explain": "Вчера — Past Perfect: had known."
+    },
+    {
+     "type": "fix",
+     "wrong": "I wish it will snow tomorrow.",
+     "accepted": [
+      "I wish it would snow tomorrow."
+     ],
+     "ru": "Хоть бы завтра пошёл снег.",
+     "explain": "После wish нет will, нужно would."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.passive-all",
+   "title": {
+    "en": "Passive in all tenses; have / get something done",
+    "ru": "Пассив во всех временах; have / get something done"
+   },
+   "summary": "Пассив во всех временах и конструкция have / get something done — когда действие важнее, чем тот, кто его делает.",
+   "explanation": [
+    "Пассив (страдательный залог) нужен, когда важен результат, а не исполнитель: The window was broken. Схема: форма be в нужном времени + V3. Действующее лицо можно добавить через by: The book was written by Tom.",
+    "Время передаёт глагол be: is cleaned, was cleaned, has been cleaned, is being cleaned, will be cleaned, had been cleaned, must be cleaned. V3 всегда остаётся неизменным.",
+    "Have / get something done — «сделать что-то (чужими руками)»: I had my hair cut. We're getting the kitchen painted. Мы не делаем это сами, мы это заказываем. Get звучит разговорнее.",
+    "Пассив возможен только с переходными глаголами, у которых есть объект. С happen, arrive, die пассива нет."
+   ],
+   "table": {
+    "columns": [
+     "Время",
+     "Пассив",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Present Simple",
+      "am / is / are + V3",
+      "The room is cleaned daily."
+     ],
+     [
+      "Past Simple",
+      "was / were + V3",
+      "My phone was repaired."
+     ],
+     [
+      "Present Perfect",
+      "has / have been + V3",
+      "The bridge has been closed."
+     ],
+     [
+      "Present Continuous",
+      "is / are being + V3",
+      "The report is being written."
+     ],
+     [
+      "Future Simple",
+      "will be + V3",
+      "It will be delivered."
+     ],
+     [
+      "Past Perfect",
+      "had been + V3",
+      "The windows had been washed."
+     ],
+     [
+      "С модальным",
+      "must / can be + V3",
+      "It must be finished."
+     ],
+     [
+      "have / get done",
+      "have / get + object + V3",
+      "I had my hair cut."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The room is cleaned every day.",
+     "ru": "Комнату убирают каждый день."
+    },
+    {
+     "en": "My phone was repaired yesterday.",
+     "ru": "Мой телефон вчера починили."
+    },
+    {
+     "en": "The bridge has been closed since June.",
+     "ru": "Мост закрыт с июня."
+    },
+    {
+     "en": "The report is being written right now.",
+     "ru": "Отчёт пишется прямо сейчас."
+    },
+    {
+     "en": "The package will be delivered tomorrow.",
+     "ru": "Посылку доставят завтра."
+    },
+    {
+     "en": "The windows had been washed before we came.",
+     "ru": "Окна вымыли до нашего прихода."
+    },
+    {
+     "en": "The work must be finished by Friday.",
+     "ru": "Работу нужно закончить к пятнице."
+    },
+    {
+     "en": "I had my hair cut yesterday.",
+     "ru": "Вчера я подстригся."
+    },
+    {
+     "en": "We're getting the kitchen painted next week.",
+     "ru": "На следующей неделе нам будут красить кухню."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The accident was happened yesterday.",
+     "right": "The accident happened yesterday.",
+     "note": "Happen — непереходный глагол, у него нет пассива."
+    },
+    {
+     "wrong": "The package has delivered already.",
+     "right": "The package has already been delivered.",
+     "note": "В пассиве Present Perfect нужно has been + V3."
+    },
+    {
+     "wrong": "I had my car repair.",
+     "right": "I had my car repaired.",
+     "note": "В конструкции have something done нужна третья форма: repaired."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "The invitations ___ last week.",
+     "options": [
+      "were sent",
+      "sent",
+      "were send"
+     ],
+     "answer": 0,
+     "ru": "Приглашения отправили на прошлой неделе.",
+     "explain": "Past Simple пассив: were + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "The house ___ right now.",
+     "options": [
+      "is painting",
+      "is being painted",
+      "is painted"
+     ],
+     "answer": 1,
+     "ru": "Дом красят прямо сейчас.",
+     "explain": "Процесс сейчас: is being + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "The results ___ tomorrow.",
+     "options": [
+      "will announce",
+      "will be announced",
+      "will been announced"
+     ],
+     "answer": 1,
+     "ru": "Результаты объявят завтра.",
+     "explain": "Будущее: will be + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ my car washed every month.",
+     "options": [
+      "have",
+      "make",
+      "do"
+     ],
+     "answer": 0,
+     "ru": "Я мою машину каждый месяц (мне её моют).",
+     "explain": "Конструкция: have + объект + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "The old bridge ___ since 2020.",
+     "options": [
+      "has closed",
+      "has been closed",
+      "is closed"
+     ],
+     "answer": 1,
+     "ru": "Старый мост закрыт с 2020 года.",
+     "explain": "Состояние с since: has been + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "We need to ___ the roof fixed.",
+     "options": [
+      "have",
+      "do",
+      "make"
+     ],
+     "answer": 0,
+     "ru": "Нам нужно починить крышу (нанять мастера).",
+     "explain": "Have + объект + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "The cake was ate by the kids.",
+     "accepted": [
+      "The cake was eaten by the kids."
+     ],
+     "ru": "Торт съели дети.",
+     "explain": "В пассиве нужна третья форма: eaten."
+    },
+    {
+     "type": "fix",
+     "wrong": "My laptop is repairing now.",
+     "accepted": [
+      "My laptop is being repaired now."
+     ],
+     "ru": "Мой ноутбук сейчас чинят.",
+     "explain": "Процесс в пассиве: is being + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm going to have cut my hair.",
+     "accepted": [
+      "I'm going to have my hair cut."
+     ],
+     "ru": "Я собираюсь подстричься.",
+     "explain": "Порядок: have + объект + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "The email must sent today.",
+     "accepted": [
+      "The email must be sent today."
+     ],
+     "ru": "Письмо нужно отправить сегодня.",
+     "explain": "После must в пассиве идёт be + V3."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.reported-questions",
+   "title": {
+    "en": "Reported questions and requests",
+    "ru": "Косвенная речь: вопросы и просьбы"
+   },
+   "summary": "Как пересказать чужой вопрос или просьбу: She asked where I lived. He asked me to wait.",
+   "explanation": [
+    "Когда мы пересказываем вопрос, порядок слов становится как в обычном предложении: подлежащее перед глаголом, без do / does / did и без вопросительного знака. «Where do you live?» → She asked where I lived.",
+    "Если в вопросе нет вопросительного слова (да/нет), используем if или whether: He asked if I was hungry. Время обычно сдвигается назад: do → did (lived), is → was, will → would.",
+    "Просьбы и приказы пересказываем через инфинитив: ask / tell + кого + to + глагол. She asked me to wait. Для отрицания — not to: He told me not to touch it.",
+    "Не ставим that после ask в просьбе: не «asked me that I help», а asked me to help. Местоимения тоже меняются по смыслу: you → I."
+   ],
+   "table": {
+    "columns": [
+     "Прямая речь",
+     "Косвенная речь",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Where do you live?",
+      "asked where I lived",
+      "She asked where I lived."
+     ],
+     [
+      "What time is it?",
+      "asked what time it was",
+      "He asked what time it was."
+     ],
+     [
+      "Are you hungry?",
+      "asked if / whether I was hungry",
+      "He asked if I was hungry."
+     ],
+     [
+      "Can you help me?",
+      "asked if I could help",
+      "She asked if I could help."
+     ],
+     [
+      "Please wait.",
+      "asked me to wait",
+      "She asked me to wait."
+     ],
+     [
+      "Don't touch it!",
+      "told me not to touch it",
+      "He told me not to touch it."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "She asked me where I lived.",
+     "ru": "Она спросила меня, где я живу."
+    },
+    {
+     "en": "He asked if I was hungry.",
+     "ru": "Он спросил, голоден ли я."
+    },
+    {
+     "en": "I asked her whether she wanted tea.",
+     "ru": "Я спросил её, хочет ли она чаю."
+    },
+    {
+     "en": "They asked us what time the store opened.",
+     "ru": "Они спросили нас, во сколько открывается магазин."
+    },
+    {
+     "en": "She asked me to wait outside.",
+     "ru": "Она попросила меня подождать на улице."
+    },
+    {
+     "en": "He told me not to touch the screen.",
+     "ru": "Он сказал мне не трогать экран."
+    },
+    {
+     "en": "The teacher asked us to open our books.",
+     "ru": "Учитель попросил нас открыть книги."
+    },
+    {
+     "en": "He wanted to know how much the ticket cost.",
+     "ru": "Он хотел узнать, сколько стоит билет."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She asked me where do I live.",
+     "right": "She asked me where I lived.",
+     "note": "В косвенном вопросе нет do и порядок слов обычный."
+    },
+    {
+     "wrong": "He asked me that I help him.",
+     "right": "He asked me to help him.",
+     "note": "Просьбу пересказываем через to + глагол, а не через that."
+    },
+    {
+     "wrong": "She asked me do I like pizza.",
+     "right": "She asked me if I liked pizza.",
+     "note": "В вопросе без вопросительного слова нужен if или whether."
+    },
+    {
+     "wrong": "He asked what time is it.",
+     "right": "He asked what time it was.",
+     "note": "Порядок слов прямой, время сдвигается: was."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "She asked me where I ___.",
+     "options": [
+      "live",
+      "lived",
+      "do live"
+     ],
+     "answer": 1,
+     "ru": "Она спросила меня, где я живу.",
+     "explain": "Время сдвигается назад, без do."
+    },
+    {
+     "type": "choose",
+     "prompt": "He asked ___ I was hungry.",
+     "options": [
+      "that",
+      "if",
+      "what"
+     ],
+     "answer": 1,
+     "ru": "Он спросил, голоден ли я.",
+     "explain": "Вопрос да/нет — if или whether."
+    },
+    {
+     "type": "choose",
+     "prompt": "My boss asked me ___ the report by noon.",
+     "options": [
+      "to finish",
+      "finish",
+      "that finish"
+     ],
+     "answer": 0,
+     "ru": "Начальник попросил меня закончить отчёт к полудню.",
+     "explain": "Ask + кого + to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "They asked what time the train ___.",
+     "options": [
+      "left",
+      "does leave",
+      "leave"
+     ],
+     "answer": 0,
+     "ru": "Они спросили, во сколько отправляется поезд.",
+     "explain": "Обычный порядок слов, Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "She told me ___ late.",
+     "options": [
+      "don't be",
+      "not to be",
+      "not be"
+     ],
+     "answer": 1,
+     "ru": "Она сказала мне не опаздывать.",
+     "explain": "Отрицание: not to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "I asked him how long he ___ there.",
+     "options": [
+      "lived",
+      "does live",
+      "living"
+     ],
+     "answer": 0,
+     "ru": "Я спросил его, как долго он там живёт.",
+     "explain": "Без do, время сдвинуто назад."
+    },
+    {
+     "type": "fix",
+     "wrong": "He asked me where was the station.",
+     "accepted": [
+      "He asked me where the station was."
+     ],
+     "ru": "Он спросил меня, где вокзал.",
+     "explain": "Порядок слов прямой: the station was."
+    },
+    {
+     "type": "fix",
+     "wrong": "She asked me if do I speak French.",
+     "accepted": [
+      "She asked me if I spoke French.",
+      "She asked me whether I spoke French.",
+      "She asked me if I speak French."
+     ],
+     "ru": "Она спросила, говорю ли я по-французски.",
+     "explain": "После if нет do."
+    },
+    {
+     "type": "fix",
+     "wrong": "The doctor told me don't eat sugar.",
+     "accepted": [
+      "The doctor told me not to eat sugar."
+     ],
+     "ru": "Врач сказал мне не есть сахар.",
+     "explain": "Приказ с отрицанием: not to + глагол."
+    },
+    {
+     "type": "fix",
+     "wrong": "I asked her that she close the window.",
+     "accepted": [
+      "I asked her to close the window."
+     ],
+     "ru": "Я попросил её закрыть окно.",
+     "explain": "Просьба: ask + кого + to."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.future-continuous-perfect",
+   "title": {
+    "en": "Future Continuous and Future Perfect",
+    "ru": "Future Continuous и Future Perfect"
+   },
+   "summary": "Будущее в процессе (will be doing) и будущее, завершённое к моменту (will have done).",
+   "explanation": [
+    "Future Continuous — will be + глагол с -ing. Действие будет в процессе в конкретный момент: This time tomorrow I'll be flying to Chicago. Также так вежливо спрашивают о планах: Will you be using the car tonight?",
+    "Future Perfect — will have + V3. Действие завершится к определённому моменту: By June I will have finished my course. Частые слова: by, by the time, before.",
+    "Отличие от русского: мы часто говорим просто «буду лететь» или «закончу». В английском нужно выбирать: процесс (will be -ing) или результат к сроку (will have V3).",
+    "После when, before, by the time будущее не ставим: By the time you arrive, she will have left."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Схема",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Future Continuous",
+      "will be + V-ing",
+      "I'll be having dinner at eight."
+     ],
+     [
+      "Отрицание",
+      "won't be + V-ing",
+      "He won't be working tomorrow."
+     ],
+     [
+      "Вопрос",
+      "Will + S + be + V-ing?",
+      "Will you be using the car?"
+     ],
+     [
+      "Future Perfect",
+      "will have + V3",
+      "I will have finished by noon."
+     ],
+     [
+      "Отрицание",
+      "won't have + V3",
+      "She won't have arrived yet."
+     ],
+     [
+      "Вопрос",
+      "Will + S + have + V3?",
+      "Will you have finished by six?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "This time tomorrow, I'll be flying to Chicago.",
+     "ru": "Завтра в это время я буду лететь в Чикаго."
+    },
+    {
+     "en": "Don't call at eight. I'll be having dinner.",
+     "ru": "Не звони в восемь. Я буду ужинать."
+    },
+    {
+     "en": "Will you be using the car tonight?",
+     "ru": "Тебе нужна будет машина вечером?"
+    },
+    {
+     "en": "By next June, I will have finished my course.",
+     "ru": "К следующему июню я закончу свой курс."
+    },
+    {
+     "en": "She will have left by the time you arrive.",
+     "ru": "Она уже уйдёт к тому времени, как ты приедешь."
+    },
+    {
+     "en": "By 2030, they will have lived here for ten years.",
+     "ru": "К 2030 году они проживут здесь десять лет."
+    },
+    {
+     "en": "We'll have saved enough money by December.",
+     "ru": "К декабрю мы накопим достаточно денег."
+    },
+    {
+     "en": "At noon tomorrow, he'll be working in the garden.",
+     "ru": "Завтра в полдень он будет работать в саду."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "This time tomorrow I will lie on the beach.",
+     "right": "This time tomorrow I will be lying on the beach.",
+     "note": "Действие в процессе в конкретный момент — will be + -ing."
+    },
+    {
+     "wrong": "By the time you come, she will go.",
+     "right": "By the time you come, she will have left.",
+     "note": "К моменту — завершённое действие: will have + V3."
+    },
+    {
+     "wrong": "I will have finish by noon.",
+     "right": "I will have finished by noon.",
+     "note": "После will have нужна третья форма: finished."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "This time next week, we ___ on the beach.",
+     "options": [
+      "will lie",
+      "will be lying",
+      "will have lain"
+     ],
+     "answer": 1,
+     "ru": "На следующей неделе в это время мы будем лежать на пляже.",
+     "explain": "Процесс в момент в будущем: will be + -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "By 6 p.m., I ___ my work.",
+     "options": [
+      "will have finished",
+      "will be finishing",
+      "am finishing"
+     ],
+     "answer": 0,
+     "ru": "К шести вечера я закончу работу.",
+     "explain": "Результат к сроку: will have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "Don't call me at nine. I ___ a movie.",
+     "options": [
+      "will watch",
+      "will be watching",
+      "will have watched"
+     ],
+     "answer": 1,
+     "ru": "Не звони мне в девять. Я буду смотреть фильм.",
+     "explain": "Процесс в момент: will be watching."
+    },
+    {
+     "type": "choose",
+     "prompt": "By the time we get there, the movie ___.",
+     "options": [
+      "will start",
+      "will have started",
+      "will be starting"
+     ],
+     "answer": 1,
+     "ru": "К тому времени, как мы доберёмся, фильм уже начнётся.",
+     "explain": "К моменту: will have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "Next year, she ___ here for ten years.",
+     "options": [
+      "will work",
+      "will have worked",
+      "will be worked"
+     ],
+     "answer": 1,
+     "ru": "В следующем году она проработает здесь десять лет.",
+     "explain": "Итог к дате: will have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "Will you ___ the car this evening?",
+     "options": [
+      "be using",
+      "have used",
+      "using"
+     ],
+     "answer": 0,
+     "ru": "Тебе нужна будет машина сегодня вечером?",
+     "explain": "Вежливый вопрос о планах: will be + -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "I will have finish the report by noon.",
+     "accepted": [
+      "I will have finished the report by noon."
+     ],
+     "ru": "Я закончу отчёт к полудню.",
+     "explain": "После will have — V3: finished."
+    },
+    {
+     "type": "fix",
+     "wrong": "He will be wait for us at the station at six.",
+     "accepted": [
+      "He will be waiting for us at the station at six."
+     ],
+     "ru": "Он будет ждать нас на станции в шесть.",
+     "explain": "После will be нужно -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "She will has left before you arrive.",
+     "accepted": [
+      "She will have left before you arrive."
+     ],
+     "ru": "Она уйдёт до того, как ты приедешь.",
+     "explain": "После will всегда have, не has."
+    },
+    {
+     "type": "fix",
+     "wrong": "By Friday, I will having finished the book.",
+     "accepted": [
+      "By Friday, I will have finished the book."
+     ],
+     "ru": "К пятнице я дочитаю книгу.",
+     "explain": "Завершённое к сроку действие — это Future Perfect: will have + V3."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.past-modals",
+   "title": {
+    "en": "Past modals: should / might / must / could have",
+    "ru": "Модальные глаголы о прошлом: should have и другие"
+   },
+   "summary": "Предположения и упрёки о прошлом: should have, must have, can't have, might have, could have.",
+   "explanation": [
+    "Модальный глагол + have + V3 — это оценка прошлого. Мы не меняем прошлое, а говорим, что нужно было сделать или что, скорее всего, произошло.",
+    "Should have / shouldn't have — упрёк или сожаление: You should have called me. («Тебе надо было позвонить».) Could have — была возможность, но не воспользовались: We could have taken a taxi.",
+    "Догадки о прошлом: must have — почти уверен (He must have forgotten the key); can't have — уверен, что не было (She can't have seen us); might / may have — возможно (They might have missed the bus).",
+    "Не забывай: после have идёт третья форма, а не инфинитив. Не «must have forget», а must have forgotten. Для прошлого нельзя ставить «can't be»."
+   ],
+   "table": {
+    "columns": [
+     "Значение",
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Надо было (упрёк)",
+      "should have + V3",
+      "You should have called me."
+     ],
+     [
+      "Не надо было",
+      "shouldn't have + V3",
+      "I shouldn't have eaten so much."
+     ],
+     [
+      "Была возможность",
+      "could have + V3",
+      "We could have taken a taxi."
+     ],
+     [
+      "Почти уверен: было",
+      "must have + V3",
+      "He must have forgotten."
+     ],
+     [
+      "Почти уверен: не было",
+      "can't have + V3",
+      "She can't have seen us."
+     ],
+     [
+      "Возможно, было",
+      "might / may have + V3",
+      "They might have missed it."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "You should have called me.",
+     "ru": "Тебе надо было мне позвонить."
+    },
+    {
+     "en": "I shouldn't have eaten so much.",
+     "ru": "Зря я столько съел."
+    },
+    {
+     "en": "He must have forgotten the key.",
+     "ru": "Он, наверное, забыл ключ."
+    },
+    {
+     "en": "She can't have seen us.",
+     "ru": "Не может быть, чтобы она нас видела."
+    },
+    {
+     "en": "They might have missed the bus.",
+     "ru": "Возможно, они опоздали на автобус."
+    },
+    {
+     "en": "We could have taken a taxi.",
+     "ru": "Мы могли бы взять такси."
+    },
+    {
+     "en": "It may have been a mistake.",
+     "ru": "Возможно, это была ошибка."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "You should called me.",
+     "right": "You should have called me.",
+     "note": "После should нужен have + V3, а не просто форма прошедшего."
+    },
+    {
+     "wrong": "He must to have forgotten the key.",
+     "right": "He must have forgotten the key.",
+     "note": "После модального глагола нет to."
+    },
+    {
+     "wrong": "I could went with you.",
+     "right": "I could have gone with you.",
+     "note": "Для прошлого: could have + V3."
+    },
+    {
+     "wrong": "They can't be here yesterday.",
+     "right": "They can't have been here yesterday.",
+     "note": "О вчерашнем: can't have + V3, не can't be."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "You look tired. You ___ to bed earlier.",
+     "options": [
+      "should have gone",
+      "should went",
+      "should have go"
+     ],
+     "answer": 0,
+     "ru": "Ты выглядишь уставшим. Тебе надо было лечь пораньше.",
+     "explain": "Упрёк: should have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "The lights are off. They ___ already.",
+     "options": [
+      "must have left",
+      "must leave",
+      "must to leave"
+     ],
+     "answer": 0,
+     "ru": "Свет выключен. Они, наверное, уже ушли.",
+     "explain": "Уверенная догадка о прошлом: must have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "He ___ the exam. He studied so hard!",
+     "options": [
+      "can't have failed",
+      "mustn't fail",
+      "shouldn't failed"
+     ],
+     "answer": 0,
+     "ru": "Не может быть, чтобы он провалил экзамен. Он так усердно учился!",
+     "explain": "Уверен, что не было: can't have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm not sure, but she ___ my message.",
+     "options": [
+      "might not have seen",
+      "might not saw",
+      "might have not see"
+     ],
+     "answer": 0,
+     "ru": "Не уверен, но, возможно, она не видела моё сообщение.",
+     "explain": "Возможно, не было: might not have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ by train, but we didn't.",
+     "options": [
+      "could have gone",
+      "could has gone",
+      "could gone"
+     ],
+     "answer": 0,
+     "ru": "Мы могли бы поехать на поезде, но не поехали.",
+     "explain": "Могли бы, но не сделали: could have + V3."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ so much cake. Now I feel sick.",
+     "options": [
+      "shouldn't have eaten",
+      "shouldn't eat",
+      "mustn't have eaten"
+     ],
+     "answer": 0,
+     "ru": "Зря я съел столько торта. Теперь мне плохо.",
+     "explain": "Сожаление: shouldn't have + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "You should told me earlier.",
+     "accepted": [
+      "You should have told me earlier."
+     ],
+     "ru": "Тебе надо было сказать мне раньше.",
+     "explain": "После should — have + V3."
+    },
+    {
+     "type": "fix",
+     "wrong": "He must have to forget his phone.",
+     "accepted": [
+      "He must have forgotten his phone."
+     ],
+     "ru": "Он, наверное, забыл телефон.",
+     "explain": "Уверенная догадка о прошлом: must have и третья форма forgotten."
+    },
+    {
+     "type": "fix",
+     "wrong": "She can't be at the party yesterday.",
+     "accepted": [
+      "She can't have been at the party yesterday."
+     ],
+     "ru": "Её не могло быть вчера на вечеринке.",
+     "explain": "О прошлом: can't have been."
+    },
+    {
+     "type": "fix",
+     "wrong": "We could to take a taxi, but we walked.",
+     "accepted": [
+      "We could have taken a taxi, but we walked."
+     ],
+     "ru": "Мы могли бы взять такси, но пошли пешком.",
+     "explain": "Could have taken, без to."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.used-to-be-used-to",
+   "title": {
+    "en": "used to vs be used to vs get used to",
+    "ru": "used to, be used to, get used to"
+   },
+   "summary": "Три похожие конструкции: used to (раньше), be used to (привык), get used to (привыкаю).",
+   "explanation": [
+    "Used to + глагол — привычка или состояние в прошлом, которого больше нет: I used to live in a small town. Отрицание и вопрос: didn't use to, Did you use to...?",
+    "Be used to + -ing или существительное — «привык, для меня привычно»: I'm used to getting up early. He isn't used to the cold. После to идёт -ing, потому что это предлог.",
+    "Get used to + -ing — процесс привыкания: It took me a month to get used to my new job. Можно в любом времени: I'm getting used to it, I got used to it.",
+    "Главная ошибка: путают used to + глагол и be used to + -ing. Проверь: если после to можно поставить «этому», нужен -ing."
+   ],
+   "table": {
+    "columns": [
+     "Конструкция",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "used to + V",
+      "раньше (теперь нет)",
+      "I used to smoke."
+     ],
+     [
+      "didn't use to + V",
+      "раньше не",
+      "She didn't use to like coffee."
+     ],
+     [
+      "be used to + -ing",
+      "привык",
+      "I'm used to getting up early."
+     ],
+     [
+      "be not used to + -ing",
+      "не привык",
+      "He isn't used to the cold."
+     ],
+     [
+      "get used to + -ing",
+      "привыкаю / привык",
+      "We're getting used to the noise."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I used to live in a small town.",
+     "ru": "Раньше я жил в маленьком городе."
+    },
+    {
+     "en": "She didn't use to like coffee.",
+     "ru": "Раньше она не любила кофе."
+    },
+    {
+     "en": "Did you use to play soccer?",
+     "ru": "Ты раньше играл в футбол?"
+    },
+    {
+     "en": "I'm used to getting up early.",
+     "ru": "Я привык рано вставать."
+    },
+    {
+     "en": "He isn't used to the cold weather.",
+     "ru": "Он не привык к холодной погоде."
+    },
+    {
+     "en": "It took me a month to get used to my new job.",
+     "ru": "Мне понадобился месяц, чтобы привыкнуть к новой работе."
+    },
+    {
+     "en": "We're getting used to the noise.",
+     "ru": "Мы привыкаем к шуму."
+    },
+    {
+     "en": "They got used to living in a big city.",
+     "ru": "Они привыкли жить в большом городе."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I'm used to get up early.",
+     "right": "I'm used to getting up early.",
+     "note": "После be used to идёт -ing, потому что to здесь предлог."
+    },
+    {
+     "wrong": "I used to going to school by bus.",
+     "right": "I used to go to school by bus.",
+     "note": "Used to (раньше) + обычный глагол без -ing."
+    },
+    {
+     "wrong": "She didn't used to like fish.",
+     "right": "She didn't use to like fish.",
+     "note": "После didn't глагол в начальной форме: use, а не used."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "When I was a kid, I ___ play outside every day.",
+     "options": [
+      "used to",
+      "was used to",
+      "got used to"
+     ],
+     "answer": 0,
+     "ru": "Когда я был ребёнком, я каждый день играл на улице.",
+     "explain": "Привычка в прошлом: used to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm used to ___ up early.",
+     "options": [
+      "get",
+      "getting",
+      "got"
+     ],
+     "answer": 1,
+     "ru": "Я привык рано вставать.",
+     "explain": "Привык делать что-то — be used to и глагол с -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "It's hard to get used to ___ on the left side.",
+     "options": [
+      "drive",
+      "driving",
+      "drove"
+     ],
+     "answer": 1,
+     "ru": "Трудно привыкнуть ездить по левой стороне.",
+     "explain": "Привыкнуть делать что-то — get used to и глагол с -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "He didn't ___ like vegetables, but now he does.",
+     "options": [
+      "used to",
+      "use to",
+      "is used to"
+     ],
+     "answer": 1,
+     "ru": "Раньше он не любил овощи, но теперь любит.",
+     "explain": "После didn't — use to."
+    },
+    {
+     "type": "choose",
+     "prompt": "My new shoes hurt, but I'm slowly ___ them.",
+     "options": [
+      "getting used to",
+      "used to",
+      "using to"
+     ],
+     "answer": 0,
+     "ru": "Новые туфли жмут, но я постепенно привыкаю.",
+     "explain": "Процесс привыкания: get used to."
+    },
+    {
+     "type": "choose",
+     "prompt": "Did you ___ live here?",
+     "options": [
+      "use to",
+      "used to",
+      "get used to"
+     ],
+     "answer": 0,
+     "ru": "Ты раньше жил здесь?",
+     "explain": "В вопросе после did — use to."
+    },
+    {
+     "type": "fix",
+     "wrong": "I used to getting up late.",
+     "accepted": [
+      "I used to get up late.",
+      "I'm used to getting up late.",
+      "I am used to getting up late."
+     ],
+     "ru": "Раньше я поздно вставал.",
+     "explain": "Раньше делал — used to и глагол; привык делать — be used to и -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "She is not used to live alone.",
+     "accepted": [
+      "She is not used to living alone.",
+      "She isn't used to living alone."
+     ],
+     "ru": "Она не привыкла жить одна.",
+     "explain": "После be used to — -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "She didn't used to like tea.",
+     "accepted": [
+      "She didn't use to like tea."
+     ],
+     "ru": "Раньше она не любила чай.",
+     "explain": "После didn't глагол стоит в начальной форме: use to."
+    },
+    {
+     "type": "fix",
+     "wrong": "It took a week to get use to the new phone.",
+     "accepted": [
+      "It took a week to get used to the new phone."
+     ],
+     "ru": "Чтобы привыкнуть к новому телефону, понадобилась неделя.",
+     "explain": "Конструкция get used to — с буквой d."
+    }
+   ]
+  }
+ ]
+}

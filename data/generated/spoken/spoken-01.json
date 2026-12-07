@@ -1,0 +1,800 @@
+{
+ "batch": 1,
+ "items": [
+  {
+   "id": "w.two",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "два",
+     "hint": "число 2"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "two days",
+     "ru": "два дня"
+    },
+    {
+     "en": "two of us",
+     "ru": "нас двое"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 72923,
+     "ru_id": 613248
+    },
+    {
+     "en_id": 72855,
+     "ru_id": 7956430
+    }
+   ]
+  },
+  {
+   "id": "w.three",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "три",
+     "hint": "число 3"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "three times",
+     "ru": "три раза"
+    },
+    {
+     "en": "three years old",
+     "ru": "три года"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 392149,
+     "ru_id": 6572008
+    },
+    {
+     "en_id": 508771,
+     "ru_id": 9139644
+    }
+   ]
+  },
+  {
+   "id": "w.five",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "пять",
+     "hint": "число 5"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "five minutes",
+     "ru": "пять минут"
+    },
+    {
+     "en": "at five o'clock",
+     "ru": "в пять часов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 261113,
+     "ru_id": 8412123
+    },
+    {
+     "en_id": 309076,
+     "ru_id": 5200617
+    }
+   ]
+  },
+  {
+   "id": "w.four",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "четыре",
+     "hint": "число 4"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "four people",
+     "ru": "четыре человека"
+    },
+    {
+     "en": "four seasons",
+     "ru": "четыре времени года"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 250572,
+     "ru_id": 379963
+    },
+    {
+     "en_id": 1049317,
+     "ru_id": 3591826
+    }
+   ]
+  },
+  {
+   "id": "w.hundred",
+   "pos": [
+    "number",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сто",
+     "hint": "число 100"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a hundred dollars",
+     "ru": "сто долларов"
+    },
+    {
+     "en": "hundreds of people",
+     "ru": "сотни людей"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2539599,
+     "ru_id": 4070343
+    },
+    {
+     "en_id": 2038136,
+     "ru_id": 4787066
+    }
+   ]
+  },
+  {
+   "id": "w.six",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "шесть",
+     "hint": "число 6"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "six months",
+     "ru": "шесть месяцев"
+    },
+    {
+     "en": "at six",
+     "ru": "в шесть"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 476418,
+     "ru_id": 8070012
+    },
+    {
+     "en_id": 1442196,
+     "ru_id": 8007617
+    }
+   ]
+  },
+  {
+   "id": "w.twenty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "двадцать",
+     "hint": "число 20"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "twenty minutes",
+     "ru": "двадцать минут"
+    },
+    {
+     "en": "twenty dollars",
+     "ru": "двадцать долларов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5442668,
+     "ru_id": 4588084
+    },
+    {
+     "en_id": 10019218,
+     "ru_id": 6807672
+    }
+   ]
+  },
+  {
+   "id": "w.thousand",
+   "pos": [
+    "number",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тысяча",
+     "hint": "число 1000"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a thousand dollars",
+     "ru": "тысяча долларов"
+    },
+    {
+     "en": "thousands of people",
+     "ru": "тысячи людей"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3378254,
+     "ru_id": 4171943
+    },
+    {
+     "en_id": 9028531,
+     "ru_id": 9034592
+    }
+   ]
+  },
+  {
+   "id": "w.eight",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "восемь",
+     "hint": "число 8"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "eight hours",
+     "ru": "восемь часов"
+    },
+    {
+     "en": "at eight",
+     "ru": "в восемь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8229972,
+     "ru_id": 10455098
+    },
+    {
+     "en_id": 13925029,
+     "ru_id": 13941998
+    }
+   ]
+  },
+  {
+   "id": "w.ten",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "десять",
+     "hint": "число 10"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "ten minutes",
+     "ru": "десять минут"
+    },
+    {
+     "en": "ten years",
+     "ru": "десять лет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 253463,
+     "ru_id": 7948990
+    },
+    {
+     "en_id": 311084,
+     "ru_id": 7749504
+    }
+   ]
+  },
+  {
+   "id": "w.nine",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "девять",
+     "hint": "число 9"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "nine o'clock",
+     "ru": "девять часов"
+    },
+    {
+     "en": "nine to five",
+     "ru": "с девяти до пяти"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3371046,
+     "ru_id": 782727
+    },
+    {
+     "en_id": 14065625,
+     "ru_id": 14066094
+    }
+   ]
+  },
+  {
+   "id": "w.thirty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "тридцать",
+     "hint": "число 30"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "thirty minutes",
+     "ru": "тридцать минут"
+    },
+    {
+     "en": "thirty years old",
+     "ru": "тридцать лет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5620493,
+     "ru_id": 5621050
+    },
+    {
+     "en_id": 6812493,
+     "ru_id": 6814081
+    }
+   ]
+  },
+  {
+   "id": "w.seven",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "семь",
+     "hint": "число 7"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "seven days",
+     "ru": "семь дней"
+    },
+    {
+     "en": "at seven",
+     "ru": "в семь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 27727,
+     "ru_id": 1674698
+    },
+    {
+     "en_id": 1515584,
+     "ru_id": 4689702
+    }
+   ]
+  },
+  {
+   "id": "w.fifty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "пятьдесят",
+     "hint": "число 50"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fifty dollars",
+     "ru": "пятьдесят долларов"
+    },
+    {
+     "en": "fifty years",
+     "ru": "пятьдесят лет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 247486,
+     "ru_id": 2243983
+    },
+    {
+     "en_id": 2909490,
+     "ru_id": 3491901
+    }
+   ]
+  },
+  {
+   "id": "w.forty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "сорок",
+     "hint": "число 40"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "forty minutes",
+     "ru": "сорок минут"
+    },
+    {
+     "en": "forty people",
+     "ru": "сорок человек"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 10717092,
+     "ru_id": 10717145
+    },
+    {
+     "en_id": 5109400,
+     "ru_id": 5106839
+    }
+   ]
+  },
+  {
+   "id": "w.nineteen",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "девятнадцать",
+     "hint": "число 19"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "nineteen years old",
+     "ru": "девятнадцать лет"
+    },
+    {
+     "en": "nineteen people",
+     "ru": "девятнадцать человек"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2157394,
+     "ru_id": 1794700
+    },
+    {
+     "en": "There are nineteen students in our class.",
+     "ru": "В нашем классе девятнадцать учеников."
+    }
+   ]
+  },
+  {
+   "id": "w.sixty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "шестьдесят",
+     "hint": "число 60"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "sixty minutes",
+     "ru": "шестьдесят минут"
+    },
+    {
+     "en": "sixty seconds",
+     "ru": "шестьдесят секунд"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8910532,
+     "ru_id": 8039596
+    },
+    {
+     "en": "There are sixty minutes in an hour.",
+     "ru": "В часе шестьдесят минут."
+    }
+   ]
+  },
+  {
+   "id": "w.fifteen",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "пятнадцать",
+     "hint": "число 15"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fifteen minutes",
+     "ru": "пятнадцать минут"
+    },
+    {
+     "en": "fifteen years old",
+     "ru": "пятнадцать лет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11028561,
+     "ru_id": 11219850
+    },
+    {
+     "en_id": 2799984,
+     "ru_id": 4750798
+    }
+   ]
+  },
+  {
+   "id": "w.twelve",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "двенадцать",
+     "hint": "число 12"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "twelve months",
+     "ru": "двенадцать месяцев"
+    },
+    {
+     "en": "twelve o'clock",
+     "ru": "двенадцать часов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 372062,
+     "ru_id": 1065771
+    },
+    {
+     "en_id": 5345325,
+     "ru_id": 7157963
+    }
+   ]
+  },
+  {
+   "id": "w.eighty",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "восемьдесят",
+     "hint": "число 80"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "eighty percent",
+     "ru": "восемьдесят процентов"
+    },
+    {
+     "en": "eighty years old",
+     "ru": "восемьдесят лет"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 6573337,
+     "ru_id": 6573342
+    },
+    {
+     "en_id": 1289804,
+     "ru_id": 1682819
+    }
+   ]
+  },
+  {
+   "id": "w.eleven",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "одиннадцать",
+     "hint": "число 11"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "eleven o'clock",
+     "ru": "одиннадцать часов"
+    },
+    {
+     "en": "eleven people",
+     "ru": "одиннадцать человек"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The store opens at eleven.",
+     "ru": "Магазин открывается в одиннадцать."
+    },
+    {
+     "en_id": 252626,
+     "ru_id": 2056669
+    }
+   ]
+  },
+  {
+   "id": "w.ninety",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "девяносто",
+     "hint": "число 90"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "ninety minutes",
+     "ru": "девяносто минут"
+    },
+    {
+     "en": "ninety percent",
+     "ru": "девяносто процентов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8758589,
+     "ru_id": 6600795
+    },
+    {
+     "en_id": 300430,
+     "ru_id": 13265718
+    }
+   ]
+  },
+  {
+   "id": "w.seventy",
+   "pos": [
+    "number"
+   ],
+   "meanings": [
+    {
+     "ru": "семьдесят",
+     "hint": "число 70"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "seventy years",
+     "ru": "семьдесят лет"
+    },
+    {
+     "en": "seventy dollars",
+     "ru": "семьдесят долларов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8281468,
+     "ru_id": 8231495
+    },
+    {
+     "en_id": 11330585,
+     "ru_id": 11330577
+    }
+   ]
+  },
+  {
+   "id": "w.million",
+   "pos": [
+    "number",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "миллион",
+     "hint": "число 1000000"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a million dollars",
+     "ru": "миллион долларов"
+    },
+    {
+     "en": "millions of people",
+     "ru": "миллионы людей"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 807340,
+     "ru_id": 956184
+    },
+    {
+     "en_id": 2359607,
+     "ru_id": 9549481
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1210 @@
+{
+ "part": "a1-2",
+ "stories": [
+  {
+   "id": "s.a1.frequency",
+   "title": {
+    "en": "Tom's Day",
+    "ru": "День Тома"
+   },
+   "kind": "story",
+   "names": [
+    "Tom",
+    "English"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Tom is a young student.",
+      "ru": "Том молодой студент."
+     },
+     {
+      "en": "He always gets up at six.",
+      "ru": "Он всегда встаёт в шесть."
+     },
+     {
+      "en": "His school is not far, so he never takes a car.",
+      "ru": "Его школа недалеко, поэтому он никогда не ездит на машине."
+     },
+     {
+      "en": "He often walks, and it takes one hour.",
+      "ru": "Он часто ходит пешком, и это занимает час."
+     }
+    ],
+    [
+     {
+      "en": "At school, he learns English with his class.",
+      "ru": "В школе он учит английский вместе с классом."
+     },
+     {
+      "en": "He always tries to understand every word.",
+      "ru": "Он всегда старается понять каждое слово."
+     },
+     {
+      "en": "Sometimes it is hard, but he never stops.",
+      "ru": "Иногда это трудно, но он никогда не сдаётся."
+     },
+     {
+      "en": "Tom hopes to be a teacher.",
+      "ru": "Том надеется стать учителем."
+     }
+    ],
+    [
+     {
+      "en": "Today he wants to buy a book.",
+      "ru": "Сегодня он хочет купить книгу."
+     },
+     {
+      "en": "He spends all his money in the shop.",
+      "ru": "Он тратит в магазине все свои деньги."
+     },
+     {
+      "en": "The woman says, \"Thank you!\"",
+      "ru": "Женщина говорит: «Спасибо!»"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "teacher",
+     "ru": "учитель"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "When does Tom get up?",
+      "ru": "Когда Том встаёт?"
+     },
+     "options": [
+      "At six",
+      "At seven",
+      "At eight"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How does Tom go to school?",
+      "ru": "Как Том ходит в школу?"
+     },
+     "options": [
+      "By car",
+      "On foot",
+      "By train"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Tom want to be?",
+      "ru": "Кем Том хочет стать?"
+     },
+     "options": [
+      "A doctor",
+      "A driver",
+      "A teacher"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What does Tom buy today?",
+      "ru": "Что Том покупает сегодня?"
+     },
+     "options": [
+      "A book",
+      "A phone",
+      "A car"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.a1.can",
+   "title": {
+    "en": "Hi from the City",
+    "ru": "Привет из большого города"
+   },
+   "kind": "message",
+   "names": [
+    "Nina",
+    "English"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Mom!",
+      "ru": "Привет, мам!"
+     },
+     {
+      "en": "I am in a new city, and it is quite big.",
+      "ru": "Я в новом городе, и он довольно большой."
+     }
+    ],
+    [
+     {
+      "en": "I can speak English with my friends, but I can't understand every word.",
+      "ru": "Я могу говорить с друзьями по-английски, но понимаю не каждое слово."
+     },
+     {
+      "en": "I can take the train to work, and it is often on time.",
+      "ru": "Я могу ездить на работу на поезде, и он часто приходит вовремя."
+     },
+     {
+      "en": "I can't drive here, but that is okay.",
+      "ru": "Водить машину здесь я не могу, но это нормально."
+     }
+    ],
+    [
+     {
+      "en": "At night, the view from my room is great.",
+      "ru": "Ночью вид из моей комнаты просто замечательный."
+     },
+     {
+      "en": "Actually, I have enough friends already.",
+      "ru": "Вообще-то, друзей у меня уже достаточно."
+     },
+     {
+      "en": "We can talk together every week.",
+      "ru": "Мы можем болтать вместе каждую неделю."
+     },
+     {
+      "en": "Can you call me on Sunday?",
+      "ru": "Ты можешь позвонить мне в воскресенье?"
+     },
+     {
+      "en": "Love, Nina.",
+      "ru": "Целую, Нина."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "quite",
+     "ru": "довольно"
+    },
+    {
+     "word": "view",
+     "ru": "вид"
+    },
+    {
+     "word": "enough",
+     "ru": "достаточно"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where is Nina?",
+      "ru": "Где Нина?"
+     },
+     "options": [
+      "In a small town",
+      "In a new city",
+      "At her mom's house"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How does Nina go to work?",
+      "ru": "Как Нина ездит на работу?"
+     },
+     "options": [
+      "By car",
+      "On foot",
+      "By train"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What can't Nina do here?",
+      "ru": "Чего Нина не может делать там?"
+     },
+     "options": [
+      "Speak English",
+      "Drive",
+      "Call her mom"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Nina ask her mom?",
+      "ru": "О чём Нина просит маму?"
+     },
+     "options": [
+      "To visit her",
+      "To send money",
+      "To call on Sunday"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a1.imperatives",
+   "title": {
+    "en": "The Party Plan",
+    "ru": "План для вечеринки"
+   },
+   "kind": "story",
+   "names": [
+    "Sam"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Sam's parents have a party today.",
+      "ru": "У родителей Сэма сегодня вечеринка."
+     },
+     {
+      "en": "His mom is already at work in the house.",
+      "ru": "Его мама уже занята делами по дому."
+     },
+     {
+      "en": "She says, \"Sam, help me, please!\"",
+      "ru": "Она говорит: «Сэм, помоги мне, пожалуйста!»"
+     },
+     {
+      "en": "\"Put the food on the table.\"",
+      "ru": "Поставь еду на стол."
+     }
+    ],
+    [
+     {
+      "en": "\"Don't lose my phone, and don't fall down!\"",
+      "ru": "Не потеряй мой телефон и не упади!"
+     },
+     {
+      "en": "\"Stand by the door and say hello to the people.\"",
+      "ru": "Встань у двери и поздоровайся с гостями."
+     },
+     {
+      "en": "\"Bring some water to the room.\"",
+      "ru": "Принеси воды в комнату."
+     },
+     {
+      "en": "\"Take care, and don't run!\"",
+      "ru": "Будь осторожен и не бегай!"
+     }
+    ],
+    [
+     {
+      "en": "The party is almost ready.",
+      "ru": "Вечеринка почти готова."
+     },
+     {
+      "en": "Sam likes the plan, and he is not afraid.",
+      "ru": "Сэму нравится план, и он ничего не боится."
+     },
+     {
+      "en": "\"Call me if you need anything,\" he says to his dad.",
+      "ru": "Он говорит отцу: «Позови меня, если тебе что-нибудь понадобится»."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "ready",
+     "ru": "готовый"
+    },
+    {
+     "word": "afraid",
+     "ru": "бояться"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Who has a party today?",
+      "ru": "У кого сегодня вечеринка?"
+     },
+     "options": [
+      "Sam's parents",
+      "Sam's teacher",
+      "Sam's friends"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where must Sam put the food?",
+      "ru": "Куда Сэм должен поставить еду?"
+     },
+     "options": [
+      "In the car",
+      "On the table",
+      "By the door"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Where must Sam stand?",
+      "ru": "Где должен стоять Сэм?"
+     },
+     "options": [
+      "In the room",
+      "By the table",
+      "By the door"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What must Sam bring to the room?",
+      "ru": "Что Сэм должен принести в комнату?"
+     },
+     "options": [
+      "Water",
+      "A phone",
+      "A book"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.a1.prepositions-place",
+   "title": {
+    "en": "Where Is My Phone",
+    "ru": "Где мой телефон"
+   },
+   "kind": "dialogue",
+   "names": [
+    "Ben",
+    "Lisa"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Ben",
+      "en": "Where is my phone?",
+      "ru": "Где мой телефон?"
+     },
+     {
+      "speaker": "Ben",
+      "en": "It is not on the table.",
+      "ru": "Его нет на столе."
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Is it in your room, Ben?",
+      "ru": "Он в твоей комнате, Бен?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "No, there is nothing in my room.",
+      "ru": "Нет, в моей комнате ничего нет."
+     },
+     {
+      "speaker": "Ben",
+      "en": "It is not under the table, and it is not next to the door.",
+      "ru": "Он не под столом и не рядом с дверью."
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Remember, we were in the car today.",
+      "ru": "Вспомни, мы же сегодня были в машине."
+     },
+     {
+      "speaker": "Lisa",
+      "en": "It is probably there, under the book.",
+      "ru": "Он, наверное, там, под книгой."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "Here it is!",
+      "ru": "Вот он!"
+     },
+     {
+      "speaker": "Ben",
+      "en": "It is between the book and the door.",
+      "ru": "Он между книгой и дверью."
+     },
+     {
+      "speaker": "Ben",
+      "en": "Thanks, Lisa! I need it at the office soon.",
+      "ru": "Спасибо, Лиза! Он скоро понадобится мне в офисе."
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "No problem.",
+      "ru": "Не за что."
+     },
+     {
+      "speaker": "Lisa",
+      "en": "Please look in the car first next time!",
+      "ru": "В следующий раз сначала посмотри в машине!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "probably",
+     "ru": "наверное"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What is Ben looking for?",
+      "ru": "Что ищет Бен?"
+     },
+     "options": [
+      "His book",
+      "His phone",
+      "His car"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Is the phone in his room?",
+      "ru": "Телефон в его комнате?"
+     },
+     "options": [
+      "Yes, it is",
+      "No, it is on the table",
+      "No, it is not"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Where is the phone?",
+      "ru": "Где телефон?"
+     },
+     "options": [
+      "Under the table",
+      "In the car",
+      "Next to the door"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.prepositions-time",
+   "title": {
+    "en": "My English Class",
+    "ru": "Мой урок английского"
+   },
+   "kind": "story",
+   "names": [
+    "Maria",
+    "English"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "My name is Maria, and I study English.",
+      "ru": "Меня зовут Мария, и я изучаю английский."
+     },
+     {
+      "en": "My class starts at nine on Monday and Friday.",
+      "ru": "Мой урок начинается в девять утра в понедельник и пятницу."
+     },
+     {
+      "en": "I always sit at the top, near the door.",
+      "ru": "Я всегда сижу наверху, у двери."
+     }
+    ],
+    [
+     {
+      "en": "We have a break at ten for half an hour.",
+      "ru": "В десять у нас перерыв на полчаса."
+     },
+     {
+      "en": "I eat food and talk with my friends.",
+      "ru": "Я ем и болтаю с друзьями."
+     },
+     {
+      "en": "A year ago, I could not answer one question.",
+      "ru": "Год назад я не могла ответить ни на один вопрос."
+     }
+    ],
+    [
+     {
+      "en": "Now I can write a letter in English.",
+      "ru": "Теперь я могу написать письмо по-английски."
+     },
+     {
+      "en": "In the future, I want to work in a hotel.",
+      "ru": "В будущем я хочу работать в отеле."
+     },
+     {
+      "en": "The language is not easy, but I like it.",
+      "ru": "Язык нелёгкий, но он мне нравится."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "hotel",
+     "ru": "отель"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "When does Maria's class start?",
+      "ru": "Когда начинается урок Марии?"
+     },
+     "options": [
+      "At nine",
+      "At ten",
+      "At noon"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How long is the break?",
+      "ru": "Как долго длится перерыв?"
+     },
+     "options": [
+      "One hour",
+      "Ten minutes",
+      "Half an hour"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What can Maria do now?",
+      "ru": "Что Мария умеет делать сейчас?"
+     },
+     "options": [
+      "Write a letter in English",
+      "Drive a car",
+      "Work in a hotel"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where does she want to work?",
+      "ru": "Где она хочет работать?"
+     },
+     "options": [
+      "In a school",
+      "In a shop",
+      "In a hotel"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a1.question-words",
+   "title": {
+    "en": "A Note for Sara",
+    "ru": "Записка для Сары"
+   },
+   "kind": "message",
+   "names": [
+    "Sara",
+    "Jake"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Sara!",
+      "ru": "Привет, Сара!"
+     },
+     {
+      "en": "Where are you?",
+      "ru": "Где ты?"
+     },
+     {
+      "en": "We are near the school, across from your house.",
+      "ru": "Мы возле школы, напротив твоего дома."
+     }
+    ],
+    [
+     {
+      "en": "Who is coming to the game today?",
+      "ru": "Кто придёт сегодня на игру?"
+     },
+     {
+      "en": "Our team is almost full, and we need one more person.",
+      "ru": "Наша команда почти собрана, нам нужен ещё один человек."
+     },
+     {
+      "en": "What time can you come?",
+      "ru": "Во сколько ты можешь прийти?"
+     }
+    ],
+    [
+     {
+      "en": "Why are you late? Wait, I think I hear music!",
+      "ru": "Почему ты опаздываешь? Подожди, кажется, я слышу музыку!"
+     },
+     {
+      "en": "How is your day?",
+      "ru": "Как твой день?"
+     },
+     {
+      "en": "Here it is a good day, and the game is free.",
+      "ru": "У нас хороший день, а игра бесплатная."
+     },
+     {
+      "en": "See you soon, Jake.",
+      "ru": "До скорого, Джейк."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "across",
+     "ru": "напротив"
+    },
+    {
+     "word": "team",
+     "ru": "команда"
+    },
+    {
+     "word": "full",
+     "ru": "полный"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where are Jake and his friends?",
+      "ru": "Где Джейк и его друзья?"
+     },
+     "options": [
+      "At work",
+      "Near the school",
+      "In Sara's house"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does the team need?",
+      "ru": "Что нужно команде?"
+     },
+     "options": [
+      "One more person",
+      "A new game",
+      "Some water"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How much is the game?",
+      "ru": "Сколько стоит игра?"
+     },
+     "options": [
+      "Ten dollars",
+      "Five dollars",
+      "It is free"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a1.present-continuous",
+   "title": {
+    "en": "Saturday Morning",
+    "ru": "Субботнее утро"
+   },
+   "kind": "story",
+   "names": [
+    "Ana"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "It is Saturday morning.",
+      "ru": "Сейчас субботнее утро."
+     },
+     {
+      "en": "Ana is working in a small shop near the school.",
+      "ru": "Ана работает в маленьком магазине рядом со школой."
+     },
+     {
+      "en": "She is selling paper and books.",
+      "ru": "Она продаёт бумагу и книги."
+     }
+    ],
+    [
+     {
+      "en": "A man is looking at a computer.",
+      "ru": "Один мужчина смотрит на компьютер."
+     },
+     {
+      "en": "Someone is asking about a short film.",
+      "ru": "Кто-то спрашивает про короткий фильм."
+     },
+     {
+      "en": "Ana is helping the people with a big smile.",
+      "ru": "Ана помогает людям с широкой улыбкой."
+     }
+    ],
+    [
+     {
+      "en": "Her friends are waiting outside.",
+      "ru": "Её друзья ждут на улице."
+     },
+     {
+      "en": "Perhaps they are coming in!",
+      "ru": "Может быть, они заходят!"
+     },
+     {
+      "en": "Ana agrees to eat with them.",
+      "ru": "Ана соглашается поесть с ними."
+     },
+     {
+      "en": "She is closing the shop now.",
+      "ru": "Сейчас она закрывает магазин."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "perhaps",
+     "ru": "возможно"
+    },
+    {
+     "word": "agrees",
+     "ru": "соглашается"
+    },
+    {
+     "word": "paper",
+     "ru": "бумага"
+    },
+    {
+     "word": "smile",
+     "ru": "улыбка"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where does Ana work?",
+      "ru": "Где работает Ана?"
+     },
+     "options": [
+      "In a school",
+      "In a small shop",
+      "In a hotel"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What is Ana selling?",
+      "ru": "Что продаёт Ана?"
+     },
+     "options": [
+      "Food",
+      "Phones",
+      "Paper and books"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Who is waiting outside?",
+      "ru": "Кто ждёт на улице?"
+     },
+     "options": [
+      "Her friends",
+      "Her mom",
+      "A man"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What is Ana doing at the end?",
+      "ru": "Что Ана делает в конце?"
+     },
+     "options": [
+      "Selling a computer",
+      "Closing the shop",
+      "Watching a film"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.simple-vs-continuous",
+   "title": {
+    "en": "A Special Day",
+    "ru": "Особенный день"
+   },
+   "kind": "dialogue",
+   "names": [
+    "Kate",
+    "Paul"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Kate",
+      "en": "Hi Paul! What are you doing?",
+      "ru": "Привет, Пол! Что ты делаешь?"
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "I am cutting some food.",
+      "ru": "Я нарезаю еду."
+     },
+     {
+      "speaker": "Paul",
+      "en": "Today is a special day for my father.",
+      "ru": "Сегодня особенный день для моего отца."
+     }
+    ],
+    [
+     {
+      "speaker": "Kate",
+      "en": "Do you often make food at home?",
+      "ru": "Ты часто готовишь дома?"
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "Sometimes. I am not strong at it, so it is difficult.",
+      "ru": "Иногда. Я в этом не силён, так что это непросто."
+     },
+     {
+      "speaker": "Paul",
+      "en": "Maybe you can join us, Kate?",
+      "ru": "Может, присоединишься к нам, Кейт?"
+     }
+    ],
+    [
+     {
+      "speaker": "Kate",
+      "en": "Sure! What time?",
+      "ru": "Конечно! Во сколько?"
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "At seven, at the big table.",
+      "ru": "В семь, за большим столом."
+     },
+     {
+      "speaker": "Paul",
+      "en": "My girl is helping me now.",
+      "ru": "Моя дочка сейчас мне помогает."
+     }
+    ],
+    [
+     {
+      "speaker": "Kate",
+      "en": "Great, I am coming!",
+      "ru": "Отлично, я иду!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "cutting",
+     "ru": "нарезаю"
+    },
+    {
+     "word": "special",
+     "ru": "особенный"
+    },
+    {
+     "word": "join",
+     "ru": "присоединиться"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What is Paul doing now?",
+      "ru": "Что Пол делает сейчас?"
+     },
+     "options": [
+      "Cutting some food",
+      "Watching a film",
+      "Driving a car"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who is the day special for?",
+      "ru": "Для кого этот день особенный?"
+     },
+     "options": [
+      "His teacher",
+      "His father",
+      "His friend"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What time is the meal?",
+      "ru": "Во сколько еда?"
+     },
+     "options": [
+      "At six",
+      "At eight",
+      "At seven"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a1.some-any",
+   "title": {
+    "en": "At the Shop",
+    "ru": "В магазине"
+   },
+   "kind": "story",
+   "names": [
+    "Lena"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Lena wants some food for her family, but there isn't any milk at home.",
+      "ru": "Лена хочет купить еды для семьи, но дома нет молока."
+     },
+     {
+      "en": "There is some bread, and there is some water.",
+      "ru": "Есть немного хлеба и вода."
+     },
+     {
+      "en": "She goes to the shop.",
+      "ru": "Она идёт в магазин."
+     }
+    ],
+    [
+     {
+      "en": "A man is standing in front of the door.",
+      "ru": "Мужчина стоит перед дверью."
+     },
+     {
+      "en": "He is a teacher from her school, and he is a customer, too.",
+      "ru": "Это учитель из её школы, и он тоже покупатель."
+     },
+     {
+      "en": "Finally, Lena finds some milk.",
+      "ru": "Наконец Лена находит молоко."
+     }
+    ],
+    [
+     {
+      "en": "Do I have any money? she thinks.",
+      "ru": "«А деньги у меня есть?» — думает она."
+     },
+     {
+      "en": "Yes, there is some, and it is enough.",
+      "ru": "Да, немного есть, и этого хватает."
+     },
+     {
+      "en": "Lena buys it and goes home.",
+      "ru": "Лена покупает его и идёт домой."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "milk",
+     "ru": "молоко"
+    },
+    {
+     "word": "bread",
+     "ru": "хлеб"
+    },
+    {
+     "word": "customer",
+     "ru": "покупатель"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What does Lena not have at home?",
+      "ru": "Чего у Лены нет дома?"
+     },
+     "options": [
+      "Bread",
+      "Water",
+      "Milk"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Who is the man at the shop?",
+      "ru": "Кто этот мужчина в магазине?"
+     },
+     "options": [
+      "A teacher from her school",
+      "Her father",
+      "A worker"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What does Lena buy?",
+      "ru": "Что покупает Лена?"
+     },
+     "options": [
+      "Bread",
+      "Milk",
+      "Water"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.level",
+   "title": {
+    "en": "A Good Sunday",
+    "ru": "Хорошее воскресенье"
+   },
+   "kind": "story",
+   "names": [
+    "Alex",
+    "Emma"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Alex lives in a small house in the city.",
+      "ru": "Алекс живёт в маленьком доме в городе."
+     },
+     {
+      "en": "There is a big door next to his room.",
+      "ru": "Рядом с его комнатой есть большая дверь."
+     },
+     {
+      "en": "He often gets up at seven, but today is Sunday.",
+      "ru": "Он часто встаёт в семь, но сегодня воскресенье."
+     }
+    ],
+    [
+     {
+      "en": "Today he is making food for his sister Emma.",
+      "ru": "Сегодня он готовит еду для сестры Эммы."
+     },
+     {
+      "en": "Open the door, Emma!",
+      "ru": "Открой дверь, Эмма!"
+     },
+     {
+      "en": "Come in and sit at the table.",
+      "ru": "Заходи и садись за стол."
+     }
+    ],
+    [
+     {
+      "en": "After the food, they walk to the park.",
+      "ru": "После еды они идут в парк."
+     },
+     {
+      "en": "Emma never plays games, but she can run a lot.",
+      "ru": "Эмма никогда не играет в игры, но может долго бегать."
+     },
+     {
+      "en": "They are very glad, and it is a good day.",
+      "ru": "Они очень рады, и это хороший день."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "sister",
+     "ru": "сестра"
+    },
+    {
+     "word": "park",
+     "ru": "парк"
+    },
+    {
+     "word": "glad",
+     "ru": "рад"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where does Alex live?",
+      "ru": "Где живёт Алекс?"
+     },
+     "options": [
+      "In a big house",
+      "In a small house",
+      "In a hotel"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Who is Emma?",
+      "ru": "Кто такая Эмма?"
+     },
+     "options": [
+      "His mother",
+      "His friend",
+      "His sister"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What can Emma do?",
+      "ru": "Что умеет Эмма?"
+     },
+     "options": [
+      "Run a lot",
+      "Cook food",
+      "Drive a car"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where do they go after the food?",
+      "ru": "Куда они идут после еды?"
+     },
+     "options": [
+      "To school",
+      "To the park",
+      "To a shop"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1669 @@
+{
+ "category": "standard",
+ "items": [
+  {
+   "lemma": "I'm",
+   "full": [
+    "I am"
+   ],
+   "meanings": [
+    {
+     "ru": "я (есть), я — …",
+     "hint": "I'm tired = я устал"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это I am. В английском глагол нужен всегда: не «I tired», а I'm tired. На письме и в речи обычное слово.",
+   "examples": [
+    {
+     "en": "I'm from Chicago.",
+     "ru": "Я из Чикаго."
+    },
+    {
+     "en": "I'm very hungry now.",
+     "ru": "Сейчас я очень голоден."
+    }
+   ]
+  },
+  {
+   "lemma": "you're",
+   "full": [
+    "you are"
+   ],
+   "meanings": [
+    {
+     "ru": "ты (есть), вы (есть)",
+     "hint": "you're late = ты опоздал"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это you are. Не путай с your («твой»): you're happy, но your phone.",
+   "examples": [
+    {
+     "en": "You're my best friend.",
+     "ru": "Ты мой лучший друг."
+    },
+    {
+     "en": "You're right about that.",
+     "ru": "Ты прав насчёт этого."
+    }
+   ]
+  },
+  {
+   "lemma": "he's",
+   "full": [
+    "he is",
+    "he has"
+   ],
+   "meanings": [
+    {
+     "ru": "он (есть); у него (есть)",
+     "hint": "he's got = у него есть"
+    }
+   ],
+   "register": "neutral",
+   "note": "Может быть he is или he has. Перед причастием это обычно has: he's gone = he has gone. Перед he's got тоже has.",
+   "examples": [
+    {
+     "en": "He's happy today.",
+     "ru": "Сегодня он счастлив."
+    },
+    {
+     "en": "He's got a new car.",
+     "ru": "У него новая машина."
+    }
+   ]
+  },
+  {
+   "lemma": "she's",
+   "full": [
+    "she is",
+    "she has"
+   ],
+   "meanings": [
+    {
+     "ru": "она (есть); у неё (есть)",
+     "hint": "she's got = у неё есть"
+    }
+   ],
+   "register": "neutral",
+   "note": "Может быть she is или she has. Смотри на слово после: she's tired (is), she's finished (has).",
+   "examples": [
+    {
+     "en": "She's at work now.",
+     "ru": "Сейчас она на работе."
+    },
+    {
+     "en": "She's lost her keys.",
+     "ru": "Она потеряла ключи."
+    }
+   ]
+  },
+  {
+   "lemma": "it's",
+   "full": [
+    "it is",
+    "it has"
+   ],
+   "meanings": [
+    {
+     "ru": "это (есть); оно уже …",
+     "hint": "it's raining = идёт дождь"
+    }
+   ],
+   "register": "neutral",
+   "note": "Может быть it is или it has: it's cold (is), it's been a long day (has). Не путай с its — «его, её».",
+   "examples": [
+    {
+     "en": "It's a nice day.",
+     "ru": "Хороший день."
+    },
+    {
+     "en": "It's been a long week.",
+     "ru": "Это была долгая неделя."
+    }
+   ]
+  },
+  {
+   "lemma": "we're",
+   "full": [
+    "we are"
+   ],
+   "meanings": [
+    {
+     "ru": "мы (есть)",
+     "hint": "we're ready = мы готовы"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это we are. Не путай по звучанию с were («были»).",
+   "examples": [
+    {
+     "en": "We're late for class.",
+     "ru": "Мы опаздываем на занятие."
+    },
+    {
+     "en": "We're good friends.",
+     "ru": "Мы хорошие друзья."
+    }
+   ]
+  },
+  {
+   "lemma": "they're",
+   "full": [
+    "they are"
+   ],
+   "meanings": [
+    {
+     "ru": "они (есть)",
+     "hint": "they're here = они здесь"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это they are. Не путай с their («их») и there («там»): они звучат одинаково.",
+   "examples": [
+    {
+     "en": "They're at the store.",
+     "ru": "Они в магазине."
+    },
+    {
+     "en": "They're very kind people.",
+     "ru": "Они очень добрые люди."
+    }
+   ]
+  },
+  {
+   "lemma": "don't",
+   "full": [
+    "do not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (делаю, делаешь …)",
+     "hint": "I don't know = я не знаю"
+    }
+   ],
+   "register": "neutral",
+   "note": "Отрицание для I, you, we, they в Present Simple. После don't глагол без -s: I don't like it.",
+   "examples": [
+    {
+     "en": "I don't like coffee.",
+     "ru": "Я не люблю кофе."
+    },
+    {
+     "en": "They don't live here.",
+     "ru": "Они здесь не живут."
+    }
+   ]
+  },
+  {
+   "lemma": "doesn't",
+   "full": [
+    "does not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (делает)",
+     "hint": "she doesn't = она не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Для he, she, it. После doesn't глагол без -s: he doesn't work, а не «he doesn't works».",
+   "examples": [
+    {
+     "en": "He doesn't speak French.",
+     "ru": "Он не говорит по-французски."
+    },
+    {
+     "en": "It doesn't matter.",
+     "ru": "Это не важно."
+    }
+   ]
+  },
+  {
+   "lemma": "didn't",
+   "full": [
+    "did not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (сделал)",
+     "hint": "I didn't go = я не ходил"
+    }
+   ],
+   "register": "neutral",
+   "note": "Отрицание в Past Simple. После didn't глагол в начальной форме: I didn't see him, а не «didn't saw».",
+   "examples": [
+    {
+     "en": "I didn't sleep well.",
+     "ru": "Я плохо спал."
+    },
+    {
+     "en": "She didn't call me.",
+     "ru": "Она мне не позвонила."
+    }
+   ]
+  },
+  {
+   "lemma": "isn't",
+   "full": [
+    "is not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (есть), нет",
+     "hint": "it isn't = это не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Отрицание для he, she, it: he isn't home.",
+   "examples": [
+    {
+     "en": "It isn't far from here.",
+     "ru": "Это недалеко отсюда."
+    },
+    {
+     "en": "She isn't at home.",
+     "ru": "Её нет дома."
+    }
+   ]
+  },
+  {
+   "lemma": "aren't",
+   "full": [
+    "are not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (есть)",
+     "hint": "we aren't = мы не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Для you, we, they: they aren't here. В вопросе aren't I? = «разве я не…?».",
+   "examples": [
+    {
+     "en": "We aren't ready yet.",
+     "ru": "Мы ещё не готовы."
+    },
+    {
+     "en": "You aren't alone.",
+     "ru": "Ты не один."
+    }
+   ]
+  },
+  {
+   "lemma": "wasn't",
+   "full": [
+    "was not"
+   ],
+   "meanings": [
+    {
+     "ru": "не был, не была",
+     "hint": "it wasn't = это не было"
+    }
+   ],
+   "register": "neutral",
+   "note": "Прошедшее время от isn't, для I, he, she, it.",
+   "examples": [
+    {
+     "en": "I wasn't at home.",
+     "ru": "Меня не было дома."
+    },
+    {
+     "en": "The movie wasn't long.",
+     "ru": "Фильм был не длинный."
+    }
+   ]
+  },
+  {
+   "lemma": "weren't",
+   "full": [
+    "were not"
+   ],
+   "meanings": [
+    {
+     "ru": "не были",
+     "hint": "we weren't = нас не было"
+    }
+   ],
+   "register": "neutral",
+   "note": "Прошедшее время для you, we, they. If I weren't … — вежливая форма для нереального условия.",
+   "examples": [
+    {
+     "en": "They weren't late.",
+     "ru": "Они не опоздали."
+    },
+    {
+     "en": "We weren't hungry.",
+     "ru": "Мы не были голодны."
+    }
+   ]
+  },
+  {
+   "lemma": "can't",
+   "full": [
+    "cannot",
+    "can not"
+   ],
+   "meanings": [
+    {
+     "ru": "не могу, не может",
+     "hint": "I can't = я не могу"
+    }
+   ],
+   "register": "neutral",
+   "note": "Пишется слитно cannot или can't. Не «can not do». Звучит как «кэнт» (американцы).",
+   "examples": [
+    {
+     "en": "I can't find my phone.",
+     "ru": "Я не могу найти телефон."
+    },
+    {
+     "en": "She can't swim.",
+     "ru": "Она не умеет плавать."
+    }
+   ]
+  },
+  {
+   "lemma": "won't",
+   "full": [
+    "will not"
+   ],
+   "meanings": [
+    {
+     "ru": "не буду, не будет",
+     "hint": "I won't = я не буду"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это will not, а не «willn't». Ещё значит «не хочет»: the door won't open.",
+   "examples": [
+    {
+     "en": "I won't be late.",
+     "ru": "Я не опоздаю."
+    },
+    {
+     "en": "He won't help us.",
+     "ru": "Он не поможет нам."
+    }
+   ]
+  },
+  {
+   "lemma": "couldn't",
+   "full": [
+    "could not"
+   ],
+   "meanings": [
+    {
+     "ru": "не мог, не смог",
+     "hint": "I couldn't = я не смог"
+    }
+   ],
+   "register": "neutral",
+   "note": "Прошедшее от can't. Также вежливая форма: couldn't you help me?",
+   "examples": [
+    {
+     "en": "I couldn't sleep last night.",
+     "ru": "Я не мог уснуть прошлой ночью."
+    },
+    {
+     "en": "She couldn't find the key.",
+     "ru": "Она не смогла найти ключ."
+    }
+   ]
+  },
+  {
+   "lemma": "wouldn't",
+   "full": [
+    "would not"
+   ],
+   "meanings": [
+    {
+     "ru": "не стал бы, не хотел",
+     "hint": "he wouldn't = он бы не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Используется в условных предложениях и для отказа в прошлом: he wouldn't listen.",
+   "examples": [
+    {
+     "en": "I wouldn't go there.",
+     "ru": "Я бы туда не пошёл."
+    },
+    {
+     "en": "He wouldn't tell me.",
+     "ru": "Он не хотел мне говорить."
+    }
+   ]
+  },
+  {
+   "lemma": "shouldn't",
+   "full": [
+    "should not"
+   ],
+   "meanings": [
+    {
+     "ru": "не следует, не надо",
+     "hint": "you shouldn't = тебе не стоит"
+    }
+   ],
+   "register": "neutral",
+   "note": "Совет или запрет мягче, чем mustn't: you shouldn't eat so late.",
+   "examples": [
+    {
+     "en": "You shouldn't worry so much.",
+     "ru": "Тебе не стоит так волноваться."
+    },
+    {
+     "en": "We shouldn't be late.",
+     "ru": "Нам не стоит опаздывать."
+    }
+   ]
+  },
+  {
+   "lemma": "haven't",
+   "full": [
+    "have not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (успел), у … нет",
+     "hint": "I haven't seen = я не видел"
+    }
+   ],
+   "register": "neutral",
+   "note": "Present Perfect для I, you, we, they: I haven't finished. Не путай с don't have.",
+   "examples": [
+    {
+     "en": "I haven't eaten yet.",
+     "ru": "Я ещё не ел."
+    },
+    {
+     "en": "We haven't met before.",
+     "ru": "Мы раньше не встречались."
+    }
+   ]
+  },
+  {
+   "lemma": "hasn't",
+   "full": [
+    "has not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (успел)",
+     "hint": "he hasn't = он ещё не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Present Perfect для he, she, it: she hasn't called yet.",
+   "examples": [
+    {
+     "en": "He hasn't called me yet.",
+     "ru": "Он мне ещё не звонил."
+    },
+    {
+     "en": "It hasn't rained for days.",
+     "ru": "Дождя не было уже несколько дней."
+    }
+   ]
+  },
+  {
+   "lemma": "hadn't",
+   "full": [
+    "had not"
+   ],
+   "meanings": [
+    {
+     "ru": "не (успел) до этого",
+     "hint": "I hadn't = я ещё не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Past Perfect: действие, которое не произошло до другого момента в прошлом.",
+   "examples": [
+    {
+     "en": "I hadn't seen her before.",
+     "ru": "Я не видел её раньше."
+    },
+    {
+     "en": "They hadn't left yet.",
+     "ru": "Они ещё не ушли."
+    }
+   ]
+  },
+  {
+   "lemma": "mustn't",
+   "full": [
+    "must not"
+   ],
+   "meanings": [
+    {
+     "ru": "нельзя, не смей",
+     "hint": "you mustn't = нельзя"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это запрет, а не «не нужно». Для «не нужно» говорят don't have to.",
+   "examples": [
+    {
+     "en": "You mustn't touch that.",
+     "ru": "Это трогать нельзя."
+    },
+    {
+     "en": "We mustn't be late.",
+     "ru": "Нам нельзя опаздывать."
+    }
+   ]
+  },
+  {
+   "lemma": "I'll",
+   "full": [
+    "I will",
+    "I shall"
+   ],
+   "meanings": [
+    {
+     "ru": "я (сделаю), я буду",
+     "hint": "I'll call = я позвоню"
+    }
+   ],
+   "register": "neutral",
+   "note": "Решение в момент речи или обещание. Главное прочтение I will; I shall редко и формально.",
+   "examples": [
+    {
+     "en": "I'll call you tomorrow.",
+     "ru": "Я позвоню тебе завтра."
+    },
+    {
+     "en": "I'll have some tea.",
+     "ru": "Я буду чай."
+    }
+   ]
+  },
+  {
+   "lemma": "you'll",
+   "full": [
+    "you will"
+   ],
+   "meanings": [
+    {
+     "ru": "ты будешь, вы будете",
+     "hint": "you'll see = увидишь"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это you will. Часто для обещаний и прогнозов: you'll like it.",
+   "examples": [
+    {
+     "en": "You'll like this place.",
+     "ru": "Тебе понравится это место."
+    },
+    {
+     "en": "You'll be fine.",
+     "ru": "Всё будет хорошо."
+    }
+   ]
+  },
+  {
+   "lemma": "he'll",
+   "full": [
+    "he will"
+   ],
+   "meanings": [
+    {
+     "ru": "он (сделает), он будет",
+     "hint": "he'll come = он придёт"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это he will. Не путай с hell («ад») по звучанию.",
+   "examples": [
+    {
+     "en": "He'll be here soon.",
+     "ru": "Он скоро будет здесь."
+    },
+    {
+     "en": "He'll help you.",
+     "ru": "Он тебе поможет."
+    }
+   ]
+  },
+  {
+   "lemma": "she'll",
+   "full": [
+    "she will"
+   ],
+   "meanings": [
+    {
+     "ru": "она (сделает), она будет",
+     "hint": "she'll be = она будет"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это she will. Для будущего времени в речи.",
+   "examples": [
+    {
+     "en": "She'll call you later.",
+     "ru": "Она позвонит тебе позже."
+    },
+    {
+     "en": "She'll be happy to see you.",
+     "ru": "Она будет рада тебя видеть."
+    }
+   ]
+  },
+  {
+   "lemma": "it'll",
+   "full": [
+    "it will"
+   ],
+   "meanings": [
+    {
+     "ru": "это (будет), оно (сделает)",
+     "hint": "it'll work = сработает"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это it will. Часто для прогнозов: it'll rain.",
+   "examples": [
+    {
+     "en": "It'll rain tomorrow.",
+     "ru": "Завтра будет дождь."
+    },
+    {
+     "en": "It'll be fun.",
+     "ru": "Будет весело."
+    }
+   ]
+  },
+  {
+   "lemma": "we'll",
+   "full": [
+    "we will",
+    "we shall"
+   ],
+   "meanings": [
+    {
+     "ru": "мы (сделаем), мы будем",
+     "hint": "we'll go = мы пойдём"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это we will. We shall очень формально и редко.",
+   "examples": [
+    {
+     "en": "We'll meet at six.",
+     "ru": "Мы встретимся в шесть."
+    },
+    {
+     "en": "We'll be there soon.",
+     "ru": "Мы скоро будем там."
+    }
+   ]
+  },
+  {
+   "lemma": "they'll",
+   "full": [
+    "they will"
+   ],
+   "meanings": [
+    {
+     "ru": "они (сделают), они будут",
+     "hint": "they'll come = придут"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это they will. Прогноз или обещание.",
+   "examples": [
+    {
+     "en": "They'll arrive at noon.",
+     "ru": "Они приедут в полдень."
+    },
+    {
+     "en": "They'll love it.",
+     "ru": "Им это понравится."
+    }
+   ]
+  },
+  {
+   "lemma": "I've",
+   "full": [
+    "I have"
+   ],
+   "meanings": [
+    {
+     "ru": "я (уже) …; у меня есть",
+     "hint": "I've seen = я видел"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это I have, всегда в Present Perfect или I've got. Не «I'm have».",
+   "examples": [
+    {
+     "en": "I've lost my keys.",
+     "ru": "Я потерял ключи."
+    },
+    {
+     "en": "I've got two brothers.",
+     "ru": "У меня два брата."
+    }
+   ]
+  },
+  {
+   "lemma": "you've",
+   "full": [
+    "you have"
+   ],
+   "meanings": [
+    {
+     "ru": "ты (уже) …; у тебя есть",
+     "hint": "you've got = у тебя есть"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это you have. you've been = ты был, you've got = у тебя есть.",
+   "examples": [
+    {
+     "en": "You've got a message.",
+     "ru": "У тебя сообщение."
+    },
+    {
+     "en": "You've done a great job.",
+     "ru": "Ты отлично поработал."
+    }
+   ]
+  },
+  {
+   "lemma": "we've",
+   "full": [
+    "we have"
+   ],
+   "meanings": [
+    {
+     "ru": "мы (уже) …; у нас есть",
+     "hint": "we've been = мы были"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это we have. Present Perfect: we've finished.",
+   "examples": [
+    {
+     "en": "We've finished our work.",
+     "ru": "Мы закончили работу."
+    },
+    {
+     "en": "We've got time.",
+     "ru": "У нас есть время."
+    }
+   ]
+  },
+  {
+   "lemma": "they've",
+   "full": [
+    "they have"
+   ],
+   "meanings": [
+    {
+     "ru": "они (уже) …; у них есть",
+     "hint": "they've gone = они ушли"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это they have. Present Perfect или have got.",
+   "examples": [
+    {
+     "en": "They've moved to a new house.",
+     "ru": "Они переехали в новый дом."
+    },
+    {
+     "en": "They've got a big dog.",
+     "ru": "У них большая собака."
+    }
+   ]
+  },
+  {
+   "lemma": "I'd",
+   "full": [
+    "I would",
+    "I had"
+   ],
+   "meanings": [
+    {
+     "ru": "я бы; я (уже) …",
+     "hint": "I'd like = я хотел бы"
+    }
+   ],
+   "register": "neutral",
+   "note": "Может быть I would или I had. I'd like = would; I'd already left = had. Смотри на слово после.",
+   "examples": [
+    {
+     "en": "I'd like some water, please.",
+     "ru": "Я бы выпил воды, пожалуйста."
+    },
+    {
+     "en": "I'd already left when he called.",
+     "ru": "Я уже ушёл, когда он позвонил."
+    }
+   ]
+  },
+  {
+   "lemma": "you'd",
+   "full": [
+    "you would",
+    "you had"
+   ],
+   "meanings": [
+    {
+     "ru": "ты бы; ты (уже) …",
+     "hint": "you'd better = тебе лучше"
+    }
+   ],
+   "register": "neutral",
+   "note": "you would или you had. you'd better = you had better.",
+   "examples": [
+    {
+     "en": "You'd like my sister.",
+     "ru": "Моя сестра тебе бы понравилась."
+    },
+    {
+     "en": "You'd better go now.",
+     "ru": "Тебе лучше пойти сейчас."
+    }
+   ]
+  },
+  {
+   "lemma": "he'd",
+   "full": [
+    "he would",
+    "he had"
+   ],
+   "meanings": [
+    {
+     "ru": "он бы; он (уже) …",
+     "hint": "he'd said = он сказал"
+    }
+   ],
+   "register": "neutral",
+   "note": "he would или he had. Если дальше стоит причастие (he'd gone), то had.",
+   "examples": [
+    {
+     "en": "He'd love to come.",
+     "ru": "Он бы с радостью пришёл."
+    },
+    {
+     "en": "He'd already eaten.",
+     "ru": "Он уже поел."
+    }
+   ]
+  },
+  {
+   "lemma": "she'd",
+   "full": [
+    "she would",
+    "she had"
+   ],
+   "meanings": [
+    {
+     "ru": "она бы; она (уже) …",
+     "hint": "she'd gone = она ушла"
+    }
+   ],
+   "register": "neutral",
+   "note": "she would или she had. Смотри на слово после: she'd like (would), she'd left (had).",
+   "examples": [
+    {
+     "en": "She'd like to see you.",
+     "ru": "Она хотела бы тебя увидеть."
+    },
+    {
+     "en": "She'd already gone home.",
+     "ru": "Она уже ушла домой."
+    }
+   ]
+  },
+  {
+   "lemma": "we'd",
+   "full": [
+    "we would",
+    "we had"
+   ],
+   "meanings": [
+    {
+     "ru": "мы бы; мы (уже) …",
+     "hint": "we'd better = нам лучше"
+    }
+   ],
+   "register": "neutral",
+   "note": "we would или we had. we'd better = we had better.",
+   "examples": [
+    {
+     "en": "We'd love to join you.",
+     "ru": "Мы бы с радостью присоединились."
+    },
+    {
+     "en": "We'd better hurry.",
+     "ru": "Нам лучше поторопиться."
+    }
+   ]
+  },
+  {
+   "lemma": "they'd",
+   "full": [
+    "they would",
+    "they had"
+   ],
+   "meanings": [
+    {
+     "ru": "они бы; они (уже) …",
+     "hint": "they'd left = они ушли"
+    }
+   ],
+   "register": "neutral",
+   "note": "they would или they had. Смотри на слово после.",
+   "examples": [
+    {
+     "en": "They'd like to meet you.",
+     "ru": "Они хотели бы с тобой познакомиться."
+    },
+    {
+     "en": "They'd already left.",
+     "ru": "Они уже ушли."
+    }
+   ]
+  },
+  {
+   "lemma": "that's",
+   "full": [
+    "that is",
+    "that has"
+   ],
+   "meanings": [
+    {
+     "ru": "это (есть); это …",
+     "hint": "that's right = верно"
+    }
+   ],
+   "register": "neutral",
+   "note": "Чаще that is. That has бывает редко: that's been fun.",
+   "examples": [
+    {
+     "en": "That's my bag.",
+     "ru": "Это моя сумка."
+    },
+    {
+     "en": "That's been a long day.",
+     "ru": "Это был долгий день."
+    }
+   ]
+  },
+  {
+   "lemma": "there's",
+   "full": [
+    "there is",
+    "there has"
+   ],
+   "meanings": [
+    {
+     "ru": "есть, имеется",
+     "hint": "there's a = есть …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Чаще there is: there's a cat. В речи американцы говорят there's и с множественным числом, но на письме лучше there are.",
+   "examples": [
+    {
+     "en": "There's a store nearby.",
+     "ru": "Рядом есть магазин."
+    },
+    {
+     "en": "There's been a mistake.",
+     "ru": "Произошла ошибка."
+    }
+   ]
+  },
+  {
+   "lemma": "here's",
+   "full": [
+    "here is"
+   ],
+   "meanings": [
+    {
+     "ru": "вот (есть)",
+     "hint": "here's your tea = вот твой чай"
+    }
+   ],
+   "register": "neutral",
+   "note": "Почти всегда here is: when you give something.",
+   "examples": [
+    {
+     "en": "Here's your coffee.",
+     "ru": "Вот ваш кофе."
+    },
+    {
+     "en": "Here's my phone number.",
+     "ru": "Вот мой номер телефона."
+    }
+   ]
+  },
+  {
+   "lemma": "what's",
+   "full": [
+    "what is",
+    "what has",
+    "what does"
+   ],
+   "meanings": [
+    {
+     "ru": "что (такое); что (сделало)",
+     "hint": "what's up = как дела"
+    }
+   ],
+   "register": "neutral",
+   "note": "Чаще what is: what's this? What has: what's happened? What does: what's he want? = what does he want.",
+   "examples": [
+    {
+     "en": "What's your name?",
+     "ru": "Как тебя зовут?"
+    },
+    {
+     "en": "What's happened to your car?",
+     "ru": "Что случилось с твоей машиной?"
+    }
+   ]
+  },
+  {
+   "lemma": "who's",
+   "full": [
+    "who is",
+    "who has"
+   ],
+   "meanings": [
+    {
+     "ru": "кто (есть); кто (уже) …",
+     "hint": "who's that = кто это"
+    }
+   ],
+   "register": "neutral",
+   "note": "who is или who has: who's there? (is), who's been here? (has). Не путай с whose — «чей».",
+   "examples": [
+    {
+     "en": "Who's that man?",
+     "ru": "Кто этот мужчина?"
+    },
+    {
+     "en": "Who's taken my pen?",
+     "ru": "Кто взял мою ручку?"
+    }
+   ]
+  },
+  {
+   "lemma": "where's",
+   "full": [
+    "where is",
+    "where has",
+    "where does"
+   ],
+   "meanings": [
+    {
+     "ru": "где (находится)",
+     "hint": "where's my bag = где моя сумка"
+    }
+   ],
+   "register": "neutral",
+   "note": "Обычно where is: where's the bank? Иногда where does: where's he live? Где — один из самых частых вопросов.",
+   "examples": [
+    {
+     "en": "Where's my phone?",
+     "ru": "Где мой телефон?"
+    },
+    {
+     "en": "Where's your brother been?",
+     "ru": "Где был твой брат?"
+    }
+   ]
+  },
+  {
+   "lemma": "when's",
+   "full": [
+    "when is",
+    "when has",
+    "when does"
+   ],
+   "meanings": [
+    {
+     "ru": "когда (будет)",
+     "hint": "when's the = когда …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Обычно when is: when's the party? Реже when does: when's it start?",
+   "examples": [
+    {
+     "en": "When's your birthday?",
+     "ru": "Когда у тебя день рождения?"
+    },
+    {
+     "en": "When's the movie start?",
+     "ru": "Когда начинается фильм?"
+    }
+   ]
+  },
+  {
+   "lemma": "how's",
+   "full": [
+    "how is",
+    "how has",
+    "how does"
+   ],
+   "meanings": [
+    {
+     "ru": "как (дела, идёт)",
+     "hint": "how's it going = как дела"
+    }
+   ],
+   "register": "neutral",
+   "note": "Обычно how is: how's your mom? Реже how does: how's it work?",
+   "examples": [
+    {
+     "en": "How's your day going?",
+     "ru": "Как проходит твой день?"
+    },
+    {
+     "en": "How's the weather today?",
+     "ru": "Какая сегодня погода?"
+    }
+   ]
+  },
+  {
+   "lemma": "why's",
+   "full": [
+    "why is",
+    "why has",
+    "why does"
+   ],
+   "meanings": [
+    {
+     "ru": "почему (так)",
+     "hint": "why's it = почему …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Реже встречается в письме. Обычно why is: why's the store closed?",
+   "examples": [
+    {
+     "en": "Why's the store closed?",
+     "ru": "Почему магазин закрыт?"
+    },
+    {
+     "en": "Why's he so late?",
+     "ru": "Почему он так опаздывает?"
+    }
+   ]
+  },
+  {
+   "lemma": "let's",
+   "full": [
+    "let us"
+   ],
+   "meanings": [
+    {
+     "ru": "давай, давайте",
+     "hint": "let's go = пойдём"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это let us, предложение сделать что-то вместе. После let's глагол без to: let's eat, а не «let's to eat».",
+   "examples": [
+    {
+     "en": "Let's go to the park.",
+     "ru": "Пойдём в парк."
+    },
+    {
+     "en": "Let's have lunch together.",
+     "ru": "Давай пообедаем вместе."
+    }
+   ]
+  },
+  {
+   "lemma": "that'll",
+   "full": [
+    "that will"
+   ],
+   "meanings": [
+    {
+     "ru": "это (будет), это (сделает)",
+     "hint": "that'll do = достаточно"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это that will. That'll be five dollars — «с вас пять долларов».",
+   "examples": [
+    {
+     "en": "That'll be fine.",
+     "ru": "Всё будет хорошо."
+    },
+    {
+     "en": "That'll take an hour.",
+     "ru": "Это займёт час."
+    }
+   ]
+  },
+  {
+   "lemma": "there'll",
+   "full": [
+    "there will"
+   ],
+   "meanings": [
+    {
+     "ru": "будет, будут",
+     "hint": "there'll be = будет"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это there will. There'll be a test — «будет контрольная».",
+   "examples": [
+    {
+     "en": "There'll be a test tomorrow.",
+     "ru": "Завтра будет контрольная."
+    },
+    {
+     "en": "There'll be many people.",
+     "ru": "Там будет много людей."
+    }
+   ]
+  },
+  {
+   "lemma": "who'd",
+   "full": [
+    "who would",
+    "who had"
+   ],
+   "meanings": [
+    {
+     "ru": "кто бы; кто (уже) …",
+     "hint": "who'd like = кто хочет"
+    }
+   ],
+   "register": "neutral",
+   "note": "who would или who had: who'd like tea? (would).",
+   "examples": [
+    {
+     "en": "Who'd like some tea?",
+     "ru": "Кто хочет чаю?"
+    },
+    {
+     "en": "Who'd left the door open?",
+     "ru": "Кто оставил дверь открытой?"
+    }
+   ]
+  },
+  {
+   "lemma": "what'd",
+   "full": [
+    "what did",
+    "what would"
+   ],
+   "meanings": [
+    {
+     "ru": "что (сделал); что бы",
+     "hint": "what'd you say = что ты сказал"
+    }
+   ],
+   "register": "neutral",
+   "note": "Чаще what did: what'd he say? В письме пиши полную форму.",
+   "examples": [
+    {
+     "en": "What'd you say?",
+     "ru": "Что ты сказал?"
+    },
+    {
+     "en": "What'd you like?",
+     "ru": "Что бы ты хотел?"
+    }
+   ]
+  },
+  {
+   "lemma": "would've",
+   "full": [
+    "would have"
+   ],
+   "meanings": [
+    {
+     "ru": "бы (сделал)",
+     "hint": "I would've = я бы …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это would have, не «would of». Говорят на письме тоже, но «of» — ошибка.",
+   "examples": [
+    {
+     "en": "I would've called you.",
+     "ru": "Я бы тебе позвонил."
+    },
+    {
+     "en": "She would've loved it.",
+     "ru": "Ей бы это понравилось."
+    }
+   ]
+  },
+  {
+   "lemma": "could've",
+   "full": [
+    "could have"
+   ],
+   "meanings": [
+    {
+     "ru": "мог бы, мог (но не сделал)",
+     "hint": "I could've = я мог бы"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это could have, не «could of».",
+   "examples": [
+    {
+     "en": "I could've helped you.",
+     "ru": "Я мог бы тебе помочь."
+    },
+    {
+     "en": "We could've been late.",
+     "ru": "Мы могли опоздать."
+    }
+   ]
+  },
+  {
+   "lemma": "should've",
+   "full": [
+    "should have"
+   ],
+   "meanings": [
+    {
+     "ru": "надо было, следовало",
+     "hint": "I should've = надо было"
+    }
+   ],
+   "register": "neutral",
+   "note": "Сожаление: I should've called = надо было позвонить. Не «should of».",
+   "examples": [
+    {
+     "en": "I should've called earlier.",
+     "ru": "Мне надо было позвонить раньше."
+    },
+    {
+     "en": "You should've told me.",
+     "ru": "Тебе надо было мне сказать."
+    }
+   ]
+  },
+  {
+   "lemma": "might've",
+   "full": [
+    "might have"
+   ],
+   "meanings": [
+    {
+     "ru": "возможно, (уже) …",
+     "hint": "he might've = он мог"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это might have: возможно, это было. Не «might of».",
+   "examples": [
+    {
+     "en": "He might've forgotten.",
+     "ru": "Он мог забыть."
+    },
+    {
+     "en": "It might've rained.",
+     "ru": "Возможно, шёл дождь."
+    }
+   ]
+  },
+  {
+   "lemma": "must've",
+   "full": [
+    "must have"
+   ],
+   "meanings": [
+    {
+     "ru": "наверное, (уже) …",
+     "hint": "must've = должно быть"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это must have: уверенный вывод. Не «must of».",
+   "examples": [
+    {
+     "en": "You must've been tired.",
+     "ru": "Ты, наверное, устал."
+    },
+    {
+     "en": "She must've left early.",
+     "ru": "Она, должно быть, ушла рано."
+    }
+   ]
+  },
+  {
+   "lemma": "needn't",
+   "full": [
+    "need not"
+   ],
+   "meanings": [
+    {
+     "ru": "не нужно",
+     "hint": "you needn't = можно не …"
+    }
+   ],
+   "register": "neutral",
+   "note": "Более формальная форма, чаще в британском. Американцы говорят don't need to.",
+   "examples": [
+    {
+     "en": "You needn't worry.",
+     "ru": "Тебе не нужно волноваться."
+    },
+    {
+     "en": "We needn't hurry.",
+     "ru": "Нам не нужно спешить."
+    }
+   ]
+  },
+  {
+   "lemma": "it'd",
+   "full": [
+    "it would",
+    "it had"
+   ],
+   "meanings": [
+    {
+     "ru": "это бы; это (уже) …",
+     "hint": "it'd be nice = было бы хорошо"
+    }
+   ],
+   "register": "neutral",
+   "note": "it would или it had. it'd be nice = would.",
+   "examples": [
+    {
+     "en": "It'd be nice to rest.",
+     "ru": "Было бы приятно отдохнуть."
+    },
+    {
+     "en": "It'd been a long day.",
+     "ru": "Это был долгий день."
+    }
+   ]
+  },
+  {
+   "lemma": "who'll",
+   "full": [
+    "who will"
+   ],
+   "meanings": [
+    {
+     "ru": "кто (сделает)",
+     "hint": "who'll help = кто поможет"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это who will: who'll come with me?",
+   "examples": [
+    {
+     "en": "Who'll help me?",
+     "ru": "Кто мне поможет?"
+    },
+    {
+     "en": "Who'll be there?",
+     "ru": "Кто там будет?"
+    }
+   ]
+  },
+  {
+   "lemma": "what'll",
+   "full": [
+    "what will"
+   ],
+   "meanings": [
+    {
+     "ru": "что (будет)",
+     "hint": "what'll we do = что нам делать"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это what will: what'll happen next?",
+   "examples": [
+    {
+     "en": "What'll we eat?",
+     "ru": "Что мы будем есть?"
+    },
+    {
+     "en": "What'll happen next?",
+     "ru": "Что будет дальше?"
+    }
+   ]
+  },
+  {
+   "lemma": "who've",
+   "full": [
+    "who have"
+   ],
+   "meanings": [
+    {
+     "ru": "кто (уже) …",
+     "hint": "who've seen = кто видел"
+    }
+   ],
+   "register": "neutral",
+   "note": "Это who have, во множественном числе: the people who've come.",
+   "examples": [
+    {
+     "en": "People who've tried it like it.",
+     "ru": "Тем, кто это пробовал, нравится."
+    },
+    {
+     "en": "Those who've finished can go.",
+     "ru": "Те, кто закончил, могут идти."
+    }
+   ]
+  },
+  {
+   "lemma": "where'd",
+   "full": [
+    "where did",
+    "where would"
+   ],
+   "meanings": [
+    {
+     "ru": "где (был)",
+     "hint": "where'd you go = куда ты ходил"
+    }
+   ],
+   "register": "neutral",
+   "note": "Обычно where did. В речи часто.",
+   "examples": [
+    {
+     "en": "Where'd you put my keys?",
+     "ru": "Куда ты положил мои ключи?"
+    },
+    {
+     "en": "Where'd you buy that?",
+     "ru": "Где ты это купил?"
+    }
+   ]
+  },
+  {
+   "lemma": "how'd",
+   "full": [
+    "how did",
+    "how would"
+   ],
+   "meanings": [
+    {
+     "ru": "как (прошло)",
+     "hint": "how'd it go = как всё прошло"
+    }
+   ],
+   "register": "neutral",
+   "note": "Обычно how did: how'd it go?",
+   "examples": [
+    {
+     "en": "How'd you learn English?",
+     "ru": "Как ты выучил английский?"
+    },
+    {
+     "en": "How'd the test go?",
+     "ru": "Как прошёл тест?"
+    }
+   ]
+  },
+  {
+   "lemma": "there'd",
+   "full": [
+    "there would",
+    "there had"
+   ],
+   "meanings": [
+    {
+     "ru": "было бы; было (уже)",
+     "hint": "there'd be = было бы"
+    }
+   ],
+   "register": "neutral",
+   "note": "there would или there had.",
+   "examples": [
+    {
+     "en": "There'd be more time.",
+     "ru": "Было бы больше времени."
+    },
+    {
+     "en": "There'd been no rain.",
+     "ru": "Дождя не было."
+    }
+   ]
+  },
+  {
+   "lemma": "that'd",
+   "full": [
+    "that would",
+    "that had"
+   ],
+   "meanings": [
+    {
+     "ru": "это бы",
+     "hint": "that'd be = это было бы"
+    }
+   ],
+   "register": "neutral",
+   "note": "Чаще that would: that'd be great!",
+   "examples": [
+    {
+     "en": "That'd be great!",
+     "ru": "Это было бы здорово!"
+    },
+    {
+     "en": "That'd be too much.",
+     "ru": "Это было бы слишком."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1944 @@
+{
+ "part": "a2-2",
+ "topics": [
+  {
+   "id": "g.a2.quantity",
+   "title": {
+    "en": "much / many / a lot of / a few / a little",
+    "ru": "much, many, a lot of, a few, a little"
+   },
+   "summary": "Как сказать «много» и «мало»: с исчисляемыми и неисчисляемыми существительными слова разные.",
+   "explanation": [
+    "В английском важно, можно ли предмет посчитать. Книги, яблоки, друзей можно посчитать: one book, two books. Воду, молоко, время посчитать нельзя. Для «много» нужны разные слова.",
+    "Many — с тем, что считается: many books. Much — с тем, что не считается: much water. Much и many чаще всего используют в вопросах и отрицаниях: How much time do you have? I don't have many friends.",
+    "В утверждениях обычно говорят a lot of — подходит к обоим случаям: a lot of books, a lot of water. Для «мало»: a few — несколько (с исчисляемыми), a little — немного (с неисчисляемыми).",
+    "A few и a little звучат нейтрально: «немного, но хватает». Без a — few и little — значит «почти нет», это звучит скорее грустно."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "С чем",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "many",
+      "исчисляемые (books)",
+      "How many books?"
+     ],
+     [
+      "much",
+      "неисчисляемые (water)",
+      "How much water?"
+     ],
+     [
+      "a lot of",
+      "оба типа",
+      "a lot of friends / a lot of work"
+     ],
+     [
+      "a few",
+      "исчисляемые",
+      "a few books"
+     ],
+     [
+      "a little",
+      "неисчисляемые",
+      "a little milk"
+     ]
+    ],
+    "caption": "Much и many — в вопросах и отрицаниях; a lot of — в утверждениях."
+   },
+   "examples": [
+    {
+     "en": "I have a lot of friends.",
+     "ru": "У меня много друзей."
+    },
+    {
+     "en": "How much water do you drink?",
+     "ru": "Сколько воды ты пьёшь?"
+    },
+    {
+     "en": "How many people are in your family?",
+     "ru": "Сколько человек в твоей семье?"
+    },
+    {
+     "en": "We don't have much time.",
+     "ru": "У нас мало времени."
+    },
+    {
+     "en": "There are a few books in the bag.",
+     "ru": "В сумке несколько яблок."
+    },
+    {
+     "en": "I'd like a little milk in my tea.",
+     "ru": "Я бы хотел немного молока в чай."
+    },
+    {
+     "en": "She doesn't have many books.",
+     "ru": "У неё не очень много книг."
+    },
+    {
+     "en": "There is a lot of traffic today.",
+     "ru": "Сегодня очень много машин на дорогах."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have much friends.",
+     "right": "I have a lot of friends.",
+     "note": "Friends можно посчитать, а much — только для неисчисляемых. В утверждении лучше a lot of."
+    },
+    {
+     "wrong": "How many money do you have?",
+     "right": "How much money do you have?",
+     "note": "Money — неисчисляемое слово, поэтому much."
+    },
+    {
+     "wrong": "I need a few water.",
+     "right": "I need a little water.",
+     "note": "Water не считается, поэтому a little, а не a few."
+    },
+    {
+     "wrong": "There are a little people here.",
+     "right": "There are a few people here.",
+     "note": "People можно посчитать, значит a few."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "How ___ books do you want?",
+     "options": [
+      "much",
+      "many",
+      "little"
+     ],
+     "answer": 1,
+     "ru": "Сколько книг ты хочешь?",
+     "explain": "Books можно посчитать, поэтому many."
+    },
+    {
+     "type": "choose",
+     "prompt": "We have a lot ___ work.",
+     "options": [
+      "of",
+      "for",
+      "to"
+     ],
+     "answer": 0,
+     "ru": "У нас много работы.",
+     "explain": "Говорим a lot of."
+    },
+    {
+     "type": "choose",
+     "prompt": "How ___ milk is in the bag?",
+     "options": [
+      "many",
+      "much",
+      "few"
+     ],
+     "answer": 1,
+     "ru": "Сколько молока в сумке?",
+     "explain": "Milk не считается, поэтому much."
+    },
+    {
+     "type": "choose",
+     "prompt": "I have a ___ minutes. Let's talk.",
+     "options": [
+      "little",
+      "much",
+      "few"
+     ],
+     "answer": 2,
+     "ru": "У меня есть пара минут. Давай поговорим.",
+     "explain": "Minutes можно посчитать, поэтому a few."
+    },
+    {
+     "type": "choose",
+     "prompt": "Can I have a ___ milk, please?",
+     "options": [
+      "few",
+      "little",
+      "many"
+     ],
+     "answer": 1,
+     "ru": "Можно мне немного молока?",
+     "explain": "Milk не считается, поэтому a little."
+    },
+    {
+     "type": "choose",
+     "prompt": "She doesn't eat ___ bread.",
+     "options": [
+      "many",
+      "a few",
+      "much"
+     ],
+     "answer": 2,
+     "ru": "Она почти не ест хлеб.",
+     "explain": "Bread не считается, в отрицании — much."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have much friends in this city.",
+     "accepted": [
+      "I have a lot of friends in this city.",
+      "I have many friends in this city."
+     ],
+     "ru": "У меня много друзей в этом городе.",
+     "explain": "Friends можно посчитать: a lot of или many."
+    },
+    {
+     "type": "fix",
+     "wrong": "How many money do you need?",
+     "accepted": [
+      "How much money do you need?"
+     ],
+     "ru": "Сколько денег тебе нужно?",
+     "explain": "Money не считается, поэтому much."
+    },
+    {
+     "type": "fix",
+     "wrong": "I need a few milk for the coffee.",
+     "accepted": [
+      "I need a little milk for the coffee."
+     ],
+     "ru": "Мне нужно немного молока для кофе.",
+     "explain": "Milk не считается, поэтому a little."
+    },
+    {
+     "type": "fix",
+     "wrong": "There are a little chairs in the room.",
+     "accepted": [
+      "There are a few chairs in the room."
+     ],
+     "ru": "В комнате несколько стульев.",
+     "explain": "Chairs можно посчитать, поэтому a few."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.present-perfect",
+   "title": {
+    "en": "Present Perfect: ever / never / just / already / yet",
+    "ru": "Present Perfect: ever, never, just, already, yet"
+   },
+   "summary": "Have/has + третья форма глагола: говорим о жизненном опыте и о том, что только что случилось.",
+   "explanation": [
+    "Present Perfect связывает прошлое с настоящим. Мы не говорим, когда это было. Важен результат или опыт: I have seen this movie — я видел этот фильм (и знаю его).",
+    "Форма: have / has + третья форма глагола. I have, you have, we have, they have; he has, she has, it has. У правильных глаголов третья форма: work — worked. У неправильных её надо учить: see — seen, go — gone, eat — eaten.",
+    "Слова-помощники: ever — «когда-нибудь» (в вопросах), never — «никогда», just — «только что», already — «уже» (в утверждениях), yet — «ещё, уже» (в вопросах и отрицаниях в конце).",
+    "Если время названо (yesterday, last year, in 2020), Present Perfect не нужен. Тогда используем Past Simple: I saw him yesterday."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Где стоит",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "ever",
+      "в вопросе, перед глаголом",
+      "Have you ever been to Paris?"
+     ],
+     [
+      "never",
+      "перед глаголом",
+      "I have never eaten sushi."
+     ],
+     [
+      "just",
+      "перед глаголом",
+      "She has just left."
+     ],
+     [
+      "already",
+      "перед глаголом или в конце",
+      "I have already finished."
+     ],
+     [
+      "yet",
+      "в конце фразы",
+      "Have you finished yet? / Not yet."
+     ]
+    ],
+    "caption": "have / has + третья форма глагола (done, seen, been, eaten…)"
+   },
+   "examples": [
+    {
+     "en": "I have never been to London.",
+     "ru": "Я никогда не был в Лондоне."
+    },
+    {
+     "en": "Have you ever eaten Thai food?",
+     "ru": "Ты когда-нибудь ел тайскую еду?"
+    },
+    {
+     "en": "She has just called me.",
+     "ru": "Она только что мне позвонила."
+    },
+    {
+     "en": "We have already had lunch.",
+     "ru": "Мы уже пообедали."
+    },
+    {
+     "en": "I haven't finished my homework yet.",
+     "ru": "Я ещё не закончил домашнее задание."
+    },
+    {
+     "en": "Has he arrived yet?",
+     "ru": "Он уже приехал?"
+    },
+    {
+     "en": "They have lived here for two years.",
+     "ru": "Они живут здесь уже два года."
+    },
+    {
+     "en": "My brother has broken his phone.",
+     "ru": "Мой брат разбил свой телефон."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have seen him yesterday.",
+     "right": "I saw him yesterday.",
+     "note": "Если названо время (yesterday), нужен Past Simple, а не Present Perfect."
+    },
+    {
+     "wrong": "She have already eaten.",
+     "right": "She has already eaten.",
+     "note": "С he, she, it — has, а не have."
+    },
+    {
+     "wrong": "Have you finished already?",
+     "right": "Have you finished yet?",
+     "note": "В вопросе обычно yet, а already — в утверждении."
+    },
+    {
+     "wrong": "I have never see this movie.",
+     "right": "I have never seen this movie.",
+     "note": "После have нужна третья форма: see — seen."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I have ___ been to Spain.",
+     "options": [
+      "never",
+      "yesterday",
+      "ago"
+     ],
+     "answer": 0,
+     "ru": "Я никогда не был в Испании.",
+     "explain": "Never — «никогда» в Present Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ already left.",
+     "options": [
+      "have",
+      "has",
+      "is"
+     ],
+     "answer": 1,
+     "ru": "Она уже ушла.",
+     "explain": "С she нужно has."
+    },
+    {
+     "type": "choose",
+     "prompt": "Have you ___ a horse?",
+     "options": [
+      "ride",
+      "rode",
+      "ridden"
+     ],
+     "answer": 2,
+     "ru": "Ты когда-нибудь ездил на лошади?",
+     "explain": "Третья форма ride — ridden."
+    },
+    {
+     "type": "choose",
+     "prompt": "I haven't called my mom ___.",
+     "options": [
+      "yet",
+      "already",
+      "just"
+     ],
+     "answer": 0,
+     "ru": "Я ещё не позвонил маме.",
+     "explain": "В отрицании в конце фразы — yet."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ just arrived at the hotel.",
+     "options": [
+      "has",
+      "have",
+      "are"
+     ],
+     "answer": 1,
+     "ru": "Мы только что приехали в отель.",
+     "explain": "С we нужно have."
+    },
+    {
+     "type": "choose",
+     "prompt": "Tom ___ never tried snow sports.",
+     "options": [
+      "have",
+      "has",
+      "did"
+     ],
+     "answer": 1,
+     "ru": "Том никогда не пробовал зимние виды спорта.",
+     "explain": "С Tom (он) — has."
+    },
+    {
+     "type": "fix",
+     "wrong": "I have seen that movie last week.",
+     "accepted": [
+      "I saw that movie last week."
+     ],
+     "ru": "Я смотрел этот фильм на прошлой неделе.",
+     "explain": "Есть время (last week), значит Past Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "He have already finished his work.",
+     "accepted": [
+      "He has already finished his work."
+     ],
+     "ru": "Он уже закончил свою работу.",
+     "explain": "С he — has."
+    },
+    {
+     "type": "fix",
+     "wrong": "Have you eat breakfast yet?",
+     "accepted": [
+      "Have you eaten breakfast yet?"
+     ],
+     "ru": "Ты уже завтракал?",
+     "explain": "Нужна третья форма: eat — eaten."
+    },
+    {
+     "type": "fix",
+     "wrong": "I never have been to Japan.",
+     "accepted": [
+      "I have never been to Japan."
+     ],
+     "ru": "Я никогда не был в Японии.",
+     "explain": "Never стоит после have, перед третьей формой."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.obligation",
+   "title": {
+    "en": "must / have to / should",
+    "ru": "must, have to, should"
+   },
+   "summary": "Как сказать «должен», «надо» и «стоит»: правила, необходимость и совет.",
+   "explanation": [
+    "Must и have to означают «должен, нужно». Must — это сильное личное мнение: I must study. Have to — обстоятельства или правила: I have to wear a uniform at work.",
+    "Must — модальный глагол: после него глагол без to, и s у he/she не нужна: She must go. Have to меняется как обычный глагол: he has to, и отрицание делаем через do: I don't have to go.",
+    "Should — это совет: «стоит, следует». You should sleep more. Это мягче, чем must.",
+    "Внимание на отрицание! Don't have to — «не нужно, но можно». Mustn't — «нельзя, запрещено»: You mustn't smoke here. Shouldn't — «не стоит»."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "must + глагол",
+      "очень нужно",
+      "I must call her."
+     ],
+     [
+      "have / has to + глагол",
+      "нужно (правило)",
+      "He has to work on Sunday."
+     ],
+     [
+      "should + глагол",
+      "стоит (совет)",
+      "You should see a doctor."
+     ],
+     [
+      "mustn't + глагол",
+      "нельзя",
+      "You mustn't be late."
+     ],
+     [
+      "don't / doesn't have to",
+      "не нужно",
+      "You don't have to come."
+     ],
+     [
+      "shouldn't + глагол",
+      "не стоит",
+      "You shouldn't eat so much."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I have to get up at six every day.",
+     "ru": "Мне нужно вставать в шесть каждый день."
+    },
+    {
+     "en": "You must wear a seat belt.",
+     "ru": "Нужно пристёгиваться ремнём безопасности."
+    },
+    {
+     "en": "You should drink more water.",
+     "ru": "Тебе стоит пить больше воды."
+    },
+    {
+     "en": "She has to wait for the bus.",
+     "ru": "Ей нужно ждать автобус."
+    },
+    {
+     "en": "You mustn't use your phone here.",
+     "ru": "Здесь нельзя пользоваться телефоном."
+    },
+    {
+     "en": "You don't have to pay. It's free.",
+     "ru": "Платить не нужно. Это бесплатно."
+    },
+    {
+     "en": "Do I have to wear a tie?",
+     "ru": "Мне обязательно надевать галстук?"
+    },
+    {
+     "en": "He shouldn't stay up so late.",
+     "ru": "Ему не стоит так поздно ложиться."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She must to go home.",
+     "right": "She must go home.",
+     "note": "После must не нужно to."
+    },
+    {
+     "wrong": "He haves to work.",
+     "right": "He has to work.",
+     "note": "С he/she форма has to."
+    },
+    {
+     "wrong": "You don't must run here.",
+     "right": "You mustn't run here.",
+     "note": "Must не меняется через do. Для «нельзя» — mustn't."
+    },
+    {
+     "wrong": "You mustn't come if you don't want to.",
+     "right": "You don't have to come if you don't want to.",
+     "note": "«Не обязательно» — don't have to. Mustn't значит «нельзя»."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "You ___ see a doctor. You look sick.",
+     "options": [
+      "should",
+      "mustn't",
+      "don't have to"
+     ],
+     "answer": 0,
+     "ru": "Тебе стоит сходить к врачу. Ты выглядишь больным.",
+     "explain": "Should — совет."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ to go to work tomorrow.",
+     "options": [
+      "has",
+      "have",
+      "must"
+     ],
+     "answer": 1,
+     "ru": "Мне завтра нужно идти на работу.",
+     "explain": "I have to — нужно. После must не было бы to."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ to cook. We have food.",
+     "options": [
+      "mustn't",
+      "doesn't have",
+      "hasn't"
+     ],
+     "answer": 1,
+     "ru": "Ей не нужно готовить. У нас есть еда.",
+     "explain": "Doesn't have to — «не нужно»."
+    },
+    {
+     "type": "choose",
+     "prompt": "You ___ park here. It's not allowed.",
+     "options": [
+      "mustn't",
+      "don't have to",
+      "should"
+     ],
+     "answer": 0,
+     "ru": "Здесь нельзя парковаться. Это запрещено.",
+     "explain": "Mustn't — «нельзя»."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ he have to wear a uniform?",
+     "options": [
+      "Is",
+      "Does",
+      "Must"
+     ],
+     "answer": 1,
+     "ru": "Ему нужно носить форму?",
+     "explain": "Вопрос с have to делаем через Does."
+    },
+    {
+     "type": "choose",
+     "prompt": "You ___ eat so much sugar.",
+     "options": [
+      "shouldn't",
+      "have to",
+      "must to"
+     ],
+     "answer": 0,
+     "ru": "Тебе не стоит есть так много сахара.",
+     "explain": "Shouldn't — «не стоит»."
+    },
+    {
+     "type": "fix",
+     "wrong": "I must to study for the test.",
+     "accepted": [
+      "I must study for the test.",
+      "I have to study for the test."
+     ],
+     "ru": "Мне нужно готовиться к тесту.",
+     "explain": "После must нет to."
+    },
+    {
+     "type": "fix",
+     "wrong": "She haves to get up early.",
+     "accepted": [
+      "She has to get up early."
+     ],
+     "ru": "Ей нужно рано вставать.",
+     "explain": "Правильная форма — has to."
+    },
+    {
+     "type": "fix",
+     "wrong": "You don't must touch the machine.",
+     "accepted": [
+      "You mustn't touch the machine."
+     ],
+     "ru": "Нельзя трогать этот аппарат.",
+     "explain": "«Нельзя» — mustn't."
+    },
+    {
+     "type": "fix",
+     "wrong": "He must goes home now.",
+     "accepted": [
+      "He must go home now.",
+      "He has to go home now."
+     ],
+     "ru": "Ему пора идти домой.",
+     "explain": "После must — глагол без s."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.too-enough",
+   "title": {
+    "en": "too / enough",
+    "ru": "too и enough"
+   },
+   "summary": "Too — «слишком» (это плохо), enough — «достаточно»; у них разный порядок слов.",
+   "explanation": [
+    "Too значит «слишком»: больше, чем нужно, и это проблема. Too стоит перед прилагательным или наречием: The coffee is too hot. Тогда мы не можем его пить.",
+    "Enough значит «достаточно». С прилагательным enough стоит после него: The room is big enough. С существительным — перед ним: We have enough chairs.",
+    "Часто после too и enough добавляют to + глагол: It's too cold to swim. I'm old enough to drive. Так видно, что именно невозможно или возможно.",
+    "Не путай too и very. Very — просто «очень», без проблемы: The soup is very good. Too — «слишком, и это мешает»: The soup is too salty."
+   ],
+   "table": {
+    "columns": [
+     "Модель",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "too + прилагательное",
+      "слишком",
+      "too expensive"
+     ],
+     [
+      "too much + неисчисл.",
+      "слишком много",
+      "too much noise"
+     ],
+     [
+      "too many + исчисл.",
+      "слишком много",
+      "too many people"
+     ],
+     [
+      "прилагательное + enough",
+      "достаточно",
+      "warm enough"
+     ],
+     [
+      "enough + существительное",
+      "достаточно",
+      "enough money"
+     ],
+     [
+      "too / enough + to + глагол",
+      "чтобы что-то сделать",
+      "too tired to walk"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "This bag is too heavy.",
+     "ru": "Эта сумка слишком тяжёлая."
+    },
+    {
+     "en": "It's too cold to go out.",
+     "ru": "Слишком холодно, чтобы выходить."
+    },
+    {
+     "en": "I'm not tall enough.",
+     "ru": "Я недостаточно высокий."
+    },
+    {
+     "en": "Do we have enough time?",
+     "ru": "У нас достаточно времени?"
+    },
+    {
+     "en": "She is old enough to drive.",
+     "ru": "Она достаточно взрослая, чтобы водить машину."
+    },
+    {
+     "en": "There are too many people here.",
+     "ru": "Здесь слишком много людей."
+    },
+    {
+     "en": "He talks too fast for me.",
+     "ru": "Он говорит для меня слишком быстро."
+    },
+    {
+     "en": "We don't have enough chairs.",
+     "ru": "У нас не хватает стульев."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I'm too much tired.",
+     "right": "I'm too tired.",
+     "note": "Перед прилагательным — просто too, без much."
+    },
+    {
+     "wrong": "The shoes are enough big.",
+     "right": "The shoes are big enough.",
+     "note": "С прилагательным enough стоит после него."
+    },
+    {
+     "wrong": "I have enough of money.",
+     "right": "I have enough money.",
+     "note": "Между enough и существительным нет of."
+    },
+    {
+     "wrong": "The soup is too good.",
+     "right": "The soup is very good.",
+     "note": "Too — это «слишком», проблема. Для «очень» — very."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "This tea is ___ hot. I can't drink it.",
+     "options": [
+      "too",
+      "enough",
+      "very much"
+     ],
+     "answer": 0,
+     "ru": "Этот чай слишком горячий. Я не могу его пить.",
+     "explain": "Слишком, и это мешает: too."
+    },
+    {
+     "type": "choose",
+     "prompt": "Is the water warm ___?",
+     "options": [
+      "enough",
+      "too",
+      "much"
+     ],
+     "answer": 0,
+     "ru": "Вода достаточно тёплая?",
+     "explain": "После прилагательного — enough."
+    },
+    {
+     "type": "choose",
+     "prompt": "We have ___ food for everyone.",
+     "options": [
+      "enough",
+      "too",
+      "enough of"
+     ],
+     "answer": 0,
+     "ru": "У нас достаточно еды для всех.",
+     "explain": "Enough перед существительным."
+    },
+    {
+     "type": "choose",
+     "prompt": "He is ___ young to drive.",
+     "options": [
+      "enough",
+      "too",
+      "very"
+     ],
+     "answer": 1,
+     "ru": "Он слишком молод, чтобы водить машину.",
+     "explain": "Слишком молод — too young to."
+    },
+    {
+     "type": "choose",
+     "prompt": "There are ___ cars on the road today.",
+     "options": [
+      "too much",
+      "too many",
+      "enough many"
+     ],
+     "answer": 1,
+     "ru": "Сегодня на дороге слишком много машин.",
+     "explain": "Cars можно посчитать: too many."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm not ___ to run a long way.",
+     "options": [
+      "enough strong",
+      "strong enough",
+      "too strong"
+     ],
+     "answer": 1,
+     "ru": "Я недостаточно силён, чтобы бежать далеко.",
+     "explain": "Прилагательное + enough."
+    },
+    {
+     "type": "fix",
+     "wrong": "She is enough old to vote.",
+     "accepted": [
+      "She is old enough to vote."
+     ],
+     "ru": "Она достаточно взрослая, чтобы голосовать.",
+     "explain": "Enough ставим после прилагательного."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm too much busy today.",
+     "accepted": [
+      "I'm too busy today."
+     ],
+     "ru": "Я сегодня слишком занят.",
+     "explain": "Перед прилагательным — просто too."
+    },
+    {
+     "type": "fix",
+     "wrong": "We don't have enough of time.",
+     "accepted": [
+      "We don't have enough time."
+     ],
+     "ru": "У нас не хватает времени.",
+     "explain": "Of здесь не нужен."
+    },
+    {
+     "type": "fix",
+     "wrong": "This book is too interesting. I love it.",
+     "accepted": [
+      "This book is very interesting. I love it."
+     ],
+     "ru": "Эта книга очень интересная. Я её люблю.",
+     "explain": "Для хорошего «очень» нужно very, а не too."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.possessive-s",
+   "title": {
+    "en": "Possessive 's and whose",
+    "ru": "Притяжательный 's и whose"
+   },
+   "summary": "Как сказать «чей-то»: 's у людей и животных, whose — «чей» в вопросе.",
+   "explanation": [
+    "Когда вещь принадлежит человеку, мы добавляем 's к его имени: Anna's bag — сумка Анны. Порядок обратный русскому: сначала владелец, потом вещь.",
+    "Если слово во множественном числе с s, ставим только апостроф: my parents' house — дом моих родителей. Если слово во множественном числе без s, добавляем 's: the children's room.",
+    "Для вещей обычно говорим the door of the room, а не the room's door. 's чаще ставим людям и животным: my dog's name.",
+    "Whose значит «чей, чья, чьё, чьи»: Whose bag is this? Ответ: It's Tom's. Или It's his. Не путай whose и who's — это who is: Who's that?"
+   ],
+   "table": {
+    "columns": [
+     "Кто владелец",
+     "Форма",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "один человек",
+      "'s",
+      "Tom's car"
+     ],
+     [
+      "имя на -s",
+      "'s",
+      "James's phone"
+     ],
+     [
+      "несколько (на -s)",
+      "s'",
+      "the students' books"
+     ],
+     [
+      "несколько (без s)",
+      "'s",
+      "the children's toys"
+     ],
+     [
+      "вопрос «чей?»",
+      "Whose…?",
+      "Whose coat is this?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "This is my sister's phone.",
+     "ru": "Это телефон моей сестры."
+    },
+    {
+     "en": "Whose bag is this?",
+     "ru": "Чья это сумка?"
+    },
+    {
+     "en": "It's Anna's.",
+     "ru": "Она Анны."
+    },
+    {
+     "en": "My parents' house is near the park.",
+     "ru": "Дом моих родителей рядом с парком."
+    },
+    {
+     "en": "The children's room is on the left.",
+     "ru": "Детская комната слева."
+    },
+    {
+     "en": "Where is your brother's car?",
+     "ru": "Где машина твоего брата?"
+    },
+    {
+     "en": "Whose keys are these?",
+     "ru": "Чьи это ключи?"
+    },
+    {
+     "en": "I like my dog's new bed.",
+     "ru": "Мне нравится новая лежанка моей собаки."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "This is the bag of Anna.",
+     "right": "This is Anna's bag.",
+     "note": "С людьми обычно используем 's, а не of."
+    },
+    {
+     "wrong": "Who's bag is this?",
+     "right": "Whose bag is this?",
+     "note": "Who's — это who is. Для «чей» пишем whose."
+    },
+    {
+     "wrong": "My parent's house is big.",
+     "right": "My parents' house is big.",
+     "note": "Родителей двое — ставим апостроф после s."
+    },
+    {
+     "wrong": "The childrens' room is small.",
+     "right": "The children's room is small.",
+     "note": "Children — слово без s, поэтому 's."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "That is my ___ car.",
+     "options": [
+      "brother's",
+      "brothers",
+      "brother"
+     ],
+     "answer": 0,
+     "ru": "Это машина моего брата.",
+     "explain": "Владелец — один человек: brother's."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ bag is this?",
+     "options": [
+      "Who's",
+      "Whose",
+      "Who"
+     ],
+     "answer": 1,
+     "ru": "Чья это сумка?",
+     "explain": "Для «чей» — whose."
+    },
+    {
+     "type": "choose",
+     "prompt": "The ___ toys are on the floor.",
+     "options": [
+      "children's",
+      "childrens",
+      "child's"
+     ],
+     "answer": 0,
+     "ru": "Игрушки детей лежат на полу.",
+     "explain": "Children — без s, поэтому children's."
+    },
+    {
+     "type": "choose",
+     "prompt": "My ___ names are Ben and Mia.",
+     "options": [
+      "friend's",
+      "friends'",
+      "friend"
+     ],
+     "answer": 1,
+     "ru": "Моих друзей зовут Бен и Миа.",
+     "explain": "Друзей несколько: friends'. Но тут Names — их имена."
+    },
+    {
+     "type": "choose",
+     "prompt": "This phone is not Tom's. It's ___.",
+     "options": [
+      "Anna",
+      "Anna's",
+      "Annas'"
+     ],
+     "answer": 1,
+     "ru": "Это не телефон Тома. Он Анны.",
+     "explain": "Ответ без существительного: Anna's."
+    },
+    {
+     "type": "choose",
+     "prompt": "I can't find my ___ keys.",
+     "options": [
+      "mother's",
+      "mothers",
+      "of mother"
+     ],
+     "answer": 0,
+     "ru": "Я не могу найти ключи моей мамы.",
+     "explain": "Одна мама: mother's."
+    },
+    {
+     "type": "fix",
+     "wrong": "Who's phone is this?",
+     "accepted": [
+      "Whose phone is this?"
+     ],
+     "ru": "Чей это телефон?",
+     "explain": "Для «чей» — whose."
+    },
+    {
+     "type": "fix",
+     "wrong": "This is the book of my teacher.",
+     "accepted": [
+      "This is my teacher's book."
+     ],
+     "ru": "Это книга моего учителя.",
+     "explain": "С людьми используем 's."
+    },
+    {
+     "type": "fix",
+     "wrong": "My parent's car is old.",
+     "accepted": [
+      "My parents' car is old."
+     ],
+     "ru": "Машина моих родителей старая.",
+     "explain": "Родителей двое: parents'."
+    },
+    {
+     "type": "fix",
+     "wrong": "The womens' bags are here.",
+     "accepted": [
+      "The women's bags are here."
+     ],
+     "ru": "Женские сумки здесь.",
+     "explain": "Women — без s, значит women's."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.first-conditional",
+   "title": {
+    "en": "First conditional",
+    "ru": "Условные предложения первого типа"
+   },
+   "summary": "If + настоящее, will + глагол: говорим о том, что может случиться в будущем.",
+   "explanation": [
+    "Первое условное — это реальная ситуация в будущем. Если что-то случится, то будет результат: If it rains, we will stay home.",
+    "Схема: if + Present Simple, will + глагол. Главное: после if не ставим will! Нельзя сказать If it will rain. Правильно: If it rains.",
+    "Части можно поменять местами. Если if стоит в начале, ставим запятую: If you call me, I will come. Если if в конце, запятая не нужна: I will come if you call me.",
+    "В русском мы тоже говорим «если пойдёт дождь, мы останемся». Но в английском после if нужно настоящее время. Часто говорят I'll, you'll, he'll. Отрицание: won't."
+   ],
+   "table": {
+    "columns": [
+     "if-часть",
+     "главная часть",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "If + Present Simple",
+      "will + глагол",
+      "If I'm tired, I will sleep."
+     ],
+     [
+      "If + Present Simple",
+      "won't + глагол",
+      "If it snows, we won't go."
+     ],
+     [
+      "If + he / she / it + -s",
+      "will + глагол",
+      "If she calls, I'll answer."
+     ],
+     [
+      "Will + подлежащее + глагол?",
+      "if + Present Simple",
+      "Will you help if I ask?"
+     ]
+    ],
+    "caption": "После if не говорим will: if it rains, а не if it will rain."
+   },
+   "examples": [
+    {
+     "en": "If it rains, we will stay home.",
+     "ru": "Если пойдёт дождь, мы останемся дома."
+    },
+    {
+     "en": "If you study, you will pass the test.",
+     "ru": "Если будешь учиться, сдашь тест."
+    },
+    {
+     "en": "I'll call you if I'm late.",
+     "ru": "Я позвоню тебе, если опоздаю."
+    },
+    {
+     "en": "If she comes, we'll go to the park.",
+     "ru": "Если она придёт, мы пойдём в парк."
+    },
+    {
+     "en": "If you don't hurry, you'll miss the bus.",
+     "ru": "Если не поторопишься, опоздаешь на автобус."
+    },
+    {
+     "en": "What will you do if you lose your keys?",
+     "ru": "Что ты будешь делать, если потеряешь ключи?"
+    },
+    {
+     "en": "If it's sunny tomorrow, we'll go to the beach.",
+     "ru": "Если завтра будет солнечно, мы поедем на пляж."
+    },
+    {
+     "en": "He won't be happy if you forget his birthday.",
+     "ru": "Он не обрадуется, если ты забудешь его день рождения."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "If it will rain, we will stay home.",
+     "right": "If it rains, we will stay home.",
+     "note": "После if нельзя ставить will. Используем Present Simple."
+    },
+    {
+     "wrong": "If you will come, I will be happy.",
+     "right": "If you come, I will be happy.",
+     "note": "В части с if — настоящее время, даже если речь о будущем."
+    },
+    {
+     "wrong": "If I will see him, I will tell him.",
+     "right": "If I see him, I will tell him.",
+     "note": "Will остаётся только в главной части."
+    },
+    {
+     "wrong": "If she call me, I will answer.",
+     "right": "If she calls me, I will answer.",
+     "note": "С she нужна форма calls."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "If it ___ tomorrow, we will stay home.",
+     "options": [
+      "rains",
+      "will rain",
+      "rain"
+     ],
+     "answer": 0,
+     "ru": "Если завтра пойдёт дождь, мы останемся дома.",
+     "explain": "После if — Present Simple: rains."
+    },
+    {
+     "type": "choose",
+     "prompt": "If you study hard, you ___ the exam.",
+     "options": [
+      "pass",
+      "will pass",
+      "passed"
+     ],
+     "answer": 1,
+     "ru": "Если будешь усердно учиться, сдашь экзамен.",
+     "explain": "В главной части — will + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ you if I find your phone.",
+     "options": [
+      "call",
+      "will call",
+      "called"
+     ],
+     "answer": 1,
+     "ru": "Я позвоню тебе, если найду твой телефон.",
+     "explain": "Результат в будущем: will call."
+    },
+    {
+     "type": "choose",
+     "prompt": "If he ___ late, we'll start without him.",
+     "options": [
+      "is",
+      "will be",
+      "be"
+     ],
+     "answer": 0,
+     "ru": "Если он опоздает, мы начнём без него.",
+     "explain": "После if — Present Simple: is."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ go to the park if it is cold.",
+     "options": [
+      "won't",
+      "don't",
+      "aren't"
+     ],
+     "answer": 0,
+     "ru": "Мы не пойдём в парк, если будет холодно.",
+     "explain": "Отрицание в будущем: won't."
+    },
+    {
+     "type": "choose",
+     "prompt": "What will you do if she ___?",
+     "options": [
+      "will say no",
+      "says no",
+      "say no"
+     ],
+     "answer": 1,
+     "ru": "Что ты будешь делать, если она откажет?",
+     "explain": "С she — says no."
+    },
+    {
+     "type": "fix",
+     "wrong": "If it will snow, we will stay home.",
+     "accepted": [
+      "If it snows, we will stay home.",
+      "If it snows, we'll stay home."
+     ],
+     "ru": "Если пойдёт снег, мы останемся дома.",
+     "explain": "После if — Present Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "If I will have time, I will help you.",
+     "accepted": [
+      "If I have time, I will help you.",
+      "If I have time, I'll help you."
+     ],
+     "ru": "Если у меня будет время, я тебе помогу.",
+     "explain": "После if не ставим will."
+    },
+    {
+     "type": "fix",
+     "wrong": "She will be sad if you not come.",
+     "accepted": [
+      "She will be sad if you don't come.",
+      "She will be sad if you do not come."
+     ],
+     "ru": "Она расстроится, если ты не придёшь.",
+     "explain": "Отрицание в Present Simple — don't."
+    },
+    {
+     "type": "fix",
+     "wrong": "If he calls me, I answer him.",
+     "accepted": [
+      "If he calls me, I will answer him.",
+      "If he calls me, I'll answer him."
+     ],
+     "ru": "Если он мне позвонит, я ему отвечу.",
+     "explain": "В главной части нужен will."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.indefinite-pronouns",
+   "title": {
+    "en": "somebody / anything / nowhere…",
+    "ru": "somebody, anything, nowhere и другие"
+   },
+   "summary": "Слова some-, any-, no-, every- + body/thing/where: кто-то, что-нибудь, нигде, везде.",
+   "explanation": [
+    "Это слова из двух частей. Начало: some-, any-, no-, every-. Конец: -one или -body (человек), -thing (вещь), -where (место). Например: someone, anything, nowhere, everywhere.",
+    "Some- — в утверждениях: I see somebody. Any- — в вопросах и отрицаниях: Do you need anything? I don't see anybody. No- уже содержит «не»: I see nothing — но в английском двойного отрицания нет.",
+    "Every- значит «все, всё, везде»: everybody — все, everything — всё, everywhere — везде. Эти слова считаем единственным числом: Everybody is here.",
+    "Someone и somebody — одно и то же, как anyone и anybody. Также можно просить: Would you like something to drink? — здесь some- в вопросе-предложении."
+   ],
+   "table": {
+    "columns": [
+     "Начало",
+     "человек",
+     "вещь",
+     "место"
+    ],
+    "rows": [
+     [
+      "some-",
+      "somebody / someone",
+      "something",
+      "somewhere"
+     ],
+     [
+      "any-",
+      "anybody / anyone",
+      "anything",
+      "anywhere"
+     ],
+     [
+      "no-",
+      "nobody / no one",
+      "nothing",
+      "nowhere"
+     ],
+     [
+      "every-",
+      "everybody / everyone",
+      "everything",
+      "everywhere"
+     ]
+    ],
+    "caption": "Some- в утверждениях, any- в вопросах и отрицаниях."
+   },
+   "examples": [
+    {
+     "en": "Somebody is at the door.",
+     "ru": "Кто-то стоит у двери."
+    },
+    {
+     "en": "I want to eat something.",
+     "ru": "Я хочу что-нибудь съесть."
+    },
+    {
+     "en": "Is there anything in the fridge?",
+     "ru": "В холодильнике что-нибудь есть?"
+    },
+    {
+     "en": "I don't know anybody here.",
+     "ru": "Я здесь никого не знаю."
+    },
+    {
+     "en": "There is nothing on TV.",
+     "ru": "По телевизору ничего нет."
+    },
+    {
+     "en": "Everybody likes pizza.",
+     "ru": "Пиццу любят все."
+    },
+    {
+     "en": "I can't find my keys anywhere.",
+     "ru": "Я не могу найти ключи нигде."
+    },
+    {
+     "en": "Nobody was at home.",
+     "ru": "Дома никого не было."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I don't know nobody here.",
+     "right": "I don't know anybody here.",
+     "note": "В английском одно отрицание. После don't нужно any-, а не no-."
+    },
+    {
+     "wrong": "I didn't see nothing.",
+     "right": "I didn't see anything.",
+     "note": "По-русски «не видел ничего», но в английском так нельзя."
+    },
+    {
+     "wrong": "Everybody are ready.",
+     "right": "Everybody is ready.",
+     "note": "Everybody — единственное число, поэтому is."
+    },
+    {
+     "wrong": "Do you have something to eat? I'm hungry. Anything is fine.",
+     "right": "Is there anything in the fridge?",
+     "note": "В обычном вопросе чаще anything. Something — только когда предлагаем."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I want to tell you ___.",
+     "options": [
+      "something",
+      "anything",
+      "nothing"
+     ],
+     "answer": 0,
+     "ru": "Я хочу тебе кое-что сказать.",
+     "explain": "В утверждении — something."
+    },
+    {
+     "type": "choose",
+     "prompt": "Is ___ at home?",
+     "options": [
+      "somebody",
+      "anybody",
+      "nobody"
+     ],
+     "answer": 1,
+     "ru": "Кто-нибудь дома?",
+     "explain": "В вопросе — anybody."
+    },
+    {
+     "type": "choose",
+     "prompt": "I don't have ___ to wear.",
+     "options": [
+      "anything",
+      "something",
+      "nothing"
+     ],
+     "answer": 0,
+     "ru": "Мне нечего надеть.",
+     "explain": "После don't — anything."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ knows the answer. It's very hard.",
+     "options": [
+      "Everybody",
+      "Nobody",
+      "Anybody"
+     ],
+     "answer": 1,
+     "ru": "Никто не знает ответа. Это очень трудно.",
+     "explain": "Нужен смысл «никто»: nobody."
+    },
+    {
+     "type": "choose",
+     "prompt": "We looked ___ but we didn't find it.",
+     "options": [
+      "everywhere",
+      "nowhere",
+      "somewhere"
+     ],
+     "answer": 0,
+     "ru": "Мы искали везде, но не нашли.",
+     "explain": "Везде — everywhere."
+    },
+    {
+     "type": "choose",
+     "prompt": "Everybody ___ happy today.",
+     "options": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": 1,
+     "ru": "Сегодня все счастливы.",
+     "explain": "Everybody — единственное число."
+    },
+    {
+     "type": "fix",
+     "wrong": "I don't know nothing about it.",
+     "accepted": [
+      "I don't know anything about it.",
+      "I know nothing about it."
+     ],
+     "ru": "Я ничего об этом не знаю.",
+     "explain": "Двойное отрицание не нужно."
+    },
+    {
+     "type": "fix",
+     "wrong": "Is there something in the box?",
+     "accepted": [
+      "Is there anything in the box?"
+     ],
+     "ru": "В коробке что-нибудь есть?",
+     "explain": "В вопросе — anything."
+    },
+    {
+     "type": "fix",
+     "wrong": "Everybody are here.",
+     "accepted": [
+      "Everybody is here."
+     ],
+     "ru": "Все здесь.",
+     "explain": "Everybody — как единственное число."
+    },
+    {
+     "type": "fix",
+     "wrong": "She didn't go nowhere yesterday.",
+     "accepted": [
+      "She didn't go anywhere yesterday.",
+      "She went nowhere yesterday."
+     ],
+     "ru": "Вчера она никуда не ходила.",
+     "explain": "После didn't нужно anywhere."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.relative-basic",
+   "title": {
+    "en": "Relative clauses with who / which / that",
+    "ru": "Придаточные с who, which, that"
+   },
+   "summary": "Who, which и that объясняют, о каком человеке или предмете идёт речь: the man who…",
+   "explanation": [
+    "Такое придаточное отвечает на вопрос «какой?». В русском это «который»: Человек, который живёт рядом. В английском вместо «который» ставим who, which или that.",
+    "Who — для людей: The woman who lives next door is a doctor. Which — для вещей и животных: The book which is on the table is mine. That подходит и для людей, и для вещей: The book that I read.",
+    "Слово после who, which, that заменяет подлежащее, поэтому второе подлежащее не нужно: not The man who he lives… Правильно: The man who lives…",
+    "Не используй what вместо that: The thing that I need. И запятая обычно не нужна: The girl who sits near me is Kate."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Для кого/чего",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "who",
+      "люди",
+      "the man who works here"
+     ],
+     [
+      "which",
+      "вещи, животные",
+      "the car which is red"
+     ],
+     [
+      "that",
+      "люди и вещи",
+      "the phone that rings"
+     ]
+    ],
+    "caption": "Who / which / that стоят сразу после слова, о котором мы говорим."
+   },
+   "examples": [
+    {
+     "en": "I know a girl who speaks four languages.",
+     "ru": "Я знаю девушку, которая говорит на четырёх языках."
+    },
+    {
+     "en": "This is the bus which goes to the center.",
+     "ru": "Это автобус, который идёт в центр."
+    },
+    {
+     "en": "The man who lives next door is very kind.",
+     "ru": "Мужчина, который живёт по соседству, очень добрый."
+    },
+    {
+     "en": "I like the shirt that you bought.",
+     "ru": "Мне нравится рубашка, которую ты купил."
+    },
+    {
+     "en": "A teacher is a person who helps students.",
+     "ru": "Учитель — это человек, который помогает ученикам."
+    },
+    {
+     "en": "I have a dog that loves water.",
+     "ru": "У меня есть собака, которая любит воду."
+    },
+    {
+     "en": "The movie that we saw was great.",
+     "ru": "Фильм, который мы посмотрели, был отличный."
+    },
+    {
+     "en": "Where is the book which was on my desk?",
+     "ru": "Где книга, которая лежала на моём столе?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The man which lives here is my uncle.",
+     "right": "The man who lives here is my uncle.",
+     "note": "Для людей — who (или that), а which — для вещей."
+    },
+    {
+     "wrong": "The girl who she lives here is nice.",
+     "right": "The girl who lives here is nice.",
+     "note": "Who уже заменяет «она». Второе she не нужно."
+    },
+    {
+     "wrong": "The car what I bought is red.",
+     "right": "The car that I bought is red.",
+     "note": "Вместо what используем that или which."
+    },
+    {
+     "wrong": "I know a man which speaks Russian.",
+     "right": "I know a man who speaks Russian.",
+     "note": "Человек — значит who."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "The woman ___ lives here is a nurse.",
+     "options": [
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 0,
+     "ru": "Женщина, которая здесь живёт, — медсестра.",
+     "explain": "Для человека — who."
+    },
+    {
+     "type": "choose",
+     "prompt": "This is the phone ___ I lost.",
+     "options": [
+      "who",
+      "that",
+      "what"
+     ],
+     "answer": 1,
+     "ru": "Это телефон, который я потерял.",
+     "explain": "Для вещи — that или which."
+    },
+    {
+     "type": "choose",
+     "prompt": "I have a cat ___ likes fish.",
+     "options": [
+      "which",
+      "who",
+      "they"
+     ],
+     "answer": 0,
+     "ru": "У меня есть кошка, которая любит рыбу.",
+     "explain": "Для животного — which."
+    },
+    {
+     "type": "choose",
+     "prompt": "He is the boy ___ broke the window.",
+     "options": [
+      "which",
+      "who",
+      "what"
+     ],
+     "answer": 1,
+     "ru": "Это мальчик, который разбил окно.",
+     "explain": "Мальчик — человек, поэтому who."
+    },
+    {
+     "type": "choose",
+     "prompt": "The book ___ is on the table is mine.",
+     "options": [
+      "who",
+      "what",
+      "that"
+     ],
+     "answer": 2,
+     "ru": "Книга, которая лежит на столе, моя.",
+     "explain": "That подходит для вещи."
+    },
+    {
+     "type": "choose",
+     "prompt": "A baker is a person ___ makes bread.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 0,
+     "ru": "Пекарь — это человек, который делает хлеб.",
+     "explain": "Для человека — who."
+    },
+    {
+     "type": "fix",
+     "wrong": "The man which works here is my friend.",
+     "accepted": [
+      "The man who works here is my friend.",
+      "The man that works here is my friend."
+     ],
+     "ru": "Мужчина, который здесь работает, мой друг.",
+     "explain": "Для человека — who или that."
+    },
+    {
+     "type": "fix",
+     "wrong": "I like the girl who she sits next to me.",
+     "accepted": [
+      "I like the girl who sits next to me.",
+      "I like the girl that sits next to me."
+     ],
+     "ru": "Мне нравится девушка, которая сидит рядом со мной.",
+     "explain": "Лишнее she убираем."
+    },
+    {
+     "type": "fix",
+     "wrong": "This is the store what sells cheap shoes.",
+     "accepted": [
+      "This is the store that sells cheap shoes.",
+      "This is the store which sells cheap shoes."
+     ],
+     "ru": "Это магазин, который продаёт дешёвую обувь.",
+     "explain": "Вместо what — that или which."
+    },
+    {
+     "type": "fix",
+     "wrong": "The people which live here are kind.",
+     "accepted": [
+      "The people who live here are kind.",
+      "The people that live here are kind."
+     ],
+     "ru": "Люди, которые здесь живут, добрые.",
+     "explain": "Люди — who или that."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.verb-patterns",
+   "title": {
+    "en": "Verb + to / verb + -ing",
+    "ru": "Глагол + to или глагол + -ing"
+   },
+   "summary": "После одних глаголов ставим to + глагол, после других — глагол с -ing; их нужно запомнить.",
+   "explanation": [
+    "Когда два глагола идут подряд, второй меняет форму. Одни глаголы любят to + глагол: want to go, need to buy, hope to see. Другие любят форму -ing: enjoy swimming, finish working.",
+    "С to: want, need, hope, decide, plan, learn, would like. Например: I decided to learn English. С -ing: enjoy, finish, stop, mind, keep. Например: She enjoys reading.",
+    "Глаголы like, love, hate и start работают с обоими вариантами: I like to swim, I like swimming. Смысл почти тот же. Но после предлога всегда -ing: She is good at cooking.",
+    "Эти правила нужно запоминать вместе с глаголом. Ошибка частая: русские говорят «хочу идти» и забывают to: нельзя I want go, нужно I want to go."
+   ],
+   "table": {
+    "columns": [
+     "Схема",
+     "Глаголы",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "глагол + to + глагол",
+      "want, need, hope, decide, plan, learn",
+      "I want to travel."
+     ],
+     [
+      "глагол + -ing",
+      "enjoy, finish, stop, mind, keep",
+      "I enjoy cooking."
+     ],
+     [
+      "оба варианта",
+      "like, love, hate, start",
+      "I like to read / reading."
+     ],
+     [
+      "would like + to",
+      "would like, would love",
+      "I'd like to sit here."
+     ],
+     [
+      "предлог + -ing",
+      "good at, interested in",
+      "He is good at drawing."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I want to learn English.",
+     "ru": "Я хочу выучить английский."
+    },
+    {
+     "en": "She enjoys cooking for her family.",
+     "ru": "Ей нравится готовить для семьи."
+    },
+    {
+     "en": "We decided to stay at home.",
+     "ru": "Мы решили остаться дома."
+    },
+    {
+     "en": "He finished doing his homework.",
+     "ru": "Он закончил делать домашнее задание."
+    },
+    {
+     "en": "I need to buy some bread.",
+     "ru": "Мне нужно купить хлеб."
+    },
+    {
+     "en": "Do you like swimming?",
+     "ru": "Ты любишь плавать?"
+    },
+    {
+     "en": "I'd like to have a cup of tea.",
+     "ru": "Я бы хотел чашку чая."
+    },
+    {
+     "en": "She is good at singing.",
+     "ru": "Она хорошо поёт."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I want go home.",
+     "right": "I want to go home.",
+     "note": "После want нужно to."
+    },
+    {
+     "wrong": "I enjoy to swim.",
+     "right": "I enjoy swimming.",
+     "note": "После enjoy — только форма -ing."
+    },
+    {
+     "wrong": "She decided staying at home.",
+     "right": "She decided to stay at home.",
+     "note": "После decide ставим to + глагол."
+    },
+    {
+     "wrong": "He is good at to draw.",
+     "right": "He is good at drawing.",
+     "note": "После предлога — только -ing."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I want ___ a new phone.",
+     "options": [
+      "buy",
+      "to buy",
+      "buying"
+     ],
+     "answer": 1,
+     "ru": "Я хочу купить новый телефон.",
+     "explain": "После want — to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "She enjoys ___ in the park.",
+     "options": [
+      "to walk",
+      "walk",
+      "walking"
+     ],
+     "answer": 2,
+     "ru": "Ей нравится гулять в парке.",
+     "explain": "После enjoy — форма -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "We plan ___ to Spain in June.",
+     "options": [
+      "to travel",
+      "traveling",
+      "travel"
+     ],
+     "answer": 0,
+     "ru": "Мы планируем поехать в Испанию в июне.",
+     "explain": "После plan — to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Please finish ___ your dinner.",
+     "options": [
+      "to eat",
+      "eating",
+      "eat"
+     ],
+     "answer": 1,
+     "ru": "Пожалуйста, доешь свой ужин.",
+     "explain": "После finish — форма -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "He is interested in ___ photos.",
+     "options": [
+      "take",
+      "to take",
+      "taking"
+     ],
+     "answer": 2,
+     "ru": "Он интересуется фотографией.",
+     "explain": "После предлога — -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'd like ___ you tomorrow.",
+     "options": [
+      "to see",
+      "seeing",
+      "see"
+     ],
+     "answer": 0,
+     "ru": "Я бы хотел увидеть тебя завтра.",
+     "explain": "После would like — to + глагол."
+    },
+    {
+     "type": "fix",
+     "wrong": "I need go to the store.",
+     "accepted": [
+      "I need to go to the store."
+     ],
+     "ru": "Мне нужно сходить в магазин.",
+     "explain": "После need ставим to."
+    },
+    {
+     "type": "fix",
+     "wrong": "They enjoy to play games.",
+     "accepted": [
+      "They enjoy playing games."
+     ],
+     "ru": "Им нравится играть в игры.",
+     "explain": "После enjoy — -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "She decided taking a taxi.",
+     "accepted": [
+      "She decided to take a taxi."
+     ],
+     "ru": "Она решила взять такси.",
+     "explain": "После decide — to + глагол."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is bad at to dance.",
+     "accepted": [
+      "He is bad at dancing."
+     ],
+     "ru": "Он плохо танцует.",
+     "explain": "После предлога — -ing."
+    }
+   ]
+  }
+ ]
+}

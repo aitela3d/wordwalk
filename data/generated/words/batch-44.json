@@ -1,0 +1,2042 @@
+{
+ "batch": 44,
+ "items": [
+  {
+   "id": "w.apparent",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "очевидный, явный",
+     "hint": "легко заметить и понять"
+    },
+    {
+     "ru": "кажущийся",
+     "hint": "на первый взгляд"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "it is apparent that",
+     "ru": "очевидно, что"
+    },
+    {
+     "en": "become apparent",
+     "ru": "стать очевидным"
+    },
+    {
+     "en": "an apparent reason",
+     "ru": "очевидная причина"
+    }
+   ],
+   "synonyms": [
+    "obvious",
+    "clear"
+   ],
+   "examples": [
+    {
+     "en_id": 22327,
+     "ru_id": 1674398
+    },
+    {
+     "en_id": 47068,
+     "ru_id": 471502
+    }
+   ]
+  },
+  {
+   "id": "w.western",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "западный",
+     "hint": "о стороне света"
+    },
+    {
+     "ru": "вестерн",
+     "hint": "фильм про ковбоев"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "western Europe",
+     "ru": "Западная Европа"
+    },
+    {
+     "en": "the western part",
+     "ru": "западная часть"
+    },
+    {
+     "en": "a western movie",
+     "ru": "вестерн"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 301605,
+     "ru_id": 473215
+    },
+    {
+     "en_id": 5688132,
+     "ru_id": 5699942
+    }
+   ]
+  },
+  {
+   "id": "w.expansion",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "расширение",
+     "hint": "рост, увеличение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "rapid expansion",
+     "ru": "быстрое расширение"
+    },
+    {
+     "en": "business expansion",
+     "ru": "расширение бизнеса"
+    },
+    {
+     "en": "the expansion of the city",
+     "ru": "рост города"
+    }
+   ],
+   "synonyms": [
+    "growth"
+   ],
+   "examples": [
+    {
+     "en_id": 1866457,
+     "ru_id": 2107392
+    },
+    {
+     "en": "The company plans an expansion in Asia.",
+     "ru": "Компания планирует расширение в Азии."
+    }
+   ]
+  },
+  {
+   "id": "w.constantly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "постоянно",
+     "hint": "всё время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "constantly changing",
+     "ru": "постоянно меняющийся"
+    },
+    {
+     "en": "constantly complaining",
+     "ru": "постоянно жаловаться"
+    },
+    {
+     "en": "constantly busy",
+     "ru": "вечно занятой"
+    }
+   ],
+   "synonyms": [
+    "all the time"
+   ],
+   "examples": [
+    {
+     "en_id": 5726202,
+     "ru_id": 11319546
+    },
+    {
+     "en_id": 9440276,
+     "ru_id": 7238181
+    }
+   ]
+  },
+  {
+   "id": "w.muscle",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мышца",
+     "hint": "часть тела"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "build muscle",
+     "ru": "наращивать мышцы"
+    },
+    {
+     "en": "muscle pain",
+     "ru": "мышечная боль"
+    },
+    {
+     "en": "pull a muscle",
+     "ru": "потянуть мышцу"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 868735,
+     "ru_id": 5679769
+    },
+    {
+     "en_id": 26568,
+     "ru_id": 6117080
+    }
+   ]
+  },
+  {
+   "id": "w.scare",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "пугать",
+     "hint": "вызывать страх"
+    },
+    {
+     "ru": "бояться",
+     "hint": "быть напуганным: scared"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "scare someone",
+     "ru": "напугать кого-то"
+    },
+    {
+     "en": "scared of",
+     "ru": "бояться чего-то"
+    },
+    {
+     "en": "scare away",
+     "ru": "отпугнуть"
+    }
+   ],
+   "synonyms": [
+    "frighten"
+   ],
+   "examples": [
+    {
+     "en_id": 3910439,
+     "ru_id": 3986839
+    },
+    {
+     "en_id": 2542417,
+     "ru_id": 2689203
+    }
+   ]
+  },
+  {
+   "id": "w.badly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "плохо",
+     "hint": "не так, как надо"
+    },
+    {
+     "ru": "сильно, очень",
+     "hint": "когда что-то очень нужно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "badly hurt",
+     "ru": "сильно ранен"
+    },
+    {
+     "en": "badly need",
+     "ru": "очень нуждаться"
+    },
+    {
+     "en": "behave badly",
+     "ru": "плохо себя вести"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 294815,
+     "ru_id": 8837265
+    },
+    {
+     "en_id": 308707,
+     "ru_id": 466982
+    }
+   ]
+  },
+  {
+   "id": "w.everyday",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "повседневный",
+     "hint": "каждый день, обычный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "everyday life",
+     "ru": "повседневная жизнь"
+    },
+    {
+     "en": "everyday clothes",
+     "ru": "повседневная одежда"
+    },
+    {
+     "en": "everyday use",
+     "ru": "ежедневное использование"
+    }
+   ],
+   "synonyms": [
+    "daily",
+    "ordinary"
+   ],
+   "examples": [
+    {
+     "en_id": 2833969,
+     "ru_id": 4613816
+    },
+    {
+     "en_id": 10803072,
+     "ru_id": 10803197
+    }
+   ]
+  },
+  {
+   "id": "w.boundary",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "граница",
+     "hint": "где заканчивается область"
+    },
+    {
+     "ru": "предел, рамки",
+     "hint": "что нельзя переходить"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "set boundaries",
+     "ru": "установить границы"
+    },
+    {
+     "en": "a city boundary",
+     "ru": "граница города"
+    },
+    {
+     "en": "respect boundaries",
+     "ru": "уважать границы"
+    }
+   ],
+   "synonyms": [
+    "border",
+    "limit"
+   ],
+   "examples": [
+    {
+     "en_id": 29819,
+     "ru_id": 1367591
+    },
+    {
+     "en_id": 13633847,
+     "ru_id": 13633852
+    }
+   ]
+  },
+  {
+   "id": "w.ratio",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "соотношение, пропорция",
+     "hint": "число к числу: два к одному"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a ratio of two to one",
+     "ru": "соотношение два к одному"
+    },
+    {
+     "en": "the ratio of men to women",
+     "ru": "соотношение мужчин и женщин"
+    },
+    {
+     "en": "the golden ratio",
+     "ru": "золотое сечение"
+    }
+   ],
+   "synonyms": [
+    "proportion"
+   ],
+   "examples": [
+    {
+     "en": "The ratio of boys to girls is two to one.",
+     "ru": "Соотношение мальчиков и девочек — два к одному."
+    },
+    {
+     "en": "The ratio of sugar to flour is one to two.",
+     "ru": "Соотношение сахара и муки — один к двум."
+    }
+   ]
+  },
+  {
+   "id": "w.essay",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "эссе, сочинение",
+     "hint": "небольшой письменный текст"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "write an essay",
+     "ru": "написать эссе"
+    },
+    {
+     "en": "an essay on",
+     "ru": "эссе о"
+    },
+    {
+     "en": "hand in an essay",
+     "ru": "сдать сочинение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4890345,
+     "ru_id": 4958373
+    },
+    {
+     "en_id": 5937685,
+     "ru_id": 5967198
+    }
+   ]
+  },
+  {
+   "id": "w.scream",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "кричать, орать",
+     "hint": "громко, от страха или злости"
+    },
+    {
+     "ru": "крик, вопль",
+     "hint": "громкий, резкий"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "scream for help",
+     "ru": "звать на помощь"
+    },
+    {
+     "en": "scream with joy",
+     "ru": "визжать от радости"
+    },
+    {
+     "en": "a loud scream",
+     "ru": "громкий крик"
+    }
+   ],
+   "synonyms": [
+    "yell"
+   ],
+   "examples": [
+    {
+     "en_id": 7152104,
+     "ru_id": 12303828
+    },
+    {
+     "en_id": 2544427,
+     "ru_id": 2985654
+    }
+   ]
+  },
+  {
+   "id": "w.withdraw",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "снимать",
+     "hint": "деньги со счёта"
+    },
+    {
+     "ru": "отступать, выходить",
+     "hint": "отказаться от участия"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "withdraw money",
+     "ru": "снять деньги"
+    },
+    {
+     "en": "withdraw from a race",
+     "ru": "выйти из гонки"
+    },
+    {
+     "en": "withdraw an offer",
+     "ru": "отозвать предложение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 13857596,
+     "ru_id": 13504344
+    },
+    {
+     "en_id": 1677493,
+     "ru_id": 5567384
+    }
+   ]
+  },
+  {
+   "id": "w.pollution",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "загрязнение",
+     "hint": "воздуха, воды"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "air pollution",
+     "ru": "загрязнение воздуха"
+    },
+    {
+     "en": "water pollution",
+     "ru": "загрязнение воды"
+    },
+    {
+     "en": "noise pollution",
+     "ru": "шумовое загрязнение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1126528,
+     "ru_id": 12734796
+    },
+    {
+     "en_id": 4496914,
+     "ru_id": 5785936
+    }
+   ]
+  },
+  {
+   "id": "w.disorder",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "беспорядок",
+     "hint": "когда всё не на месте"
+    },
+    {
+     "ru": "расстройство",
+     "hint": "медицинское"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in disorder",
+     "ru": "в беспорядке"
+    },
+    {
+     "en": "an eating disorder",
+     "ru": "расстройство пищевого поведения"
+    },
+    {
+     "en": "a sleep disorder",
+     "ru": "расстройство сна"
+    }
+   ],
+   "synonyms": [
+    "mess"
+   ],
+   "examples": [
+    {
+     "en_id": 44193,
+     "ru_id": 3218279
+    },
+    {
+     "en_id": 9687473,
+     "ru_id": 10892790
+    }
+   ]
+  },
+  {
+   "id": "w.furniture",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мебель",
+     "hint": "столы, стулья, кровати"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "buy furniture",
+     "ru": "купить мебель"
+    },
+    {
+     "en": "a piece of furniture",
+     "ru": "предмет мебели"
+    },
+    {
+     "en": "new furniture",
+     "ru": "новая мебель"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3150702,
+     "ru_id": 14083025
+    },
+    {
+     "en_id": 3131979,
+     "ru_id": 3948478
+    }
+   ]
+  },
+  {
+   "id": "w.symbol",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "символ",
+     "hint": "знак, выражающий идею"
+    },
+    {
+     "ru": "знак, обозначение",
+     "hint": "на карте, в формуле"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a symbol of peace",
+     "ru": "символ мира"
+    },
+    {
+     "en": "a math symbol",
+     "ru": "математический знак"
+    },
+    {
+     "en": "a national symbol",
+     "ru": "национальный символ"
+    }
+   ],
+   "synonyms": [
+    "sign"
+   ],
+   "examples": [
+    {
+     "en_id": 11949127,
+     "ru_id": 11950730
+    },
+    {
+     "en_id": 4014559,
+     "ru_id": 5987081
+    }
+   ]
+  },
+  {
+   "id": "w.apartment",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "квартира",
+     "hint": "жильё в многоэтажном доме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "rent an apartment",
+     "ru": "снимать квартиру"
+    },
+    {
+     "en": "an apartment building",
+     "ru": "многоквартирный дом"
+    },
+    {
+     "en": "a small apartment",
+     "ru": "маленькая квартира"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2788712,
+     "ru_id": 824039
+    },
+    {
+     "en_id": 5085903,
+     "ru_id": 5104647
+    }
+   ]
+  },
+  {
+   "id": "w.demonstration",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "демонстрация, показ",
+     "hint": "объяснение, как что-то работает"
+    },
+    {
+     "ru": "демонстрация, митинг",
+     "hint": "люди выходят на улицу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a live demonstration",
+     "ru": "живая демонстрация"
+    },
+    {
+     "en": "a street demonstration",
+     "ru": "уличная демонстрация"
+    },
+    {
+     "en": "a demonstration of the product",
+     "ru": "показ продукта"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The chef gave us a cooking demonstration.",
+     "ru": "Шеф-повар показал нам, как это готовить."
+    },
+    {
+     "en_id": 3272312,
+     "ru_id": 14080189
+    }
+   ]
+  },
+  {
+   "id": "w.analyst",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "аналитик",
+     "hint": "изучает данные и делает выводы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a financial analyst",
+     "ru": "финансовый аналитик"
+    },
+    {
+     "en": "a data analyst",
+     "ru": "аналитик данных"
+    },
+    {
+     "en": "a market analyst",
+     "ru": "аналитик рынка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11121814,
+     "ru_id": 11837261
+    },
+    {
+     "en_id": 2957002,
+     "ru_id": 4742228
+    }
+   ]
+  },
+  {
+   "id": "w.platform",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "платформа, перрон",
+     "hint": "на вокзале"
+    },
+    {
+     "ru": "платформа",
+     "hint": "сайт или сервис в интернете"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a train platform",
+     "ru": "платформа на вокзале"
+    },
+    {
+     "en": "wait on the platform",
+     "ru": "ждать на перроне"
+    },
+    {
+     "en": "a video platform",
+     "ru": "платформа для видео"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1655652,
+     "ru_id": 10772203
+    },
+    {
+     "en_id": 10321415,
+     "ru_id": 8715494
+    }
+   ]
+  },
+  {
+   "id": "w.steel",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сталь",
+     "hint": "прочный металл"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "made of steel",
+     "ru": "сделан из стали"
+    },
+    {
+     "en": "stainless steel",
+     "ru": "нержавеющая сталь"
+    },
+    {
+     "en": "a steel door",
+     "ru": "стальная дверь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8927685,
+     "ru_id": 8927730
+    },
+    {
+     "en_id": 44544,
+     "ru_id": 446833
+    }
+   ]
+  },
+  {
+   "id": "w.cake",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "торт, кекс",
+     "hint": "сладкая выпечка"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a birthday cake",
+     "ru": "торт на день рождения"
+    },
+    {
+     "en": "bake a cake",
+     "ru": "испечь торт"
+    },
+    {
+     "en": "a piece of cake",
+     "ru": "кусок торта"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 13799205,
+     "ru_id": 13799209
+    },
+    {
+     "en_id": 10296681,
+     "ru_id": 2204443
+    }
+   ]
+  },
+  {
+   "id": "w.transform",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "преобразовывать, превращать",
+     "hint": "полностью менять"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "transform into",
+     "ru": "превратить в"
+    },
+    {
+     "en": "transform your life",
+     "ru": "изменить твою жизнь"
+    },
+    {
+     "en": "completely transformed",
+     "ru": "полностью преобразившийся"
+    }
+   ],
+   "synonyms": [
+    "change",
+    "turn"
+   ],
+   "examples": [
+    {
+     "en_id": 12980434,
+     "ru_id": 12980456
+    },
+    {
+     "en_id": 8257857,
+     "ru_id": 4674373
+    }
+   ]
+  },
+  {
+   "id": "w.wound",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "рана",
+     "hint": "повреждение тела"
+    },
+    {
+     "ru": "ранить",
+     "hint": "причинить рану"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a deep wound",
+     "ru": "глубокая рана"
+    },
+    {
+     "en": "clean a wound",
+     "ru": "обработать рану"
+    },
+    {
+     "en": "a wound heals",
+     "ru": "рана заживает"
+    }
+   ],
+   "synonyms": [
+    "injury"
+   ],
+   "examples": [
+    {
+     "en": "He has a small wound on his hand.",
+     "ru": "У него небольшая рана на руке."
+    },
+    {
+     "en": "The wound is healing well.",
+     "ru": "Рана хорошо заживает."
+    }
+   ]
+  },
+  {
+   "id": "w.restriction",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ограничение",
+     "hint": "правило, что нельзя"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "travel restrictions",
+     "ru": "ограничения на поездки"
+    },
+    {
+     "en": "an age restriction",
+     "ru": "возрастное ограничение"
+    },
+    {
+     "en": "impose restrictions",
+     "ru": "вводить ограничения"
+    }
+   ],
+   "synonyms": [
+    "limit"
+   ],
+   "examples": [
+    {
+     "en_id": 10248100,
+     "ru_id": 12125966
+    },
+    {
+     "en_id": 5759838,
+     "ru_id": 5759836
+    }
+   ]
+  },
+  {
+   "id": "w.foundation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "фундамент",
+     "hint": "часть здания под землёй"
+    },
+    {
+     "ru": "основа",
+     "hint": "на чём всё держится"
+    },
+    {
+     "ru": "фонд",
+     "hint": "организация, помогающая другим"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a strong foundation",
+     "ru": "прочный фундамент"
+    },
+    {
+     "en": "the foundation of health",
+     "ru": "основа здоровья"
+    },
+    {
+     "en": "lay the foundation",
+     "ru": "заложить фундамент"
+    }
+   ],
+   "synonyms": [
+    "base"
+   ],
+   "examples": [
+    {
+     "en_id": 2229455,
+     "ru_id": 2659108
+    },
+    {
+     "en_id": 13724088,
+     "ru_id": 13730396
+    }
+   ]
+  },
+  {
+   "id": "w.designer",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "дизайнер",
+     "hint": "создаёт проекты, внешний вид"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a fashion designer",
+     "ru": "модельер"
+    },
+    {
+     "en": "a graphic designer",
+     "ru": "графический дизайнер"
+    },
+    {
+     "en": "designer clothes",
+     "ru": "дизайнерская одежда"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5851322,
+     "ru_id": 6296786
+    },
+    {
+     "en_id": 311636,
+     "ru_id": 1383828
+    }
+   ]
+  },
+  {
+   "id": "w.strain",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "напряжение, нагрузка",
+     "hint": "давление на человека или вещь"
+    },
+    {
+     "ru": "растягивать, напрягать",
+     "hint": "мышцу, глаза"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "under strain",
+     "ru": "под напряжением"
+    },
+    {
+     "en": "a muscle strain",
+     "ru": "растяжение мышцы"
+    },
+    {
+     "en": "strain your eyes",
+     "ru": "напрягать глаза"
+    }
+   ],
+   "synonyms": [
+    "stress",
+    "pressure"
+   ],
+   "examples": [
+    {
+     "en_id": 322826,
+     "ru_id": 8103848
+    },
+    {
+     "en_id": 10256136,
+     "ru_id": 4037659
+    }
+   ]
+  },
+  {
+   "id": "w.innovation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "новшество, инновация",
+     "hint": "новая идея или изобретение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "technological innovation",
+     "ru": "технологические инновации"
+    },
+    {
+     "en": "innovation in education",
+     "ru": "инновации в образовании"
+    },
+    {
+     "en": "drive innovation",
+     "ru": "стимулировать инновации"
+    }
+   ],
+   "synonyms": [
+    "novelty"
+   ],
+   "examples": [
+    {
+     "en_id": 13258575,
+     "ru_id": 13258917
+    },
+    {
+     "en": "This innovation will save time.",
+     "ru": "Это новшество сэкономит время."
+    }
+   ]
+  },
+  {
+   "id": "w.album",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "альбом",
+     "hint": "с фото или музыкой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a photo album",
+     "ru": "фотоальбом"
+    },
+    {
+     "en": "a new album",
+     "ru": "новый альбом"
+    },
+    {
+     "en": "release an album",
+     "ru": "выпустить альбом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 12708096,
+     "ru_id": 12708093
+    },
+    {
+     "en_id": 71014,
+     "ru_id": 10144951
+    }
+   ]
+  },
+  {
+   "id": "w.singer",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "певец, певица",
+     "hint": "человек, который поёт"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a famous singer",
+     "ru": "известный певец"
+    },
+    {
+     "en": "a good singer",
+     "ru": "хороший певец"
+    },
+    {
+     "en": "a lead singer",
+     "ru": "солист группы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 395054,
+     "ru_id": 533139
+    },
+    {
+     "en_id": 6482448,
+     "ru_id": 3685220
+    }
+   ]
+  },
+  {
+   "id": "w.trail",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тропа, маршрут",
+     "hint": "в лесу или горах"
+    },
+    {
+     "ru": "след",
+     "hint": "то, что остаётся позади"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a hiking trail",
+     "ru": "туристическая тропа"
+    },
+    {
+     "en": "follow the trail",
+     "ru": "идти по тропе"
+    },
+    {
+     "en": "a trail of smoke",
+     "ru": "шлейф дыма"
+    }
+   ],
+   "synonyms": [
+    "path"
+   ],
+   "examples": [
+    {
+     "en_id": 4486482,
+     "ru_id": 4634961
+    },
+    {
+     "en_id": 11297646,
+     "ru_id": 13227548
+    }
+   ]
+  },
+  {
+   "id": "w.trap",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ловушка, капкан",
+     "hint": "чтобы поймать"
+    },
+    {
+     "ru": "заманивать, запирать",
+     "hint": "оказаться в ловушке"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "set a trap",
+     "ru": "поставить ловушку"
+    },
+    {
+     "en": "fall into a trap",
+     "ru": "попасть в ловушку"
+    },
+    {
+     "en": "a mouse trap",
+     "ru": "мышеловка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3405219,
+     "ru_id": 12183463
+    },
+    {
+     "en_id": 3819103,
+     "ru_id": 10591767
+    }
+   ]
+  },
+  {
+   "id": "w.loose",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "расшатанный, незакреплённый",
+     "hint": "не держится крепко"
+    },
+    {
+     "ru": "свободный, просторный",
+     "hint": "об одежде, обуви"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a loose tooth",
+     "ru": "шатающийся зуб"
+    },
+    {
+     "en": "loose clothes",
+     "ru": "свободная одежда"
+    },
+    {
+     "en": "on the loose",
+     "ru": "на свободе"
+    }
+   ],
+   "synonyms": [
+    "slack"
+   ],
+   "examples": [
+    {
+     "en": "My tooth is loose.",
+     "ru": "У меня шатается зуб."
+    },
+    {
+     "en_id": 59581,
+     "ru_id": 4370948
+    }
+   ]
+  },
+  {
+   "id": "w.extension",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "продление, отсрочка",
+     "hint": "дополнительное время"
+    },
+    {
+     "ru": "добавочный номер",
+     "hint": "в офисном телефоне"
+    },
+    {
+     "ru": "удлинитель",
+     "hint": "для розетки"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a deadline extension",
+     "ru": "продление срока"
+    },
+    {
+     "en": "an extension cord",
+     "ru": "удлинитель"
+    },
+    {
+     "en": "a phone extension",
+     "ru": "добавочный номер"
+    }
+   ],
+   "synonyms": [
+    "more time"
+   ],
+   "examples": [
+    {
+     "en": "Can I get an extension for my homework?",
+     "ru": "Можно получить отсрочку по домашнему заданию?"
+    },
+    {
+     "en_id": 280778,
+     "ru_id": 1004247
+    }
+   ]
+  },
+  {
+   "id": "w.wealth",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "богатство",
+     "hint": "много денег и вещей"
+    },
+    {
+     "ru": "масса, множество",
+     "hint": "информации, знаний"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "great wealth",
+     "ru": "огромное богатство"
+    },
+    {
+     "en": "a wealth of information",
+     "ru": "масса информации"
+    },
+    {
+     "en": "build wealth",
+     "ru": "накапливать богатство"
+    }
+   ],
+   "synonyms": [
+    "riches"
+   ],
+   "examples": [
+    {
+     "en_id": 8329243,
+     "ru": "Не хвастайся своим богатством."
+    },
+    {
+     "en_id": 5945198,
+     "ru_id": 5965556
+    }
+   ]
+  },
+  {
+   "id": "w.gradually",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "постепенно",
+     "hint": "медленно, шаг за шагом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "gradually change",
+     "ru": "постепенно меняться"
+    },
+    {
+     "en": "gradually improve",
+     "ru": "постепенно улучшаться"
+    },
+    {
+     "en": "gradually increase",
+     "ru": "постепенно расти"
+    }
+   ],
+   "synonyms": [
+    "slowly",
+    "little by little"
+   ],
+   "examples": [
+    {
+     "en_id": 8950506,
+     "ru_id": 8963296
+    },
+    {
+     "en_id": 11556233,
+     "ru_id": 11556235
+    }
+   ]
+  },
+  {
+   "id": "w.tank",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "бак, цистерна",
+     "hint": "для жидкости или газа"
+    },
+    {
+     "ru": "аквариум",
+     "hint": "для рыб"
+    },
+    {
+     "ru": "танк",
+     "hint": "военная машина"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a gas tank",
+     "ru": "бензобак"
+    },
+    {
+     "en": "a fish tank",
+     "ru": "аквариум"
+    },
+    {
+     "en": "a water tank",
+     "ru": "бак для воды"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7965111,
+     "ru_id": 7975148
+    },
+    {
+     "en_id": 13793577,
+     "ru_id": 11367521
+    }
+   ]
+  },
+  {
+   "id": "w.evil",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "злой, дурной",
+     "hint": "очень плохой по характеру"
+    },
+    {
+     "ru": "зло",
+     "hint": "противоположность добру"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an evil man",
+     "ru": "злой человек"
+    },
+    {
+     "en": "good and evil",
+     "ru": "добро и зло"
+    },
+    {
+     "en": "an evil plan",
+     "ru": "злой план"
+    }
+   ],
+   "synonyms": [
+    "wicked"
+   ],
+   "examples": [
+    {
+     "en_id": 303244,
+     "ru_id": 2234857
+    },
+    {
+     "en_id": 10087031,
+     "ru_id": 2197635
+    }
+   ]
+  },
+  {
+   "id": "w.remarkable",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "замечательный, выдающийся",
+     "hint": "достойный внимания"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a remarkable job",
+     "ru": "замечательная работа"
+    },
+    {
+     "en": "a remarkable story",
+     "ru": "удивительная история"
+    },
+    {
+     "en": "remarkable progress",
+     "ru": "заметный прогресс"
+    }
+   ],
+   "synonyms": [
+    "amazing",
+    "outstanding"
+   ],
+   "examples": [
+    {
+     "en_id": 3360505,
+     "ru_id": 4156937
+    },
+    {
+     "en_id": 12621632,
+     "ru_id": 12619458
+    }
+   ]
+  },
+  {
+   "id": "w.tune",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "мелодия, мотив",
+     "hint": "то, что напеваешь"
+    },
+    {
+     "ru": "настраивать",
+     "hint": "инструмент, радио"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a catchy tune",
+     "ru": "прилипчивая мелодия"
+    },
+    {
+     "en": "tune a guitar",
+     "ru": "настроить гитару"
+    },
+    {
+     "en": "stay tuned",
+     "ru": "оставайтесь с нами"
+    }
+   ],
+   "synonyms": [
+    "melody"
+   ],
+   "examples": [
+    {
+     "en_id": 8026567,
+     "ru_id": 8027152
+    },
+    {
+     "en": "He is tuning his guitar.",
+     "ru": "Он настраивает гитару."
+    }
+   ]
+  },
+  {
+   "id": "w.grass",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "трава",
+     "hint": "зелёная, на лужайке"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "cut the grass",
+     "ru": "косить траву"
+    },
+    {
+     "en": "green grass",
+     "ru": "зелёная трава"
+    },
+    {
+     "en": "on the grass",
+     "ru": "на траве"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 245694,
+     "ru_id": 3891313
+    },
+    {
+     "en_id": 61693,
+     "ru_id": 2024880
+    }
+   ]
+  },
+  {
+   "id": "w.invitation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "приглашение",
+     "hint": "когда зовут в гости или на событие"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "send an invitation",
+     "ru": "отправить приглашение"
+    },
+    {
+     "en": "accept an invitation",
+     "ru": "принять приглашение"
+    },
+    {
+     "en": "a wedding invitation",
+     "ru": "свадебное приглашение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11144997,
+     "ru_id": 825692
+    },
+    {
+     "en_id": 3439398,
+     "ru_id": 5764193
+    }
+   ]
+  },
+  {
+   "id": "w.transition",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "переход",
+     "hint": "постепенное изменение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a smooth transition",
+     "ru": "плавный переход"
+    },
+    {
+     "en": "in transition",
+     "ru": "в переходном состоянии"
+    },
+    {
+     "en": "the transition to",
+     "ru": "переход к"
+    }
+   ],
+   "synonyms": [
+    "change"
+   ],
+   "examples": [
+    {
+     "en_id": 1522468,
+     "ru_id": 3856801
+    },
+    {
+     "en_id": 19106,
+     "ru_id": 871922
+    }
+   ]
+  },
+  {
+   "id": "w.frighten",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "пугать",
+     "hint": "вызывать страх"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "frighten someone",
+     "ru": "напугать кого-то"
+    },
+    {
+     "en": "frightened of",
+     "ru": "бояться чего-то"
+    },
+    {
+     "en": "a frightening sound",
+     "ru": "страшный звук"
+    }
+   ],
+   "synonyms": [
+    "scare"
+   ],
+   "examples": [
+    {
+     "en_id": 2013886,
+     "ru_id": 3105334
+    },
+    {
+     "en": "The loud noise frightened the dog.",
+     "ru": "Громкий шум напугал собаку."
+    }
+   ]
+  },
+  {
+   "id": "w.bid",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "ставка, предложение цены",
+     "hint": "на аукционе"
+    },
+    {
+     "ru": "предлагать цену",
+     "hint": "делать ставку"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make a bid",
+     "ru": "сделать ставку"
+    },
+    {
+     "en": "a winning bid",
+     "ru": "выигрышная ставка"
+    },
+    {
+     "en": "bid at an auction",
+     "ru": "делать ставки на аукционе"
+    }
+   ],
+   "synonyms": [
+    "offer"
+   ],
+   "examples": [
+    {
+     "en_id": 2912572,
+     "ru": "Сколько ты предложил?"
+    },
+    {
+     "en": "She made a bid of fifty dollars.",
+     "ru": "Она предложила пятьдесят долларов."
+    }
+   ]
+  },
+  {
+   "id": "w.breed",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "разводить",
+     "hint": "животных"
+    },
+    {
+     "ru": "порода",
+     "hint": "собак, кошек"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a dog breed",
+     "ru": "порода собак"
+    },
+    {
+     "en": "breed horses",
+     "ru": "разводить лошадей"
+    },
+    {
+     "en": "a rare breed",
+     "ru": "редкая порода"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "She breeds dogs.",
+     "ru": "Она разводит собак."
+    },
+    {
+     "en_id": 6583894,
+     "ru_id": 6590406
+    }
+   ]
+  },
+  {
+   "id": "w.extraordinary",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "необыкновенный, выдающийся",
+     "hint": "очень необычный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an extraordinary woman",
+     "ru": "незаурядная женщина"
+    },
+    {
+     "en": "extraordinary talent",
+     "ru": "необыкновенный талант"
+    },
+    {
+     "en": "something extraordinary",
+     "ru": "нечто необыкновенное"
+    }
+   ],
+   "synonyms": [
+    "amazing",
+    "remarkable"
+   ],
+   "examples": [
+    {
+     "en_id": 5096247,
+     "ru_id": 5381903
+    },
+    {
+     "en_id": 11038691,
+     "ru_id": 11042645
+    }
+   ]
+  },
+  {
+   "id": "w.brilliant",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "блестящий, гениальный",
+     "hint": "об уме, идее"
+    },
+    {
+     "ru": "яркий",
+     "hint": "о свете, цвете"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a brilliant idea",
+     "ru": "блестящая идея"
+    },
+    {
+     "en": "a brilliant student",
+     "ru": "блестящий ученик"
+    },
+    {
+     "en": "brilliant sunshine",
+     "ru": "яркое солнце"
+    }
+   ],
+   "synonyms": [
+    "excellent"
+   ],
+   "examples": [
+    {
+     "en_id": 2359406,
+     "ru_id": 3054899
+    },
+    {
+     "en_id": 2250934,
+     "ru_id": 5557861
+    }
+   ]
+  }
+ ]
+}

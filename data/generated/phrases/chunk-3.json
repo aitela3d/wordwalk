@@ -1,0 +1,1651 @@
+{
+ "category": "chunk",
+ "items": [
+  {
+   "lemma": "no way",
+   "meanings": [
+    {
+     "ru": "ни за что",
+     "hint": "реакция на невероятную новость"
+    }
+   ],
+   "forms": [
+    "no way"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "impossible"
+   ],
+   "definition": "used to show surprise or to say no",
+   "examples": [
+    {
+     "en": "No way! You got the job?",
+     "ru": "Не может быть! Ты получил работу?"
+    },
+    {
+     "en": "No way, I'm not going there.",
+     "ru": "Ни за что, я туда не пойду."
+    }
+   ],
+   "note": "Два смысла: удивление («не может быть») и категорический отказ."
+  },
+  {
+   "lemma": "my bad",
+   "meanings": [
+    {
+     "ru": "моя вина",
+     "hint": "признать свою ошибку в разговоре"
+    }
+   ],
+   "forms": [
+    "my bad"
+   ],
+   "register": "very-informal",
+   "synonyms": [
+    "my fault"
+   ],
+   "definition": "used to say a mistake was your fault",
+   "examples": [
+    {
+     "en": "Oh, my bad, I forgot your book.",
+     "ru": "Ой, моя вина, я забыл твою книгу."
+    },
+    {
+     "en": "My bad, I sent it to the wrong person.",
+     "ru": "Мой косяк, я отправил это не тому человеку."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm down",
+   "meanings": [
+    {
+     "ru": "я за",
+     "hint": "согласие на предложение друзей"
+    }
+   ],
+   "forms": [
+    "I'm down"
+   ],
+   "register": "very-informal",
+   "synonyms": [],
+   "definition": "used to say you agree to a plan",
+   "examples": [
+    {
+     "en": "Pizza tonight? I'm down.",
+     "ru": "Пицца сегодня вечером? Я за."
+    },
+    {
+     "en": "If you want to walk, I'm down.",
+     "ru": "Если хочешь погулять, я не против."
+    }
+   ]
+  },
+  {
+   "lemma": "sounds good",
+   "meanings": [
+    {
+     "ru": "отлично, подходит",
+     "hint": "согласие с предложением"
+    }
+   ],
+   "forms": [
+    "sounds good"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "sounds great"
+   ],
+   "definition": "used to say you like a plan",
+   "examples": [
+    {
+     "en": "Dinner at seven? Sounds good!",
+     "ru": "Ужин в семь? Звучит хорошо!"
+    },
+    {
+     "en": "Sounds good to me, let's do it.",
+     "ru": "Мне нравится, давай так и сделаем."
+    }
+   ]
+  },
+  {
+   "lemma": "no worries",
+   "meanings": [
+    {
+     "ru": "не переживай",
+     "hint": "ответ на извинение"
+    }
+   ],
+   "forms": [
+    "no worries"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "no problem"
+   ],
+   "definition": "used to say that something is not a problem",
+   "examples": [
+    {
+     "en": "Sorry I'm late. No worries!",
+     "ru": "Извини, что опоздал. Ничего страшного!"
+    },
+    {
+     "en": "No worries, I can wait.",
+     "ru": "Не беспокойся, я могу подождать."
+    }
+   ]
+  },
+  {
+   "lemma": "never mind",
+   "meanings": [
+    {
+     "ru": "забудь",
+     "hint": "отмена своего вопроса или просьбы"
+    }
+   ],
+   "forms": [
+    "never mind"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "forget it"
+   ],
+   "definition": "used to say something is not important now",
+   "examples": [
+    {
+     "en": "Never mind, I found my keys.",
+     "ru": "Забудь, я нашёл свои ключи."
+    },
+    {
+     "en": "Never mind what I said before.",
+     "ru": "Не обращай внимания на то, что я сказал раньше."
+    }
+   ]
+  },
+  {
+   "lemma": "take care",
+   "meanings": [
+    {
+     "ru": "береги себя",
+     "hint": "прощание с близким человеком"
+    }
+   ],
+   "forms": [
+    "take care"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "be well"
+   ],
+   "definition": "used to say goodbye in a kind way",
+   "examples": [
+    {
+     "en": "Take care and call me soon.",
+     "ru": "Береги себя и скоро позвони мне."
+    },
+    {
+     "en": "Okay, bye! Take care!",
+     "ru": "Ну всё, пока! Береги себя!"
+    }
+   ]
+  },
+  {
+   "lemma": "spot on",
+   "meanings": [
+    {
+     "ru": "точно в цель",
+     "hint": "об абсолютно верном замечании"
+    }
+   ],
+   "forms": [
+    "spot on"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "exactly right"
+   ],
+   "definition": "completely correct",
+   "examples": [
+    {
+     "en": "Your guess was spot on.",
+     "ru": "Твоя догадка была абсолютно верной."
+    },
+    {
+     "en": "That's spot on, Anna.",
+     "ru": "Это совершенно точно, Анна."
+    }
+   ],
+   "note": "Чаще британское, но американцы тоже понимают."
+  },
+  {
+   "lemma": "how's it going",
+   "meanings": [
+    {
+     "ru": "как дела",
+     "hint": "приветствие знакомому"
+    }
+   ],
+   "forms": [
+    "how's it going"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "how are you"
+   ],
+   "definition": "a friendly way to ask how someone is",
+   "examples": [
+    {
+     "en": "Hey Tom, how's it going?",
+     "ru": "Привет, Том, как дела?"
+    },
+    {
+     "en": "How's it going at your new job?",
+     "ru": "Как дела на новой работе?"
+    }
+   ]
+  },
+  {
+   "lemma": "what's up",
+   "meanings": [
+    {
+     "ru": "что нового",
+     "hint": "неформальное приветствие"
+    }
+   ],
+   "forms": [
+    "what's up"
+   ],
+   "register": "very-informal",
+   "synonyms": [
+    "how are you"
+   ],
+   "definition": "a casual greeting or a way to ask what is new",
+   "examples": [
+    {
+     "en": "Hey Ben, what's up?",
+     "ru": "Привет, Бен, как жизнь?"
+    },
+    {
+     "en": "Not much. What's up with you?",
+     "ru": "Ничего особенного. А у тебя что нового?"
+    }
+   ],
+   "note": "Часто отвечают просто: «Not much»."
+  },
+  {
+   "lemma": "you bet",
+   "meanings": [
+    {
+     "ru": "конечно",
+     "hint": "уверенный ответ на просьбу или спасибо"
+    }
+   ],
+   "forms": [
+    "you bet"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "of course"
+   ],
+   "definition": "used to say yes or you're welcome",
+   "examples": [
+    {
+     "en": "Can you help me? You bet!",
+     "ru": "Ты можешь мне помочь? Конечно!"
+    },
+    {
+     "en": "Thanks for the ride. You bet.",
+     "ru": "Спасибо, что подвёз. Не за что."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm in",
+   "meanings": [
+    {
+     "ru": "я участвую",
+     "hint": "согласие присоединиться"
+    }
+   ],
+   "forms": [
+    "I'm in"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "count me in"
+   ],
+   "definition": "used to say you will join a plan",
+   "examples": [
+    {
+     "en": "We're going to a movie. I'm in.",
+     "ru": "Мы идём в кино. Я с вами."
+    },
+    {
+     "en": "If Mia goes, I'm in.",
+     "ru": "Если Миа пойдёт, я тоже."
+    }
+   ]
+  },
+  {
+   "lemma": "good call",
+   "meanings": [
+    {
+     "ru": "хорошее решение",
+     "hint": "похвала разумного выбора"
+    }
+   ],
+   "forms": [
+    "good call"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "good choice"
+   ],
+   "definition": "used to praise a smart decision",
+   "examples": [
+    {
+     "en": "You took an umbrella? Good call.",
+     "ru": "Ты взял зонт? Хорошее решение."
+    },
+    {
+     "en": "Good call, it's raining now.",
+     "ru": "Ты был прав, теперь идёт дождь."
+    }
+   ]
+  },
+  {
+   "lemma": "make sense",
+   "meanings": [
+    {
+     "ru": "иметь смысл",
+     "hint": "когда что-то логично и понятно"
+    }
+   ],
+   "forms": [
+    "make sense",
+    "makes sense",
+    "made sense",
+    "making sense"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "add up"
+   ],
+   "definition": "to be easy to understand or reasonable",
+   "examples": [
+    {
+     "en": "That makes sense to me.",
+     "ru": "Мне это понятно."
+    },
+    {
+     "en": "Your plan doesn't make sense.",
+     "ru": "В твоём плане нет смысла."
+    }
+   ]
+  },
+  {
+   "lemma": "fair enough",
+   "meanings": [
+    {
+     "ru": "справедливо",
+     "hint": "согласие с доводом собеседника"
+    }
+   ],
+   "forms": [
+    "fair enough"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "fine"
+   ],
+   "definition": "used to accept what someone says",
+   "examples": [
+    {
+     "en": "You're tired? Fair enough, let's go home.",
+     "ru": "Ты устал? Справедливо, пойдём домой."
+    },
+    {
+     "en": "Fair enough, I'll ask Tom.",
+     "ru": "Ладно, резонно, я спрошу Тома."
+    }
+   ]
+  },
+  {
+   "lemma": "no problem",
+   "meanings": [
+    {
+     "ru": "без проблем",
+     "hint": "ответ на благодарность или просьбу"
+    }
+   ],
+   "forms": [
+    "no problem"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "no worries"
+   ],
+   "definition": "used to say yes or you're welcome",
+   "examples": [
+    {
+     "en": "Thanks for your help. No problem!",
+     "ru": "Спасибо за помощь. Не за что!"
+    },
+    {
+     "en": "Can you wait? No problem.",
+     "ru": "Ты можешь подождать? Без проблем."
+    }
+   ]
+  },
+  {
+   "lemma": "of course not",
+   "meanings": [
+    {
+     "ru": "конечно нет",
+     "hint": "твёрдое отрицание"
+    }
+   ],
+   "forms": [
+    "of course not"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "certainly not"
+   ],
+   "definition": "used to say no in a strong way",
+   "examples": [
+    {
+     "en": "Are you angry? Of course not.",
+     "ru": "Ты злишься? Конечно нет."
+    },
+    {
+     "en": "Of course not, you can stay.",
+     "ru": "Конечно нет, ты можешь остаться."
+    }
+   ],
+   "note": "Ответ на «Do you mind...?» означает «не возражаю»."
+  },
+  {
+   "lemma": "I'm good",
+   "meanings": [
+    {
+     "ru": "мне ничего не надо",
+     "hint": "вежливый отказ от предложения"
+    }
+   ],
+   "forms": [
+    "I'm good"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "used to politely say you don't need more",
+   "examples": [
+    {
+     "en": "More coffee? No, I'm good, thanks.",
+     "ru": "Ещё кофе? Нет, мне хватит, спасибо."
+    },
+    {
+     "en": "I'm good, I already ate.",
+     "ru": "Мне не надо, я уже поел."
+    }
+   ],
+   "note": "Также «я в порядке»: «How are you? I'm good.»"
+  },
+  {
+   "lemma": "my pleasure",
+   "meanings": [
+    {
+     "ru": "мне было приятно",
+     "hint": "ответ на благодарность"
+    }
+   ],
+   "forms": [
+    "my pleasure"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "happy to help"
+   ],
+   "definition": "a polite answer when someone thanks you",
+   "examples": [
+    {
+     "en": "Thanks for dinner! My pleasure.",
+     "ru": "Спасибо за ужин! Мне было приятно."
+    },
+    {
+     "en": "It was my pleasure to help.",
+     "ru": "Мне было приятно помочь."
+    }
+   ]
+  },
+  {
+   "lemma": "see you later",
+   "meanings": [
+    {
+     "ru": "до скорого",
+     "hint": "прощание до новой встречи"
+    }
+   ],
+   "forms": [
+    "see you later"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "see you soon"
+   ],
+   "definition": "used to say goodbye for a short time",
+   "examples": [
+    {
+     "en": "Okay, see you later!",
+     "ru": "Ладно, до скорого!"
+    },
+    {
+     "en": "I have to go. See you later.",
+     "ru": "Мне пора. Увидимся позже."
+    }
+   ]
+  },
+  {
+   "lemma": "here you go",
+   "meanings": [
+    {
+     "ru": "вот, пожалуйста",
+     "hint": "когда что-то даёте человеку"
+    }
+   ],
+   "forms": [
+    "here you go"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "here you are"
+   ],
+   "definition": "used when you give something to someone",
+   "examples": [
+    {
+     "en": "Here you go, your coffee.",
+     "ru": "Вот, пожалуйста, ваш кофе."
+    },
+    {
+     "en": "Here you go. Keep it as long as you need.",
+     "ru": "Держи. Пользуйся, сколько нужно."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm not sure",
+   "meanings": [
+    {
+     "ru": "я не уверен",
+     "hint": "сомнение в ответе"
+    }
+   ],
+   "forms": [
+    "I'm not sure"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used when you are not certain",
+   "examples": [
+    {
+     "en": "I'm not sure about that.",
+     "ru": "Я в этом не уверен."
+    },
+    {
+     "en": "I'm not sure where Mia is.",
+     "ru": "Я не уверен, где Миа."
+    }
+   ]
+  },
+  {
+   "lemma": "I have no idea",
+   "meanings": [
+    {
+     "ru": "понятия не имею",
+     "hint": "когда совсем не знаешь ответ"
+    }
+   ],
+   "forms": [
+    "I have no idea"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you don't know at all",
+   "examples": [
+    {
+     "en": "Where is Tom? I have no idea.",
+     "ru": "Где Том? Понятия не имею."
+    },
+    {
+     "en": "I have no idea what to cook.",
+     "ru": "Понятия не имею, что приготовить."
+    }
+   ],
+   "note": "Разговорно часто: «No idea»."
+  },
+  {
+   "lemma": "that's it",
+   "meanings": [
+    {
+     "ru": "вот и всё",
+     "hint": "когда всё закончено или всё верно"
+    }
+   ],
+   "forms": [
+    "that's it"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that's all"
+   ],
+   "definition": "used to say something is finished or right",
+   "examples": [
+    {
+     "en": "Just push it. That's it!",
+     "ru": "Просто нажми. Вот так!"
+    },
+    {
+     "en": "That's it for today, see you tomorrow.",
+     "ru": "На сегодня всё, до завтра."
+    }
+   ]
+  },
+  {
+   "lemma": "it's up to you",
+   "meanings": [
+    {
+     "ru": "решай сам",
+     "hint": "решение остаётся за собеседником"
+    }
+   ],
+   "forms": [
+    "it's up to you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "you decide"
+   ],
+   "definition": "used to say you can choose",
+   "examples": [
+    {
+     "en": "Tea or coffee? It's up to you.",
+     "ru": "Чай или кофе? Решай сам."
+    },
+    {
+     "en": "It's up to you, I don't mind.",
+     "ru": "Как скажешь, мне всё равно."
+    }
+   ]
+  },
+  {
+   "lemma": "let me know",
+   "meanings": [
+    {
+     "ru": "дай мне знать",
+     "hint": "просьба сообщить позже"
+    }
+   ],
+   "forms": [
+    "let me know",
+    "lets me know",
+    "let you know"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "tell me"
+   ],
+   "definition": "used to ask someone to tell you later",
+   "examples": [
+    {
+     "en": "Let me know when you arrive.",
+     "ru": "Дай мне знать, когда приедешь."
+    },
+    {
+     "en": "Please let me know if you need help.",
+     "ru": "Пожалуйста, дай знать, если нужна помощь."
+    }
+   ]
+  },
+  {
+   "lemma": "what do you mean",
+   "meanings": [
+    {
+     "ru": "что ты имеешь в виду",
+     "hint": "просьба уточнить сказанное"
+    }
+   ],
+   "forms": [
+    "what do you mean"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what do you mean by that"
+   ],
+   "definition": "used to ask someone to explain",
+   "examples": [
+    {
+     "en": "What do you mean, it's closed?",
+     "ru": "Что значит, закрыто?"
+    },
+    {
+     "en": "What do you mean by that?",
+     "ru": "Что ты имеешь в виду?"
+    }
+   ]
+  },
+  {
+   "lemma": "excuse me",
+   "meanings": [
+    {
+     "ru": "извините",
+     "hint": "привлечь внимание или пройти"
+    }
+   ],
+   "forms": [
+    "excuse me"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "pardon me"
+   ],
+   "definition": "a polite way to get someone's attention",
+   "examples": [
+    {
+     "en": "Excuse me, where is the bathroom?",
+     "ru": "Извините, где туалет?"
+    },
+    {
+     "en": "Excuse me, is this seat free?",
+     "ru": "Извините, это место свободно?"
+    }
+   ]
+  },
+  {
+   "lemma": "I'm sorry to hear that",
+   "meanings": [
+    {
+     "ru": "мне жаль это слышать",
+     "hint": "сочувствие в ответ на плохую новость"
+    }
+   ],
+   "forms": [
+    "I'm sorry to hear that"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that's too bad"
+   ],
+   "definition": "used to show sympathy for bad news",
+   "examples": [
+    {
+     "en": "You're sick? I'm sorry to hear that.",
+     "ru": "Ты болеешь? Мне жаль это слышать."
+    },
+    {
+     "en": "I'm sorry to hear that, Anna.",
+     "ru": "Мне очень жаль, Анна."
+    }
+   ]
+  },
+  {
+   "lemma": "nice to meet you",
+   "meanings": [
+    {
+     "ru": "приятно познакомиться",
+     "hint": "при знакомстве"
+    }
+   ],
+   "forms": [
+    "nice to meet you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "pleased to meet you"
+   ],
+   "definition": "said when you meet someone for the first time",
+   "examples": [
+    {
+     "en": "Hi, I'm Mia. Nice to meet you!",
+     "ru": "Привет, я Миа. Приятно познакомиться!"
+    },
+    {
+     "en": "Nice to meet you, Mr. Brown.",
+     "ru": "Рад познакомиться, мистер Браун."
+    }
+   ]
+  },
+  {
+   "lemma": "how come",
+   "meanings": [
+    {
+     "ru": "как так вышло",
+     "hint": "вопрос о причине с удивлением"
+    }
+   ],
+   "forms": [
+    "how come"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "why"
+   ],
+   "definition": "used to ask why, often with surprise",
+   "examples": [
+    {
+     "en": "How come you're not at work?",
+     "ru": "Как так, ты не на работе?"
+    },
+    {
+     "en": "How come nobody told me?",
+     "ru": "Почему мне никто не сказал?"
+    }
+   ],
+   "note": "После how come порядок слов прямой: How come you left?"
+  },
+  {
+   "lemma": "no big deal",
+   "meanings": [
+    {
+     "ru": "ничего страшного",
+     "hint": "когда что-то неважно"
+    }
+   ],
+   "forms": [
+    "no big deal"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "no problem"
+   ],
+   "definition": "used to say something is not important",
+   "examples": [
+    {
+     "en": "It's no big deal, really.",
+     "ru": "Ничего особенного, правда."
+    },
+    {
+     "en": "Don't worry, it's no big deal.",
+     "ru": "Не волнуйся, это не страшно."
+    }
+   ]
+  },
+  {
+   "lemma": "I'll take it",
+   "meanings": [
+    {
+     "ru": "я беру",
+     "hint": "решение купить в магазине"
+    }
+   ],
+   "forms": [
+    "I'll take it"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you decide to buy something",
+   "examples": [
+    {
+     "en": "This one is nice. I'll take it.",
+     "ru": "Этот хорош. Я беру."
+    },
+    {
+     "en": "I'll take it, thank you.",
+     "ru": "Я беру, спасибо."
+    }
+   ]
+  },
+  {
+   "lemma": "it depends",
+   "meanings": [
+    {
+     "ru": "это зависит",
+     "hint": "когда нет однозначного ответа"
+    }
+   ],
+   "forms": [
+    "it depends"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that varies"
+   ],
+   "definition": "used when the answer is not simple",
+   "examples": [
+    {
+     "en": "Is it far? It depends.",
+     "ru": "Это далеко? Смотря как."
+    },
+    {
+     "en": "It depends on the weather.",
+     "ru": "Это зависит от погоды."
+    }
+   ]
+  },
+  {
+   "lemma": "I can't wait",
+   "meanings": [
+    {
+     "ru": "не могу дождаться",
+     "hint": "сильное ожидание чего-то"
+    }
+   ],
+   "forms": [
+    "I can't wait"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you are very excited about something",
+   "examples": [
+    {
+     "en": "I can't wait for our trip!",
+     "ru": "Не могу дождаться нашей поездки!"
+    },
+    {
+     "en": "I can't wait to see you.",
+     "ru": "Не могу дождаться встречи с тобой."
+    }
+   ]
+  },
+  {
+   "lemma": "you're welcome",
+   "meanings": [
+    {
+     "ru": "пожалуйста",
+     "hint": "ответ на благодарность"
+    }
+   ],
+   "forms": [
+    "you're welcome"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "no problem"
+   ],
+   "definition": "a polite answer to thanks",
+   "examples": [
+    {
+     "en": "Thanks! You're welcome.",
+     "ru": "Спасибо! Пожалуйста."
+    },
+    {
+     "en": "You're welcome, any time.",
+     "ru": "Не за что, обращайся."
+    }
+   ]
+  },
+  {
+   "lemma": "same here",
+   "meanings": [
+    {
+     "ru": "я тоже",
+     "hint": "когда у вас то же самое"
+    }
+   ],
+   "forms": [
+    "same here"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "me too"
+   ],
+   "definition": "used to say you feel or do the same",
+   "examples": [
+    {
+     "en": "I'm tired. Same here.",
+     "ru": "Я устал. Я тоже."
+    },
+    {
+     "en": "Nice to meet you. Same here!",
+     "ru": "Приятно познакомиться. Взаимно!"
+    }
+   ]
+  },
+  {
+   "lemma": "me too",
+   "meanings": [
+    {
+     "ru": "я тоже",
+     "hint": "согласие с чьими-то словами"
+    }
+   ],
+   "forms": [
+    "me too"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "same here"
+   ],
+   "definition": "used to say you also feel or do something",
+   "examples": [
+    {
+     "en": "I love pizza. Me too!",
+     "ru": "Я люблю пиццу. Я тоже!"
+    },
+    {
+     "en": "I'm hungry. Me too.",
+     "ru": "Я голоден. Я тоже."
+    }
+   ],
+   "note": "На «I don't» говорят «me neither»."
+  },
+  {
+   "lemma": "sure thing",
+   "meanings": [
+    {
+     "ru": "конечно",
+     "hint": "уверенное согласие"
+    }
+   ],
+   "forms": [
+    "sure thing"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "of course"
+   ],
+   "definition": "used to say yes in a friendly way",
+   "examples": [
+    {
+     "en": "Can you help me? Sure thing!",
+     "ru": "Можешь помочь? Конечно!"
+    },
+    {
+     "en": "Sure thing, I'll do it now.",
+     "ru": "Без проблем, сделаю сейчас."
+    }
+   ]
+  },
+  {
+   "lemma": "good luck",
+   "meanings": [
+    {
+     "ru": "удачи",
+     "hint": "пожелание перед испытанием"
+    }
+   ],
+   "forms": [
+    "good luck"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "best of luck"
+   ],
+   "definition": "used to wish someone success",
+   "examples": [
+    {
+     "en": "Good luck on your test!",
+     "ru": "Удачи на экзамене!"
+    },
+    {
+     "en": "Good luck, Tom. You can do it.",
+     "ru": "Удачи, Том. У тебя получится."
+    }
+   ]
+  },
+  {
+   "lemma": "take your time",
+   "meanings": [
+    {
+     "ru": "не торопись",
+     "hint": "разрешение не спешить"
+    }
+   ],
+   "forms": [
+    "take your time"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "no rush"
+   ],
+   "definition": "used to say there is no need to hurry",
+   "examples": [
+    {
+     "en": "Take your time, I'm not in a hurry.",
+     "ru": "Не торопись, я не спешу."
+    },
+    {
+     "en": "Please take your time and read it.",
+     "ru": "Пожалуйста, не спеши и прочитай."
+    }
+   ]
+  },
+  {
+   "lemma": "are you kidding",
+   "meanings": [
+    {
+     "ru": "ты шутишь",
+     "hint": "реакция на невероятное"
+    }
+   ],
+   "forms": [
+    "are you kidding"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "are you serious"
+   ],
+   "definition": "used to show you can't believe something",
+   "examples": [
+    {
+     "en": "Are you kidding? It costs that much?",
+     "ru": "Ты шутишь? Это столько стоит?"
+    },
+    {
+     "en": "Are you kidding me?",
+     "ru": "Ты что, шутишь?"
+    }
+   ],
+   "note": "Часто: «Are you kidding me?»"
+  },
+  {
+   "lemma": "thanks a lot",
+   "meanings": [
+    {
+     "ru": "большое спасибо",
+     "hint": "сильная благодарность"
+    }
+   ],
+   "forms": [
+    "thanks a lot"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "many thanks"
+   ],
+   "definition": "used to thank someone warmly",
+   "examples": [
+    {
+     "en": "Thanks a lot for your help.",
+     "ru": "Большое спасибо за помощь."
+    },
+    {
+     "en": "Thanks a lot, Ben!",
+     "ru": "Большое спасибо, Бен!"
+    }
+   ]
+  },
+  {
+   "lemma": "sorry about that",
+   "meanings": [
+    {
+     "ru": "простите за это",
+     "hint": "извинение за маленькую ошибку"
+    }
+   ],
+   "forms": [
+    "sorry about that"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "my apologies"
+   ],
+   "definition": "used to say sorry for a small mistake",
+   "examples": [
+    {
+     "en": "Sorry about that, I wasn't looking.",
+     "ru": "Извините, я не смотрел."
+    },
+    {
+     "en": "Sorry about that, I'll fix it.",
+     "ru": "Простите, я это исправлю."
+    }
+   ]
+  },
+  {
+   "lemma": "long time no see",
+   "meanings": [
+    {
+     "ru": "сколько лет, сколько зим",
+     "hint": "встреча после долгого перерыва"
+    }
+   ],
+   "forms": [
+    "long time no see"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "it's been a while"
+   ],
+   "definition": "said when you meet someone after a long time",
+   "examples": [
+    {
+     "en": "Hey Mia, long time no see!",
+     "ru": "Привет, Миа, сколько лет, сколько зим!"
+    },
+    {
+     "en": "Long time no see! How are you?",
+     "ru": "Давно не виделись! Как ты?"
+    }
+   ]
+  },
+  {
+   "lemma": "good to see you",
+   "meanings": [
+    {
+     "ru": "рад тебя видеть",
+     "hint": "приветствие знакомого"
+    }
+   ],
+   "forms": [
+    "good to see you"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "nice to see you"
+   ],
+   "definition": "used to greet a person you know",
+   "examples": [
+    {
+     "en": "Hi, Tom! Good to see you.",
+     "ru": "Привет, Том! Рад тебя видеть."
+    },
+    {
+     "en": "It's good to see you again.",
+     "ru": "Рад снова тебя видеть."
+    }
+   ]
+  },
+  {
+   "lemma": "have a good one",
+   "meanings": [
+    {
+     "ru": "хорошего дня",
+     "hint": "прощание в магазине или на работе"
+    }
+   ],
+   "forms": [
+    "have a good one"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "have a nice day"
+   ],
+   "definition": "a casual way to say goodbye",
+   "examples": [
+    {
+     "en": "Thanks, have a good one!",
+     "ru": "Спасибо, хорошего вам дня!"
+    },
+    {
+     "en": "See you Monday. Have a good one!",
+     "ru": "До понедельника. Хороших выходных!"
+    }
+   ]
+  },
+  {
+   "lemma": "how are you doing",
+   "meanings": [
+    {
+     "ru": "как поживаешь",
+     "hint": "вежливый вопрос о делах"
+    }
+   ],
+   "forms": [
+    "how are you doing",
+    "how're you doing"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "how are you"
+   ],
+   "definition": "a friendly question about someone's day or life",
+   "examples": [
+    {
+     "en": "Hi Anna, how are you doing?",
+     "ru": "Привет, Анна, как поживаешь?"
+    },
+    {
+     "en": "How are you doing today?",
+     "ru": "Как твои дела сегодня?"
+    }
+   ]
+  },
+  {
+   "lemma": "what's going on",
+   "meanings": [
+    {
+     "ru": "что происходит",
+     "hint": "вопрос о странной ситуации"
+    }
+   ],
+   "forms": [
+    "what's going on"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what's happening"
+   ],
+   "definition": "used to ask what is happening",
+   "examples": [
+    {
+     "en": "What's going on over there?",
+     "ru": "Что там происходит?"
+    },
+    {
+     "en": "Hey, what's going on?",
+     "ru": "Эй, что происходит?"
+    }
+   ]
+  },
+  {
+   "lemma": "I don't mind",
+   "meanings": [
+    {
+     "ru": "я не против",
+     "hint": "согласие без возражений"
+    }
+   ],
+   "forms": [
+    "I don't mind"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "it's fine with me"
+   ],
+   "definition": "used to say you are okay with something",
+   "examples": [
+    {
+     "en": "I don't mind waiting.",
+     "ru": "Я не против подождать."
+    },
+    {
+     "en": "Tea or coffee? I don't mind.",
+     "ru": "Чай или кофе? Мне всё равно."
+    }
+   ]
+  },
+  {
+   "lemma": "that's fine",
+   "meanings": [
+    {
+     "ru": "всё в порядке",
+     "hint": "согласие или прощение"
+    }
+   ],
+   "forms": [
+    "that's fine"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "that's okay"
+   ],
+   "definition": "used to say something is acceptable",
+   "examples": [
+    {
+     "en": "Seven o'clock? That's fine.",
+     "ru": "В семь часов? Подходит."
+    },
+    {
+     "en": "Sorry I'm late. That's fine.",
+     "ru": "Простите за опоздание. Ничего."
+    }
+   ]
+  },
+  {
+   "lemma": "not at all",
+   "meanings": [
+    {
+     "ru": "нисколько",
+     "hint": "вежливое «нет» на вопрос"
+    }
+   ],
+   "forms": [
+    "not at all"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "of course not"
+   ],
+   "definition": "used to say no politely",
+   "examples": [
+    {
+     "en": "Do you mind? Not at all.",
+     "ru": "Вы не возражаете? Нисколько."
+    },
+    {
+     "en": "Is it a problem? Not at all.",
+     "ru": "Это проблема? Нисколько."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm on my way",
+   "meanings": [
+    {
+     "ru": "я уже еду",
+     "hint": "сообщение, что вы уже в пути"
+    }
+   ],
+   "forms": [
+    "I'm on my way"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say you are coming now",
+   "examples": [
+    {
+     "en": "Hi Mom, I'm on my way.",
+     "ru": "Привет, мам, я уже в пути."
+    },
+    {
+     "en": "I'm on my way, wait for me.",
+     "ru": "Я уже еду, подожди меня."
+    }
+   ]
+  },
+  {
+   "lemma": "I'll be right back",
+   "meanings": [
+    {
+     "ru": "я сейчас вернусь",
+     "hint": "когда выходите ненадолго"
+    }
+   ],
+   "forms": [
+    "I'll be right back"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "be right back"
+   ],
+   "definition": "used to say you will return very soon",
+   "examples": [
+    {
+     "en": "Wait here, I'll be right back.",
+     "ru": "Подожди здесь, я сейчас вернусь."
+    },
+    {
+     "en": "I'll be right back with your coffee.",
+     "ru": "Я сейчас вернусь с вашим кофе."
+    }
+   ]
+  },
+  {
+   "lemma": "just a second",
+   "meanings": [
+    {
+     "ru": "одну секунду",
+     "hint": "просьба подождать"
+    }
+   ],
+   "forms": [
+    "just a second"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "one moment"
+   ],
+   "definition": "used to ask someone to wait a short time",
+   "examples": [
+    {
+     "en": "Just a second, I'm on the phone.",
+     "ru": "Одну секунду, я говорю по телефону."
+    },
+    {
+     "en": "Just a second, please.",
+     "ru": "Одну секунду, пожалуйста."
+    }
+   ]
+  },
+  {
+   "lemma": "be right there",
+   "meanings": [
+    {
+     "ru": "сейчас буду",
+     "hint": "ответ на зов"
+    }
+   ],
+   "forms": [
+    "be right there"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "coming"
+   ],
+   "definition": "used to say you will arrive very soon",
+   "examples": [
+    {
+     "en": "Dinner is ready! I'll be right there.",
+     "ru": "Ужин готов! Сейчас буду."
+    },
+    {
+     "en": "Wait, I'll be right there.",
+     "ru": "Подожди, я сейчас приду."
+    }
+   ]
+  },
+  {
+   "lemma": "that's too bad",
+   "meanings": [
+    {
+     "ru": "как жаль",
+     "hint": "сочувствие к неудаче"
+    }
+   ],
+   "forms": [
+    "that's too bad"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "what a pity"
+   ],
+   "definition": "used to show you are sorry about something",
+   "examples": [
+    {
+     "en": "Your trip is canceled? That's too bad.",
+     "ru": "Поездку отменили? Как жаль."
+    },
+    {
+     "en": "That's too bad, I wanted to go.",
+     "ru": "Как жаль, я хотел пойти."
+    }
+   ]
+  },
+  {
+   "lemma": "I'm so sorry",
+   "meanings": [
+    {
+     "ru": "мне очень жаль",
+     "hint": "сильное извинение или сочувствие"
+    }
+   ],
+   "forms": [
+    "I'm so sorry"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "used to say sorry in a strong way",
+   "examples": [
+    {
+     "en": "I'm so sorry I'm late.",
+     "ru": "Мне очень жаль, что я опоздал."
+    },
+    {
+     "en": "I'm so sorry about your phone.",
+     "ru": "Мне так жаль твой телефон."
+    }
+   ]
+  },
+  {
+   "lemma": "nice work",
+   "meanings": [
+    {
+     "ru": "хорошая работа",
+     "hint": "похвала за сделанное"
+    }
+   ],
+   "forms": [
+    "nice work"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "good job"
+   ],
+   "definition": "used to praise someone",
+   "examples": [
+    {
+     "en": "Nice work on the report!",
+     "ru": "Хорошая работа над отчётом!"
+    },
+    {
+     "en": "Nice work, Mia! You passed.",
+     "ru": "Отличная работа, Миа! Ты сдала."
+    }
+   ]
+  },
+  {
+   "lemma": "good job",
+   "meanings": [
+    {
+     "ru": "хорошая работа",
+     "hint": "похвала за результат"
+    }
+   ],
+   "forms": [
+    "good job"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "well done"
+   ],
+   "definition": "used to praise someone",
+   "examples": [
+    {
+     "en": "Good job, team!",
+     "ru": "Хорошая работа, команда!"
+    },
+    {
+     "en": "You finished early. Good job!",
+     "ru": "Ты закончил рано. Молодец!"
+    }
+   ]
+  },
+  {
+   "lemma": "well done",
+   "meanings": [
+    {
+     "ru": "молодец",
+     "hint": "похвала за успех"
+    }
+   ],
+   "forms": [
+    "well done"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "good job"
+   ],
+   "definition": "used to praise someone for what they did",
+   "examples": [
+    {
+     "en": "Well done, you won!",
+     "ru": "Молодец, ты победил!"
+    },
+    {
+     "en": "Well done on your test.",
+     "ru": "Отлично справился с тестом."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2118 @@
+{
+ "batch": 32,
+ "items": [
+  {
+   "id": "w.insist",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "настаивать",
+     "hint": "твёрдо требовать, утверждать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "insist on paying",
+     "ru": "настаивать на оплате"
+    },
+    {
+     "en": "if you insist",
+     "ru": "если вы настаиваете"
+    },
+    {
+     "en": "insist that he go",
+     "ru": "настаивать, чтобы он пошёл"
+    }
+   ],
+   "synonyms": [
+    "demand"
+   ],
+   "examples": [
+    {
+     "en_id": 2638652,
+     "ru_id": 11533757
+    },
+    {
+     "en_id": 18010,
+     "ru_id": 2382787
+    }
+   ]
+  },
+  {
+   "id": "w.combination",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сочетание, комбинация",
+     "hint": "нескольких вещей"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a color combination",
+     "ru": "сочетание цветов"
+    },
+    {
+     "en": "a good combination",
+     "ru": "хорошее сочетание"
+    },
+    {
+     "en": "in combination with",
+     "ru": "в сочетании с"
+    }
+   ],
+   "synonyms": [
+    "mix",
+    "blend"
+   ],
+   "examples": [
+    {
+     "en_id": 11094746,
+     "ru_id": 2985320
+    },
+    {
+     "en_id": 51275,
+     "ru_id": 696628
+    }
+   ]
+  },
+  {
+   "id": "w.abuse",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "злоупотреблять",
+     "hint": "использовать неправильно"
+    },
+    {
+     "ru": "жестоко обращаться",
+     "hint": "причинять вред"
+    },
+    {
+     "ru": "злоупотребление, насилие",
+     "hint": "дурное обращение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "abuse power",
+     "ru": "злоупотреблять властью"
+    },
+    {
+     "en": "child abuse",
+     "ru": "жестокое обращение с детьми"
+    },
+    {
+     "en": "drug abuse",
+     "ru": "злоупотребление наркотиками"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2583051,
+     "ru_id": 4097429
+    },
+    {
+     "en_id": 4530062,
+     "ru_id": 4534474
+    }
+   ]
+  },
+  {
+   "id": "w.ice",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "лёд",
+     "hint": "замёрзшая вода"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "ice cream",
+     "ru": "мороженое"
+    },
+    {
+     "en": "a cube of ice",
+     "ru": "кубик льда"
+    },
+    {
+     "en": "thin ice",
+     "ru": "тонкий лёд"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1860631,
+     "ru_id": 4765371
+    },
+    {
+     "en_id": 12910503,
+     "ru_id": 12910982
+    }
+   ]
+  },
+  {
+   "id": "w.principal",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "главный, основной",
+     "hint": "самый важный"
+    },
+    {
+     "ru": "директор школы",
+     "hint": "в американской школе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the principal reason",
+     "ru": "главная причина"
+    },
+    {
+     "en": "the school principal",
+     "ru": "директор школы"
+    },
+    {
+     "en": "principal cause",
+     "ru": "основная причина"
+    }
+   ],
+   "synonyms": [
+    "main",
+    "chief"
+   ],
+   "examples": [
+    {
+     "en": "The principal reason is money.",
+     "ru": "Главная причина — деньги."
+    },
+    {
+     "en_id": 290794,
+     "ru_id": 952282
+    }
+   ]
+  },
+  {
+   "id": "w.master",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "хозяин, господин",
+     "hint": "тот, кто главный"
+    },
+    {
+     "ru": "мастер",
+     "hint": "очень умелый человек"
+    },
+    {
+     "ru": "овладевать, освоить",
+     "hint": "навык, язык"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "master a skill",
+     "ru": "овладеть навыком"
+    },
+    {
+     "en": "a master chef",
+     "ru": "шеф-повар высокого класса"
+    },
+    {
+     "en": "a master's degree",
+     "ru": "степень магистра"
+    }
+   ],
+   "synonyms": [
+    "expert"
+   ],
+   "examples": [
+    {
+     "en_id": 914039,
+     "ru_id": 5480741
+    },
+    {
+     "en": "She wants to master English.",
+     "ru": "Она хочет в совершенстве овладеть английским."
+    }
+   ]
+  },
+  {
+   "id": "w.definitely",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "определённо, безусловно",
+     "hint": "без сомнений"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "definitely not",
+     "ru": "точно нет"
+    },
+    {
+     "en": "definitely worth it",
+     "ru": "определённо стоит того"
+    },
+    {
+     "en": "I'll definitely come.",
+     "ru": "Я обязательно приду."
+    }
+   ],
+   "synonyms": [
+    "certainly",
+    "surely"
+   ],
+   "examples": [
+    {
+     "en_id": 3732477,
+     "ru_id": 4274215
+    },
+    {
+     "en_id": 6003755,
+     "ru_id": 6830622
+    }
+   ]
+  },
+  {
+   "id": "w.session",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "занятие, сеанс",
+     "hint": "время для одного дела"
+    },
+    {
+     "ru": "заседание",
+     "hint": "встреча для решений"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a training session",
+     "ru": "тренировка"
+    },
+    {
+     "en": "a photo session",
+     "ru": "фотосессия"
+    },
+    {
+     "en": "a long session",
+     "ru": "долгое заседание"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3568462,
+     "ru_id": 3716163
+    },
+    {
+     "en": "We have a training session at five.",
+     "ru": "В пять у нас тренировка."
+    }
+   ]
+  },
+  {
+   "id": "w.grade",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "класс",
+     "hint": "год обучения в школе"
+    },
+    {
+     "ru": "оценка",
+     "hint": "за работу, тест"
+    },
+    {
+     "ru": "оценивать, проверять",
+     "hint": "работы учеников"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in the fifth grade",
+     "ru": "в пятом классе"
+    },
+    {
+     "en": "good grades",
+     "ru": "хорошие оценки"
+    },
+    {
+     "en": "a high grade",
+     "ru": "высокая оценка"
+    }
+   ],
+   "synonyms": [
+    "mark"
+   ],
+   "examples": [
+    {
+     "en_id": 16248,
+     "ru_id": 2836243
+    },
+    {
+     "en_id": 3831451,
+     "ru_id": 4649346
+    }
+   ]
+  },
+  {
+   "id": "w.nevertheless",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "тем не менее, всё же",
+     "hint": "несмотря на сказанное"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "Nevertheless, I agree.",
+     "ru": "Тем не менее, я согласен."
+    },
+    {
+     "en": "but nevertheless",
+     "ru": "но тем не менее"
+    },
+    {
+     "en": "go nevertheless",
+     "ru": "всё равно пойти"
+    }
+   ],
+   "synonyms": [
+    "however",
+    "still"
+   ],
+   "examples": [
+    {
+     "en_id": 9517036,
+     "ru_id": 13686727
+    },
+    {
+     "en_id": 456497,
+     "ru_id": 3405969
+    }
+   ]
+  },
+  {
+   "id": "w.predict",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "предсказывать",
+     "hint": "что случится"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "predict the weather",
+     "ru": "предсказывать погоду"
+    },
+    {
+     "en": "hard to predict",
+     "ru": "трудно предсказать"
+    },
+    {
+     "en": "predict the future",
+     "ru": "предсказывать будущее"
+    }
+   ],
+   "synonyms": [
+    "forecast"
+   ],
+   "examples": [
+    {
+     "en_id": 913535,
+     "ru_id": 441364
+    },
+    {
+     "en_id": 4499136,
+     "ru_id": 5972846
+    }
+   ]
+  },
+  {
+   "id": "w.previously",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "раньше, ранее",
+     "hint": "в прошлом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "as previously said",
+     "ru": "как было сказано ранее"
+    },
+    {
+     "en": "previously known as",
+     "ru": "ранее известный как"
+    },
+    {
+     "en": "previously owned",
+     "ru": "ранее принадлежавший"
+    }
+   ],
+   "synonyms": [
+    "before",
+    "earlier"
+   ],
+   "examples": [
+    {
+     "en_id": 12099850,
+     "ru_id": 12252942
+    },
+    {
+     "en_id": 2520212,
+     "ru_id": 10520171
+    }
+   ]
+  },
+  {
+   "id": "w.protection",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "защита",
+     "hint": "от опасности"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "protection from the sun",
+     "ru": "защита от солнца"
+    },
+    {
+     "en": "for your protection",
+     "ru": "для вашей защиты"
+    },
+    {
+     "en": "environmental protection",
+     "ru": "защита природы"
+    }
+   ],
+   "synonyms": [
+    "defense"
+   ],
+   "examples": [
+    {
+     "en_id": 1690570,
+     "ru_id": 7127872
+    },
+    {
+     "en_id": 2276154,
+     "ru_id": 2498093
+    }
+   ]
+  },
+  {
+   "id": "w.largely",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "в основном, по большей части",
+     "hint": "главным образом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "largely because",
+     "ru": "в основном потому, что"
+    },
+    {
+     "en": "largely true",
+     "ru": "в основном верно"
+    },
+    {
+     "en": "largely due to",
+     "ru": "во многом благодаря"
+    }
+   ],
+   "synonyms": [
+    "mainly",
+    "mostly"
+   ],
+   "examples": [
+    {
+     "en_id": 1326134,
+     "ru_id": 4794154
+    },
+    {
+     "en_id": 251279,
+     "ru_id": 10773727
+    }
+   ]
+  },
+  {
+   "id": "w.wed",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "жениться, пожениться",
+     "hint": "официально, в книгах"
+    },
+    {
+     "ru": "свадьба",
+     "hint": "в форме «wedding»"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a wedding dress",
+     "ru": "свадебное платье"
+    },
+    {
+     "en": "a wedding ring",
+     "ru": "обручальное кольцо"
+    },
+    {
+     "en": "go to a wedding",
+     "ru": "пойти на свадьбу"
+    }
+   ],
+   "synonyms": [
+    "marry",
+    "get married"
+   ],
+   "examples": [
+    {
+     "en_id": 3300064,
+     "ru_id": 4988905
+    },
+    {
+     "en_id": 1655390,
+     "ru_id": 2173797
+    }
+   ]
+  },
+  {
+   "id": "w.rent",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "арендовать, снимать",
+     "hint": "жильё, машину"
+    },
+    {
+     "ru": "сдавать",
+     "hint": "в аренду"
+    },
+    {
+     "ru": "арендная плата",
+     "hint": "деньги за жильё"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pay the rent",
+     "ru": "платить за аренду"
+    },
+    {
+     "en": "rent a car",
+     "ru": "взять машину напрокат"
+    },
+    {
+     "en": "rent an apartment",
+     "ru": "снимать квартиру"
+    }
+   ],
+   "synonyms": [
+    "lease"
+   ],
+   "examples": [
+    {
+     "en_id": 2542685,
+     "ru_id": 7965676
+    },
+    {
+     "en_id": 325026,
+     "ru_id": 4616531
+    }
+   ]
+  },
+  {
+   "id": "w.shot",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "выстрел",
+     "hint": "из оружия"
+    },
+    {
+     "ru": "укол",
+     "hint": "в медицине"
+    },
+    {
+     "ru": "попытка",
+     "hint": "в выражении give it a shot"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "hear a shot",
+     "ru": "услышать выстрел"
+    },
+    {
+     "en": "a flu shot",
+     "ru": "прививка от гриппа"
+    },
+    {
+     "en": "give it a shot",
+     "ru": "попробовать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 40819,
+     "ru_id": 471259
+    },
+    {
+     "en_id": 7241148,
+     "ru_id": 7245953
+    }
+   ]
+  },
+  {
+   "id": "w.appearance",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "внешность, внешний вид",
+     "hint": "как кто-то выглядит"
+    },
+    {
+     "ru": "появление",
+     "hint": "приход, прибытие"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "change my appearance",
+     "ru": "изменить внешность"
+    },
+    {
+     "en": "a neat appearance",
+     "ru": "опрятный вид"
+    },
+    {
+     "en": "first appearance",
+     "ru": "первое появление"
+    }
+   ],
+   "synonyms": [
+    "look"
+   ],
+   "examples": [
+    {
+     "en_id": 8757202,
+     "ru_id": 11534196
+    },
+    {
+     "en_id": 10478656,
+     "ru_id": 10480351
+    }
+   ]
+  },
+  {
+   "id": "w.reasonable",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "разумный",
+     "hint": "здравый, логичный"
+    },
+    {
+     "ru": "приемлемый",
+     "hint": "о цене"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a reasonable price",
+     "ru": "разумная цена"
+    },
+    {
+     "en": "a reasonable idea",
+     "ru": "разумная идея"
+    },
+    {
+     "en": "reasonable doubt",
+     "ru": "обоснованное сомнение"
+    }
+   ],
+   "synonyms": [
+    "sensible",
+    "fair"
+   ],
+   "examples": [
+    {
+     "en_id": 3535473,
+     "ru_id": 3558802
+    },
+    {
+     "en_id": 6915605,
+     "ru_id": 6915759
+    }
+   ]
+  },
+  {
+   "id": "w.guarantee",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "гарантировать",
+     "hint": "твёрдо обещать"
+    },
+    {
+     "ru": "гарантия",
+     "hint": "обещание, документ"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a money-back guarantee",
+     "ru": "гарантия возврата денег"
+    },
+    {
+     "en": "guarantee success",
+     "ru": "гарантировать успех"
+    },
+    {
+     "en": "under guarantee",
+     "ru": "на гарантии"
+    }
+   ],
+   "synonyms": [
+    "promise",
+    "assure"
+   ],
+   "examples": [
+    {
+     "en_id": 6858728,
+     "ru_id": 6858735
+    },
+    {
+     "en_id": 5845931,
+     "ru_id": 5949624
+    }
+   ]
+  },
+  {
+   "id": "w.till",
+   "pos": [
+    "preposition",
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "до",
+     "hint": "предел по времени"
+    },
+    {
+     "ru": "пока не",
+     "hint": "до тех пор, пока"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "till tomorrow",
+     "ru": "до завтра"
+    },
+    {
+     "en": "open till nine",
+     "ru": "открыто до девяти"
+    },
+    {
+     "en": "wait till I come",
+     "ru": "подожди, пока я приду"
+    }
+   ],
+   "synonyms": [
+    "until"
+   ],
+   "examples": [
+    {
+     "en_id": 325084,
+     "ru_id": 13420231
+    },
+    {
+     "en_id": 4473006,
+     "ru_id": 4970596
+    }
+   ]
+  },
+  {
+   "id": "w.theme",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тема",
+     "hint": "главная мысль, предмет"
+    },
+    {
+     "ru": "тема оформления",
+     "hint": "в программе, на телефоне"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the theme of the book",
+     "ru": "тема книги"
+    },
+    {
+     "en": "a theme park",
+     "ru": "тематический парк"
+    },
+    {
+     "en": "a dark theme",
+     "ru": "тёмная тема"
+    }
+   ],
+   "synonyms": [
+    "subject",
+    "topic"
+   ],
+   "examples": [
+    {
+     "en_id": 285210,
+     "ru_id": 3622505
+    },
+    {
+     "en_id": 11108683,
+     "ru_id": 11055446
+    }
+   ]
+  },
+  {
+   "id": "w.judgment",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "здравый смысл, умение судить",
+     "hint": "хорошая оценка ситуации"
+    },
+    {
+     "ru": "мнение, суждение",
+     "hint": "оценка кого-то"
+    },
+    {
+     "ru": "решение суда",
+     "hint": "судебное решение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "good judgment",
+     "ru": "здравый смысл"
+    },
+    {
+     "en": "poor judgment",
+     "ru": "плохое суждение"
+    },
+    {
+     "en": "pass judgment",
+     "ru": "осуждать"
+    }
+   ],
+   "synonyms": [
+    "opinion"
+   ],
+   "examples": [
+    {
+     "en_id": 2744917,
+     "ru_id": 2744918
+    },
+    {
+     "en": "The judge's judgment was fair.",
+     "ru": "Решение судьи было справедливым."
+    }
+   ]
+  },
+  {
+   "id": "w.odd",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "странный",
+     "hint": "необычный"
+    },
+    {
+     "ru": "нечётный",
+     "hint": "о числе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an odd smell",
+     "ru": "странный запах"
+    },
+    {
+     "en": "odd numbers",
+     "ru": "нечётные числа"
+    },
+    {
+     "en": "an odd feeling",
+     "ru": "странное чувство"
+    }
+   ],
+   "synonyms": [
+    "strange",
+    "weird"
+   ],
+   "examples": [
+    {
+     "en_id": 283032,
+     "ru_id": 3280353
+    },
+    {
+     "en_id": 2288492,
+     "ru_id": 3181032
+    }
+   ]
+  },
+  {
+   "id": "w.approve",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "одобрять",
+     "hint": "считать хорошим"
+    },
+    {
+     "ru": "утверждать, одобрить",
+     "hint": "официально разрешить"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "approve of a plan",
+     "ru": "одобрить план"
+    },
+    {
+     "en": "approve a budget",
+     "ru": "утвердить бюджет"
+    },
+    {
+     "en": "not approve",
+     "ru": "не одобрять"
+    }
+   ],
+   "synonyms": [
+    "agree to",
+    "accept"
+   ],
+   "examples": [
+    {
+     "en_id": 17259,
+     "ru_id": 3817029
+    },
+    {
+     "en_id": 2541905,
+     "ru_id": 4427707
+    }
+   ]
+  },
+  {
+   "id": "w.loan",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "кредит, ссуда",
+     "hint": "деньги взаймы"
+    },
+    {
+     "ru": "одалживать",
+     "hint": "давать взаймы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a bank loan",
+     "ru": "банковский кредит"
+    },
+    {
+     "en": "pay off a loan",
+     "ru": "погасить кредит"
+    },
+    {
+     "en": "a student loan",
+     "ru": "кредит на учёбу"
+    }
+   ],
+   "synonyms": [
+    "lend"
+   ],
+   "examples": [
+    {
+     "en_id": 1445481,
+     "ru_id": 4292657
+    },
+    {
+     "en_id": 3273840,
+     "ru_id": 4609285
+    }
+   ]
+  },
+  {
+   "id": "w.definition",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "определение",
+     "hint": "объяснение значения слова"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a clear definition",
+     "ru": "чёткое определение"
+    },
+    {
+     "en": "the definition of a word",
+     "ru": "определение слова"
+    },
+    {
+     "en": "by definition",
+     "ru": "по определению"
+    }
+   ],
+   "synonyms": [
+    "meaning"
+   ],
+   "examples": [
+    {
+     "en_id": 5187185,
+     "ru_id": 5488964
+    },
+    {
+     "en_id": 8416158,
+     "ru_id": 13802514
+    }
+   ]
+  },
+  {
+   "id": "w.elect",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "избирать, выбирать",
+     "hint": "голосованием на должность"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "elect a president",
+     "ru": "избрать президента"
+    },
+    {
+     "en": "be elected",
+     "ru": "быть избранным"
+    },
+    {
+     "en": "newly elected",
+     "ru": "недавно избранный"
+    }
+   ],
+   "synonyms": [
+    "choose",
+    "vote for"
+   ],
+   "examples": [
+    {
+     "en_id": 2254717,
+     "ru_id": 5162456
+    },
+    {
+     "en_id": 6350582,
+     "ru_id": 6599294
+    }
+   ]
+  },
+  {
+   "id": "w.atmosphere",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "атмосфера",
+     "hint": "общее настроение места"
+    },
+    {
+     "ru": "атмосфера Земли",
+     "hint": "воздух вокруг планеты"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a friendly atmosphere",
+     "ru": "дружелюбная атмосфера"
+    },
+    {
+     "en": "a nice atmosphere",
+     "ru": "приятная атмосфера"
+    },
+    {
+     "en": "Earth's atmosphere",
+     "ru": "атмосфера Земли"
+    }
+   ],
+   "synonyms": [
+    "mood"
+   ],
+   "examples": [
+    {
+     "en_id": 49710,
+     "ru_id": 8555582
+    },
+    {
+     "en_id": 12606211,
+     "ru_id": 14023829
+    }
+   ]
+  },
+  {
+   "id": "w.farmer",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "фермер",
+     "hint": "работает на ферме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a local farmer",
+     "ru": "местный фермер"
+    },
+    {
+     "en": "a dairy farmer",
+     "ru": "молочный фермер"
+    },
+    {
+     "en": "farmers' market",
+     "ru": "фермерский рынок"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 802946,
+     "ru_id": 4425026
+    },
+    {
+     "en_id": 282325,
+     "ru_id": 1568909
+    }
+   ]
+  },
+  {
+   "id": "w.comparison",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сравнение",
+     "hint": "поиск различий и сходств"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "in comparison with",
+     "ru": "по сравнению с"
+    },
+    {
+     "en": "make a comparison",
+     "ru": "сделать сравнение"
+    },
+    {
+     "en": "no comparison",
+     "ru": "не сравнить"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 279731,
+     "ru_id": 1136085
+    },
+    {
+     "en_id": 1326884,
+     "ru_id": 2017042
+    }
+   ]
+  },
+  {
+   "id": "w.characteristic",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "характерная черта, свойство",
+     "hint": "что-то типичное для кого-то"
+    },
+    {
+     "ru": "характерный",
+     "hint": "типичный для кого-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a main characteristic",
+     "ru": "главная черта"
+    },
+    {
+     "en": "physical characteristics",
+     "ru": "физические особенности"
+    },
+    {
+     "en": "characteristic of him",
+     "ru": "характерно для него"
+    }
+   ],
+   "synonyms": [
+    "feature",
+    "trait"
+   ],
+   "examples": [
+    {
+     "en": "Honesty is his best characteristic.",
+     "ru": "Честность — его лучшая черта."
+    },
+    {
+     "en_id": 1112785,
+     "ru_id": 2734522
+    }
+   ]
+  },
+  {
+   "id": "w.license",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "лицензия, права",
+     "hint": "официальное разрешение"
+    },
+    {
+     "ru": "давать лицензию",
+     "hint": "официально разрешать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a driver's license",
+     "ru": "водительские права"
+    },
+    {
+     "en": "a fishing license",
+     "ru": "разрешение на рыбалку"
+    },
+    {
+     "en": "a license plate",
+     "ru": "номерной знак"
+    }
+   ],
+   "synonyms": [
+    "permit"
+   ],
+   "examples": [
+    {
+     "en_id": 5852724,
+     "ru_id": 7707382
+    },
+    {
+     "en": "You need a license to drive a car.",
+     "ru": "Чтобы водить машину, нужны права."
+    }
+   ]
+  },
+  {
+   "id": "w.rely",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "полагаться, рассчитывать",
+     "hint": "на человека, помощь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "rely on someone",
+     "ru": "положиться на кого-то"
+    },
+    {
+     "en": "rely on help",
+     "ru": "рассчитывать на помощь"
+    },
+    {
+     "en": "can rely on",
+     "ru": "можно положиться"
+    }
+   ],
+   "synonyms": [
+    "depend",
+    "count"
+   ],
+   "examples": [
+    {
+     "en_id": 534986,
+     "ru_id": 5505263
+    },
+    {
+     "en_id": 1190310,
+     "ru_id": 1244030
+    }
+   ]
+  },
+  {
+   "id": "w.narrow",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "узкий",
+     "hint": "небольшой по ширине"
+    },
+    {
+     "ru": "ограниченный, узкий",
+     "hint": "о взглядах, интересах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a narrow street",
+     "ru": "узкая улица"
+    },
+    {
+     "en": "a narrow bridge",
+     "ru": "узкий мост"
+    },
+    {
+     "en": "a narrow escape",
+     "ru": "чудом избежать беды"
+    }
+   ],
+   "synonyms": [
+    "thin"
+   ],
+   "examples": [
+    {
+     "en_id": 3938694,
+     "ru_id": 6481844
+    },
+    {
+     "en_id": 13702506,
+     "ru_id": 13702644
+    }
+   ]
+  },
+  {
+   "id": "w.succeed",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "добиваться успеха, преуспевать",
+     "hint": "достичь цели"
+    },
+    {
+     "ru": "удаваться",
+     "hint": "получаться"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "succeed in life",
+     "ru": "преуспеть в жизни"
+    },
+    {
+     "en": "succeed in doing",
+     "ru": "суметь сделать"
+    },
+    {
+     "en": "plan will succeed",
+     "ru": "план сработает"
+    }
+   ],
+   "synonyms": [
+    "win",
+    "make it"
+   ],
+   "examples": [
+    {
+     "en_id": 33459,
+     "ru_id": 2619955
+    },
+    {
+     "en_id": 244083,
+     "ru_id": 384726
+    }
+   ]
+  },
+  {
+   "id": "w.identity",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "личность",
+     "hint": "кто человек по документам"
+    },
+    {
+     "ru": "самобытность, идентичность",
+     "hint": "чувство себя"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an identity card",
+     "ru": "удостоверение личности"
+    },
+    {
+     "en": "identity theft",
+     "ru": "кража личных данных"
+    },
+    {
+     "en": "cultural identity",
+     "ru": "культурная идентичность"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 300081,
+     "ru_id": 10458925
+    },
+    {
+     "en_id": 10696137,
+     "ru_id": 10696383
+    }
+   ]
+  },
+  {
+   "id": "w.desk",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "письменный стол",
+     "hint": "для работы, учёбы"
+    },
+    {
+     "ru": "стойка",
+     "hint": "в отеле, аэропорту"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "at my desk",
+     "ru": "за моим столом"
+    },
+    {
+     "en": "a front desk",
+     "ru": "стойка регистрации"
+    },
+    {
+     "en": "a desk lamp",
+     "ru": "настольная лампа"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 20551,
+     "ru_id": 11497402
+    },
+    {
+     "en_id": 20550,
+     "ru_id": 425741
+    }
+   ]
+  },
+  {
+   "id": "w.permit",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "разрешать, позволять",
+     "hint": "дать возможность"
+    },
+    {
+     "ru": "разрешение, пропуск",
+     "hint": "документ"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a work permit",
+     "ru": "разрешение на работу"
+    },
+    {
+     "en": "permit parking",
+     "ru": "разрешить парковку"
+    },
+    {
+     "en": "weather permitting",
+     "ru": "если позволит погода"
+    }
+   ],
+   "synonyms": [
+    "allow",
+    "let"
+   ],
+   "examples": [
+    {
+     "en_id": 50947,
+     "ru_id": 2090863
+    },
+    {
+     "en_id": 6250829,
+     "ru_id": 13817702
+    }
+   ]
+  },
+  {
+   "id": "w.seriously",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "серьёзно, всерьёз",
+     "hint": "не в шутку"
+    },
+    {
+     "ru": "сильно, тяжело",
+     "hint": "о болезни, травме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "take seriously",
+     "ru": "принимать всерьёз"
+    },
+    {
+     "en": "seriously ill",
+     "ru": "серьёзно больной"
+    },
+    {
+     "en": "think seriously",
+     "ru": "серьёзно подумать"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1966499,
+     "ru_id": 2095950
+    },
+    {
+     "en_id": 5619471,
+     "ru_id": 5619882
+    }
+   ]
+  },
+  {
+   "id": "w.wild",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "дикий",
+     "hint": "живущий в природе"
+    },
+    {
+     "ru": "безумный, буйный",
+     "hint": "необузданный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "wild animals",
+     "ru": "дикие животные"
+    },
+    {
+     "en": "a wild idea",
+     "ru": "безумная идея"
+    },
+    {
+     "en": "wild flowers",
+     "ru": "дикие цветы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "Wild animals live in the forest.",
+     "ru": "В лесу живут дикие животные."
+    },
+    {
+     "en_id": 296016,
+     "ru_id": 610857
+    }
+   ]
+  },
+  {
+   "id": "w.empty",
+   "pos": [
+    "adjective",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "пустой",
+     "hint": "ничего нет внутри"
+    },
+    {
+     "ru": "опустошать, освобождать",
+     "hint": "убрать всё"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "an empty room",
+     "ru": "пустая комната"
+    },
+    {
+     "en": "an empty glass",
+     "ru": "пустой стакан"
+    },
+    {
+     "en": "empty the trash",
+     "ru": "вынести мусор"
+    }
+   ],
+   "synonyms": [
+    "vacant"
+   ],
+   "examples": [
+    {
+     "en_id": 1386878,
+     "ru_id": 10188160
+    },
+    {
+     "en_id": 6436087,
+     "ru_id": 12212602
+    }
+   ]
+  },
+  {
+   "id": "w.commission",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "комиссия",
+     "hint": "группа официальных лиц"
+    },
+    {
+     "ru": "комиссионные",
+     "hint": "процент с продажи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a commission member",
+     "ru": "член комиссии"
+    },
+    {
+     "en": "earn a commission",
+     "ru": "получать комиссионные"
+    },
+    {
+     "en": "a bank commission",
+     "ru": "комиссия банка"
+    }
+   ],
+   "synonyms": [
+    "committee"
+   ],
+   "examples": [
+    {
+     "en_id": 10717717,
+     "ru_id": 11694824
+    },
+    {
+     "en_id": 4915876,
+     "ru_id": 4916083
+    }
+   ]
+  },
+  {
+   "id": "w.unique",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "уникальный, неповторимый",
+     "hint": "единственный в своём роде"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a unique chance",
+     "ru": "уникальная возможность"
+    },
+    {
+     "en": "totally unique",
+     "ru": "совершенно уникальный"
+    },
+    {
+     "en": "a unique style",
+     "ru": "неповторимый стиль"
+    }
+   ],
+   "synonyms": [
+    "one of a kind"
+   ],
+   "examples": [
+    {
+     "en_id": 7610264,
+     "ru_id": 6977597
+    },
+    {
+     "en_id": 12206986,
+     "ru_id": 12206880
+    }
+   ]
+  },
+  {
+   "id": "w.association",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ассоциация, объединение",
+     "hint": "организация людей"
+    },
+    {
+     "ru": "ассоциация",
+     "hint": "мысленная связь"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a sports association",
+     "ru": "спортивная ассоциация"
+    },
+    {
+     "en": "word association",
+     "ru": "словесная ассоциация"
+    },
+    {
+     "en": "in association with",
+     "ru": "совместно с"
+    }
+   ],
+   "synonyms": [
+    "organization"
+   ],
+   "examples": [
+    {
+     "en_id": 49184,
+     "ru_id": 4781309
+    },
+    {
+     "en_id": 3528909,
+     "ru_id": 3528908
+    }
+   ]
+  },
+  {
+   "id": "w.instrument",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "музыкальный инструмент",
+     "hint": "на котором играют"
+    },
+    {
+     "ru": "прибор, инструмент",
+     "hint": "для работы, измерений"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "play an instrument",
+     "ru": "играть на инструменте"
+    },
+    {
+     "en": "a musical instrument",
+     "ru": "музыкальный инструмент"
+    },
+    {
+     "en": "a medical instrument",
+     "ru": "медицинский инструмент"
+    }
+   ],
+   "synonyms": [
+    "tool"
+   ],
+   "examples": [
+    {
+     "en_id": 4185125,
+     "ru_id": 4185093
+    },
+    {
+     "en_id": 8229068,
+     "ru_id": 8941902
+    }
+   ]
+  },
+  {
+   "id": "w.investor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "инвестор",
+     "hint": "вкладывает деньги ради дохода"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a private investor",
+     "ru": "частный инвестор"
+    },
+    {
+     "en": "foreign investors",
+     "ru": "иностранные инвесторы"
+    },
+    {
+     "en": "attract investors",
+     "ru": "привлекать инвесторов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4500342,
+     "ru_id": 4753014
+    },
+    {
+     "en_id": 5740796,
+     "ru_id": 12046132
+    }
+   ]
+  },
+  {
+   "id": "w.practical",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "практичный",
+     "hint": "полезный на деле"
+    },
+    {
+     "ru": "практический",
+     "hint": "не теоретический"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "practical advice",
+     "ru": "практический совет"
+    },
+    {
+     "en": "a practical person",
+     "ru": "практичный человек"
+    },
+    {
+     "en": "practical experience",
+     "ru": "практический опыт"
+    }
+   ],
+   "synonyms": [
+    "useful",
+    "sensible"
+   ],
+   "examples": [
+    {
+     "en_id": 7483275,
+     "ru_id": 7485523
+    },
+    {
+     "en_id": 286213,
+     "ru_id": 4750267
+    }
+   ]
+  },
+  {
+   "id": "w.tea",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "чай",
+     "hint": "напиток"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a cup of tea",
+     "ru": "чашка чая"
+    },
+    {
+     "en": "green tea",
+     "ru": "зелёный чай"
+    },
+    {
+     "en": "make tea",
+     "ru": "заварить чай"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1771726,
+     "ru_id": 2890879
+    },
+    {
+     "en_id": 1580175,
+     "ru_id": 1682045
+    }
+   ]
+  },
+  {
+   "id": "w.lovely",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "прекрасный, чудесный",
+     "hint": "очень приятный"
+    },
+    {
+     "ru": "милый, красивый",
+     "hint": "о человеке, доме"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a lovely day",
+     "ru": "чудесный день"
+    },
+    {
+     "en": "a lovely smile",
+     "ru": "милая улыбка"
+    },
+    {
+     "en": "lovely weather",
+     "ru": "прекрасная погода"
+    }
+   ],
+   "synonyms": [
+    "beautiful",
+    "wonderful"
+   ],
+   "examples": [
+    {
+     "en_id": 242782,
+     "ru_id": 4758193
+    },
+    {
+     "en_id": 12975435,
+     "ru_id": 12975548
+    }
+   ]
+  }
+ ]
+}

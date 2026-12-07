@@ -1,0 +1,367 @@
+{
+ "batch": 57,
+ "items": [
+  {
+   "id": "w.alright",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "нормально, в порядке",
+     "hint": "о самочувствии, делах"
+    },
+    {
+     "ru": "ладно, хорошо",
+     "hint": "согласие"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "are you alright",
+     "ru": "ты в порядке"
+    },
+    {
+     "en": "feel alright",
+     "ru": "чувствовать себя нормально"
+    },
+    {
+     "en": "alright, see you",
+     "ru": "ладно, увидимся"
+    }
+   ],
+   "synonyms": [
+    "okay",
+    "fine"
+   ],
+   "examples": [
+    {
+     "en_id": 982273,
+     "ru_id": 982287
+    },
+    {
+     "en_id": 4638671,
+     "ru_id": 4638681
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.lazy",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "ленивый",
+     "hint": "не любит работать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a lazy day",
+     "ru": "ленивый день"
+    },
+    {
+     "en": "too lazy",
+     "ru": "слишком ленивый"
+    },
+    {
+     "en": "a lazy student",
+     "ru": "ленивый ученик"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 66773,
+     "ru_id": 4606925
+    },
+    {
+     "en_id": 4149487,
+     "ru_id": 4149490
+    }
+   ]
+  },
+  {
+   "id": "w.hello",
+   "pos": [
+    "interjection"
+   ],
+   "meanings": [
+    {
+     "ru": "привет, здравствуйте",
+     "hint": "приветствие при встрече"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "say hello",
+     "ru": "поздороваться"
+    },
+    {
+     "en": "hello there",
+     "ru": "привет"
+    },
+    {
+     "en": "say hello to",
+     "ru": "передать привет"
+    }
+   ],
+   "synonyms": [
+    "hi"
+   ],
+   "examples": [
+    {
+     "en_id": 3907331,
+     "ru_id": 4830568
+    },
+    {
+     "en_id": 383529,
+     "ru_id": 1464630
+    }
+   ]
+  },
+  {
+   "id": "w.hunger",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "голод",
+     "hint": "чувство, что хочется есть"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "feel hunger",
+     "ru": "чувствовать голод"
+    },
+    {
+     "en": "hunger and thirst",
+     "ru": "голод и жажда"
+    },
+    {
+     "en": "satisfy your hunger",
+     "ru": "утолить голод"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "I can't work because of hunger.",
+     "ru": "Я не могу работать от голода."
+    },
+    {
+     "en": "Hunger makes me angry.",
+     "ru": "Когда я голоден, я злюсь."
+    }
+   ]
+  },
+  {
+   "id": "w.insure",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "страховать",
+     "hint": "от потерь, ущерба"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "insure a car",
+     "ru": "застраховать машину"
+    },
+    {
+     "en": "fully insured",
+     "ru": "полностью застрахован"
+    },
+    {
+     "en": "insure your home",
+     "ru": "застраховать дом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2731718,
+     "ru_id": 2495086
+    },
+    {
+     "en_id": 56030,
+     "ru_id": 8188190
+    }
+   ]
+  },
+  {
+   "id": "w.ashamed",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "пристыженный",
+     "hint": "кому стыдно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "feel ashamed",
+     "ru": "чувствовать стыд"
+    },
+    {
+     "en": "ashamed of yourself",
+     "ru": "стыдно за себя"
+    },
+    {
+     "en": "nothing to be ashamed of",
+     "ru": "нечего стыдиться"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 24804,
+     "ru_id": 3898672
+    },
+    {
+     "en_id": 314621,
+     "ru_id": 1221864
+    }
+   ]
+  },
+  {
+   "id": "w.found",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "основывать, создавать",
+     "hint": "компанию, организацию"
+    },
+    {
+     "ru": "закладывать",
+     "hint": "город, школу"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "found a company",
+     "ru": "основать компанию"
+    },
+    {
+     "en": "founded in 1990",
+     "ru": "основан в 1990 году"
+    },
+    {
+     "en": "found a school",
+     "ru": "основать школу"
+    }
+   ],
+   "synonyms": [
+    "establish",
+    "start"
+   ],
+   "examples": [
+    {
+     "en": "They founded the company in 1998.",
+     "ru": "Они основали компанию в 1998 году."
+    },
+    {
+     "en": "Who founded this school?",
+     "ru": "Кто основал эту школу?"
+    }
+   ]
+  },
+  {
+   "id": "w.blog",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "блог",
+     "hint": "сайт с личными записями"
+    },
+    {
+     "ru": "вести блог",
+     "hint": "писать для блога"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "write a blog",
+     "ru": "писать в блог"
+    },
+    {
+     "en": "read a blog",
+     "ru": "читать блог"
+    },
+    {
+     "en": "a travel blog",
+     "ru": "блог о путешествиях"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 434536,
+     "ru_id": 1978056
+    },
+    {
+     "en_id": 687488,
+     "ru_id": 4672533
+    }
+   ]
+  },
+  {
+   "id": "w.thirst",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "жажда",
+     "hint": "когда хочется пить"
+    },
+    {
+     "ru": "стремление, жажда",
+     "hint": "сильное желание узнать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "quench your thirst",
+     "ru": "утолить жажду"
+    },
+    {
+     "en": "a thirst for knowledge",
+     "ru": "жажда знаний"
+    },
+    {
+     "en": "feel thirst",
+     "ru": "чувствовать жажду"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5661533,
+     "ru_id": 5660214
+    },
+    {
+     "en_id": 9419320,
+     "ru_id": 11836418
+    }
+   ]
+  }
+ ]
+}

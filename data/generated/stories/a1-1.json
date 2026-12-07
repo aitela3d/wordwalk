@@ -1,0 +1,888 @@
+{
+ "part": "a1-1",
+ "stories": [
+  {
+   "id": "s.a1.to-be",
+   "title": {
+    "en": "A New Friend",
+    "ru": "Новый друг"
+   },
+   "kind": "story",
+   "names": [
+    "Anna",
+    "Leo",
+    "Brazil",
+    "Boston"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi! My name is Anna.",
+      "ru": "Привет! Меня зовут Анна."
+     },
+     {
+      "en": "I am a student, and I am new in Boston.",
+      "ru": "Я студентка, и я недавно в Бостоне."
+     },
+     {
+      "en": "My room is small, but it is very good.",
+      "ru": "Моя комната маленькая, но очень хорошая."
+     }
+    ],
+    [
+     {
+      "en": "Leo is in my class.",
+      "ru": "Лео учится в моём классе."
+     },
+     {
+      "en": "He is from Brazil, and he is very kind.",
+      "ru": "Он из Бразилии, и он очень добрый."
+     },
+     {
+      "en": "We are friends now.",
+      "ru": "Теперь мы друзья."
+     }
+    ],
+    [
+     {
+      "en": "Today is Friday, and we are not at school.",
+      "ru": "Сегодня пятница, и мы не в школе."
+     },
+     {
+      "en": "We are in a small coffee shop near my house.",
+      "ru": "Мы в маленькой кофейне рядом с моим домом."
+     },
+     {
+      "en": "Is the coffee good? Yes, it is!",
+      "ru": "Кофе хороший? Да!"
+     },
+     {
+      "en": "Boston is a big city, but I am not alone here.",
+      "ru": "Бостон — большой город, но я здесь не одна."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "coffee",
+     "ru": "кофе"
+    },
+    {
+     "word": "alone",
+     "ru": "один, одна"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where is Anna now?",
+      "ru": "Где сейчас Анна?"
+     },
+     "options": [
+      "In Boston",
+      "In Brazil",
+      "At home with her family"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who is Leo?",
+      "ru": "Кто такой Лео?"
+     },
+     "options": [
+      "Her teacher",
+      "A student in her class",
+      "Her brother"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Where are Anna and Leo on Friday?",
+      "ru": "Где Анна и Лео в пятницу?"
+     },
+     "options": [
+      "At school",
+      "In a coffee shop",
+      "In Brazil"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.pronouns",
+   "title": {
+    "en": "A Note from Tom",
+    "ru": "Записка от Тома"
+   },
+   "kind": "message",
+   "names": [
+    "Kate",
+    "Tom",
+    "Sam",
+    "New York"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Kate!",
+      "ru": "Привет, Кейт!"
+     },
+     {
+      "en": "I know you want to see my new home, so here is a picture.",
+      "ru": "Я знаю, что ты хочешь увидеть мой новый дом, так что вот картинка."
+     }
+    ],
+    [
+     {
+      "en": "It is my first year in New York, and I like it.",
+      "ru": "Это мой первый год в Нью-Йорке, и мне здесь нравится."
+     },
+     {
+      "en": "My friend Sam is in the house too, and he is a good person.",
+      "ru": "Мой друг Сэм тоже живёт в этом доме, и он хороший человек."
+     },
+     {
+      "en": "He can make great food.",
+      "ru": "Он умеет готовить отличную еду."
+     },
+     {
+      "en": "The big room is mine, and the small room is his.",
+      "ru": "Большая комната моя, а маленькая его."
+     }
+    ],
+    [
+     {
+      "en": "When can you come?",
+      "ru": "Когда ты сможешь приехать?"
+     },
+     {
+      "en": "I think you would like it here.",
+      "ru": "Думаю, тебе здесь понравится."
+     },
+     {
+      "en": "Some people say the city is loud, but I do not mind.",
+      "ru": "Некоторые говорят, что город шумный, но мне это не мешает."
+     },
+     {
+      "en": "Call me when you get this.",
+      "ru": "Позвони мне, когда получишь это."
+     },
+     {
+      "en": "Bye, Tom.",
+      "ru": "Пока, Том."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "loud",
+     "ru": "шумный"
+    },
+    {
+     "word": "picture",
+     "ru": "фотография"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Who is Sam?",
+      "ru": "Кто такой Сэм?"
+     },
+     "options": [
+      "Tom's brother",
+      "Tom's friend",
+      "Kate's teacher"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What can Sam make?",
+      "ru": "Что умеет готовить Сэм?"
+     },
+     "options": [
+      "Food",
+      "Cars",
+      "Books"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Whose is the big room?",
+      "ru": "Чья большая комната?"
+     },
+     "options": [
+      "Sam's",
+      "Kate's",
+      "Tom's"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What does Tom want?",
+      "ru": "Чего хочет Том?"
+     },
+     "options": [
+      "A new room",
+      "Kate to come",
+      "A picture of Kate"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.articles-plurals",
+   "title": {
+    "en": "The First Day",
+    "ru": "Первый день"
+   },
+   "kind": "story",
+   "names": [
+    "Maria",
+    "Dana"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Maria has a new job.",
+      "ru": "У Марии новая работа."
+     },
+     {
+      "en": "Today is her first day.",
+      "ru": "Сегодня её первый день."
+     },
+     {
+      "en": "She goes to work in an old car.",
+      "ru": "Она едет на работу на старой машине."
+     }
+    ],
+    [
+     {
+      "en": "At work, she looks for her desk.",
+      "ru": "На работе она ищет свой стол."
+     },
+     {
+      "en": "She finds a book on it.",
+      "ru": "Она находит на нём книгу."
+     },
+     {
+      "en": "A note says, \"Hi Maria! This book has all the names.\"",
+      "ru": "В записке написано: «Привет, Мария! В этой книге есть все имена.»"
+     }
+    ],
+    [
+     {
+      "en": "A woman comes in.",
+      "ru": "Входит женщина."
+     },
+     {
+      "en": "\"I am Dana. Do you want to see the place?\"",
+      "ru": "«Я Дана. Хочешь посмотреть, что здесь где?»"
+     },
+     {
+      "en": "They go into every room.",
+      "ru": "Они заходят в каждую комнату."
+     },
+     {
+      "en": "In one room there are men and women, and in another room there are two children.",
+      "ru": "В одной комнате мужчины и женщины, а в другой двое детей."
+     },
+     {
+      "en": "\"They are my children,\" says Dana.",
+      "ru": "«Это мои дети», говорит Дана."
+     },
+     {
+      "en": "What a good day!",
+      "ru": "Какой хороший день!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "desk",
+     "ru": "рабочий стол"
+    },
+    {
+     "word": "note",
+     "ru": "записка"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "How does Maria go to work?",
+      "ru": "Как Мария добирается до работы?"
+     },
+     "options": [
+      "In an old car",
+      "By bus",
+      "On foot"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What does Maria find on her desk?",
+      "ru": "Что Мария находит на столе?"
+     },
+     "options": [
+      "A book and a note",
+      "A new car",
+      "Two children"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who are the two children?",
+      "ru": "Кто эти двое детей?"
+     },
+     "options": [
+      "Maria's children",
+      "Dana's children",
+      "New workers"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.this-that",
+   "title": {
+    "en": "A Book for a Child",
+    "ru": "Книга для ребёнка"
+   },
+   "kind": "dialogue",
+   "names": [
+    "Nora",
+    "Ben"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Ben",
+      "en": "Hi! I am Ben. Are you Nora?",
+      "ru": "Привет! Я Бен. Вы Нора?"
+     }
+    ],
+    [
+     {
+      "speaker": "Nora",
+      "en": "Yes, I am. Can I help you?",
+      "ru": "Да. Вам помочь?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "Yes, please. I need a book for a child. She is five.",
+      "ru": "Да, пожалуйста. Мне нужна книга для ребёнка. Ей пять."
+     }
+    ],
+    [
+     {
+      "speaker": "Nora",
+      "en": "This book is good. Children really like it.",
+      "ru": "Вот эта книга хорошая. Детям она очень нравится."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "How much is it?",
+      "ru": "Сколько она стоит?"
+     }
+    ],
+    [
+     {
+      "speaker": "Nora",
+      "en": "This one is $10. That one is $15, but it is long.",
+      "ru": "Эта стоит десять долларов. Та пятнадцать, но она длинная."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "I feel this one is right. I will take it.",
+      "ru": "Мне кажется, эта подойдёт. Я её возьму."
+     }
+    ],
+    [
+     {
+      "speaker": "Nora",
+      "en": "Great! Call me if you need more.",
+      "ru": "Отлично! Позвоните мне, если понадобится ещё."
+     }
+    ]
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Who is the book for?",
+      "ru": "Для кого книга?"
+     },
+     "options": [
+      "A child",
+      "A teacher",
+      "Nora"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How old is the child?",
+      "ru": "Сколько лет ребёнку?"
+     },
+     "options": [
+      "Three",
+      "Five",
+      "Ten"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Which book does Ben take?",
+      "ru": "Какую книгу берёт Бен?"
+     },
+     "options": [
+      "The long one",
+      "The one for $15",
+      "The one for $10"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a1.there-is",
+   "title": {
+    "en": "A Small Town",
+    "ru": "Маленький город"
+   },
+   "kind": "story",
+   "names": [
+    "Lena"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "My name is Lena.",
+      "ru": "Меня зовут Лена."
+     },
+     {
+      "en": "There is a small town in my country, and it is my home.",
+      "ru": "В моей стране есть маленький город, и это мой дом."
+     },
+     {
+      "en": "There is one big street, and there are many old houses on it.",
+      "ru": "Там одна большая улица, и на ней много старых домов."
+     },
+     {
+      "en": "There is a school, a store and a river.",
+      "ru": "Там есть школа, магазин и река."
+     }
+    ],
+    [
+     {
+      "en": "There are not many people here, but there is a lot of help.",
+      "ru": "Людей здесь немного, но здесь много взаимопомощи."
+     },
+     {
+      "en": "Each person knows the other.",
+      "ru": "Каждый знает каждого."
+     }
+    ],
+    [
+     {
+      "en": "Today there is a problem: the store is closed!",
+      "ru": "Сегодня проблема: магазин закрыт!"
+     },
+     {
+      "en": "I ask a man, \"Where is the food?\"",
+      "ru": "Я спрашиваю мужчину: «Где здесь еда?»"
+     },
+     {
+      "en": "He says, \"Come to my house. There is something for you.\"",
+      "ru": "Он говорит: «Приходите ко мне. Для вас кое-что есть.»"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "river",
+     "ru": "река"
+    },
+    {
+     "word": "store",
+     "ru": "магазин"
+    },
+    {
+     "word": "street",
+     "ru": "улица"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where is Lena's home?",
+      "ru": "Где дом Лены?"
+     },
+     "options": [
+      "In a big city",
+      "In a small town",
+      "In another country"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What is the problem today?",
+      "ru": "В чём проблема сегодня?"
+     },
+     "options": [
+      "The school is closed",
+      "The river is big",
+      "The store is closed"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What does the man say?",
+      "ru": "Что говорит мужчина?"
+     },
+     "options": [
+      "Come to my house",
+      "Go to school",
+      "Come back late"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.a1.have-got",
+   "title": {
+    "en": "My Family",
+    "ru": "Моя семья"
+   },
+   "kind": "message",
+   "names": [
+    "Jo",
+    "Ana"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Jo!",
+      "ru": "Привет, Джо!"
+     },
+     {
+      "en": "You ask about my family, so here is a short book about it.",
+      "ru": "Ты спрашиваешь про мою семью, так что вот небольшой рассказ о ней."
+     }
+    ],
+    [
+     {
+      "en": "I have a big family.",
+      "ru": "У меня большая семья."
+     },
+     {
+      "en": "I have got a brother and a sister.",
+      "ru": "У меня есть брат и сестра."
+     },
+     {
+      "en": "We live in the same house with my mother and my father.",
+      "ru": "Мы живём в одном доме с мамой и папой."
+     },
+     {
+      "en": "My mother has got a good job, and my father has a car.",
+      "ru": "У моей мамы хорошая работа, а у папы есть машина."
+     }
+    ],
+    [
+     {
+      "en": "Next week we have a party at home.",
+      "ru": "На следующей неделе у нас дома вечеринка."
+     },
+     {
+      "en": "Do you have time?",
+      "ru": "У тебя есть время?"
+     },
+     {
+      "en": "You must come!",
+      "ru": "Ты должна прийти!"
+     },
+     {
+      "en": "Let me know again soon.",
+      "ru": "Скоро снова напиши мне."
+     },
+     {
+      "en": "Bye, Ana.",
+      "ru": "Пока, Ана."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "brother",
+     "ru": "брат"
+    },
+    {
+     "word": "sister",
+     "ru": "сестра"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Who lives in Ana's house?",
+      "ru": "Кто живёт в доме Аны?"
+     },
+     "options": [
+      "Her family",
+      "Only Jo",
+      "Her teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who has a car?",
+      "ru": "У кого есть машина?"
+     },
+     "options": [
+      "Her father",
+      "Her sister",
+      "Her mother"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What is next week?",
+      "ru": "Что будет на следующей неделе?"
+     },
+     "options": [
+      "A trip",
+      "A party",
+      "A class"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.present-simple",
+   "title": {
+    "en": "Nina's Morning",
+    "ru": "Утро Нины"
+   },
+   "kind": "story",
+   "names": [
+    "Nina"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Nina gets up early every day.",
+      "ru": "Нина встаёт рано каждый день."
+     },
+     {
+      "en": "She always runs in her area of the city.",
+      "ru": "Она всегда бегает в своём районе города."
+     },
+     {
+      "en": "She begins at six.",
+      "ru": "Она начинает в шесть."
+     }
+    ],
+    [
+     {
+      "en": "After that, she goes home and studies words for an hour.",
+      "ru": "После этого она идёт домой и час учит слова."
+     },
+     {
+      "en": "She reads a few important words, and she hears them again.",
+      "ru": "Она читает несколько важных слов и слушает их снова."
+     },
+     {
+      "en": "She keeps a small book in her hand.",
+      "ru": "Она держит в руке маленькую книжку."
+     }
+    ],
+    [
+     {
+      "en": "Then she brings her things and turns off the light.",
+      "ru": "Потом она берёт свои вещи и выключает свет."
+     },
+     {
+      "en": "She goes to work.",
+      "ru": "Она идёт на работу."
+     },
+     {
+      "en": "Every day is a good day for Nina.",
+      "ru": "Каждый день для Нины хороший день."
+     }
+    ]
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "prompt": {
+      "en": "When does Nina begin to run?",
+      "ru": "Когда Нина начинает бегать?"
+     },
+     "options": [
+      "At eight",
+      "At six",
+      "At night"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Nina study?",
+      "ru": "Что учит Нина?"
+     },
+     "options": [
+      "Words",
+      "Music",
+      "Cars"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where does she go after that?",
+      "ru": "Куда она идёт после этого?"
+     },
+     "options": [
+      "To the city",
+      "To work",
+      "To a store"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a1.present-simple-neg",
+   "title": {
+    "en": "New Friends",
+    "ru": "Новые друзья"
+   },
+   "kind": "dialogue",
+   "names": [
+    "Ellie",
+    "Sam"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Sam",
+      "en": "Hi! What is your name?",
+      "ru": "Привет! Как тебя зовут?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ellie",
+      "en": "I am Ellie. I am new here. Are you Sam?",
+      "ru": "Я Элли. Я здесь новенькая. А ты Сэм?"
+     }
+    ],
+    [
+     {
+      "speaker": "Sam",
+      "en": "Yes, I am. I work in this place. Do you live near?",
+      "ru": "Да. Я работаю здесь. Ты живёшь рядом?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ellie",
+      "en": "No, I do not. I live far away.",
+      "ru": "Нет. Я живу далеко."
+     }
+    ],
+    [
+     {
+      "speaker": "Sam",
+      "en": "Does your friend work here too?",
+      "ru": "Твоя подруга тоже здесь работает?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ellie",
+      "en": "No, she does not. She does not like this job.",
+      "ru": "Нет. Ей не нравится эта работа."
+     }
+    ],
+    [
+     {
+      "speaker": "Sam",
+      "en": "Do you want some water? I love water.",
+      "ru": "Хочешь воды? Я люблю воду."
+     }
+    ],
+    [
+     {
+      "speaker": "Ellie",
+      "en": "Yes, please!",
+      "ru": "Да, пожалуйста!"
+     }
+    ]
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Is Ellie new here?",
+      "ru": "Элли здесь новенькая?"
+     },
+     "options": [
+      "Yes, she is",
+      "No, she is not",
+      "We do not know"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Does Ellie live near?",
+      "ru": "Элли живёт рядом?"
+     },
+     "options": [
+      "Yes, she does",
+      "No, she does not",
+      "She lives with Sam"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Sam love?",
+      "ru": "Что любит Сэм?"
+     },
+     "options": [
+      "Tea",
+      "Water",
+      "Soup"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}

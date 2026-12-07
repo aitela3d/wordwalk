@@ -1,0 +1,136 @@
+name: Wordwalk
+
+options:
+  bundleIdPrefix: app.wordwalk
+  deploymentTarget:
+    macOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ARCHS: arm64
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    GCC_TREAT_WARNINGS_AS_ERRORS: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_HARDENED_RUNTIME: NO
+    # Signed with the owner's free personal team, so macOS keeps microphone and speech
+    # permissions across rebuilds. See docs/DECISIONS.md (D-005, D-026).
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+    DEVELOPMENT_TEAM: 4QPQUUL7W2
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "8"
+
+packages:
+  GRDB:
+    url: https://github.com/groue/GRDB.swift
+    exactVersion: 7.12.1
+
+targets:
+  Wordwalk:
+    type: application
+    platform: macOS
+    sources:
+      - path: Wordwalk
+      - path: content
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: WordwalkKit
+    info:
+      path: Wordwalk/Info.plist
+      properties:
+        CFBundleDisplayName: Wordwalk
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, ru]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.education
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        NSHumanReadableCopyright: "Personal, non-commercial."
+        NSMicrophoneUsageDescription: >-
+          Wordwalk uses the microphone only in the shadowing exercise, to check on your Mac which words it heard.
+          Nothing leaves your Mac.
+        NSSpeechRecognitionUsageDescription: >-
+          Wordwalk uses on-device speech recognition in the shadowing exercise. Nothing leaves your Mac.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.wordwalk.Wordwalk
+        PRODUCT_NAME: Wordwalk
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        ENABLE_APP_SANDBOX: NO
+        COMBINE_HIDPI_IMAGES: YES
+
+  WordwalkKit:
+    type: framework
+    platform: macOS
+    sources:
+      - path: WordwalkKit
+    dependencies:
+      - package: GRDB
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.wordwalk.WordwalkKit
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+        SKIP_INSTALL: YES
+
+  WordwalkKitTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: WordwalkKitTests
+    dependencies:
+      - target: WordwalkKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.wordwalk.WordwalkKitTests
+        GENERATE_INFOPLIST_FILE: YES
+
+  WordwalkUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: WordwalkUITests
+    dependencies:
+      - target: Wordwalk
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.wordwalk.WordwalkUITests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Wordwalk
+
+schemes:
+  Wordwalk:
+    build:
+      targets:
+        Wordwalk: all
+        WordwalkKitTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - WordwalkKitTests
+    archive:
+      config: Release
+  WordwalkUITests:
+    build:
+      targets:
+        Wordwalk: all
+        WordwalkUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - WordwalkUITests

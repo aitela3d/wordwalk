@@ -1,0 +1,1727 @@
+{
+ "part": "a2-1",
+ "topics": [
+  {
+   "id": "g.a2.past-be",
+   "title": {
+    "en": "Past Simple of be",
+    "ru": "Past Simple глагола be: was / were"
+   },
+   "summary": "Was и were — «был, была, были»; так мы говорим, где и каким кто-то был в прошлом.",
+   "explanation": [
+    "Am и is в прошлом становятся was, а are становится were. I was, he was, she was, it was — но you were, we were, they were.",
+    "Отрицание — not после глагола: I was not (wasn't), they were not (weren't). Вопрос — глагол ставим перед подлежащим: Was she at home? Were you tired?",
+    "В русском прошедшее время зависит от рода (был, была, было), а в английском — только от лица: was или were. Часто с was/were ставят слова yesterday, last week, ago."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I / he / she / it was",
+      "I was not (wasn't)",
+      "Was he?"
+     ],
+     [
+      "you / we / they were",
+      "we were not (weren't)",
+      "Were you?"
+     ],
+     [
+      "There was a book.",
+      "There wasn't a book.",
+      "Was there a book?"
+     ],
+     [
+      "There were two books.",
+      "There weren't any books.",
+      "Were there any books?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was at home yesterday.",
+     "ru": "Вчера я был дома."
+    },
+    {
+     "en": "She was very happy.",
+     "ru": "Она была очень рада."
+    },
+    {
+     "en": "We were tired after work.",
+     "ru": "После работы мы устали."
+    },
+    {
+     "en": "The food was good.",
+     "ru": "Еда была вкусной."
+    },
+    {
+     "en": "Were you at school last week?",
+     "ru": "Ты был в школе на прошлой неделе?"
+    },
+    {
+     "en": "He wasn't at the party.",
+     "ru": "Его не было на вечеринке."
+    },
+    {
+     "en": "The stores weren't open.",
+     "ru": "Магазины были закрыты."
+    },
+    {
+     "en": "There was a big tree in front of the house.",
+     "ru": "Перед домом росло большое дерево."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I were at work yesterday.",
+     "right": "I was at work yesterday.",
+     "note": "С I и с he, she, it всегда was. Were только с you, we, they."
+    },
+    {
+     "wrong": "You was late.",
+     "right": "You were late.",
+     "note": "С you всегда were, даже если ты говоришь об одном человеке."
+    },
+    {
+     "wrong": "Did you was at home?",
+     "right": "Were you at home?",
+     "note": "С глаголом be не нужен did. Просто ставим was или were перед подлежащим."
+    },
+    {
+     "wrong": "She didn't was ready.",
+     "right": "She wasn't ready.",
+     "note": "Отрицание с be — wasn't или weren't, без did."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "My brother ___ at home last night.",
+     "options": [
+      "were",
+      "was",
+      "is"
+     ],
+     "answer": 1,
+     "ru": "Вчера вечером мой брат был дома.",
+     "explain": "Brother — это he, а в прошлом с he будет was."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ on vacation last month.",
+     "options": [
+      "was",
+      "are",
+      "were"
+     ],
+     "answer": 2,
+     "ru": "В прошлом месяце мы были в отпуске.",
+     "explain": "С we в прошлом используем were."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you at the party yesterday?",
+     "options": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "answer": 1,
+     "ru": "Ты был вчера на вечеринке?",
+     "explain": "С you в вопросе ставим Were."
+    },
+    {
+     "type": "choose",
+     "prompt": "The movie ___ very long.",
+     "options": [
+      "was",
+      "were",
+      "wasn't"
+     ],
+     "answer": 0,
+     "ru": "Фильм был очень длинным.",
+     "explain": "Movie — это it, поэтому was. Смысл утвердительный."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ at school yesterday. It was Sunday.",
+     "options": [
+      "was",
+      "weren't",
+      "wasn't"
+     ],
+     "answer": 1,
+     "ru": "Вчера их не было в школе. Было воскресенье.",
+     "explain": "They — were, а отрицание — weren't."
+    },
+    {
+     "type": "choose",
+     "prompt": "Where ___ your keys?",
+     "options": [
+      "was",
+      "were",
+      "did"
+     ],
+     "answer": 1,
+     "ru": "Где были твои ключи?",
+     "explain": "Keys — это много, они (they), поэтому were."
+    },
+    {
+     "type": "fix",
+     "wrong": "I were very tired yesterday.",
+     "accepted": [
+      "I was very tired yesterday."
+     ],
+     "ru": "Вчера я очень устал.",
+     "explain": "С I в прошлом — was."
+    },
+    {
+     "type": "fix",
+     "wrong": "They was in the kitchen.",
+     "accepted": [
+      "They were in the kitchen."
+     ],
+     "ru": "Они были на кухне.",
+     "explain": "С they нужно were."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did she was at work?",
+     "accepted": [
+      "Was she at work?"
+     ],
+     "ru": "Она была на работе?",
+     "explain": "С be не нужен did: Was she...?"
+    },
+    {
+     "type": "fix",
+     "wrong": "The weather didn't was good.",
+     "accepted": [
+      "The weather wasn't good.",
+      "The weather was not good."
+     ],
+     "ru": "Погода была нехорошей.",
+     "explain": "Отрицание с be — wasn't, без did."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.past-regular",
+   "title": {
+    "en": "Past Simple: regular verbs",
+    "ru": "Past Simple: правильные глаголы"
+   },
+   "summary": "Past Simple рассказывает о том, что уже закончилось: добавляем -ed к глаголу.",
+   "explanation": [
+    "Past Simple — это прошедшее время для законченных действий: I worked, we played, she called. У правильных глаголов форма одна для всех лиц: добавляем -ed.",
+    "Правила: work → worked; like → liked (e уже есть, добавляем только d); study → studied (y → ied); stop → stopped (удваиваем последнюю букву у коротких глаголов).",
+    "Для отрицания и вопроса нужен did. Тогда основной глагол возвращается в обычную форму: I didn't work. Did you work? Ответ: Yes, I did. / No, I didn't.",
+    "Часто с Past Simple стоят слова yesterday, last night, last week, two days ago."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I worked",
+      "I did not work (didn't)",
+      "Did I work?"
+     ],
+     [
+      "she liked",
+      "she didn't like",
+      "Did she like?"
+     ],
+     [
+      "they studied",
+      "they didn't study",
+      "Did they study?"
+     ],
+     [
+      "we stopped",
+      "we didn't stop",
+      "Did we stop?"
+     ]
+    ],
+    "caption": "Did уже показывает прошлое, поэтому глагол после него без -ed."
+   },
+   "examples": [
+    {
+     "en": "I worked all day yesterday.",
+     "ru": "Вчера я работал весь день."
+    },
+    {
+     "en": "She called me last night.",
+     "ru": "Вчера вечером она мне позвонила."
+    },
+    {
+     "en": "We watched a movie on Friday.",
+     "ru": "В пятницу мы смотрели фильм."
+    },
+    {
+     "en": "He studied English for two hours.",
+     "ru": "Он занимался английским два часа."
+    },
+    {
+     "en": "They stopped at a small cafe.",
+     "ru": "Они остановились в небольшом кафе."
+    },
+    {
+     "en": "I didn't clean the kitchen.",
+     "ru": "Я не убирал на кухне."
+    },
+    {
+     "en": "Did you like the food?",
+     "ru": "Тебе понравилась еда?"
+    },
+    {
+     "en": "Where did they live?",
+     "ru": "Где они жили?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I didn't worked yesterday.",
+     "right": "I didn't work yesterday.",
+     "note": "После did глагол в обычной форме, без -ed: прошлое уже показал did."
+    },
+    {
+     "wrong": "Did she called you?",
+     "right": "Did she call you?",
+     "note": "В вопросе с did глагол тоже без -ed."
+    },
+    {
+     "wrong": "He studyed a lot.",
+     "right": "He studied a lot.",
+     "note": "Если перед y стоит согласная, y меняется на i: study → studied."
+    },
+    {
+     "wrong": "We stoped at the store.",
+     "right": "We stopped at the store.",
+     "note": "У коротких глаголов с одной гласной и согласной буква удваивается: stop → stopped."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ my friend yesterday.",
+     "options": [
+      "call",
+      "called",
+      "calling"
+     ],
+     "answer": 1,
+     "ru": "Вчера я позвонил другу.",
+     "explain": "Yesterday — прошлое, поэтому called."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ in a small town last year.",
+     "options": [
+      "lived",
+      "live",
+      "lives"
+     ],
+     "answer": 0,
+     "ru": "В прошлом году она жила в маленьком городе.",
+     "explain": "Глагол live заканчивается на e, поэтому добавляем только d: lived."
+    },
+    {
+     "type": "choose",
+     "prompt": "We didn't ___ TV last night.",
+     "options": [
+      "watched",
+      "watch",
+      "watching"
+     ],
+     "answer": 1,
+     "ru": "Вчера вечером мы не смотрели телевизор.",
+     "explain": "После didn't глагол без -ed."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you play football on Sunday?",
+     "options": [
+      "Do",
+      "Did",
+      "Are"
+     ],
+     "answer": 1,
+     "ru": "Ты играл в футбол в воскресенье?",
+     "explain": "Действие в прошлом, поэтому вопрос с Did."
+    },
+    {
+     "type": "choose",
+     "prompt": "He ___ English at school.",
+     "options": [
+      "studyed",
+      "studied",
+      "studed"
+     ],
+     "answer": 1,
+     "ru": "Он учил английский в школе.",
+     "explain": "Study → studied: y меняем на ied."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ the bus at the corner.",
+     "options": [
+      "stoped",
+      "stopped",
+      "stoppd"
+     ],
+     "answer": 1,
+     "ru": "Они остановили автобус на углу.",
+     "explain": "Stop → stopped: последнюю букву удваиваем."
+    },
+    {
+     "type": "fix",
+     "wrong": "I watch a movie last night.",
+     "accepted": [
+      "I watched a movie last night."
+     ],
+     "ru": "Вчера вечером я смотрел фильм.",
+     "explain": "Last night — прошлое, нужно watched."
+    },
+    {
+     "type": "fix",
+     "wrong": "She didn't called me.",
+     "accepted": [
+      "She didn't call me.",
+      "She did not call me."
+     ],
+     "ru": "Она мне не звонила.",
+     "explain": "После didn't глагол без -ed."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did you cleaned your room?",
+     "accepted": [
+      "Did you clean your room?"
+     ],
+     "ru": "Ты убрал в своей комнате?",
+     "explain": "После did глагол остаётся без -ed."
+    },
+    {
+     "type": "fix",
+     "wrong": "We plaied cards at home.",
+     "accepted": [
+      "We played cards at home."
+     ],
+     "ru": "Мы играли в карты дома.",
+     "explain": "После гласной y не меняется: play → played."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.past-irregular",
+   "title": {
+    "en": "Past Simple: irregular verbs",
+    "ru": "Past Simple: неправильные глаголы"
+   },
+   "summary": "У частых глаголов — go, see, buy, eat — своя форма прошедшего времени, её надо запомнить.",
+   "explanation": [
+    "Многие самые частые глаголы не берут -ed, а меняют форму: go → went, see → saw, buy → bought. Их называют неправильными, и их нужно просто выучить.",
+    "Форма для всех лиц одна: I went, she went, they went. Как и у правильных глаголов, время то же — Past Simple для законченных действий.",
+    "Отрицание и вопрос снова с did, а глагол возвращается в первую форму: I didn't go. Did you see him? Ошибка «didn't went» очень частая, будь внимателен.",
+    "Выучи сначала самые частые: be (was/were), have (had), do (did), go (went), come (came), see (saw), get (got), make (made), take (took), eat (ate), buy (bought), say (said)."
+   ],
+   "table": {
+    "columns": [
+     "Глагол",
+     "Past Simple",
+     "Перевод"
+    ],
+    "rows": [
+     [
+      "go",
+      "went",
+      "идти, ехать"
+     ],
+     [
+      "see",
+      "saw",
+      "видеть"
+     ],
+     [
+      "buy",
+      "bought",
+      "покупать"
+     ],
+     [
+      "eat",
+      "ate",
+      "есть, кушать"
+     ],
+     [
+      "have",
+      "had",
+      "иметь"
+     ],
+     [
+      "take",
+      "took",
+      "брать"
+     ],
+     [
+      "make",
+      "made",
+      "делать"
+     ],
+     [
+      "come",
+      "came",
+      "приходить"
+     ],
+     [
+      "get",
+      "got",
+      "получать"
+     ],
+     [
+      "say",
+      "said",
+      "говорить, сказать"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I went to the store.",
+     "ru": "Я ходил в магазин."
+    },
+    {
+     "en": "She saw a big dog in the park.",
+     "ru": "Она увидела в парке большую собаку."
+    },
+    {
+     "en": "We bought a new car last year.",
+     "ru": "В прошлом году мы купили новую машину."
+    },
+    {
+     "en": "He ate breakfast at seven.",
+     "ru": "Он позавтракал в семь."
+    },
+    {
+     "en": "They came home late.",
+     "ru": "Они пришли домой поздно."
+    },
+    {
+     "en": "I had a good day.",
+     "ru": "У меня был хороший день."
+    },
+    {
+     "en": "Did you go to work yesterday?",
+     "ru": "Ты вчера ходил на работу?"
+    },
+    {
+     "en": "I didn't see Tom today.",
+     "ru": "Сегодня я не видел Тома."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I goed to the park.",
+     "right": "I went to the park.",
+     "note": "Go — неправильный глагол. Форма goed не существует, нужно went."
+    },
+    {
+     "wrong": "She didn't went home.",
+     "right": "She didn't go home.",
+     "note": "После didn't всегда первая форма глагола: go, не went."
+    },
+    {
+     "wrong": "Did you saw him?",
+     "right": "Did you see him?",
+     "note": "В вопросе с did глагол в первой форме: see, а не saw."
+    },
+    {
+     "wrong": "We buyed a gift.",
+     "right": "We bought a gift.",
+     "note": "Buy → bought. Добавлять -ed к неправильным глаголам нельзя."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Yesterday I ___ to the store.",
+     "options": [
+      "go",
+      "went",
+      "goed"
+     ],
+     "answer": 1,
+     "ru": "Вчера я ходил в магазин.",
+     "explain": "Go в прошлом — went."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ a nice dress last week.",
+     "options": [
+      "buyed",
+      "buy",
+      "bought"
+     ],
+     "answer": 2,
+     "ru": "На прошлой неделе она купила красивое платье.",
+     "explain": "Глагол buy в прошлом: bought."
+    },
+    {
+     "type": "choose",
+     "prompt": "We didn't ___ the movie.",
+     "options": [
+      "saw",
+      "see",
+      "seen"
+     ],
+     "answer": 1,
+     "ru": "Мы не видели этот фильм.",
+     "explain": "После didn't глагол в первой форме: see."
+    },
+    {
+     "type": "choose",
+     "prompt": "Did he ___ lunch with you?",
+     "options": [
+      "ate",
+      "eat",
+      "eaten"
+     ],
+     "answer": 1,
+     "ru": "Он обедал с тобой?",
+     "explain": "После did — первая форма eat."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ home at six.",
+     "options": [
+      "came",
+      "comed",
+      "come"
+     ],
+     "answer": 0,
+     "ru": "Они пришли домой в шесть.",
+     "explain": "Глагол come в прошлом: came."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ a great time at the party.",
+     "options": [
+      "have",
+      "haved",
+      "had"
+     ],
+     "answer": 2,
+     "ru": "Я отлично провёл время на вечеринке.",
+     "explain": "Глагол have в прошлом: had."
+    },
+    {
+     "type": "fix",
+     "wrong": "I goed to bed early.",
+     "accepted": [
+      "I went to bed early."
+     ],
+     "ru": "Я рано лёг спать.",
+     "explain": "Go — неправильный глагол, нужно went."
+    },
+    {
+     "type": "fix",
+     "wrong": "She didn't went to school.",
+     "accepted": [
+      "She didn't go to school.",
+      "She did not go to school."
+     ],
+     "ru": "Она не ходила в школу.",
+     "explain": "После didn't — первая форма go."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did you took my book?",
+     "accepted": [
+      "Did you take my book?"
+     ],
+     "ru": "Ты взял мою книгу?",
+     "explain": "После did — take, а не took."
+    },
+    {
+     "type": "fix",
+     "wrong": "We eated pizza for dinner.",
+     "accepted": [
+      "We ate pizza for dinner."
+     ],
+     "ru": "На ужин мы ели пиццу.",
+     "explain": "Глагол eat в прошлом: ate."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.past-continuous",
+   "title": {
+    "en": "Past Continuous",
+    "ru": "Past Continuous"
+   },
+   "summary": "Past Continuous — действие, которое шло в какой-то момент прошлого: was / were + глагол с -ing.",
+   "explanation": [
+    "Past Continuous показывает действие, которое было в процессе в определённый момент прошлого. At 8 o'clock I was cooking — в восемь я готовил (процесс, а не результат).",
+    "Строим так: was или were + глагол с -ing. I was working, they were playing. Отрицание — wasn't / weren't, вопрос — Was he working?",
+    "Часто Past Continuous идёт вместе с Past Simple: длинное действие шло, и тут случилось короткое. I was walking home when it started to rain. Для длинного действия — was/were + -ing, для короткого — Past Simple.",
+    "Слово while («пока») обычно ставят перед процессом: While I was cooking, he called."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I was working",
+      "I wasn't working",
+      "Was I working?"
+     ],
+     [
+      "he / she / it was working",
+      "she wasn't working",
+      "Was she working?"
+     ],
+     [
+      "you / we / they were working",
+      "they weren't working",
+      "Were you working?"
+     ]
+    ],
+    "caption": "Глагол + -ing: work → working, make → making, run → running."
+   },
+   "examples": [
+    {
+     "en": "I was cooking dinner at six.",
+     "ru": "В шесть я готовил ужин."
+    },
+    {
+     "en": "She was reading a book.",
+     "ru": "Она читала книгу."
+    },
+    {
+     "en": "They were playing football in the park.",
+     "ru": "Они играли в парке в футбол."
+    },
+    {
+     "en": "What were you doing at nine?",
+     "ru": "Что ты делал в девять?"
+    },
+    {
+     "en": "It was raining all morning.",
+     "ru": "Все утро шёл дождь."
+    },
+    {
+     "en": "I was walking home when it started to rain.",
+     "ru": "Я шёл домой, когда начался дождь."
+    },
+    {
+     "en": "He called while I was sleeping.",
+     "ru": "Он позвонил, пока я спал."
+    },
+    {
+     "en": "We weren't watching TV.",
+     "ru": "Мы не смотрели телевизор."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I was cook dinner.",
+     "right": "I was cooking dinner.",
+     "note": "После was или were нужен глагол с -ing."
+    },
+    {
+     "wrong": "They was playing outside.",
+     "right": "They were playing outside.",
+     "note": "С they, we и you используем were."
+    },
+    {
+     "wrong": "I was walking home when it was starting to rain.",
+     "right": "I was walking home when it started to rain.",
+     "note": "Короткое событие, которое прервало процесс, ставим в Past Simple."
+    },
+    {
+     "wrong": "Did you sleeping at ten?",
+     "right": "Were you sleeping at ten?",
+     "note": "Для вопроса используем was или were, а не did."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "At seven o'clock I ___ dinner.",
+     "options": [
+      "was cooking",
+      "cooked",
+      "were cooking"
+     ],
+     "answer": 0,
+     "ru": "В семь часов я готовил ужин.",
+     "explain": "Процесс в определённый момент — was cooking."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ football when it started to rain.",
+     "options": [
+      "was playing",
+      "were playing",
+      "played"
+     ],
+     "answer": 1,
+     "ru": "Они играли в футбол, когда пошёл дождь.",
+     "explain": "Они (they) — were. Игра шла, когда пошёл дождь."
+    },
+    {
+     "type": "choose",
+     "prompt": "What ___ you doing at eight?",
+     "options": [
+      "was",
+      "did",
+      "were"
+     ],
+     "answer": 2,
+     "ru": "Что ты делал в восемь?",
+     "explain": "С you нужно were."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ TV. She was at the gym.",
+     "options": [
+      "wasn't watching",
+      "didn't watching",
+      "weren't watching"
+     ],
+     "answer": 0,
+     "ru": "Она не смотрела телевизор. Она была в спортзале.",
+     "explain": "She — was, отрицание wasn't + -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "I was walking home when I ___ my friend.",
+     "options": [
+      "was seeing",
+      "saw",
+      "see"
+     ],
+     "answer": 1,
+     "ru": "Я шёл домой, когда увидел друга.",
+     "explain": "Короткое событие — Past Simple: saw."
+    },
+    {
+     "type": "choose",
+     "prompt": "While we ___, the phone rang.",
+     "options": [
+      "ate",
+      "were eating",
+      "was eating"
+     ],
+     "answer": 1,
+     "ru": "Пока мы ели, зазвонил телефон.",
+     "explain": "After while обычно процесс: were eating."
+    },
+    {
+     "type": "fix",
+     "wrong": "I was read a book.",
+     "accepted": [
+      "I was reading a book."
+     ],
+     "ru": "Я читал книгу.",
+     "explain": "После was нужен глагол с -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "We was waiting for the bus.",
+     "accepted": [
+      "We were waiting for the bus."
+     ],
+     "ru": "Мы ждали автобус.",
+     "explain": "С we нужно were."
+    },
+    {
+     "type": "fix",
+     "wrong": "Did you sleeping at ten?",
+     "accepted": [
+      "Were you sleeping at ten?"
+     ],
+     "ru": "Ты спал в десять?",
+     "explain": "В Past Continuous вопрос начинается с was или were."
+    },
+    {
+     "type": "fix",
+     "wrong": "He was cooking when I was coming home.",
+     "accepted": [
+      "He was cooking when I came home."
+     ],
+     "ru": "Он готовил, когда я пришёл домой.",
+     "explain": "Короткое действие, которое случилось в тот момент, ставим в Past Simple."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.going-to",
+   "title": {
+    "en": "going to",
+    "ru": "going to: планы и прогнозы"
+   },
+   "summary": "Be going to — для планов, которые мы уже решили, и для прогнозов, когда видны признаки.",
+   "explanation": [
+    "Конструкция be going to + глагол показывает план: мы уже решили это сделать. I'm going to visit my parents — я собираюсь навестить родителей.",
+    "Строим так: am / is / are + going to + глагол в первой форме. She is going to buy a car. They are going to travel.",
+    "Ещё going to используют, когда по признакам видно, что скоро что-то случится: Look at the sky! It's going to rain. Тучи есть — значит, дождь будет.",
+    "Отрицание — not после be: I'm not going to go. Вопрос — be перед подлежащим: Are you going to come? В речи часто говорят gonna, но в письме пишем going to."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I'm going to work",
+      "I'm not going to work",
+      "Am I going to work?"
+     ],
+     [
+      "he / she / it is going to work",
+      "she isn't going to work",
+      "Is she going to work?"
+     ],
+     [
+      "you / we / they are going to work",
+      "they aren't going to work",
+      "Are you going to work?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'm going to call my mom tonight.",
+     "ru": "Сегодня вечером я собираюсь позвонить маме."
+    },
+    {
+     "en": "We are going to visit Paris next summer.",
+     "ru": "Следующим летом мы поедем в Париж."
+    },
+    {
+     "en": "She's going to buy a new phone.",
+     "ru": "Она собирается купить новый телефон."
+    },
+    {
+     "en": "Are you going to cook dinner?",
+     "ru": "Ты будешь готовить ужин?"
+    },
+    {
+     "en": "He isn't going to come to the party.",
+     "ru": "Он не придёт на вечеринку."
+    },
+    {
+     "en": "Look at the clouds! It's going to rain.",
+     "ru": "Посмотри на тучи! Будет дождь."
+    },
+    {
+     "en": "What are you going to do tomorrow?",
+     "ru": "Что ты собираешься делать завтра?"
+    },
+    {
+     "en": "They are going to move to a new apartment.",
+     "ru": "Они собираются переехать в новую квартиру."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I going to study tonight.",
+     "right": "I'm going to study tonight.",
+     "note": "Нужен глагол be: am, is или are. Без него предложение неполное."
+    },
+    {
+     "wrong": "She is going to buys a car.",
+     "right": "She is going to buy a car.",
+     "note": "После going to глагол в первой форме, без -s."
+    },
+    {
+     "wrong": "Do you going to come?",
+     "right": "Are you going to come?",
+     "note": "Вопрос строим с be, а не с do."
+    },
+    {
+     "wrong": "He doesn't going to call.",
+     "right": "He isn't going to call.",
+     "note": "Отрицание — isn't, aren't или I'm not. Don't и doesn't здесь не нужны."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ going to visit my friend tomorrow.",
+     "options": [
+      "is",
+      "am",
+      "are"
+     ],
+     "answer": 1,
+     "ru": "Завтра я собираюсь навестить друга.",
+     "explain": "С I используем am."
+    },
+    {
+     "type": "choose",
+     "prompt": "She is going to ___ a new car.",
+     "options": [
+      "buys",
+      "buying",
+      "buy"
+     ],
+     "answer": 2,
+     "ru": "Она собирается купить новую машину.",
+     "explain": "После going to — первая форма глагола."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ going to travel this summer.",
+     "options": [
+      "are",
+      "is",
+      "do"
+     ],
+     "answer": 0,
+     "ru": "Этим летом они собираются путешествовать.",
+     "explain": "С they — are."
+    },
+    {
+     "type": "choose",
+     "prompt": "Look at that car! It's ___ crash.",
+     "options": [
+      "going to",
+      "will to",
+      "go to"
+     ],
+     "answer": 0,
+     "ru": "Посмотри на ту машину! Сейчас будет авария.",
+     "explain": "Мы видим признаки — используем going to."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you going to cook dinner tonight?",
+     "options": [
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "answer": 1,
+     "ru": "Ты будешь готовить ужин сегодня вечером?",
+     "explain": "Вопрос с you — Are."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ going to watch TV. We are tired.",
+     "options": [
+      "aren't",
+      "don't",
+      "isn't"
+     ],
+     "answer": 0,
+     "ru": "Мы не будем смотреть телевизор. Мы устали.",
+     "explain": "С we — aren't."
+    },
+    {
+     "type": "fix",
+     "wrong": "I going to eat lunch now.",
+     "accepted": [
+      "I'm going to eat lunch now.",
+      "I am going to eat lunch now."
+     ],
+     "ru": "Сейчас я буду обедать.",
+     "explain": "Нужно am перед going to."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is going to plays football.",
+     "accepted": [
+      "He is going to play football.",
+      "He's going to play football."
+     ],
+     "ru": "Он собирается играть в футбол.",
+     "explain": "После going to глагол без -s."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you going to come?",
+     "accepted": [
+      "Are you going to come?"
+     ],
+     "ru": "Ты придёшь?",
+     "explain": "Вопрос с going to начинается с are, is или am."
+    },
+    {
+     "type": "fix",
+     "wrong": "She doesn't going to call him.",
+     "accepted": [
+      "She isn't going to call him.",
+      "She's not going to call him."
+     ],
+     "ru": "Она не будет ему звонить.",
+     "explain": "Отрицание — isn't, а не doesn't."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.will",
+   "title": {
+    "en": "will",
+    "ru": "will: решения, обещания, прогнозы"
+   },
+   "summary": "Will — для решений в момент речи, обещаний, предложений помощи и прогнозов о будущем.",
+   "explanation": [
+    "Will + глагол в первой форме показывает будущее. Will одинаков для всех лиц: I will, he will, they will. Сокращение — 'll: I'll call you.",
+    "Используем will, когда решаем прямо сейчас: It's cold. I'll close the window. Ещё — для обещаний (I'll help you), предложений помощи и прогнозов (It will be sunny tomorrow).",
+    "Разница с going to: going to — это план, который уже есть. Will — решение, принятое в момент разговора, или мнение о будущем.",
+    "Отрицание — will not, или won't: I won't be late. Вопрос — will перед подлежащим: Will you help me? Слово to после will не нужно."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I will (I'll) go",
+      "I will not (won't) go",
+      "Will I go?"
+     ],
+     [
+      "he / she / it will go",
+      "she won't go",
+      "Will she go?"
+     ],
+     [
+      "you / we / they will go",
+      "they won't go",
+      "Will you go?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I'll call you tomorrow.",
+     "ru": "Я позвоню тебе завтра."
+    },
+    {
+     "en": "It's hot. I'll open the window.",
+     "ru": "Жарко. Я открою окно."
+    },
+    {
+     "en": "Don't worry. I'll help you.",
+     "ru": "Не волнуйся. Я тебе помогу."
+    },
+    {
+     "en": "She will be ten next week.",
+     "ru": "На следующей неделе ей исполнится десять."
+    },
+    {
+     "en": "I think it will rain tomorrow.",
+     "ru": "Думаю, завтра будет дождь."
+    },
+    {
+     "en": "I won't be late, I promise.",
+     "ru": "Я не опоздаю, обещаю."
+    },
+    {
+     "en": "Will you help me with this bag?",
+     "ru": "Ты поможешь мне с этой сумкой?"
+    },
+    {
+     "en": "They won't come to the party.",
+     "ru": "Они не придут на вечеринку."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I will to call you.",
+     "right": "I will call you.",
+     "note": "После will сразу глагол, без to."
+    },
+    {
+     "wrong": "She wills help us.",
+     "right": "She will help us.",
+     "note": "Will не меняется, нет окончания -s."
+    },
+    {
+     "wrong": "He will goes home.",
+     "right": "He will go home.",
+     "note": "После will глагол остаётся в первой форме, без -s."
+    },
+    {
+     "wrong": "Do you will come?",
+     "right": "Will you come?",
+     "note": "Вопрос с will строим без do: Will you...?"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I'm hungry. I ___ make a sandwich.",
+     "options": [
+      "will",
+      "am going",
+      "do"
+     ],
+     "answer": 0,
+     "ru": "Я голоден. Сделаю себе бутерброд.",
+     "explain": "Решение принято сейчас, в момент речи — will."
+    },
+    {
+     "type": "choose",
+     "prompt": "She will ___ here tomorrow.",
+     "options": [
+      "be",
+      "is",
+      "to be"
+     ],
+     "answer": 0,
+     "ru": "Завтра она будет здесь.",
+     "explain": "После will — первая форма глагола: be."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ be late, I promise.",
+     "options": [
+      "don't",
+      "won't",
+      "not"
+     ],
+     "answer": 1,
+     "ru": "Я не опоздаю, обещаю.",
+     "explain": "Отрицание с will — won't."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you help me with my bag?",
+     "options": [
+      "Do",
+      "Will",
+      "Are"
+     ],
+     "answer": 1,
+     "ru": "Ты поможешь мне с сумкой?",
+     "explain": "Просьба о помощи — Will you...?"
+    },
+    {
+     "type": "choose",
+     "prompt": "I think it ___ rain tomorrow.",
+     "options": [
+      "will",
+      "wills",
+      "is will"
+     ],
+     "answer": 0,
+     "ru": "Думаю, завтра будет дождь.",
+     "explain": "Will не меняется для he, she, it."
+    },
+    {
+     "type": "choose",
+     "prompt": "Your bag is heavy, so I ___ carry it.",
+     "options": [
+      "am going to",
+      "will",
+      "do"
+     ],
+     "answer": 1,
+     "ru": "Твоя сумка тяжёлая, так что я её понесу.",
+     "explain": "Предложение помощи в момент речи — will."
+    },
+    {
+     "type": "fix",
+     "wrong": "I will to call you tonight.",
+     "accepted": [
+      "I will call you tonight.",
+      "I'll call you tonight."
+     ],
+     "ru": "Я позвоню тебе сегодня вечером.",
+     "explain": "После will to не нужно."
+    },
+    {
+     "type": "fix",
+     "wrong": "He will goes to school.",
+     "accepted": [
+      "He will go to school.",
+      "He'll go to school."
+     ],
+     "ru": "Он пойдёт в школу.",
+     "explain": "После will — первая форма go."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you will come tomorrow?",
+     "accepted": [
+      "Will you come tomorrow?"
+     ],
+     "ru": "Ты придёшь завтра?",
+     "explain": "Вопрос с will начинается с Will."
+    },
+    {
+     "type": "fix",
+     "wrong": "She don't will come.",
+     "accepted": [
+      "She won't come.",
+      "She will not come."
+     ],
+     "ru": "Она не придёт.",
+     "explain": "Отрицание — won't или will not."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.comparatives",
+   "title": {
+    "en": "Comparatives",
+    "ru": "Сравнительная степень"
+   },
+   "summary": "Сравниваем две вещи: короткие слова — с -er, длинные — с more; потом than.",
+   "explanation": [
+    "Чтобы сказать «больше, выше, интереснее», используем сравнительную степень. У коротких прилагательных (один слог) добавляем -er: tall → taller, old → older.",
+    "Если слово заканчивается на e, добавляем -r: nice → nicer. На y после согласной: easy → easier. Короткие слова с одной гласной и согласной удваивают букву: big → bigger.",
+    "У длинных слов (два слога и больше) используем more: more interesting, more expensive. После сравнения ставим than — «чем»: My bag is bigger than your bag.",
+    "Есть особые формы: good → better, bad → worse. В русском сравнительная степень похожа, но в английском нельзя сказать more bigger — только одна форма."
+   ],
+   "table": {
+    "columns": [
+     "Прилагательное",
+     "Сравнительная степень",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "tall, old, cheap",
+      "+ -er: taller, older, cheaper",
+      "He is taller than me."
+     ],
+     [
+      "nice, large",
+      "+ -r: nicer, larger",
+      "This room is larger."
+     ],
+     [
+      "big, hot",
+      "двойная буква: bigger, hotter",
+      "It's hotter today."
+     ],
+     [
+      "easy, happy",
+      "y → ier: easier, happier",
+      "It's easier now."
+     ],
+     [
+      "interesting, expensive",
+      "more + слово",
+      "more interesting"
+     ],
+     [
+      "good, bad",
+      "better, worse",
+      "Today is better."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "My brother is taller than me.",
+     "ru": "Мой брат выше меня."
+    },
+    {
+     "en": "This phone is cheaper than that one.",
+     "ru": "Этот телефон дешевле того."
+    },
+    {
+     "en": "Summer is hotter than spring.",
+     "ru": "Лето жарче, чем весна."
+    },
+    {
+     "en": "This book is more interesting than the movie.",
+     "ru": "Эта книга интереснее фильма."
+    },
+    {
+     "en": "Her house is bigger than mine.",
+     "ru": "Её дом больше моего."
+    },
+    {
+     "en": "The test was easier than I thought.",
+     "ru": "Тест оказался легче, чем я думал."
+    },
+    {
+     "en": "Today the weather is better.",
+     "ru": "Сегодня погода лучше."
+    },
+    {
+     "en": "Is your car more expensive than mine?",
+     "ru": "Твоя машина дороже моей?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She is more tall than me.",
+     "right": "She is taller than me.",
+     "note": "У коротких прилагательных используем -er, а не more."
+    },
+    {
+     "wrong": "This book is interestinger.",
+     "right": "This book is more interesting.",
+     "note": "У длинных слов нужен more, а не -er."
+    },
+    {
+     "wrong": "He is taller that me.",
+     "right": "He is taller than me.",
+     "note": "После сравнительной степени — than, а не that."
+    },
+    {
+     "wrong": "It is more better today.",
+     "right": "It is better today.",
+     "note": "Better — уже сравнительная степень. Добавлять more не нужно."
+    },
+    {
+     "wrong": "My room is more big than yours.",
+     "right": "My room is bigger than yours.",
+     "note": "Big — короткое слово: bigger, с двойной g."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "My sister is ___ than me.",
+     "options": [
+      "taller",
+      "more tall",
+      "tallest"
+     ],
+     "answer": 0,
+     "ru": "Моя сестра выше меня.",
+     "explain": "Tall — короткое слово, значит tall + er."
+    },
+    {
+     "type": "choose",
+     "prompt": "This movie is ___ than that one.",
+     "options": [
+      "more interesting",
+      "interestinger",
+      "most interesting"
+     ],
+     "answer": 0,
+     "ru": "Этот фильм интереснее того.",
+     "explain": "Interesting — длинное слово, нужен more."
+    },
+    {
+     "type": "choose",
+     "prompt": "Summer is ___ than winter.",
+     "options": [
+      "hoter",
+      "hotter",
+      "more hot"
+     ],
+     "answer": 1,
+     "ru": "Лето жарче, чем зима.",
+     "explain": "Hot → hotter: удваиваем t."
+    },
+    {
+     "type": "choose",
+     "prompt": "Today I feel ___ than yesterday.",
+     "options": [
+      "gooder",
+      "more good",
+      "better"
+     ],
+     "answer": 2,
+     "ru": "Сегодня я чувствую себя лучше, чем вчера.",
+     "explain": "Good → better — особая форма."
+    },
+    {
+     "type": "choose",
+     "prompt": "This bag is cheaper ___ that bag.",
+     "options": [
+      "than",
+      "that",
+      "then"
+     ],
+     "answer": 0,
+     "ru": "Эта сумка дешевле той.",
+     "explain": "Для сравнения нужно than."
+    },
+    {
+     "type": "choose",
+     "prompt": "English is ___ than I thought.",
+     "options": [
+      "easyer",
+      "easier",
+      "more easy"
+     ],
+     "answer": 1,
+     "ru": "Английский легче, чем я думал.",
+     "explain": "Easy → easier: y меняется на ier."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is more old than me.",
+     "accepted": [
+      "He is older than me."
+     ],
+     "ru": "Он старше меня.",
+     "explain": "Old — короткое слово: older."
+    },
+    {
+     "type": "fix",
+     "wrong": "This car is more cheap than that car.",
+     "accepted": [
+      "This car is cheaper than that car."
+     ],
+     "ru": "Эта машина дешевле той.",
+     "explain": "Cheap — короткое слово: cheaper."
+    },
+    {
+     "type": "fix",
+     "wrong": "My house is more big than yours.",
+     "accepted": [
+      "My house is bigger than yours."
+     ],
+     "ru": "Мой дом больше твоего.",
+     "explain": "Слово big в сравнении: bigger."
+    },
+    {
+     "type": "fix",
+     "wrong": "Her phone is expensiver than mine.",
+     "accepted": [
+      "Her phone is more expensive than mine."
+     ],
+     "ru": "Её телефон дороже моего.",
+     "explain": "Expensive — длинное слово, нужен more."
+    }
+   ]
+  },
+  {
+   "id": "g.a2.superlatives",
+   "title": {
+    "en": "Superlatives",
+    "ru": "Превосходная степень"
+   },
+   "summary": "Превосходная степень — «самый»: the + слово с -est или the most + длинное слово.",
+   "explanation": [
+    "Когда говорим «самый высокий, самый дорогой», используем превосходную степень. Для коротких слов: the + слово с -est, например tall → the tallest. Для длинных: the most + слово, например the most interesting.",
+    "Правила написания те же, что у сравнительной степени: nice → the nicest, big → the biggest, easy → the easiest. Особые формы: good → the best, bad → the worst.",
+    "Артикль the нужен почти всегда: He is the tallest boy in the class. После превосходной степени часто ставим in или of: in my family, in the world, of all.",
+    "Сравни: taller than — выше, чем кто-то; the tallest — самый высокий из всех."
+   ],
+   "table": {
+    "columns": [
+     "Прилагательное",
+     "Превосходная степень",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "tall, old, cheap",
+      "the + -est: the tallest",
+      "He is the tallest."
+     ],
+     [
+      "nice, large",
+      "the + -st: the nicest",
+      "It's the nicest room."
+     ],
+     [
+      "big, hot",
+      "двойная буква: the biggest",
+      "It's the biggest city."
+     ],
+     [
+      "easy, happy",
+      "y → iest: the easiest",
+      "It's the easiest test."
+     ],
+     [
+      "interesting, expensive",
+      "the most + слово",
+      "the most expensive"
+     ],
+     [
+      "good, bad",
+      "the best, the worst",
+      "She is the best."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "He is the tallest boy in my class.",
+     "ru": "Он самый высокий мальчик в моём классе."
+    },
+    {
+     "en": "This is the cheapest store in town.",
+     "ru": "Это самый дешёвый магазин в городе."
+    },
+    {
+     "en": "Today is the hottest day of the year.",
+     "ru": "Сегодня самый жаркий день в этом году."
+    },
+    {
+     "en": "She is the most interesting teacher.",
+     "ru": "Она самый интересный учитель."
+    },
+    {
+     "en": "This is the best pizza in the city.",
+     "ru": "Это лучшая пицца в городе."
+    },
+    {
+     "en": "It was the worst movie of the year.",
+     "ru": "Это был худший фильм года."
+    },
+    {
+     "en": "Who is the oldest person in your family?",
+     "ru": "Кто самый старший в твоей семье?"
+    },
+    {
+     "en": "That is the most expensive phone in the store.",
+     "ru": "Это самый дорогой телефон в магазине."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He is tallest boy in the class.",
+     "right": "He is the tallest boy in the class.",
+     "note": "Перед превосходной степенью почти всегда нужен артикль the."
+    },
+    {
+     "wrong": "This is the most cheap store.",
+     "right": "This is the cheapest store.",
+     "note": "У коротких слов используем -est, а не most."
+    },
+    {
+     "wrong": "She is the most good student.",
+     "right": "She is the best student.",
+     "note": "Good — особый случай: the best."
+    },
+    {
+     "wrong": "He is the oldest of my family.",
+     "right": "He is the oldest in my family.",
+     "note": "Перед группой или местом обычно in: in my family, in the class, in the world."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Tom is ___ boy in our class.",
+     "options": [
+      "the tallest",
+      "taller",
+      "most tall"
+     ],
+     "answer": 0,
+     "ru": "Том самый высокий мальчик в нашем классе.",
+     "explain": "Tall — короткое слово: the tallest."
+    },
+    {
+     "type": "choose",
+     "prompt": "This is ___ movie of the year.",
+     "options": [
+      "the most boring",
+      "the boringest",
+      "more boring"
+     ],
+     "answer": 0,
+     "ru": "Это самый скучный фильм года.",
+     "explain": "Boring — длинное слово, нужно the most."
+    },
+    {
+     "type": "choose",
+     "prompt": "Summer is ___ season.",
+     "options": [
+      "the hotest",
+      "the hottest",
+      "most hot"
+     ],
+     "answer": 1,
+     "ru": "Лето — самое жаркое время года.",
+     "explain": "Hot → the hottest: удваиваем t."
+    },
+    {
+     "type": "choose",
+     "prompt": "She is ___ student in the school.",
+     "options": [
+      "the goodest",
+      "the most good",
+      "the best"
+     ],
+     "answer": 2,
+     "ru": "Она лучшая ученица в школе.",
+     "explain": "Слово good в превосходной степени: the best."
+    },
+    {
+     "type": "choose",
+     "prompt": "That is the ___ phone in the store.",
+     "options": [
+      "most expensive",
+      "expensivest",
+      "more expensive"
+     ],
+     "answer": 0,
+     "ru": "Это самый дорогой телефон в магазине.",
+     "explain": "Expensive — длинное слово: the most expensive."
+    },
+    {
+     "type": "choose",
+     "prompt": "It's the biggest city ___ the country.",
+     "options": [
+      "of",
+      "in",
+      "than"
+     ],
+     "answer": 1,
+     "ru": "Это самый большой город в стране.",
+     "explain": "Перед местом используем in."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is tallest boy in the class.",
+     "accepted": [
+      "He is the tallest boy in the class."
+     ],
+     "ru": "Он самый высокий мальчик в классе.",
+     "explain": "Нужно the перед tallest."
+    },
+    {
+     "type": "fix",
+     "wrong": "This is the most cheap store.",
+     "accepted": [
+      "This is the cheapest store."
+     ],
+     "ru": "Это самый дешёвый магазин.",
+     "explain": "Cheap — короткое слово: the cheapest."
+    },
+    {
+     "type": "fix",
+     "wrong": "She is the most good teacher.",
+     "accepted": [
+      "She is the best teacher."
+     ],
+     "ru": "Она лучший учитель.",
+     "explain": "Слово good в превосходной степени: the best."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was the baddest day of my life.",
+     "accepted": [
+      "It was the worst day of my life."
+     ],
+     "ru": "Это был худший день в моей жизни.",
+     "explain": "Слово bad в превосходной степени: the worst."
+    }
+   ]
+  }
+ ]
+}

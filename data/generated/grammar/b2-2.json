@@ -1,0 +1,1523 @@
+{
+ "part": "b2-2",
+ "topics": [
+  {
+   "id": "g.b2.contrast",
+   "title": {
+    "en": "Contrast: although / despite / however / whereas",
+    "ru": "Противопоставление: although, despite, however, whereas"
+   },
+   "summary": "Как связать две противоположные мысли: although, despite, however, whereas и другие слова.",
+   "explanation": [
+    "Although (even though, though) вводит целое предложение: Although it was cold, we went out. После него нужны подлежащее и глагол. Even though звучит сильнее, а though в конце фразы значит «впрочем».",
+    "Despite и in spite of стоят перед существительным или формой на -ing: Despite the rain, we walked. Если нужно целое предложение, добавь the fact that: Despite the fact that it rained.",
+    "However и nevertheless — это слова-связки между двумя предложениями. Перед ними точка или точка с запятой, после них запятая: It was late. However, he kept working.",
+    "Whereas и while сравнивают две вещи или двух людей: Tom likes tea, whereas Anna likes coffee. Не путай: but — простое «но», а although подчиняет часть предложения."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Что после него",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "although / even though / though",
+      "подлежащее + глагол",
+      "Although it was late, we stayed."
+     ],
+     [
+      "despite / in spite of",
+      "существительное или -ing",
+      "Despite the noise, I slept."
+     ],
+     [
+      "despite the fact that",
+      "подлежащее + глагол",
+      "Despite the fact that he was tired, he ran."
+     ],
+     [
+      "however / nevertheless",
+      "запятая, потом предложение",
+      "It was late. However, we stayed."
+     ],
+     [
+      "whereas / while",
+      "подлежащее + глагол",
+      "I like cities, whereas she likes farms."
+     ],
+     [
+      "but / yet",
+      "подлежащее + глагол",
+      "It was cheap, but it was good."
+     ]
+    ],
+    "caption": "Одна и та же мысль, разные конструкции."
+   },
+   "examples": [
+    {
+     "en": "Although it was raining, we went for a walk.",
+     "ru": "Хотя шёл дождь, мы пошли гулять."
+    },
+    {
+     "en": "Despite the rain, we went for a walk.",
+     "ru": "Несмотря на дождь, мы пошли гулять."
+    },
+    {
+     "en": "In spite of being tired, she finished the work.",
+     "ru": "Несмотря на усталость, она закончила работу."
+    },
+    {
+     "en": "The hotel was cheap. However, the rooms were clean.",
+     "ru": "Отель был дешёвый. Тем не менее номера были чистые."
+    },
+    {
+     "en": "My brother loves winter, whereas I prefer summer.",
+     "ru": "Мой брат любит зиму, а я предпочитаю лето."
+    },
+    {
+     "en": "Even though he studied a lot, he failed the test.",
+     "ru": "Хотя он много занимался, он провалил тест."
+    },
+    {
+     "en": "Despite the fact that it was expensive, we bought it.",
+     "ru": "Несмотря на то, что это было дорого, мы это купили."
+    },
+    {
+     "en": "The food was great. The service, though, was slow.",
+     "ru": "Еда была отличная. Правда, обслуживание было медленное."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Despite it was raining, we went out.",
+     "right": "Despite the rain, we went out.",
+     "note": "После despite нужно существительное или -ing, а не целое предложение."
+    },
+    {
+     "wrong": "Although the rain, we went out.",
+     "right": "Although it was raining, we went out.",
+     "note": "После although идёт подлежащее и глагол, а не одно существительное."
+    },
+    {
+     "wrong": "Although he was tired, but he kept working.",
+     "right": "Although he was tired, he kept working.",
+     "note": "Although и but вместе не ставят: русское «хотя… но» в английском — только одно слово."
+    },
+    {
+     "wrong": "Despite of the rain, we went out.",
+     "right": "Despite the rain, we went out.",
+     "note": "Despite стоит без of. С предлогом of говорят in spite of."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ it was cold, we went swimming.",
+     "options": [
+      "Although",
+      "Despite",
+      "However"
+     ],
+     "answer": 0,
+     "ru": "Хотя было холодно, мы пошли плавать.",
+     "explain": "После слова идёт целое предложение (it was cold), значит although."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ the traffic, we arrived on time.",
+     "options": [
+      "Although",
+      "Despite",
+      "Whereas"
+     ],
+     "answer": 1,
+     "ru": "Несмотря на пробки, мы приехали вовремя.",
+     "explain": "После слова стоит существительное (the traffic), значит despite."
+    },
+    {
+     "type": "choose",
+     "prompt": "I like cats, ___ my sister likes dogs.",
+     "options": [
+      "despite",
+      "however",
+      "whereas"
+     ],
+     "answer": 2,
+     "ru": "Я люблю кошек, а моя сестра любит собак.",
+     "explain": "Whereas сравнивает двух людей внутри одного предложения."
+    },
+    {
+     "type": "choose",
+     "prompt": "The job is hard. ___, I enjoy it.",
+     "options": [
+      "However",
+      "Although",
+      "Despite"
+     ],
+     "answer": 0,
+     "ru": "Работа трудная. Тем не менее она мне нравится.",
+     "explain": "Перед запятой и новым предложением нужна связка however."
+    },
+    {
+     "type": "choose",
+     "prompt": "She came to work ___ feeling sick.",
+     "options": [
+      "although",
+      "in spite of",
+      "whereas"
+     ],
+     "answer": 1,
+     "ru": "Она пришла на работу, несмотря на плохое самочувствие.",
+     "explain": "После слова стоит форма на -ing, значит in spite of."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ the fact that he was late, the boss smiled.",
+     "options": [
+      "Despite",
+      "Although",
+      "However"
+     ],
+     "answer": 0,
+     "ru": "Несмотря на то, что он опоздал, начальник улыбнулся.",
+     "explain": "Despite the fact that — устойчивая конструкция."
+    },
+    {
+     "type": "fix",
+     "wrong": "Despite it was late, we kept working.",
+     "accepted": [
+      "Although it was late, we kept working.",
+      "Despite the fact that it was late, we kept working."
+     ],
+     "ru": "Хотя было поздно, мы продолжили работать.",
+     "explain": "После despite нельзя ставить целое предложение без the fact that."
+    },
+    {
+     "type": "fix",
+     "wrong": "Although the bad weather, we had a good time.",
+     "accepted": [
+      "Despite the bad weather, we had a good time.",
+      "In spite of the bad weather, we had a good time.",
+      "Although the weather was bad, we had a good time."
+     ],
+     "ru": "Несмотря на плохую погоду, мы хорошо провели время.",
+     "explain": "Although требует подлежащего и глагола; с существительным нужен despite."
+    },
+    {
+     "type": "fix",
+     "wrong": "Although he was sick, but he went to school.",
+     "accepted": [
+      "Although he was sick, he went to school."
+     ],
+     "ru": "Хотя он был болен, он пошёл в школу.",
+     "explain": "Although и but вместе не используются."
+    },
+    {
+     "type": "fix",
+     "wrong": "Despite of the noise, I slept well.",
+     "accepted": [
+      "Despite the noise, I slept well.",
+      "In spite of the noise, I slept well."
+     ],
+     "ru": "Несмотря на шум, я хорошо спал.",
+     "explain": "Despite без of; с of говорят in spite of."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.purpose-result",
+   "title": {
+    "en": "Purpose and result: so that / in order to / so…that",
+    "ru": "Цель и результат: so that, in order to, so…that"
+   },
+   "summary": "Как сказать «чтобы» и «так что»: to, in order to, so that, so…that и such…that.",
+   "explanation": [
+    "Для цели («чтобы») чаще всего хватает to + глагол: I called to ask about the price. Более формально — in order to; для отрицания — in order not to или so as not to.",
+    "Когда в двух частях разные подлежащие, нужен so that: I spoke slowly so that everyone could understand. После so that часто стоят can, could, will, would.",
+    "Результат («так… что») выражаем конструкциями so + прилагательное/наречие + that и such + (a) + существительное + that: The bag was so heavy that I couldn't lift it. It was such a long day that I fell asleep.",
+    "Так же говорят with the aim of и for + существительное: We went there for a rest. В повседневной речи that после so и such часто опускают."
+   ],
+   "table": {
+    "columns": [
+     "Конструкция",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "to + глагол",
+      "цель",
+      "I came to help you."
+     ],
+     [
+      "in order to + глагол",
+      "цель (формально)",
+      "She left early in order to catch the bus."
+     ],
+     [
+      "so as not to + глагол",
+      "цель (отрицание)",
+      "I whispered so as not to wake him."
+     ],
+     [
+      "so that + can / could / will",
+      "цель, другое подлежащее",
+      "Write it down so that you can remember."
+     ],
+     [
+      "so + прилагательное + that",
+      "результат",
+      "It was so hot that we stayed inside."
+     ],
+     [
+      "such + (a) + сущ. + that",
+      "результат",
+      "It was such a good book that I read it twice."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I went to the store to buy some milk.",
+     "ru": "Я пошёл в магазин, чтобы купить молока."
+    },
+    {
+     "en": "She saves money in order to travel next year.",
+     "ru": "Она копит деньги, чтобы поехать в путешествие в следующем году."
+    },
+    {
+     "en": "He spoke quietly so as not to wake the baby.",
+     "ru": "Он говорил тихо, чтобы не разбудить малыша."
+    },
+    {
+     "en": "I'll send you a map so that you can find us.",
+     "ru": "Я пришлю тебе карту, чтобы ты смог нас найти."
+    },
+    {
+     "en": "The room was so small that we could hardly move.",
+     "ru": "Комната была такой маленькой, что мы едва могли двигаться."
+    },
+    {
+     "en": "It was such a nice day that we had lunch outside.",
+     "ru": "День был такой хороший, что мы пообедали на улице."
+    },
+    {
+     "en": "She ran so fast that nobody could catch her.",
+     "ru": "Она бежала так быстро, что никто не мог её догнать."
+    },
+    {
+     "en": "He wrote the number down so that he wouldn't forget it.",
+     "ru": "Он записал номер, чтобы не забыть его."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I came here for to learn English.",
+     "right": "I came here to learn English.",
+     "note": "Цель выражаем через to + глагол. For to вместе не используется."
+    },
+    {
+     "wrong": "It was so nice day that we stayed out.",
+     "right": "It was such a nice day that we stayed out.",
+     "note": "С существительным нужен such a, а so — только с прилагательным без существительного."
+    },
+    {
+     "wrong": "I called her so that to ask about the party.",
+     "right": "I called her to ask about the party.",
+     "note": "После so that идёт целое предложение, а не to + глагол."
+    },
+    {
+     "wrong": "He left early so that he doesn't miss the train.",
+     "right": "He left early so that he wouldn't miss the train.",
+     "note": "После so that в прошедшем времени нужен would или could, а не настоящее время."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I use an app ___ learn new words.",
+     "options": [
+      "to",
+      "so that",
+      "so"
+     ],
+     "answer": 0,
+     "ru": "Я пользуюсь приложением, чтобы учить новые слова.",
+     "explain": "Подлежащее одно, поэтому достаточно to + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Turn the music down ___ I can sleep.",
+     "options": [
+      "to",
+      "so that",
+      "such"
+     ],
+     "answer": 1,
+     "ru": "Сделай музыку потише, чтобы я мог поспать.",
+     "explain": "Подлежащие разные (ты и я), нужен so that."
+    },
+    {
+     "type": "choose",
+     "prompt": "The soup was ___ hot that I couldn't eat it.",
+     "options": [
+      "such",
+      "so",
+      "too"
+     ],
+     "answer": 1,
+     "ru": "Суп был такой горячий, что я не мог его есть.",
+     "explain": "Перед прилагательным без существительного ставим so."
+    },
+    {
+     "type": "choose",
+     "prompt": "It was ___ a long trip that we were exhausted.",
+     "options": [
+      "so",
+      "such",
+      "very"
+     ],
+     "answer": 1,
+     "ru": "Поездка была такой долгой, что мы очень устали.",
+     "explain": "Перед a + существительное нужен such."
+    },
+    {
+     "type": "choose",
+     "prompt": "She took notes ___ she wouldn't forget anything.",
+     "options": [
+      "so that",
+      "in order to",
+      "so as"
+     ],
+     "answer": 0,
+     "ru": "Она делала заметки, чтобы ничего не забыть.",
+     "explain": "После слова идёт предложение с подлежащим she, значит so that."
+    },
+    {
+     "type": "choose",
+     "prompt": "He closed the door quietly so ___ to wake anyone.",
+     "options": [
+      "as not",
+      "that",
+      "not as"
+     ],
+     "answer": 0,
+     "ru": "Он тихо закрыл дверь, чтобы никого не разбудить.",
+     "explain": "Устойчивая конструкция so as not to."
+    },
+    {
+     "type": "fix",
+     "wrong": "I went to the bank for to get some cash.",
+     "accepted": [
+      "I went to the bank to get some cash.",
+      "I went to the bank in order to get some cash."
+     ],
+     "ru": "Я пошёл в банк, чтобы снять наличные.",
+     "explain": "Цель выражается через to или in order to, а не for to."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was so beautiful view that we stopped.",
+     "accepted": [
+      "It was such a beautiful view that we stopped.",
+      "The view was so beautiful that we stopped."
+     ],
+     "ru": "Вид был таким красивым, что мы остановились.",
+     "explain": "С существительным (a view) нужен such a."
+    },
+    {
+     "type": "fix",
+     "wrong": "She left early so that she doesn't miss her flight.",
+     "accepted": [
+      "She left early so that she wouldn't miss her flight.",
+      "She left early so that she didn't miss her flight."
+     ],
+     "ru": "Она вышла пораньше, чтобы не опоздать на рейс.",
+     "explain": "Рассказ в прошлом, поэтому после so that нужно прошедшее время (wouldn't)."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.participle-clauses",
+   "title": {
+    "en": "Participle clauses",
+    "ru": "Причастные обороты"
+   },
+   "summary": "Как сделать речь короче и выразительнее с помощью оборотов на -ing и -ed.",
+   "explanation": [
+    "Причастный оборот заменяет целую часть предложения. Форма на -ing: Walking home, I met Tom. Это значит «Когда я шёл домой, я встретил Тома». Действия идут одновременно или одно за другим.",
+    "Форма на -ed (или третья форма глагола) значит пассив: Tired after work, she went to bed. То есть «Потому что она устала». Having + 3-я форма показывает, что первое действие закончилось раньше: Having finished, I left.",
+    "Главное правило: у причастного оборота и главной части должно быть одно подлежащее. Фраза «Walking home, the rain started» неверна, ведь не дождь шёл домой.",
+    "Такие обороты можно ставить после существительного, как краткое who/which: The man standing there is my uncle. Отрицание — Not knowing the way, we asked for help."
+   ],
+   "table": {
+    "columns": [
+     "Форма",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "V-ing",
+      "одновременно, активный залог",
+      "Waiting for the bus, I read a book."
+     ],
+     [
+      "V-ed / 3-я форма",
+      "пассивный залог",
+      "Built in 1990, the house is old."
+     ],
+     [
+      "Having + 3-я форма",
+      "раньше главного действия",
+      "Having eaten, we left."
+     ],
+     [
+      "Not + V-ing",
+      "отрицание",
+      "Not wanting to be late, he ran."
+     ],
+     [
+      "Being + 3-я форма",
+      "причина, пассив",
+      "Being tired, she went home."
+     ],
+     [
+      "сущ. + V-ing / V-ed",
+      "вместо who / which",
+      "The girl sitting there is my sister."
+     ]
+    ],
+    "caption": "Подлежащее оборота и главной части совпадает."
+   },
+   "examples": [
+    {
+     "en": "Walking to work, I saw an old friend.",
+     "ru": "Идя на работу, я увидел старого друга."
+    },
+    {
+     "en": "Feeling hungry, she made a sandwich.",
+     "ru": "Почувствовав голод, она сделала бутерброд."
+    },
+    {
+     "en": "Having finished his homework, Ben went out to play.",
+     "ru": "Закончив уроки, Бен пошёл играть."
+    },
+    {
+     "en": "Surprised by the news, he sat down.",
+     "ru": "Удивлённый новостью, он сел."
+    },
+    {
+     "en": "Not knowing the way, we asked a woman for help.",
+     "ru": "Не зная дороги, мы попросили помощи у одной женщины."
+    },
+    {
+     "en": "The boy playing the guitar is my cousin.",
+     "ru": "Мальчик, играющий на гитаре, — мой двоюродный брат."
+    },
+    {
+     "en": "Having lived here for years, she knows every street.",
+     "ru": "Прожив здесь много лет, она знает каждую улицу."
+    },
+    {
+     "en": "The cake made by my mom was delicious.",
+     "ru": "Торт, приготовленный моей мамой, был очень вкусным."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Walking home, the rain started.",
+     "right": "Walking home, I got caught in the rain.",
+     "note": "Подлежащее главной части должно совпадать с тем, кто идёт. Дождь не идёт домой."
+    },
+    {
+     "wrong": "Finished the work, he went home.",
+     "right": "Having finished the work, he went home.",
+     "note": "Когда действие уже закончилось раньше, нужен Having + 3-я форма."
+    },
+    {
+     "wrong": "Knowing not the answer, I guessed.",
+     "right": "Not knowing the answer, I guessed.",
+     "note": "Отрицание ставится перед причастием: Not knowing."
+    },
+    {
+     "wrong": "The woman sat there is my aunt.",
+     "right": "The woman sitting there is my aunt.",
+     "note": "Активное действие — форма на -ing, а не прошедшее время."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ for the bus, I read the news.",
+     "options": [
+      "Wait",
+      "Waiting",
+      "Waited"
+     ],
+     "answer": 1,
+     "ru": "Ожидая автобус, я читал новости.",
+     "explain": "Одновременное активное действие — форма на -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ by the noise, the baby started to cry.",
+     "options": [
+      "Frightening",
+      "Frightened",
+      "Frighten"
+     ],
+     "answer": 1,
+     "ru": "Испугавшись шума, малыш заплакал.",
+     "explain": "Малыша напугали, то есть пассив, поэтому -ed."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ lunch, we went back to the office.",
+     "options": [
+      "Having had",
+      "Have",
+      "Had having"
+     ],
+     "answer": 0,
+     "ru": "Пообедав, мы вернулись в офис.",
+     "explain": "Обед закончился раньше, поэтому Having + 3-я форма."
+    },
+    {
+     "type": "choose",
+     "prompt": "The man ___ next to me is a doctor.",
+     "options": [
+      "sat",
+      "sitting",
+      "sits"
+     ],
+     "answer": 1,
+     "ru": "Мужчина, сидящий рядом со мной, — врач.",
+     "explain": "Причастие на -ing заменяет who is sitting."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ enough money, she couldn't buy the shoes.",
+     "options": [
+      "Not having",
+      "Having not",
+      "Don't having"
+     ],
+     "answer": 0,
+     "ru": "Не имея достаточно денег, она не смогла купить туфли.",
+     "explain": "Отрицание ставим перед причастием: Not having."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ in Italy, this cheese is very popular.",
+     "options": [
+      "Making",
+      "Made",
+      "Make"
+     ],
+     "answer": 1,
+     "ru": "Сделанный в Италии, этот сыр очень популярен.",
+     "explain": "Сыр делают, а не он делает: пассив, значит Made."
+    },
+    {
+     "type": "fix",
+     "wrong": "Opening the window, the room got cooler.",
+     "accepted": [
+      "When I opened the window, the room got cooler.",
+      "Opening the window, I made the room cooler.",
+      "After I opened the window, the room got cooler."
+     ],
+     "ru": "Когда я открыл окно, в комнате стало прохладнее.",
+     "explain": "Подлежащее оборота (я) и главной части (комната) должно совпадать."
+    },
+    {
+     "type": "fix",
+     "wrong": "Finished the project, she took a vacation.",
+     "accepted": [
+      "Having finished the project, she took a vacation."
+     ],
+     "ru": "Закончив проект, она взяла отпуск.",
+     "explain": "Действие закончилось раньше: Having + 3-я форма."
+    },
+    {
+     "type": "fix",
+     "wrong": "The books written on the table are mine.",
+     "accepted": [
+      "The books lying on the table are mine.",
+      "The books on the table are mine."
+     ],
+     "ru": "Книги, лежащие на столе, мои.",
+     "explain": "Книги не пишут на столе. Нужно lying или просто on the table."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.cleft-sentences",
+   "title": {
+    "en": "Cleft sentences",
+    "ru": "Выделительные конструкции: It was… who, What I need is…"
+   },
+   "summary": "Как выделить главную мысль: It was Tom who…, What I need is…, All I want is…",
+   "explanation": [
+    "Выделительная конструкция «разрезает» предложение, чтобы подчеркнуть важное. Tom broke the window превращается в It was Tom who broke the window. По-русски: «Именно Том разбил окно».",
+    "Модель it: It is / was + выделяемое слово + who / that + остальное. Для людей — who или that, для вещей и времени — that: It was yesterday that we met.",
+    "Модель what: What + подлежащее + глагол + is / was + выделяемое: What I need is a rest. В русском похоже: «Мне нужен именно отдых». Также говорят All I want is… («Всё, чего я хочу, — это…»).",
+    "После what-конструкции с глаголом действия часто ставят to + глагол: What I did was to call her. Такая речь звучит живо, но не используй её в каждом предложении."
+   ],
+   "table": {
+    "columns": [
+     "Модель",
+     "Что выделяем",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "It was + человек + who",
+      "подлежащее",
+      "It was Mia who called me."
+     ],
+     [
+      "It was + предмет + that",
+      "дополнение",
+      "It was my phone that I lost."
+     ],
+     [
+      "It was + время + that",
+      "время",
+      "It was last week that he left."
+     ],
+     [
+      "It was + место + that",
+      "место",
+      "It was in Spain that we met."
+     ],
+     [
+      "What + S + V + is",
+      "предмет желания, нужды",
+      "What I need is some sleep."
+     ],
+     [
+      "All + S + V + is",
+      "«единственное, что»",
+      "All I want is peace."
+     ],
+     [
+      "The reason why… is that",
+      "причина",
+      "The reason why I'm here is that I miss you."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It was Anna who found the keys.",
+     "ru": "Именно Анна нашла ключи."
+    },
+    {
+     "en": "It was on Friday that we saw the movie.",
+     "ru": "Именно в пятницу мы смотрели этот фильм."
+    },
+    {
+     "en": "What I need is a long vacation.",
+     "ru": "Мне нужен именно долгий отпуск."
+    },
+    {
+     "en": "What she likes most is cooking for friends.",
+     "ru": "Больше всего ей нравится готовить для друзей."
+    },
+    {
+     "en": "All I want is a cup of tea.",
+     "ru": "Всё, чего я хочу, — это чашка чая."
+    },
+    {
+     "en": "It isn't the price that bothers me.",
+     "ru": "Меня беспокоит не цена."
+    },
+    {
+     "en": "What surprised me was how cheap it was.",
+     "ru": "Меня удивило то, как это было дёшево."
+    },
+    {
+     "en": "The place where we first met was a small cafe.",
+     "ru": "Место, где мы впервые встретились, было маленьким кафе."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "It was Tom which broke the cup.",
+     "right": "It was Tom who broke the cup.",
+     "note": "Про человека говорим who (или that), а which не используется."
+    },
+    {
+     "wrong": "What I need it is a rest.",
+     "right": "What I need is a rest.",
+     "note": "В what-конструкции не повторяют слово it: what уже заменяет предмет."
+    },
+    {
+     "wrong": "It was in the park what we met.",
+     "right": "It was in the park that we met.",
+     "note": "Для места и времени используем that, а what не подходит."
+    },
+    {
+     "wrong": "All I want are peace.",
+     "right": "All I want is peace.",
+     "note": "После All I want глагол is: единое целое, как «всё, чего я хочу»."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "It was my sister ___ called me last night.",
+     "options": [
+      "who",
+      "what",
+      "which"
+     ],
+     "answer": 0,
+     "ru": "Именно моя сестра позвонила мне прошлым вечером.",
+     "explain": "Выделяем человека, поэтому who."
+    },
+    {
+     "type": "choose",
+     "prompt": "It was in July ___ we moved here.",
+     "options": [
+      "what",
+      "that",
+      "who"
+     ],
+     "answer": 1,
+     "ru": "Именно в июле мы сюда переехали.",
+     "explain": "Выделяем время, поэтому that."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ I need is a good night's sleep.",
+     "options": [
+      "That",
+      "What",
+      "Which"
+     ],
+     "answer": 1,
+     "ru": "Мне нужен именно хороший ночной сон.",
+     "explain": "What-конструкция: What + подлежащее + глагол + is."
+    },
+    {
+     "type": "choose",
+     "prompt": "All I want ___ a quiet weekend.",
+     "options": [
+      "is",
+      "are",
+      "be"
+     ],
+     "answer": 0,
+     "ru": "Всё, чего я хочу, — это спокойные выходные.",
+     "explain": "All I want — единое целое, и после него идёт is."
+    },
+    {
+     "type": "choose",
+     "prompt": "It wasn't the food ___ I liked, it was the music.",
+     "options": [
+      "who",
+      "that",
+      "what"
+     ],
+     "answer": 1,
+     "ru": "Мне понравилась не еда, а музыка.",
+     "explain": "Выделяем предмет, поэтому that."
+    },
+    {
+     "type": "choose",
+     "prompt": "What he did ___ to call the police.",
+     "options": [
+      "was",
+      "were",
+      "it was"
+     ],
+     "answer": 0,
+     "ru": "Он вызвал полицию.",
+     "explain": "What he did + was + to + глагол."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was Ben which paid for dinner.",
+     "accepted": [
+      "It was Ben who paid for dinner.",
+      "It was Ben that paid for dinner."
+     ],
+     "ru": "Именно Бен заплатил за ужин.",
+     "explain": "Про людей используем who или that."
+    },
+    {
+     "type": "fix",
+     "wrong": "What I want it is a new phone.",
+     "accepted": [
+      "What I want is a new phone."
+     ],
+     "ru": "Мне нужен именно новый телефон.",
+     "explain": "В what-конструкции не нужно it."
+    },
+    {
+     "type": "fix",
+     "wrong": "It was yesterday what I called him.",
+     "accepted": [
+      "It was yesterday that I called him."
+     ],
+     "ru": "Именно вчера я ему позвонил.",
+     "explain": "В конструкции с it вместо what нужно that."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.quantifiers",
+   "title": {
+    "en": "each / every / either / neither / both / all",
+    "ru": "each, every, either, neither, both, all"
+   },
+   "summary": "Как выбрать между each, every, either, neither, both и all, когда говоришь о людях и вещах.",
+   "explanation": [
+    "Every и each значат «каждый» и берут единственное число: Every student has a book. Each подчёркивает отдельных людей или вещи (чаще небольшую группу): Each child got a gift. Every — это «все без исключения».",
+    "Both, either и neither говорят о двух предметах. Both — «оба»: Both answers are right. Either — «любой из двух» (и «тоже» в отрицании), neither — «ни тот, ни другой»: Neither answer is right.",
+    "All — «все» (больше двух) и «всё»: All the students passed. All of them are here. Everyone и everything — единственное число: Everyone is ready.",
+    "Если нужен глагол после both of / either of / neither of, помни: both — множественное число, а either of и neither of в разговоре допускают оба варианта. Neither … nor …: Neither Tom nor Anna knows."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Сколько",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "every + ед. ч.",
+      "все, без исключения",
+      "Every day is different."
+     ],
+     [
+      "each + ед. ч.",
+      "каждый по отдельности",
+      "Each room has a window."
+     ],
+     [
+      "both + мн. ч.",
+      "оба (из двух)",
+      "Both my parents work."
+     ],
+     [
+      "either + ед. ч.",
+      "любой из двух",
+      "You can take either road."
+     ],
+     [
+      "neither + ед. ч.",
+      "ни один из двух",
+      "Neither road is fast."
+     ],
+     [
+      "all + мн. ч.",
+      "все (больше двух)",
+      "All my friends came."
+     ],
+     [
+      "both of / all of + them",
+      "оба / все",
+      "Both of them are here."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Every morning, I walk my dog.",
+     "ru": "Каждое утро я гуляю с собакой."
+    },
+    {
+     "en": "Each student gets a different book.",
+     "ru": "Каждый ученик получает свою книгу."
+    },
+    {
+     "en": "Both of my sisters live in Boston.",
+     "ru": "Обе мои сестры живут в Бостоне."
+    },
+    {
+     "en": "You can use either door to get in.",
+     "ru": "Ты можешь войти через любую из двух дверей."
+    },
+    {
+     "en": "Neither of the shirts fits me.",
+     "ru": "Ни одна из этих рубашек мне не подходит."
+    },
+    {
+     "en": "All the tickets were sold out.",
+     "ru": "Все билеты были распроданы."
+    },
+    {
+     "en": "Everyone in my class likes this teacher.",
+     "ru": "Всем в моём классе нравится эта учительница."
+    },
+    {
+     "en": "I don't like either of the two plans.",
+     "ru": "Мне не нравится ни один из двух планов."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Every students have a laptop.",
+     "right": "Every student has a laptop.",
+     "note": "После every существительное в единственном числе и глагол тоже."
+    },
+    {
+     "wrong": "Both of them is nice.",
+     "right": "Both of them are nice.",
+     "note": "Both — это «оба», поэтому глагол во множественном числе."
+    },
+    {
+     "wrong": "I didn't like neither movie.",
+     "right": "I didn't like either movie.",
+     "note": "Neither уже отрицание. Двойное отрицание в английском не используется."
+    },
+    {
+     "wrong": "All is ready, everyone are here.",
+     "right": "Everything is ready, and everyone is here.",
+     "note": "Everyone — единственное число. Для «всё» в этом значении лучше everything."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ student has to bring a pen.",
+     "options": [
+      "Every",
+      "Both",
+      "All"
+     ],
+     "answer": 0,
+     "ru": "Каждый ученик должен принести ручку.",
+     "explain": "После every идёт существительное в единственном числе."
+    },
+    {
+     "type": "choose",
+     "prompt": "I have two brothers. ___ of them live in Texas.",
+     "options": [
+      "Every",
+      "Both",
+      "Either"
+     ],
+     "answer": 1,
+     "ru": "У меня два брата. Они оба живут в Техасе.",
+     "explain": "Говорим про двоих, значит both."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ of the two answers is correct.",
+     "options": [
+      "Both",
+      "Neither",
+      "All"
+     ],
+     "answer": 1,
+     "ru": "Ни один из двух ответов не верен.",
+     "explain": "Neither значит «ни один из двух»."
+    },
+    {
+     "type": "choose",
+     "prompt": "Coffee or tea? ___ is fine with me.",
+     "options": [
+      "Either",
+      "Both",
+      "Every"
+     ],
+     "answer": 0,
+     "ru": "Кофе или чай? Мне подойдёт любой вариант.",
+     "explain": "Either — «любой из двух»."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ the guests have arrived.",
+     "options": [
+      "Each",
+      "All",
+      "Either"
+     ],
+     "answer": 1,
+     "ru": "Все гости пришли.",
+     "explain": "All + the + мн. ч. — «все»."
+    },
+    {
+     "type": "choose",
+     "prompt": "Everyone ___ happy with the news.",
+     "options": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": 1,
+     "ru": "Все довольны новостью.",
+     "explain": "Everyone — единственное число, нужен is."
+    },
+    {
+     "type": "fix",
+     "wrong": "Each students has a locker.",
+     "accepted": [
+      "Each student has a locker.",
+      "Every student has a locker."
+     ],
+     "ru": "У каждого ученика есть шкафчик.",
+     "explain": "После each и every нужно существительное в единственном числе."
+    },
+    {
+     "type": "fix",
+     "wrong": "I don't know neither of them.",
+     "accepted": [
+      "I don't know either of them.",
+      "I know neither of them."
+     ],
+     "ru": "Я не знаю ни одного из них.",
+     "explain": "Neither уже отрицание, двойное отрицание не используем."
+    },
+    {
+     "type": "fix",
+     "wrong": "Both my parents is at home.",
+     "accepted": [
+      "Both my parents are at home.",
+      "Both of my parents are at home."
+     ],
+     "ru": "Мои родители оба дома.",
+     "explain": "Both значит двое, глагол во множественном числе."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.dependent-prepositions",
+   "title": {
+    "en": "Dependent prepositions",
+    "ru": "Устойчивые предлоги после слов"
+   },
+   "summary": "Многие глаголы, прилагательные и существительные требуют определённого предлога; их нужно учить вместе со словом.",
+   "explanation": [
+    "Некоторые слова всегда ходят с одним предлогом: depend on, good at, afraid of. Предлог часто не совпадает с русским: «зависеть от» — depend on, «думать о» — think about, «жениться на» — marry (без предлога!).",
+    "Прилагательные: interested in, afraid of, proud of, good at, married to, different from. Существительные: a reason for, an answer to, a solution to, a problem with.",
+    "После предлога глагол всегда в форме -ing: I'm good at cooking, she's afraid of flying. Инфинитив с to после предлога не ставим.",
+    "Лучший способ запомнить — учить пару целиком: не просто «depend», а depend on. Некоторые слова меняют смысл с другим предлогом: think of (иметь мнение) и think about (размышлять)."
+   ],
+   "table": {
+    "columns": [
+     "Слово + предлог",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "depend on",
+      "зависеть от",
+      "It depends on the weather."
+     ],
+     [
+      "good / bad at",
+      "хорош / плох в",
+      "She's good at math."
+     ],
+     [
+      "interested in",
+      "интересоваться",
+      "I'm interested in history."
+     ],
+     [
+      "afraid / scared of",
+      "бояться",
+      "He's afraid of dogs."
+     ],
+     [
+      "proud of",
+      "гордиться",
+      "We're proud of you."
+     ],
+     [
+      "different from",
+      "отличаться от",
+      "This is different from that."
+     ],
+     [
+      "apologize for",
+      "извиняться за",
+      "I apologize for being late."
+     ],
+     [
+      "a reason for / a solution to",
+      "причина / решение",
+      "There's no solution to this."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "It depends on how much time we have.",
+     "ru": "Это зависит от того, сколько у нас времени."
+    },
+    {
+     "en": "I'm not very good at drawing.",
+     "ru": "Я не очень хорошо рисую."
+    },
+    {
+     "en": "She is interested in learning Spanish.",
+     "ru": "Она интересуется изучением испанского."
+    },
+    {
+     "en": "He is afraid of flying.",
+     "ru": "Он боится летать."
+    },
+    {
+     "en": "My parents are proud of me.",
+     "ru": "Мои родители гордятся мной."
+    },
+    {
+     "en": "I apologized for being late.",
+     "ru": "Я извинился за опоздание."
+    },
+    {
+     "en": "We're waiting for the bus.",
+     "ru": "Мы ждём автобус."
+    },
+    {
+     "en": "This phone is different from my old one.",
+     "ru": "Этот телефон отличается от моего старого."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I'm waiting the bus.",
+     "right": "I'm waiting for the bus.",
+     "note": "По-русски «ждать автобус» без предлога, а в английском нужен wait for."
+    },
+    {
+     "wrong": "She is married with a doctor.",
+     "right": "She is married to a doctor.",
+     "note": "Правильно married to. Предлог with здесь не нужен."
+    },
+    {
+     "wrong": "He is good in math.",
+     "right": "He is good at math.",
+     "note": "С good после «хорош в чём-то» ставим at."
+    },
+    {
+     "wrong": "I'm interested in to learn Spanish.",
+     "right": "I'm interested in learning Spanish.",
+     "note": "После предлога глагол берёт форму -ing, а не to + глагол."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "It depends ___ the weather.",
+     "options": [
+      "on",
+      "of",
+      "from"
+     ],
+     "answer": 0,
+     "ru": "Это зависит от погоды.",
+     "explain": "Правильно depend on."
+    },
+    {
+     "type": "choose",
+     "prompt": "She is afraid ___ spiders.",
+     "options": [
+      "from",
+      "of",
+      "with"
+     ],
+     "answer": 1,
+     "ru": "Она боится пауков.",
+     "explain": "Afraid of — устойчивое сочетание."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm interested ___ photography.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "ru": "Я интересуюсь фотографией.",
+     "explain": "Interested in — устойчивое сочетание."
+    },
+    {
+     "type": "choose",
+     "prompt": "He is good ___ fixing things.",
+     "options": [
+      "in",
+      "at",
+      "for"
+     ],
+     "answer": 1,
+     "ru": "Он хорошо умеет чинить вещи.",
+     "explain": "Хорош в чём-то — good at, а дальше форма на -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "We're proud ___ our team.",
+     "options": [
+      "of",
+      "for",
+      "about"
+     ],
+     "answer": 0,
+     "ru": "Мы гордимся нашей командой.",
+     "explain": "Proud of — устойчивое сочетание."
+    },
+    {
+     "type": "choose",
+     "prompt": "Thank you ___ helping me.",
+     "options": [
+      "to",
+      "for",
+      "of"
+     ],
+     "answer": 1,
+     "ru": "Спасибо, что помог мне.",
+     "explain": "Благодарим за что-то — thank you for, дальше форма на -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm looking the map.",
+     "accepted": [
+      "I'm looking at the map."
+     ],
+     "ru": "Я смотрю на карту.",
+     "explain": "Look at — смотреть на что-то."
+    },
+    {
+     "type": "fix",
+     "wrong": "She's married with my cousin.",
+     "accepted": [
+      "She's married to my cousin."
+     ],
+     "ru": "Она замужем за моим двоюродным братом.",
+     "explain": "Married to — устойчивое сочетание."
+    },
+    {
+     "type": "fix",
+     "wrong": "I'm good at to cook.",
+     "accepted": [
+      "I'm good at cooking."
+     ],
+     "ru": "Я хорошо готовлю.",
+     "explain": "После предлога at глагол принимает форму -ing."
+    }
+   ]
+  },
+  {
+   "id": "g.b2.narrative-tenses",
+   "title": {
+    "en": "Narrative tenses together",
+    "ru": "Времена в рассказе о прошлом"
+   },
+   "summary": "Как соединить Past Simple, Past Continuous, Past Perfect и used to / would в одном рассказе.",
+   "explanation": [
+    "Past Simple двигает сюжет вперёд: I opened the door and went in. Это основные события, одно за другим.",
+    "Past Continuous даёт фон и процесс: It was raining, and people were hurrying home. Также им показывают действие, которое прервали: I was cooking when the phone rang.",
+    "Past Perfect нужен, когда рассказываешь о том, что случилось раньше основных событий: When I arrived, the movie had already started. Used to и would описывают привычки в прошлом: We used to play here every day. Would так нельзя говорить о состояниях: не I would have a dog, а I used to have a dog.",
+    "Часто в одном рассказе встречаются все времена: сначала фон (Continuous), затем события (Simple), а ранние факты (Perfect) — как короткое пояснение. Так речь звучит естественно, а не как список."
+   ],
+   "table": {
+    "columns": [
+     "Время",
+     "Роль в рассказе",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Past Simple",
+      "события по порядку",
+      "He opened the door."
+     ],
+     [
+      "Past Continuous",
+      "фон, процесс",
+      "It was snowing."
+     ],
+     [
+      "Past Perfect",
+      "раньше основных событий",
+      "She had left before I came."
+     ],
+     [
+      "Past Perfect Continuous",
+      "длилось до момента в прошлом",
+      "I had been waiting for an hour."
+     ],
+     [
+      "used to + глагол",
+      "прошлая привычка или состояние",
+      "I used to live in Paris."
+     ],
+     [
+      "would + глагол",
+      "повторяющееся действие в прошлом",
+      "Every summer we would swim."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I was walking home when it started to rain.",
+     "ru": "Я шёл домой, когда начался дождь."
+    },
+    {
+     "en": "When we got to the station, the train had left.",
+     "ru": "Когда мы пришли на станцию, поезд уже ушёл."
+    },
+    {
+     "en": "She was tired because she had worked all night.",
+     "ru": "Она устала, потому что работала всю ночь."
+    },
+    {
+     "en": "We used to play football after school.",
+     "ru": "Раньше мы играли в футбол после школы."
+    },
+    {
+     "en": "As a child, I would visit my grandma every summer.",
+     "ru": "В детстве я каждое лето ездил к бабушке."
+    },
+    {
+     "en": "He had been waiting for an hour when she finally came.",
+     "ru": "Он ждал уже час, когда она наконец пришла."
+    },
+    {
+     "en": "While I was cooking, my brother was watching TV.",
+     "ru": "Пока я готовил, мой брат смотрел телевизор."
+    },
+    {
+     "en": "I realized I had forgotten my keys.",
+     "ru": "Я понял, что забыл ключи."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "When I arrived, the movie already started.",
+     "right": "When I arrived, the movie had already started.",
+     "note": "Фильм начался раньше моего прихода, поэтому нужен Past Perfect."
+    },
+    {
+     "wrong": "I was opening the door and went in.",
+     "right": "I opened the door and went in.",
+     "note": "Это события по порядку, поэтому Past Simple, а не Continuous."
+    },
+    {
+     "wrong": "I would have a dog when I was young.",
+     "right": "I used to have a dog when I was young.",
+     "note": "Would не используют для состояний, таких как have, be, live. Здесь нужен used to."
+    },
+    {
+     "wrong": "She had finished and then she had gone home.",
+     "right": "She finished and then she went home.",
+     "note": "Если события идут по порядку, Past Perfect не нужен. Используем Past Simple."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ dinner when the phone rang.",
+     "options": [
+      "cooked",
+      "was cooking",
+      "had cooked"
+     ],
+     "answer": 1,
+     "ru": "Я готовил ужин, когда зазвонил телефон.",
+     "explain": "Процесс, который прервали, — Past Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "When she got home, her kids ___ already gone to bed.",
+     "options": [
+      "have",
+      "had",
+      "were"
+     ],
+     "answer": 1,
+     "ru": "Когда она пришла домой, дети уже легли спать.",
+     "explain": "Действие раньше другого в прошлом — Past Perfect."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ live in a small town when I was a kid.",
+     "options": [
+      "used to",
+      "would",
+      "were"
+     ],
+     "answer": 0,
+     "ru": "Когда я был ребёнком, мы жили в маленьком городе.",
+     "explain": "Для состояния (live) подходит used to, а would нет."
+    },
+    {
+     "type": "choose",
+     "prompt": "He opened the box and ___ a letter.",
+     "options": [
+      "was finding",
+      "found",
+      "had found"
+     ],
+     "answer": 1,
+     "ru": "Он открыл коробку и нашёл письмо.",
+     "explain": "События идут одно за другим, значит Past Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "It ___ heavily when we left the house.",
+     "options": [
+      "rained",
+      "was raining",
+      "had rained"
+     ],
+     "answer": 1,
+     "ru": "Когда мы вышли из дома, шёл сильный дождь.",
+     "explain": "Фон событий — Past Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "She was tired because she ___ for hours.",
+     "options": [
+      "had been working",
+      "was working",
+      "worked"
+     ],
+     "answer": 0,
+     "ru": "Она устала, потому что работала несколько часов.",
+     "explain": "Длительное действие до момента в прошлом — Past Perfect Continuous."
+    },
+    {
+     "type": "fix",
+     "wrong": "When I got to the theater, the movie already began.",
+     "accepted": [
+      "When I got to the theater, the movie had already begun.",
+      "When I got to the theater, the movie had begun."
+     ],
+     "ru": "Когда я пришёл в кино, фильм уже начался.",
+     "explain": "Фильм начался раньше, поэтому нужен Past Perfect."
+    },
+    {
+     "type": "fix",
+     "wrong": "I would have a bike when I was ten.",
+     "accepted": [
+      "I used to have a bike when I was ten.",
+      "I had a bike when I was ten."
+     ],
+     "ru": "Когда мне было десять, у меня был велосипед.",
+     "explain": "Would не подходит для состояния have."
+    },
+    {
+     "type": "fix",
+     "wrong": "I was seeing him and I said hello.",
+     "accepted": [
+      "I saw him and I said hello.",
+      "I saw him and said hello."
+     ],
+     "ru": "Я увидел его и поздоровался.",
+     "explain": "See здесь одно короткое событие, поэтому Past Simple."
+    }
+   ]
+  }
+ ]
+}

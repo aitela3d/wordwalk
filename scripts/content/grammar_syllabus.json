@@ -1,0 +1,85 @@
+{
+ "comment": "SPEC §6.7 grammar syllabus: the topics in order, with ids and titles. Writers fill one part each.",
+ "parts": {
+  "a1-1": [
+   ["g.a1.to-be", "A1", "The verb to be", "Глагол to be"],
+   ["g.a1.pronouns", "A1", "Pronouns and possessives", "Местоимения: I / me / my / mine"],
+   ["g.a1.articles-plurals", "A1", "a / an / the and plurals", "Артикли a, an, the и множественное число"],
+   ["g.a1.this-that", "A1", "this / that / these / those", "this, that, these, those"],
+   ["g.a1.there-is", "A1", "there is / there are", "there is / there are"],
+   ["g.a1.have-got", "A1", "have / have got", "have и have got"],
+   ["g.a1.present-simple", "A1", "Present Simple: affirmative", "Present Simple: утверждение"],
+   ["g.a1.present-simple-neg", "A1", "Present Simple: negatives and questions", "Present Simple: отрицание и вопрос"]
+  ],
+  "a1-2": [
+   ["g.a1.frequency", "A1", "Adverbs of frequency", "Наречия частоты: always, often, never"],
+   ["g.a1.can", "A1", "can / can't", "can / can't"],
+   ["g.a1.imperatives", "A1", "Imperatives", "Повелительное наклонение"],
+   ["g.a1.prepositions-place", "A1", "Prepositions of place", "Предлоги места: in, on, under…"],
+   ["g.a1.prepositions-time", "A1", "Prepositions of time: in / on / at", "Предлоги времени: in, on, at"],
+   ["g.a1.question-words", "A1", "Question words", "Вопросительные слова"],
+   ["g.a1.present-continuous", "A1", "Present Continuous", "Present Continuous"],
+   ["g.a1.simple-vs-continuous", "A1", "Present Simple vs Present Continuous", "Present Simple или Present Continuous"],
+   ["g.a1.some-any", "A1", "Countable and uncountable; some / any", "Исчисляемые и неисчисляемые; some и any"]
+  ],
+  "a2-1": [
+   ["g.a2.past-be", "A2", "Past Simple of be", "Past Simple глагола be: was / were"],
+   ["g.a2.past-regular", "A2", "Past Simple: regular verbs", "Past Simple: правильные глаголы"],
+   ["g.a2.past-irregular", "A2", "Past Simple: irregular verbs", "Past Simple: неправильные глаголы"],
+   ["g.a2.past-continuous", "A2", "Past Continuous", "Past Continuous"],
+   ["g.a2.going-to", "A2", "going to", "going to: планы и прогнозы"],
+   ["g.a2.will", "A2", "will", "will: решения, обещания, прогнозы"],
+   ["g.a2.comparatives", "A2", "Comparatives", "Сравнительная степень"],
+   ["g.a2.superlatives", "A2", "Superlatives", "Превосходная степень"]
+  ],
+  "a2-2": [
+   ["g.a2.quantity", "A2", "much / many / a lot of / a few / a little", "much, many, a lot of, a few, a little"],
+   ["g.a2.present-perfect", "A2", "Present Perfect: ever / never / just / already / yet", "Present Perfect: ever, never, just, already, yet"],
+   ["g.a2.obligation", "A2", "must / have to / should", "must, have to, should"],
+   ["g.a2.too-enough", "A2", "too / enough", "too и enough"],
+   ["g.a2.possessive-s", "A2", "Possessive 's and whose", "Притяжательный 's и whose"],
+   ["g.a2.first-conditional", "A2", "First conditional", "Условные предложения первого типа"],
+   ["g.a2.indefinite-pronouns", "A2", "somebody / anything / nowhere…", "somebody, anything, nowhere и другие"],
+   ["g.a2.relative-basic", "A2", "Relative clauses with who / which / that", "Придаточные с who, which, that"],
+   ["g.a2.verb-patterns", "A2", "Verb + to / verb + -ing", "Глагол + to или глагол + -ing"]
+  ],
+  "b1-1": [
+   ["g.b1.perfect-vs-past", "B1", "Present Perfect vs Past Simple", "Present Perfect или Past Simple"],
+   ["g.b1.for-since", "B1", "for / since and Present Perfect Continuous", "for, since и Present Perfect Continuous"],
+   ["g.b1.past-perfect", "B1", "Past Perfect", "Past Perfect"],
+   ["g.b1.used-to", "B1", "used to / would", "used to и would о прошлом"],
+   ["g.b1.future-forms", "B1", "Future forms compared", "Будущее время: что выбрать"],
+   ["g.b1.conditionals-0-2", "B1", "Zero and second conditionals", "Условные предложения нулевого и второго типа"],
+   ["g.b1.passive", "B1", "Passive: present and past", "Страдательный залог: настоящее и прошедшее"],
+   ["g.b1.reported-statements", "B1", "Reported statements", "Косвенная речь: утверждения"]
+  ],
+  "b1-2": [
+   ["g.b1.deduction", "B1", "Modals of deduction: must / might / can't", "Модальные глаголы предположения: must, might, can't"],
+   ["g.b1.gerund-infinitive", "B1", "Gerund vs infinitive", "Герундий или инфинитив"],
+   ["g.b1.relative-clauses", "B1", "Defining vs non-defining relative clauses", "Определительные придаточные: с запятыми и без"],
+   ["g.b1.question-tags", "B1", "Question tags", "Разделительные вопросы: isn't it?"],
+   ["g.b1.so-such", "B1", "so / such", "so и such"],
+   ["g.b1.phrasal-verbs", "B1", "Phrasal verbs: separable and inseparable", "Фразовые глаголы: разделяемые и неразделяемые"],
+   ["g.b1.articles-general", "B1", "Articles in general statements", "Артикли в общих утверждениях"]
+  ],
+  "b2-1": [
+   ["g.b2.third-conditional", "B2", "Third conditional", "Условные предложения третьего типа"],
+   ["g.b2.mixed-conditionals", "B2", "Mixed conditionals", "Смешанные условные предложения"],
+   ["g.b2.wish", "B2", "wish / if only", "wish и if only"],
+   ["g.b2.passive-all", "B2", "Passive in all tenses; have / get something done", "Пассив во всех временах; have / get something done"],
+   ["g.b2.reported-questions", "B2", "Reported questions and requests", "Косвенная речь: вопросы и просьбы"],
+   ["g.b2.future-continuous-perfect", "B2", "Future Continuous and Future Perfect", "Future Continuous и Future Perfect"],
+   ["g.b2.past-modals", "B2", "Past modals: should / might / must / could have", "Модальные глаголы о прошлом: should have и другие"],
+   ["g.b2.used-to-be-used-to", "B2", "used to vs be used to vs get used to", "used to, be used to, get used to"]
+  ],
+  "b2-2": [
+   ["g.b2.contrast", "B2", "Contrast: although / despite / however / whereas", "Противопоставление: although, despite, however, whereas"],
+   ["g.b2.purpose-result", "B2", "Purpose and result: so that / in order to / so…that", "Цель и результат: so that, in order to, so…that"],
+   ["g.b2.participle-clauses", "B2", "Participle clauses", "Причастные обороты"],
+   ["g.b2.cleft-sentences", "B2", "Cleft sentences", "Выделительные конструкции: It was… who, What I need is…"],
+   ["g.b2.quantifiers", "B2", "each / every / either / neither / both / all", "each, every, either, neither, both, all"],
+   ["g.b2.dependent-prepositions", "B2", "Dependent prepositions", "Устойчивые предлоги после слов"],
+   ["g.b2.narrative-tenses", "B2", "Narrative tenses together", "Времена в рассказе о прошлом"]
+  ]
+ }
+}

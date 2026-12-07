@@ -1,0 +1,1419 @@
+{
+ "part": "b1-2",
+ "stories": [
+  {
+   "id": "s.b1.deduction",
+   "title": {
+    "en": "The Fruit Mystery",
+    "ru": "Тайна фруктов"
+   },
+   "kind": "story",
+   "names": [
+    "Sam"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Last Saturday, I came home and found a terrible mess in the kitchen.",
+      "ru": "В прошлую субботу я пришла домой и увидела в кухне ужасный беспорядок."
+     },
+     {
+      "en": "The bowl of fruit was empty, and the back window was open.",
+      "ru": "Миска с фруктами была пуста, а заднее окно было открыто."
+     },
+     {
+      "en": "Somebody must have been here!",
+      "ru": "Здесь точно кто-то был!"
+     },
+     {
+      "en": "I needed an explanation, so I went to find my dad.",
+      "ru": "Мне нужно было объяснение, и я пошла искать папу."
+     }
+    ],
+    [
+     {
+      "en": "He was in the yard, and he didn't hear me, so I had to shout.",
+      "ru": "Он был во дворе и не слышал меня, поэтому мне пришлось крикнуть."
+     },
+     {
+      "en": "\"It can't be Sam,\" Dad said.",
+      "ru": "«Это не может быть Сэм», — сказал папа."
+     },
+     {
+      "en": "\"He's at his soccer game until six.\"",
+      "ru": "«Он на футбольном матче до шести»."
+     },
+     {
+      "en": "\"Then it might be Mom,\" I said.",
+      "ru": "«Тогда, может быть, это мама», — сказала я."
+     },
+     {
+      "en": "\"No, she must be at work,\" he answered. \"She never comes home before five.\"",
+      "ru": "«Нет, она наверняка на работе, — ответил он. — Она никогда не приходит домой раньше пяти»."
+     }
+    ],
+    [
+     {
+      "en": "We checked the kitchen with careful eyes, like two witnesses in a movie.",
+      "ru": "Мы внимательно осмотрели кухню, как два свидетеля в кино."
+     },
+     {
+      "en": "Then I saw tiny footprints near the door.",
+      "ru": "Потом я увидела маленькие следы возле двери."
+     },
+     {
+      "en": "\"A cat?\" Dad asked.",
+      "ru": "«Кошка?» — спросил папа."
+     },
+     {
+      "en": "\"A cat can't open a window,\" I said, \"and it doesn't eat fruit.\"",
+      "ru": "«Кошка не может открыть окно, — сказала я, — и она не ест фрукты»."
+     },
+     {
+      "en": "We followed the footprints outside and up the hill behind our house.",
+      "ru": "Мы пошли по следам на улицу и вверх по холму за нашим домом."
+     }
+    ],
+    [
+     {
+      "en": "There, under a tree, sat a raccoon with an apple in its hands.",
+      "ru": "Там, под деревом, сидел енот с яблоком в лапах."
+     },
+     {
+      "en": "It looked at us and didn't move, like it had nothing to hide.",
+      "ru": "Он посмотрел на нас и не двигался, как будто ему нечего было скрывать."
+     },
+     {
+      "en": "Dad started to laugh.",
+      "ru": "Папа засмеялся."
+     },
+     {
+      "en": "\"Well, now we have an explanation, but nobody to blame!\"",
+      "ru": "«Что ж, теперь у нас есть объяснение, но винить некого!»"
+     },
+     {
+      "en": "I closed the window, and we bought more fruit that evening.",
+      "ru": "Я закрыла окно, и вечером мы купили ещё фруктов."
+     },
+     {
+      "en": "Now I check it every day, because that raccoon might come back.",
+      "ru": "Теперь я проверяю его каждый день, ведь этот енот может вернуться."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "raccoon",
+     "ru": "енот"
+    },
+    {
+     "word": "footprints",
+     "ru": "следы (ног, лап)"
+    },
+    {
+     "word": "apple",
+     "ru": "яблоко"
+    },
+    {
+     "word": "bowl",
+     "ru": "миска"
+    },
+    {
+     "word": "mess",
+     "ru": "беспорядок"
+    },
+    {
+     "word": "soccer",
+     "ru": "футбол"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What was wrong in the kitchen?",
+      "ru": "Что было не так на кухне?"
+     },
+     "options": [
+      "The kitchen was cold",
+      "The window was broken",
+      "The fruit bowl was empty"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Why can't it be Sam?",
+      "ru": "Почему это не может быть Сэм?"
+     },
+     "options": [
+      "He is at a soccer game",
+      "He is at work",
+      "He is asleep",
+      "He is in the yard"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What did they find on the hill?",
+      "ru": "Что они нашли на холме?"
+     },
+     "options": [
+      "A cat",
+      "A raccoon with an apple",
+      "A neighbor"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What did Nora do at the end?",
+      "ru": "Что сделала Нора в конце?"
+     },
+     "options": [
+      "She called her mom",
+      "She got a cat",
+      "She closed the window and bought more fruit"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.b1.gerund-infinitive",
+   "title": {
+    "en": "My Big Day at Work",
+    "ru": "Мой большой день на работе"
+   },
+   "kind": "message",
+   "names": [
+    "Jake",
+    "Maria"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Jake!",
+      "ru": "Привет, Джейк!"
+     },
+     {
+      "en": "I'm writing to tell you about my big day at work.",
+      "ru": "Пишу, чтобы рассказать тебе о моём важном дне на работе."
+     },
+     {
+      "en": "My employer asked me to give a presentation about our new bus app.",
+      "ru": "Моя компания попросила меня сделать презентацию о нашем новом приложении для автобусов."
+     },
+     {
+      "en": "I hate speaking in front of people, and I was so afraid that I almost felt sick.",
+      "ru": "Я терпеть не могу выступать перед людьми и так боялась, что мне чуть не стало плохо."
+     }
+    ],
+    [
+     {
+      "en": "I rushed to the office early because I didn't want to be late.",
+      "ru": "Я рано поспешила в офис, потому что не хотела опоздать."
+     },
+     {
+      "en": "Besides, I needed to practice my speech one more time.",
+      "ru": "Кроме того, мне нужно было ещё раз прорепетировать речь."
+     },
+     {
+      "en": "I kept checking my slides, and I tried to remember my boss's advice about the tone.",
+      "ru": "Я всё проверяла слайды и старалась вспомнить совет начальницы о тоне."
+     },
+     {
+      "en": "\"Keep it formal, but friendly,\" she said.",
+      "ru": "«Говори официально, но дружелюбно», — сказала она."
+     }
+    ],
+    [
+     {
+      "en": "Our app helps every passenger find the right bus in the neighborhood.",
+      "ru": "Наше приложение помогает каждому пассажиру найти нужный автобус в районе."
+     },
+     {
+      "en": "A poll showed that people want to wait less, and that was my main point.",
+      "ru": "Опрос показал, что люди хотят меньше ждать, и это была моя главная мысль."
+     },
+     {
+      "en": "I started talking, and somehow my fear went away.",
+      "ru": "Я начала говорить, и как-то страх прошёл."
+     },
+     {
+      "en": "A friend at work made a joke about the weather, and everybody laughed.",
+      "ru": "Знакомый с работы пошутил про погоду, и все засмеялись."
+     },
+     {
+      "en": "I was afraid of looking boring, but the team listened closely.",
+      "ru": "Я боялась показаться скучной, но команда слушала очень внимательно."
+     }
+    ],
+    [
+     {
+      "en": "Later, my boss said that I made a good impression.",
+      "ru": "Позже начальница сказала, что я произвела хорошее впечатление."
+     },
+     {
+      "en": "She told me to keep practicing, and she suggested taking a class.",
+      "ru": "Она посоветовала мне продолжать тренироваться и предложила пойти на курсы."
+     },
+     {
+      "en": "I remember looking at the sky after the meeting, and it was so blue that I felt great.",
+      "ru": "Помню, как после встречи я смотрела на небо, и оно было таким синим, что мне стало прекрасно."
+     },
+     {
+      "en": "It was a great day, and I feel happy.",
+      "ru": "Это был отличный день, и я чувствую себя счастливой."
+     },
+     {
+      "en": "Write soon, and tell me about your trip!",
+      "ru": "Пиши скорее и расскажи мне о своей поездке!"
+     },
+     {
+      "en": "Your friend, Maria.",
+      "ru": "Твоя подруга Мария."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "app",
+     "ru": "приложение"
+    },
+    {
+     "word": "boss",
+     "ru": "начальница, босс"
+    },
+    {
+     "word": "slides",
+     "ru": "слайды"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What did Maria's employer ask her to do?",
+      "ru": "О чём работодатель попросил Марию?"
+     },
+     "options": [
+      "To fix the bus",
+      "To give a presentation",
+      "To write a poll",
+      "To take a class"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How did Maria feel before the talk?",
+      "ru": "Как Мария чувствовала себя перед выступлением?"
+     },
+     "options": [
+      "Very nervous",
+      "Bored",
+      "Angry"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What did the poll show?",
+      "ru": "Что показал опрос?"
+     },
+     "options": [
+      "People like long rides",
+      "People want to wait less",
+      "People hate the app"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What did her boss suggest at the end?",
+      "ru": "Что предложила начальница в конце?"
+     },
+     "options": [
+      "Taking a class",
+      "Going on a trip",
+      "Changing jobs"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.b1.relative-clauses",
+   "title": {
+    "en": "The Flowers That Open at Night",
+    "ru": "Цветы, которые открываются ночью"
+   },
+   "kind": "story",
+   "names": [
+    "Harper"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "My neighbor, Mr. Harper, is a tall man who always wears a funny hat.",
+      "ru": "Мой сосед, мистер Харпер, высокий мужчина, который всегда носит смешную шляпу."
+     },
+     {
+      "en": "He is a retired professor, and he lives in the house that has a big blue door.",
+      "ru": "Он профессор на пенсии и живёт в доме с большой синей дверью."
+     },
+     {
+      "en": "Everywhere in his yard there are flowers that I have never seen before.",
+      "ru": "Повсюду в его дворе растут цветы, которых я раньше никогда не видела."
+     }
+    ],
+    [
+     {
+      "en": "Last week, he asked me to be his assistant for a day.",
+      "ru": "На прошлой неделе он попросил меня побыть его помощницей на один день."
+     },
+     {
+      "en": "\"I need someone who can help me with a chart,\" he said.",
+      "ru": "«Мне нужен кто-то, кто поможет мне с таблицей», — сказал он."
+     },
+     {
+      "en": "\"It's about a rare flower, which grows only in the northern part of the state.\"",
+      "ru": "«Она о редком цветке, который растёт только на севере штата»."
+     },
+     {
+      "en": "\"Its flowers, which are very small, open only at night.\"",
+      "ru": "«Его цветы, совсем маленькие, раскрываются только ночью»."
+     }
+    ],
+    [
+     {
+      "en": "I came to his house at four, which was earlier than he expected.",
+      "ru": "Я пришла к нему в четыре, то есть раньше, чем он ожидал."
+     },
+     {
+      "en": "He had a dozen small pots on the table, and each one had a label.",
+      "ru": "На столе стояло с десяток маленьких горшков, и на каждом была бирка."
+     },
+     {
+      "en": "Meanwhile, his phone, which is an old mobile with big buttons, kept ringing.",
+      "ru": "Тем временем его телефон, старый мобильный с большими кнопками, всё звонил."
+     },
+     {
+      "en": "He shut it off and said, \"People who call at four are always selling something!\"",
+      "ru": "Он выключил его и сказал: «Люди, которые звонят в четыре, всегда что-нибудь продают!»"
+     }
+    ],
+    [
+     {
+      "en": "We worked until dark, and the flowers that were closed in the afternoon began to open.",
+      "ru": "Мы работали до темноты, и цветы, которые днём были закрыты, начали раскрываться."
+     },
+     {
+      "en": "\"Look! They're alive!\" I shouted.",
+      "ru": "«Смотрите! Они живые!» — закричала я."
+     },
+     {
+      "en": "\"That's the reward for waiting,\" Mr. Harper remarked.",
+      "ru": "«Это награда за ожидание», — заметил мистер Харпер."
+     },
+     {
+      "en": "He gave me a sweet cake that his wife made, and he advised me to come back next week.",
+      "ru": "Он дал мне сладкий пирог, который испекла его жена, и посоветовал прийти на следующей неделе."
+     },
+     {
+      "en": "I will, because I want to see the flowers again.",
+      "ru": "Я приду, потому что хочу снова увидеть эти цветы."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "pots",
+     "ru": "горшки"
+    },
+    {
+     "word": "buttons",
+     "ru": "кнопки"
+    },
+    {
+     "word": "cake",
+     "ru": "пирог"
+    },
+    {
+     "word": "mr",
+     "ru": "мистер"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Who is Mr. Harper?",
+      "ru": "Кто такой мистер Харпер?"
+     },
+     "options": [
+      "A doctor",
+      "A retired professor",
+      "A store worker"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "When do the rare flowers open?",
+      "ru": "Когда раскрываются редкие цветы?"
+     },
+     "options": [
+      "In the morning",
+      "At noon",
+      "At night",
+      "In winter"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Why did Mr. Harper turn off his phone?",
+      "ru": "Почему мистер Харпер выключил телефон?"
+     },
+     "options": [
+      "It was broken",
+      "People called to sell things",
+      "He wanted to sleep"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What did he give the narrator?",
+      "ru": "Что он дал рассказчице?"
+     },
+     "options": [
+      "A hat",
+      "A flower",
+      "A sweet cake"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.b1.question-tags",
+   "title": {
+    "en": "A Weekend at the Lake",
+    "ru": "Выходные у озера"
+   },
+   "kind": "dialogue",
+   "names": [
+    "Tom",
+    "Lisa"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Tom",
+      "en": "Hi, Lisa! You're coming to the lake this weekend, aren't you?",
+      "ru": "Привет, Лиза! Ты ведь едешь на озеро на выходных?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Yeah, I am. I had an appointment with my doctor yesterday.",
+      "ru": "Да, еду. Вчера я ходила на приём к врачу."
+     },
+     {
+      "speaker": "Lisa",
+      "en": "She said the bone is stable now, so I can walk again.",
+      "ru": "Она сказала, что кость теперь в порядке, так что я снова могу ходить."
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "Awesome! That injury was really bad, wasn't it?",
+      "ru": "Здорово! Эта травма была очень серьёзной, да?"
+     },
+     {
+      "speaker": "Tom",
+      "en": "You couldn't walk for a month.",
+      "ru": "Ты целый месяц не могла ходить."
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "It was terrible, but I'm fine now.",
+      "ru": "Это было ужасно, но сейчас я в порядке."
+     },
+     {
+      "speaker": "Lisa",
+      "en": "You booked the cabin online, didn't you?",
+      "ru": "Ты же забронировал домик онлайн, да?"
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "I did. It's the small yellow one near the water.",
+      "ru": "Да. Это маленький жёлтый домик у воды."
+     },
+     {
+      "speaker": "Tom",
+      "en": "You've seen the photos, haven't you?",
+      "ru": "Ты же видела фотографии, да?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Yeah, it looks lovely. And you're making breakfast, aren't you?",
+      "ru": "Да, он выглядит чудесно. А завтрак готовишь ты, верно?"
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "Me? I can't cook, can I? My only talent is burning toast!",
+      "ru": "Я? Я же не умею готовить, правда? Мой единственный талант — жечь тосты!"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Ha! Then I'll make breakfast, and you can bring the milk, can't you?",
+      "ru": "Ха! Тогда завтрак приготовлю я, а ты можешь привезти молоко, ведь так?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Oh, and bring your warm jacket, because the nights are cold up there.",
+      "ru": "Да, и возьми тёплую куртку, ночи там холодные."
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "Sure. I'll bring some seeds for the birds too.",
+      "ru": "Конечно. Я ещё возьму семечки для птиц."
+     },
+     {
+      "speaker": "Tom",
+      "en": "They'll like that, won't they?",
+      "ru": "Им это понравится, да?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "They will. We shouldn't be late, should we? The gate closes at six.",
+      "ru": "Понравится. Мы же не должны опоздать, да? Ворота закрываются в шесть."
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "No way, I'll be on time. Last time I was late, my sister was really angry.",
+      "ru": "Ни за что, я буду вовремя. В прошлый раз я опоздал, и сестра очень рассердилась."
+     },
+     {
+      "speaker": "Tom",
+      "en": "It's a bad habit of mine, isn't it?",
+      "ru": "Это моя дурная привычка, да?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Kinda! But the smell of fresh coffee will wake you up, won't it?",
+      "ru": "Типа того! Но запах свежего кофе тебя разбудит, да?"
+     }
+    ],
+    [
+     {
+      "speaker": "Tom",
+      "en": "Hold on, there's a knock at my door. You don't mind, do you?",
+      "ru": "Погоди, кто-то стучит в дверь. Ты не против?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lisa",
+      "en": "Go ahead, Tom. See you Saturday!",
+      "ru": "Иди, Том. Увидимся в субботу!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "toast",
+     "ru": "тост, гренка"
+    },
+    {
+     "word": "cabin",
+     "ru": "домик, хижина"
+    },
+    {
+     "word": "awesome",
+     "ru": "здорово, классно"
+    },
+    {
+     "word": "gate",
+     "ru": "ворота"
+    },
+    {
+     "word": "ha",
+     "ru": "ха"
+    },
+    {
+     "word": "jacket",
+     "ru": "куртка"
+    },
+    {
+     "word": "oh",
+     "ru": "о, ах"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Why did Lisa see a doctor?",
+      "ru": "Зачем Лиза ходила к врачу?"
+     },
+     "options": [
+      "For a cold",
+      "To check her bone",
+      "To get a job"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What color is the cabin?",
+      "ru": "Какого цвета домик?"
+     },
+     "options": [
+      "Blue",
+      "Green",
+      "Red",
+      "Yellow"
+     ],
+     "answer": 3
+    },
+    {
+     "prompt": {
+      "en": "Who will make breakfast?",
+      "ru": "Кто приготовит завтрак?"
+     },
+     "options": [
+      "Tom",
+      "Lisa",
+      "Tom's sister"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What will Tom bring for the birds?",
+      "ru": "Что Том привезёт для птиц?"
+     },
+     "options": [
+      "Seeds",
+      "Toast",
+      "Milk"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.b1.so-such",
+   "title": {
+    "en": "Neighbor Day in Maple Town",
+    "ru": "День соседей в Мейпл-Тауне"
+   },
+   "kind": "news",
+   "names": [
+    "Maple Town",
+    "Mia Lopez"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Maple Town had such a cold week that the river began to freeze.",
+      "ru": "В Мейпл-Тауне была такая холодная неделя, что река начала замерзать."
+     },
+     {
+      "en": "The gray sky stayed over the town for five days, and the wind was so strong that many people stayed home.",
+      "ru": "Серое небо висело над городом пять дней, а ветер был такой сильный, что многие сидели дома."
+     },
+     {
+      "en": "But on Saturday, more than 300 people came to the park for the first Neighbor Day.",
+      "ru": "Но в субботу более 300 человек пришли в парк на первый День соседей."
+     }
+    ],
+    [
+     {
+      "en": "The event was an initiative of the town library, which wanted to bring neighbors together.",
+      "ru": "Это была инициатива городской библиотеки, которая хотела сплотить соседей."
+     },
+     {
+      "en": "Mia Lopez, who works at the library, started the idea.",
+      "ru": "Мия Лопес, которая работает в библиотеке, предложила эту идею."
+     },
+     {
+      "en": "Each family brought a dish from home, and there was such a great selection of food that nobody could try everything.",
+      "ru": "Каждая семья принесла блюдо из дома, и выбор еды был такой большой, что никто не смог попробовать всё."
+     },
+     {
+      "en": "There was a classic dish with chicken, a sweet fruit plate, and a big plate of meat for people who love a big meal.",
+      "ru": "Было классическое блюдо с курицей, сладкая фруктовая тарелка и большая тарелка мяса для тех, кто любит плотно поесть."
+     },
+     {
+      "en": "For people on a diet, there was a simple fish dish.",
+      "ru": "Для тех, кто на диете, было простое рыбное блюдо."
+     }
+    ],
+    [
+     {
+      "en": "The boss of the town store gave out free fruit, and the music was so good that nobody wanted to go home.",
+      "ru": "Хозяин городского магазина раздавал бесплатные фрукты, а музыка была такая хорошая, что никто не хотел уходить домой."
+     },
+     {
+      "en": "The wind, which was sharp in the morning, stopped in the afternoon, so the families were lucky to sit outside.",
+      "ru": "Ветер, резкий утром, стих днём, и семьям повезло посидеть на улице."
+     },
+     {
+      "en": "Visitors could borrow a plate for free.",
+      "ru": "Гости могли бесплатно взять тарелку."
+     },
+     {
+      "en": "They also gave money, and the total reached $900.",
+      "ru": "Они ещё пожертвовали деньги, и общая сумма достигла 900 долларов."
+     }
+    ],
+    [
+     {
+      "en": "\"I was so surprised,\" Mia said. \"I thought only fifty people would come.\"",
+      "ru": "«Я была так удивлена, — сказала Мия. — Я думала, что придёт всего человек пятьдесят»."
+     },
+     {
+      "en": "She was proud that the town came together, and the money will pay to repair the old library.",
+      "ru": "Она гордилась тем, что город объединился, а деньги пойдут на ремонт старой библиотеки."
+     },
+     {
+      "en": "The next Neighbor Day is planned for February, and the children will learn how to cook.",
+      "ru": "Следующий День соседей запланирован на февраль, и дети научатся готовить."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "gray",
+     "ru": "серый"
+    },
+    {
+     "word": "initiative",
+     "ru": "инициатива"
+    },
+    {
+     "word": "sharp",
+     "ru": "резкий, сильный"
+    },
+    {
+     "word": "classic",
+     "ru": "классический"
+    },
+    {
+     "word": "diet",
+     "ru": "диета"
+    },
+    {
+     "word": "plate",
+     "ru": "тарелка"
+    },
+    {
+     "word": "chicken",
+     "ru": "курица"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What was the weather like before Saturday?",
+      "ru": "Какая была погода до субботы?"
+     },
+     "options": [
+      "Hot and sunny",
+      "Cold, gray and windy",
+      "Rainy and warm"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Who had the idea for Neighbor Day?",
+      "ru": "У кого появилась идея Дня супа?"
+     },
+     "options": [
+      "The baker",
+      "A school teacher",
+      "Mia Lopez, who works at the library"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What will the money pay for?",
+      "ru": "На что пойдут деньги?"
+     },
+     "options": [
+      "A repair of the old library",
+      "A new store",
+      "A bigger park"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What will happen at the next Neighbor Day?",
+      "ru": "Что будет на следующем Дне супа?"
+     },
+     "options": [
+      "Children will sell fruit",
+      "Children will learn to cook",
+      "People will go abroad"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.b1.phrasal-verbs",
+   "title": {
+    "en": "A New Place to Call Home",
+    "ru": "Новое место, которое станет домом"
+   },
+   "kind": "story",
+   "names": [
+    "Ben",
+    "Dana"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Ben moved to a new apartment in an urban area last week.",
+      "ru": "На прошлой неделе Бен переехал в новую квартиру в городском районе."
+     },
+     {
+      "en": "He picked up the last brown box and carried it up the stairs.",
+      "ru": "Он взял последнюю коричневую коробку и отнёс её наверх по лестнице."
+     },
+     {
+      "en": "He put it down in the living room and looked around.",
+      "ru": "Он поставил её в гостиной и осмотрелся."
+     },
+     {
+      "en": "He had no time to rest, because his new job started on Monday.",
+      "ru": "У него не было времени отдыхать, потому что новая работа начиналась в понедельник."
+     }
+    ],
+    [
+     {
+      "en": "First, he tried to set up his computer, but the internet didn't work.",
+      "ru": "Сначала он попытался настроить компьютер, но интернет не работал."
+     },
+     {
+      "en": "He plugged in the router and turned it on, but nothing happened.",
+      "ru": "Он включил роутер в розетку и включил его, но ничего не произошло."
+     },
+     {
+      "en": "Then he gave up and went to look for help nearby.",
+      "ru": "Тогда он сдался и пошёл искать помощь поблизости."
+     },
+     {
+      "en": "In the hallway, he ran into a neighbor in a tennis shirt.",
+      "ru": "В коридоре он столкнулся с соседкой в теннисной футболке."
+     },
+     {
+      "en": "\"Excuse me,\" he said. \"Could you help me? My internet won't come on.\"",
+      "ru": "«Извините, — сказал он. — Вы не могли бы мне помочь? У меня не включается интернет»."
+     }
+    ],
+    [
+     {
+      "en": "She smiled and said, \"I'm Dana, and I work with computers.\"",
+      "ru": "Она улыбнулась и сказала: «Я Дана, и я работаю с компьютерами»."
+     },
+     {
+      "en": "She took out the cable, put it back in, and installed an update.",
+      "ru": "Она вытащила кабель, вставила его обратно и установила обновление."
+     },
+     {
+      "en": "Suddenly the lights came on, and the screen showed the word \"Connected.\"",
+      "ru": "Вдруг загорелись огоньки, и на экране появилось слово «Подключено»."
+     },
+     {
+      "en": "Ben was so happy that he almost jumped up and down.",
+      "ru": "Бен так обрадовался, что чуть не запрыгал на месте."
+     },
+     {
+      "en": "He wanted to thank her, so he ordered a pizza, and they split it.",
+      "ru": "Он хотел её поблагодарить, поэтому заказал пиццу, и они разделили её пополам."
+     }
+    ],
+    [
+     {
+      "en": "They sat on the floor and talked about moving to a big city.",
+      "ru": "Они сидели на полу и говорили о переезде в большой город."
+     },
+     {
+      "en": "\"It's a big change, but you'll get used to it,\" Dana said.",
+      "ru": "«Это большая перемена, но ты привыкнешь», — сказала Дана."
+     },
+     {
+      "en": "\"A friendly neighbor is a great comfort, isn't she?\" he joked.",
+      "ru": "«Дружелюбная соседка — большое утешение, правда?» — пошутил он."
+     },
+     {
+      "en": "Later, he threw the empty box away and took his shoes off.",
+      "ru": "Позже он выбросил пустую коробку и снял обувь."
+     },
+     {
+      "en": "It was the first night that felt like home.",
+      "ru": "Это была первая ночь, которая казалась домом."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "router",
+     "ru": "роутер"
+    },
+    {
+     "word": "cable",
+     "ru": "кабель"
+    },
+    {
+     "word": "pizza",
+     "ru": "пицца"
+    },
+    {
+     "word": "urban",
+     "ru": "городской"
+    },
+    {
+     "word": "plugged",
+     "ru": "включил в розетку"
+    },
+    {
+     "word": "update",
+     "ru": "обновление"
+    },
+    {
+     "word": "apartment",
+     "ru": "квартира"
+    },
+    {
+     "word": "hallway",
+     "ru": "коридор"
+    },
+    {
+     "word": "internet",
+     "ru": "интернет"
+    },
+    {
+     "word": "stairs",
+     "ru": "лестница"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What was wrong in Ben's apartment?",
+      "ru": "Что было не так в квартире Бена?"
+     },
+     "options": [
+      "The lights were broken",
+      "The internet didn't work",
+      "The door was locked"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Who helped Ben?",
+      "ru": "Кто помог Бену?"
+     },
+     "options": [
+      "A neighbor named Dana",
+      "His new boss",
+      "A delivery driver"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How did Ben thank her?",
+      "ru": "Как Бен её отблагодарил?"
+     },
+     "options": [
+      "He gave her a box",
+      "He ordered a pizza",
+      "He bought a mouse"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How did Ben feel at the end?",
+      "ru": "Что чувствовал Бен в конце?"
+     },
+     "options": [
+      "Lonely",
+      "Angry",
+      "At home"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.b1.articles-general",
+   "title": {
+    "en": "My Day on the Bike",
+    "ru": "Мой день на велосипеде"
+   },
+   "kind": "message",
+   "names": [
+    "Emma"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Emma! Today I rode my bike in the country for the first time.",
+      "ru": "Привет, Эмма! Сегодня я впервые поехала кататься на велосипеде за город."
+     },
+     {
+      "en": "Bikes are great, but I forgot that weather can change rapidly.",
+      "ru": "Велосипеды — это здорово, но я забыла, что погода может быстро меняться."
+     },
+     {
+      "en": "I left home at nine, and the sky was calm and blue.",
+      "ru": "Я выехала из дома в девять, и небо было спокойным и голубым."
+     },
+     {
+      "en": "Snow had fallen on the hills the night before, and the landscape looked like a picture.",
+      "ru": "Накануне ночью на холмах выпал снег, и пейзаж был как картинка."
+     }
+    ],
+    [
+     {
+      "en": "I love silence, and in rural places it is everywhere.",
+      "ru": "Я люблю тишину, а в сельской местности она повсюду."
+     },
+     {
+      "en": "I only heard the sound of my wheels.",
+      "ru": "Я слышала только звук своих колёс."
+     },
+     {
+      "en": "Cold air feels good, but it hit my neck, so I kept my head down.",
+      "ru": "Холодный воздух приятен, но он бил мне в шею, поэтому я опустила голову."
+     },
+     {
+      "en": "At twelve I stopped to eat an egg and some fruit, because eggs are full of protein.",
+      "ru": "В двенадцать я остановилась поесть яйцо и фруктов, ведь в яйцах много белка."
+     }
+    ],
+    [
+     {
+      "en": "Then something dramatic happened.",
+      "ru": "Потом случилось нечто драматичное."
+     },
+     {
+      "en": "A storm came from the north, and the sky turned thick and gray.",
+      "ru": "С севера пришла буря, и небо стало густым и серым."
+     },
+     {
+      "en": "The wind became severe, and I had no warm clothes.",
+      "ru": "Ветер стал сильным, а тёплой одежды у меня не было."
+     },
+     {
+      "en": "A farmer who grows crops on that land saw me from his car.",
+      "ru": "Фермер, который выращивает на этой земле урожай, увидел меня из своей машины."
+     },
+     {
+      "en": "He invited me inside, and his wife made hot tea.",
+      "ru": "Он пригласил меня в дом, а его жена приготовила горячий чай."
+     },
+     {
+      "en": "Their little boy showed me his favorite toy, a red car.",
+      "ru": "Их маленький сын показал мне свою любимую игрушку, красную машинку."
+     }
+    ],
+    [
+     {
+      "en": "I'm so grateful to them, because kind people are the best part of any trip.",
+      "ru": "Я им очень благодарна, ведь добрые люди — лучшая часть любого путешествия."
+     },
+     {
+      "en": "It was my fault, because I didn't check the weather.",
+      "ru": "Это была моя вина, потому что я не проверила погоду."
+     },
+     {
+      "en": "Next time I'll check the weather news, because a smart person on a bike always does.",
+      "ru": "В следующий раз я посмотрю новости о погоде, ведь умный человек на велосипеде всегда так делает."
+     },
+     {
+      "en": "Now I'm home and warm, and tomorrow I'll sleep late.",
+      "ru": "Теперь я дома, мне тепло, а завтра я посплю подольше."
+     },
+     {
+      "en": "Write to me soon, Emma!",
+      "ru": "Пиши мне скорее, Эмма!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "rapidly",
+     "ru": "быстро"
+    },
+    {
+     "word": "severe",
+     "ru": "сильный, суровый"
+    },
+    {
+     "word": "thick",
+     "ru": "густой"
+    },
+    {
+     "word": "crops",
+     "ru": "урожай, посевы"
+    },
+    {
+     "word": "protein",
+     "ru": "белок"
+    },
+    {
+     "word": "smart",
+     "ru": "умный"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What was the sky like when she left home?",
+      "ru": "Каким было небо, когда она выехала?"
+     },
+     "options": [
+      "Calm and blue",
+      "Gray and rainy",
+      "Full of storms"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What did she eat at noon?",
+      "ru": "Что она съела в полдень?"
+     },
+     "options": [
+      "Soup and rice",
+      "An egg and some fruit",
+      "Cake and milk"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What happened in the afternoon?",
+      "ru": "Что случилось днём?"
+     },
+     "options": [
+      "Her bike broke",
+      "She got lost",
+      "A storm came"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What will she do next time?",
+      "ru": "Что она сделает в следующий раз?"
+     },
+     "options": [
+      "Check the forecast",
+      "Stay home",
+      "Wear a scarf"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.b1.level",
+   "title": {
+    "en": "The Card in the Old Book",
+    "ru": "Открытка в старой книге"
+   },
+   "kind": "story",
+   "names": [
+    "Claire",
+    "Anna",
+    "Tess",
+    "Pine"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Last spring, Claire went to an old book sale, which she had visited many times before.",
+      "ru": "Прошлой весной Клэр пошла на распродажу старых книг, где бывала много раз."
+     },
+     {
+      "en": "She used to buy books there every month, but she hadn't gone for a long time.",
+      "ru": "Раньше она покупала там книги каждый месяц, но давно уже не заходила."
+     },
+     {
+      "en": "A man was selling old books for one dollar each.",
+      "ru": "Мужчина продавал старые книги по одному доллару."
+     },
+     {
+      "en": "She picked up a thin blue book, and a small card fell out of it.",
+      "ru": "Она взяла тонкую синюю книгу, и из неё выпала маленькая открытка."
+     }
+    ],
+    [
+     {
+      "en": "The card was written by hand, and it said, \"For Anna, who loves stories. Thank you for being my friend! Love, Tess.\"",
+      "ru": "Открытка была написана от руки: «Анне, которая любит истории. Спасибо, что ты моя подруга! С любовью, Тесс»."
+     },
+     {
+      "en": "Claire wondered who Anna was.",
+      "ru": "Клэр задумалась, кто такая Анна."
+     },
+     {
+      "en": "The book must be very old, she thought, because the paper was yellow.",
+      "ru": "Книга, наверное, очень старая, подумала она, ведь бумага пожелтела."
+     },
+     {
+      "en": "Anna might still live in the city.",
+      "ru": "Возможно, Анна всё ещё живёт в этом городе."
+     },
+     {
+      "en": "If she found her, she would give her the book.",
+      "ru": "Если она её найдёт, то отдаст ей книгу."
+     }
+    ],
+    [
+     {
+      "en": "Claire asked the man if he knew anything about it.",
+      "ru": "Клэр спросила мужчину, знает ли он что-нибудь об этом."
+     },
+     {
+      "en": "\"I bought these books from a house on Pine Street,\" he said, \"but I don't remember the number.\"",
+      "ru": "«Я купил эти книги в доме на Пайн-стрит, — сказал он, — но номер не помню»."
+     },
+     {
+      "en": "So she walked along Pine Street and knocked on doors.",
+      "ru": "Тогда она пошла по Пайн-стрит и стала стучать в двери."
+     },
+     {
+      "en": "After many doors, an elderly woman opened one.",
+      "ru": "После многих дверей одну открыла пожилая женщина."
+     },
+     {
+      "en": "When Claire showed her the card, the woman began to cry.",
+      "ru": "Когда Клэр показала ей открытку, женщина заплакала."
+     },
+     {
+      "en": "\"I haven't seen this book for forty years!\" she said. \"My friend Tess gave it to me when I was twelve.\"",
+      "ru": "«Я не видела эту книгу сорок лет! — сказала она. — Моя подруга Тесс подарила её мне, когда мне было двенадцать»."
+     }
+    ],
+    [
+     {
+      "en": "They had tea, and Anna told stories about her childhood.",
+      "ru": "Они выпили чаю, и Анна рассказала истории о своём детстве."
+     },
+     {
+      "en": "Claire promised that she would visit again.",
+      "ru": "Клэр пообещала, что придёт ещё."
+     },
+     {
+      "en": "If she hadn't gone to that book sale, she would never have met Anna.",
+      "ru": "Если бы она не пошла на ту распродажу, она бы никогда не встретила Анну."
+     },
+     {
+      "en": "Now they meet every Sunday, and Claire has already read all the old books on Anna's shelf.",
+      "ru": "Теперь они встречаются каждое воскресенье, и Клэр уже прочитала все старые книги с полки Анны."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "elderly",
+     "ru": "пожилой"
+    },
+    {
+     "word": "shelf",
+     "ru": "полка"
+    },
+    {
+     "word": "wondered",
+     "ru": "задумалась, гадала"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What fell out of the blue book?",
+      "ru": "Что выпало из синей книги?"
+     },
+     "options": [
+      "A small card",
+      "A photo",
+      "A key"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where did the seller get the books?",
+      "ru": "Откуда продавец взял книги?"
+     },
+     "options": [
+      "From a school",
+      "From a house on Pine Street",
+      "From a library"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Why did the old woman cry?",
+      "ru": "Почему пожилая женщина заплакала?"
+     },
+     "options": [
+      "She lost her book",
+      "She was angry at Claire",
+      "She saw her old book again"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "What do Claire and Anna do now?",
+      "ru": "Что теперь делают Клэр и Анна?"
+     },
+     "options": [
+      "They meet every Sunday",
+      "They sell books",
+      "They write cards"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

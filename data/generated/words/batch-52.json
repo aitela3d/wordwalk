@@ -1,0 +1,2089 @@
+{
+ "batch": 52,
+ "items": [
+  {
+   "id": "w.cow",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "корова",
+     "hint": "домашнее животное, даёт молоко"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "milk a cow",
+     "ru": "доить корову"
+    },
+    {
+     "en": "a herd of cows",
+     "ru": "стадо коров"
+    },
+    {
+     "en": "a dairy cow",
+     "ru": "молочная корова"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8949714,
+     "ru_id": 8951844
+    },
+    {
+     "en_id": 8837011,
+     "ru_id": 8841301
+    }
+   ]
+  },
+  {
+   "id": "w.strengthen",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "укреплять, усиливать",
+     "hint": "делать сильнее"
+    },
+    {
+     "ru": "усиливаться",
+     "hint": "о дожде, ветре"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "strengthen muscles",
+     "ru": "укреплять мышцы"
+    },
+    {
+     "en": "strengthen the economy",
+     "ru": "укрепить экономику"
+    },
+    {
+     "en": "strengthen a bond",
+     "ru": "укрепить связь"
+    }
+   ],
+   "synonyms": [
+    "reinforce"
+   ],
+   "examples": [
+    {
+     "en_id": 4046161,
+     "ru_id": 6000969
+    },
+    {
+     "en_id": 13006558,
+     "ru_id": 2354483
+    }
+   ]
+  },
+  {
+   "id": "w.whilst",
+   "pos": [
+    "conjunction"
+   ],
+   "meanings": [
+    {
+     "ru": "пока, в то время как",
+     "hint": "то же, что while; в письменной речи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "whilst waiting",
+     "ru": "пока ждёшь"
+    },
+    {
+     "en": "whilst driving",
+     "ru": "за рулём"
+    },
+    {
+     "en": "whilst working",
+     "ru": "во время работы"
+    }
+   ],
+   "synonyms": [
+    "while"
+   ],
+   "examples": [
+    {
+     "en_id": 1532022,
+     "ru_id": 3850488
+    },
+    {
+     "en": "Do not use your phone whilst driving.",
+     "ru": "Не пользуйся телефоном за рулём."
+    }
+   ]
+  },
+  {
+   "id": "w.constraint",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ограничение",
+     "hint": "то, что сдерживает"
+    },
+    {
+     "ru": "сдержанность",
+     "hint": "самоконтроль"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "time constraints",
+     "ru": "нехватка времени"
+    },
+    {
+     "en": "budget constraints",
+     "ru": "бюджетные ограничения"
+    },
+    {
+     "en": "financial constraints",
+     "ru": "финансовые ограничения"
+    }
+   ],
+   "synonyms": [
+    "limit",
+    "restriction"
+   ],
+   "examples": [
+    {
+     "en": "Lack of money is a big constraint for us.",
+     "ru": "Нехватка денег для нас — серьёзное ограничение."
+    },
+    {
+     "en": "Time constraints are a problem for the team.",
+     "ru": "Нехватка времени — проблема для команды."
+    }
+   ]
+  },
+  {
+   "id": "w.fold",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "складывать, сгибать",
+     "hint": "бумагу, одежду"
+    },
+    {
+     "ru": "скрещивать",
+     "hint": "руки на груди"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fold the paper",
+     "ru": "сложить бумагу"
+    },
+    {
+     "en": "fold your arms",
+     "ru": "скрестить руки"
+    },
+    {
+     "en": "fold clothes",
+     "ru": "сложить одежду"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 9418842,
+     "ru_id": 9418863
+    },
+    {
+     "en_id": 304868,
+     "ru_id": 9206802
+    }
+   ]
+  },
+  {
+   "id": "w.bin",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ящик, контейнер",
+     "hint": "для хранения вещей"
+    },
+    {
+     "ru": "мусорная корзина",
+     "hint": "для отходов"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a recycling bin",
+     "ru": "контейнер для переработки"
+    },
+    {
+     "en": "a trash bin",
+     "ru": "мусорный бак"
+    },
+    {
+     "en": "a storage bin",
+     "ru": "ящик для хранения"
+    }
+   ],
+   "synonyms": [
+    "container"
+   ],
+   "examples": [
+    {
+     "en": "Put the toys in the storage bin.",
+     "ru": "Сложи игрушки в ящик для хранения."
+    },
+    {
+     "en_id": 5809768,
+     "ru_id": 5810306
+    }
+   ]
+  },
+  {
+   "id": "w.undergo",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "проходить, переносить",
+     "hint": "операцию, лечение, проверку"
+    },
+    {
+     "ru": "претерпевать",
+     "hint": "перемены, изменения"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "undergo surgery",
+     "ru": "перенести операцию"
+    },
+    {
+     "en": "undergo tests",
+     "ru": "проходить обследование"
+    },
+    {
+     "en": "undergo changes",
+     "ru": "претерпевать изменения"
+    }
+   ],
+   "synonyms": [
+    "go through"
+   ],
+   "examples": [
+    {
+     "en_id": 256886,
+     "ru_id": 658791
+    },
+    {
+     "en_id": 269060,
+     "ru_id": 4627068
+    }
+   ]
+  },
+  {
+   "id": "w.potentially",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "потенциально, возможно",
+     "hint": "может случиться"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "potentially dangerous",
+     "ru": "потенциально опасный"
+    },
+    {
+     "en": "potentially harmful",
+     "ru": "потенциально вредный"
+    },
+    {
+     "en": "potentially serious",
+     "ru": "возможно, серьёзный"
+    }
+   ],
+   "synonyms": [
+    "possibly"
+   ],
+   "examples": [
+    {
+     "en": "This dog is potentially dangerous.",
+     "ru": "Эта собака потенциально опасна."
+    },
+    {
+     "en": "This could potentially save us a lot of money.",
+     "ru": "Это потенциально может сэкономить нам много денег."
+    }
+   ]
+  },
+  {
+   "id": "w.scope",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "масштаб, рамки",
+     "hint": "что входит в задачу"
+    },
+    {
+     "ru": "возможность, простор",
+     "hint": "для улучшения, роста"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the scope of the project",
+     "ru": "рамки проекта"
+    },
+    {
+     "en": "beyond the scope",
+     "ru": "за рамками"
+    },
+    {
+     "en": "scope for improvement",
+     "ru": "возможность улучшения"
+    }
+   ],
+   "synonyms": [
+    "range",
+    "extent"
+   ],
+   "examples": [
+    {
+     "en_id": 10164884,
+     "ru_id": 10952044
+    },
+    {
+     "en_id": 266509,
+     "ru_id": 447008
+    }
+   ]
+  },
+  {
+   "id": "w.pretend",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "притворяться, делать вид",
+     "hint": "изображать неправду"
+    },
+    {
+     "ru": "играть понарошку",
+     "hint": "в детской игре"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pretend to be",
+     "ru": "притворяться"
+    },
+    {
+     "en": "pretend not to know",
+     "ru": "делать вид, что не знаешь"
+    },
+    {
+     "en": "let's pretend",
+     "ru": "давай представим"
+    }
+   ],
+   "synonyms": [
+    "fake"
+   ],
+   "examples": [
+    {
+     "en_id": 1837953,
+     "ru_id": 4192679
+    },
+    {
+     "en_id": 3818022,
+     "ru_id": 3980400
+    }
+   ]
+  },
+  {
+   "id": "w.diversity",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "разнообразие, многообразие",
+     "hint": "много разных видов"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "cultural diversity",
+     "ru": "культурное разнообразие"
+    },
+    {
+     "en": "a diversity of opinions",
+     "ru": "многообразие мнений"
+    },
+    {
+     "en": "promote diversity",
+     "ru": "поддерживать разнообразие"
+    }
+   ],
+   "synonyms": [
+    "variety"
+   ],
+   "examples": [
+    {
+     "en_id": 4499929,
+     "ru_id": 4953833
+    },
+    {
+     "en_id": 11889758,
+     "ru_id": 13286198
+    }
+   ]
+  },
+  {
+   "id": "w.allege",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "утверждать, заявлять",
+     "hint": "без доказательств"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "allege that",
+     "ru": "утверждать, что"
+    },
+    {
+     "en": "the alleged thief",
+     "ru": "предполагаемый вор"
+    },
+    {
+     "en": "alleged crime",
+     "ru": "предполагаемое преступление"
+    }
+   ],
+   "synonyms": [
+    "claim"
+   ],
+   "examples": [
+    {
+     "en": "He alleges that the company lied.",
+     "ru": "Он утверждает, что компания солгала."
+    },
+    {
+     "en": "She alleged that the test was unfair.",
+     "ru": "Она заявила, что тест был несправедливым."
+    }
+   ]
+  },
+  {
+   "id": "w.pride",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "гордость",
+     "hint": "удовлетворение своими делами"
+    },
+    {
+     "ru": "самоуважение, достоинство",
+     "hint": "уважение к себе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "take pride in",
+     "ru": "гордиться"
+    },
+    {
+     "en": "a sense of pride",
+     "ru": "чувство гордости"
+    },
+    {
+     "en": "swallow your pride",
+     "ru": "смирить гордость"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 751252,
+     "ru_id": 13675300
+    },
+    {
+     "en_id": 774732,
+     "ru_id": 774731
+    }
+   ]
+  },
+  {
+   "id": "w.intense",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "сильный, интенсивный",
+     "hint": "очень большой по силе"
+    },
+    {
+     "ru": "напряжённый, страстный",
+     "hint": "о человеке или чувствах"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "intense heat",
+     "ru": "сильная жара"
+    },
+    {
+     "en": "intense pain",
+     "ru": "сильная боль"
+    },
+    {
+     "en": "intense competition",
+     "ru": "жёсткая конкуренция"
+    }
+   ],
+   "synonyms": [
+    "extreme",
+    "strong"
+   ],
+   "examples": [
+    {
+     "en_id": 33443,
+     "ru_id": 7891337
+    },
+    {
+     "en_id": 6820260,
+     "ru_id": 2622176
+    }
+   ]
+  },
+  {
+   "id": "w.inquiry",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "запрос, вопрос",
+     "hint": "просьба об информации"
+    },
+    {
+     "ru": "расследование",
+     "hint": "официальное"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make inquiries",
+     "ru": "навести справки"
+    },
+    {
+     "en": "an inquiry about",
+     "ru": "запрос о"
+    },
+    {
+     "en": "a public inquiry",
+     "ru": "публичное расследование"
+    }
+   ],
+   "synonyms": [
+    "request"
+   ],
+   "examples": [
+    {
+     "en_id": 4499869,
+     "ru_id": 6839001
+    },
+    {
+     "en_id": 3272375,
+     "ru_id": 8611511
+    }
+   ]
+  },
+  {
+   "id": "w.resign",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "уходить в отставку, увольняться",
+     "hint": "по своему желанию"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "resign from a job",
+     "ru": "уволиться с работы"
+    },
+    {
+     "en": "resign as president",
+     "ru": "уйти с поста президента"
+    },
+    {
+     "en": "forced to resign",
+     "ru": "вынужденный уйти в отставку"
+    }
+   ],
+   "synonyms": [
+    "quit",
+    "step down"
+   ],
+   "examples": [
+    {
+     "en_id": 4980170,
+     "ru_id": 6014493
+    },
+    {
+     "en_id": 1305337,
+     "ru_id": 5210161
+    }
+   ]
+  },
+  {
+   "id": "w.craft",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "мастерить, изготавливать",
+     "hint": "вручную и умело"
+    },
+    {
+     "ru": "ремесло",
+     "hint": "работа руками"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "arts and crafts",
+     "ru": "прикладное творчество"
+    },
+    {
+     "en": "craft beer",
+     "ru": "крафтовое пиво"
+    },
+    {
+     "en": "a craft fair",
+     "ru": "ярмарка ремёсел"
+    }
+   ],
+   "synonyms": [
+    "make"
+   ],
+   "examples": [
+    {
+     "en": "She crafted a small box from wood.",
+     "ru": "Она смастерила маленькую коробку из дерева."
+    },
+    {
+     "en_id": 9810132,
+     "ru_id": 3306455
+    }
+   ]
+  },
+  {
+   "id": "w.strict",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "строгий",
+     "hint": "требует соблюдать правила"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "strict rules",
+     "ru": "строгие правила"
+    },
+    {
+     "en": "strict with children",
+     "ru": "строгий с детьми"
+    },
+    {
+     "en": "a strict teacher",
+     "ru": "строгий учитель"
+    }
+   ],
+   "synonyms": [
+    "firm",
+    "severe"
+   ],
+   "examples": [
+    {
+     "en_id": 314676,
+     "ru_id": 6609979
+    },
+    {
+     "en_id": 7841452,
+     "ru_id": 9134044
+    }
+   ]
+  },
+  {
+   "id": "w.concrete",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "бетон",
+     "hint": "материал для стройки"
+    },
+    {
+     "ru": "конкретный",
+     "hint": "точный, не абстрактный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a concrete floor",
+     "ru": "бетонный пол"
+    },
+    {
+     "en": "a concrete example",
+     "ru": "конкретный пример"
+    },
+    {
+     "en": "concrete plans",
+     "ru": "конкретные планы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en": "The floor is made of concrete.",
+     "ru": "Пол сделан из бетона."
+    },
+    {
+     "en_id": 10726525,
+     "ru_id": 10726931
+    }
+   ]
+  },
+  {
+   "id": "w.shell",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ракушка, раковина",
+     "hint": "морская"
+    },
+    {
+     "ru": "скорлупа",
+     "hint": "яйца, ореха"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a sea shell",
+     "ru": "морская раковина"
+    },
+    {
+     "en": "an egg shell",
+     "ru": "яичная скорлупа"
+    },
+    {
+     "en": "collect shells",
+     "ru": "собирать ракушки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2292647,
+     "ru_id": 5325315
+    },
+    {
+     "en_id": 5134187,
+     "ru_id": 5134198
+    }
+   ]
+  },
+  {
+   "id": "w.damn",
+   "pos": [
+    "interjection",
+    "adjective",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "чёрт возьми",
+     "hint": "грубо, при раздражении"
+    },
+    {
+     "ru": "чёртов, проклятый",
+     "hint": "грубо, для усиления"
+    },
+    {
+     "ru": "проклинать",
+     "hint": "желать кому-то зла"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "damn it",
+     "ru": "чёрт возьми"
+    },
+    {
+     "en": "don't give a damn",
+     "ru": "наплевать"
+    },
+    {
+     "en": "a damn good idea",
+     "ru": "чертовски хорошая идея"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2254400,
+     "ru_id": 13202242
+    },
+    {
+     "en_id": 673872,
+     "ru_id": 664638
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.distinct",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "отличный, особый",
+     "hint": "не такой, как другие"
+    },
+    {
+     "ru": "отчётливый, явный",
+     "hint": "хорошо заметный"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "distinct from",
+     "ru": "отличающийся от"
+    },
+    {
+     "en": "a distinct difference",
+     "ru": "заметная разница"
+    },
+    {
+     "en": "a distinct accent",
+     "ru": "явный акцент"
+    }
+   ],
+   "synonyms": [
+    "different"
+   ],
+   "examples": [
+    {
+     "en_id": 35185,
+     "ru_id": 2399804
+    },
+    {
+     "en_id": 308807,
+     "ru_id": 3175610
+    }
+   ]
+  },
+  {
+   "id": "w.humor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "юмор",
+     "hint": "умение смешить"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a sense of humor",
+     "ru": "чувство юмора"
+    },
+    {
+     "en": "dark humor",
+     "ru": "чёрный юмор"
+    },
+    {
+     "en": "a good sense of humor",
+     "ru": "хорошее чувство юмора"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2361526,
+     "ru_id": 2627420
+    },
+    {
+     "en_id": 3731588,
+     "ru_id": 11758041
+    }
+   ]
+  },
+  {
+   "id": "w.limitation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "ограничение",
+     "hint": "предел, контроль"
+    },
+    {
+     "ru": "граница возможностей",
+     "hint": "то, что человек не может"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "know your limitations",
+     "ru": "знать свои границы"
+    },
+    {
+     "en": "a limitation on",
+     "ru": "ограничение на"
+    },
+    {
+     "en": "time limitations",
+     "ru": "ограничения по времени"
+    }
+   ],
+   "synonyms": [
+    "limit",
+    "restriction"
+   ],
+   "examples": [
+    {
+     "en": "There is a limitation on the number of guests.",
+     "ru": "Количество гостей ограничено."
+    },
+    {
+     "en_id": 314659,
+     "ru_id": 14130840
+    }
+   ]
+  },
+  {
+   "id": "w.indication",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "признак, указание",
+     "hint": "знак чего-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a clear indication",
+     "ru": "явный признак"
+    },
+    {
+     "en": "give an indication",
+     "ru": "дать понять"
+    },
+    {
+     "en": "no indication of",
+     "ru": "нет признаков"
+    }
+   ],
+   "synonyms": [
+    "sign"
+   ],
+   "examples": [
+    {
+     "en": "There is no indication that it will rain.",
+     "ru": "Нет никаких признаков того, что будет дождь."
+    },
+    {
+     "en": "The red light is an indication of a problem.",
+     "ru": "Красный сигнал указывает на неполадку."
+    }
+   ]
+  },
+  {
+   "id": "w.stability",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "стабильность",
+     "hint": "когда всё не меняется"
+    },
+    {
+     "ru": "устойчивость",
+     "hint": "о предмете, чтобы не падал"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "economic stability",
+     "ru": "экономическая стабильность"
+    },
+    {
+     "en": "financial stability",
+     "ru": "финансовая стабильность"
+    },
+    {
+     "en": "job stability",
+     "ru": "стабильность работы"
+    }
+   ],
+   "synonyms": [
+    "steadiness"
+   ],
+   "examples": [
+    {
+     "en": "A steady job gives me stability.",
+     "ru": "Постоянная работа даёт мне стабильность."
+    },
+    {
+     "en": "The table lacks stability.",
+     "ru": "Этому столу не хватает устойчивости."
+    }
+   ]
+  },
+  {
+   "id": "w.wise",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "мудрый",
+     "hint": "много знает о жизни"
+    },
+    {
+     "ru": "разумный",
+     "hint": "о решении, выборе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a wise decision",
+     "ru": "мудрое решение"
+    },
+    {
+     "en": "a wise choice",
+     "ru": "разумный выбор"
+    },
+    {
+     "en": "older and wiser",
+     "ru": "старше и мудрее"
+    }
+   ],
+   "synonyms": [
+    "sensible"
+   ],
+   "examples": [
+    {
+     "en_id": 296558,
+     "ru_id": 2456078
+    },
+    {
+     "en_id": 1112120,
+     "ru_id": 3612482
+    }
+   ]
+  },
+  {
+   "id": "w.neglect",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пренебрегать, запускать",
+     "hint": "не заботиться о чём-то"
+    },
+    {
+     "ru": "запущенность",
+     "hint": "когда о чём-то не заботятся"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "neglect your health",
+     "ru": "пренебрегать здоровьем"
+    },
+    {
+     "en": "neglect your duties",
+     "ru": "пренебрегать обязанностями"
+    },
+    {
+     "en": "a neglected garden",
+     "ru": "запущенный сад"
+    }
+   ],
+   "synonyms": [
+    "ignore"
+   ],
+   "examples": [
+    {
+     "en_id": 453432,
+     "ru_id": 12388123
+    },
+    {
+     "en_id": 9951500,
+     "ru_id": 13453542
+    }
+   ]
+  },
+  {
+   "id": "w.compose",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "состоять",
+     "hint": "be composed of: из частей"
+    },
+    {
+     "ru": "сочинять",
+     "hint": "музыку, текст"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "be composed of",
+     "ru": "состоять из"
+    },
+    {
+     "en": "compose music",
+     "ru": "сочинять музыку"
+    },
+    {
+     "en": "compose a letter",
+     "ru": "составить письмо"
+    }
+   ],
+   "synonyms": [
+    "consist of"
+   ],
+   "examples": [
+    {
+     "en_id": 67500,
+     "ru_id": 1602210
+    },
+    {
+     "en_id": 3822159,
+     "ru_id": 3889696
+    }
+   ]
+  },
+  {
+   "id": "w.jail",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "тюрьма",
+     "hint": "место для преступников"
+    },
+    {
+     "ru": "сажать в тюрьму",
+     "hint": "наказывать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to jail",
+     "ru": "попасть в тюрьму"
+    },
+    {
+     "en": "get out of jail",
+     "ru": "выйти из тюрьмы"
+    },
+    {
+     "en": "in jail",
+     "ru": "в тюрьме"
+    }
+   ],
+   "synonyms": [
+    "prison"
+   ],
+   "examples": [
+    {
+     "en_id": 1841416,
+     "ru_id": 2362782
+    },
+    {
+     "en_id": 2954173,
+     "ru_id": 8334386
+    }
+   ]
+  },
+  {
+   "id": "w.shelter",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "укрытие, убежище",
+     "hint": "защита от непогоды"
+    },
+    {
+     "ru": "приют",
+     "hint": "для бездомных, животных"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "take shelter",
+     "ru": "укрыться"
+    },
+    {
+     "en": "find shelter",
+     "ru": "найти убежище"
+    },
+    {
+     "en": "an animal shelter",
+     "ru": "приют для животных"
+    }
+   ],
+   "synonyms": [
+    "refuge",
+    "cover"
+   ],
+   "examples": [
+    {
+     "en_id": 2241610,
+     "ru_id": 4081619
+    },
+    {
+     "en_id": 13816527,
+     "ru_id": 12456923
+    }
+   ]
+  },
+  {
+   "id": "w.mere",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "простой, всего лишь",
+     "hint": "не больше, чем указано"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a mere child",
+     "ru": "всего лишь ребёнок"
+    },
+    {
+     "en": "by mere chance",
+     "ru": "по чистой случайности"
+    },
+    {
+     "en": "the mere thought",
+     "ru": "одна мысль"
+    }
+   ],
+   "synonyms": [
+    "only",
+    "just"
+   ],
+   "examples": [
+    {
+     "en_id": 312199,
+     "ru_id": 1681464
+    },
+    {
+     "en_id": 11218483,
+     "ru_id": 12600164
+    }
+   ]
+  },
+  {
+   "id": "w.carbon",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "углерод",
+     "hint": "химический элемент"
+    },
+    {
+     "ru": "точная копия",
+     "hint": "о человеке или вещи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "carbon dioxide",
+     "ru": "углекислый газ"
+    },
+    {
+     "en": "carbon footprint",
+     "ru": "углеродный след"
+    },
+    {
+     "en": "a carbon copy",
+     "ru": "точная копия"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 5322490,
+     "ru_id": 5322889
+    },
+    {
+     "en_id": 272237,
+     "ru_id": 2816199
+    }
+   ]
+  },
+  {
+   "id": "w.regulate",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "регулировать",
+     "hint": "контролировать правилами"
+    },
+    {
+     "ru": "настраивать",
+     "hint": "температуру, скорость"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "regulate traffic",
+     "ru": "регулировать движение"
+    },
+    {
+     "en": "regulate temperature",
+     "ru": "регулировать температуру"
+    },
+    {
+     "en": "strictly regulated",
+     "ru": "строго регулируемый"
+    }
+   ],
+   "synonyms": [
+    "control"
+   ],
+   "examples": [
+    {
+     "en_id": 240363,
+     "ru_id": 3142449
+    },
+    {
+     "en_id": 10117428,
+     "ru_id": 5824832
+    }
+   ]
+  },
+  {
+   "id": "w.cheese",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "сыр",
+     "hint": "продукт из молока"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a slice of cheese",
+     "ru": "ломтик сыра"
+    },
+    {
+     "en": "a cheese sandwich",
+     "ru": "бутерброд с сыром"
+    },
+    {
+     "en": "grated cheese",
+     "ru": "тёртый сыр"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 40268,
+     "ru_id": 2596376
+    },
+    {
+     "en_id": 252974,
+     "ru_id": 6375233
+    }
+   ]
+  },
+  {
+   "id": "w.trigger",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вызывать, запускать",
+     "hint": "начинать процесс"
+    },
+    {
+     "ru": "спусковой крючок",
+     "hint": "у оружия"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "trigger an alarm",
+     "ru": "включить сигнализацию"
+    },
+    {
+     "en": "trigger a reaction",
+     "ru": "вызвать реакцию"
+    },
+    {
+     "en": "pull the trigger",
+     "ru": "нажать на курок"
+    }
+   ],
+   "synonyms": [
+    "cause",
+    "set off"
+   ],
+   "examples": [
+    {
+     "en": "Dust can trigger an allergy.",
+     "ru": "Пыль может вызвать аллергию."
+    },
+    {
+     "en": "Smoke triggered the fire alarm.",
+     "ru": "Дым включил пожарную сигнализацию."
+    }
+   ]
+  },
+  {
+   "id": "w.pipe",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "труба",
+     "hint": "для воды, газа"
+    },
+    {
+     "ru": "курительная трубка",
+     "hint": "для табака"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a water pipe",
+     "ru": "водопроводная труба"
+    },
+    {
+     "en": "a burst pipe",
+     "ru": "лопнувшая труба"
+    },
+    {
+     "en": "smoke a pipe",
+     "ru": "курить трубку"
+    }
+   ],
+   "synonyms": [
+    "tube"
+   ],
+   "examples": [
+    {
+     "en": "The water pipe is broken.",
+     "ru": "Водопроводная труба сломана."
+    },
+    {
+     "en": "There is a leak in the pipe.",
+     "ru": "В трубе течь."
+    }
+   ]
+  },
+  {
+   "id": "w.destruction",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "разрушение, уничтожение",
+     "hint": "когда что-то ломают совсем"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the destruction of",
+     "ru": "уничтожение"
+    },
+    {
+     "en": "environmental destruction",
+     "ru": "разрушение окружающей среды"
+    },
+    {
+     "en": "weapons of mass destruction",
+     "ru": "оружие массового поражения"
+    }
+   ],
+   "synonyms": [
+    "ruin"
+   ],
+   "examples": [
+    {
+     "en_id": 11426731,
+     "ru_id": 11426794
+    },
+    {
+     "en": "The storm caused great destruction in the town.",
+     "ru": "Буря причинила городу большие разрушения."
+    }
+   ]
+  },
+  {
+   "id": "w.guitar",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "гитара",
+     "hint": "музыкальный инструмент со струнами"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "play the guitar",
+     "ru": "играть на гитаре"
+    },
+    {
+     "en": "an electric guitar",
+     "ru": "электрогитара"
+    },
+    {
+     "en": "an acoustic guitar",
+     "ru": "акустическая гитара"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 310712,
+     "ru_id": 2435886
+    },
+    {
+     "en_id": 1294034,
+     "ru_id": 7188789
+    }
+   ]
+  },
+  {
+   "id": "w.flag",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "флаг",
+     "hint": "полотнище с символом"
+    },
+    {
+     "ru": "помечать",
+     "hint": "отмечать для внимания"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a national flag",
+     "ru": "государственный флаг"
+    },
+    {
+     "en": "raise a flag",
+     "ru": "поднять флаг"
+    },
+    {
+     "en": "flag down a taxi",
+     "ru": "остановить такси"
+    }
+   ],
+   "synonyms": [
+    "banner"
+   ],
+   "examples": [
+    {
+     "en_id": 12472028,
+     "ru_id": 12471329
+    },
+    {
+     "en_id": 611881,
+     "ru_id": 612209
+    }
+   ]
+  },
+  {
+   "id": "w.piano",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пианино, фортепиано",
+     "hint": "музыкальный инструмент"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "play the piano",
+     "ru": "играть на пианино"
+    },
+    {
+     "en": "a piano lesson",
+     "ru": "урок игры на пианино"
+    },
+    {
+     "en": "a grand piano",
+     "ru": "рояль"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 292473,
+     "ru_id": 3473104
+    },
+    {
+     "en_id": 765945,
+     "ru_id": 2197261
+    }
+   ]
+  },
+  {
+   "id": "w.magic",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "магия, волшебство",
+     "hint": "сверхъестественная сила"
+    },
+    {
+     "ru": "фокус",
+     "hint": "трюки фокусника"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "believe in magic",
+     "ru": "верить в магию"
+    },
+    {
+     "en": "the magic word",
+     "ru": "волшебное слово"
+    },
+    {
+     "en": "a magic trick",
+     "ru": "фокус"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2807665,
+     "ru_id": 2809662
+    },
+    {
+     "en_id": 1648612,
+     "ru_id": 3585718
+    }
+   ]
+  },
+  {
+   "id": "w.mystery",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "загадка, тайна",
+     "hint": "что-то непонятное"
+    },
+    {
+     "ru": "детектив",
+     "hint": "книга или фильм"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "solve a mystery",
+     "ru": "разгадать загадку"
+    },
+    {
+     "en": "remain a mystery",
+     "ru": "остаться загадкой"
+    },
+    {
+     "en": "a mystery novel",
+     "ru": "детективный роман"
+    }
+   ],
+   "synonyms": [
+    "puzzle",
+    "secret"
+   ],
+   "examples": [
+    {
+     "en_id": 8588049,
+     "ru_id": 8588062
+    },
+    {
+     "en_id": 8550337,
+     "ru_id": 8552314
+    }
+   ]
+  },
+  {
+   "id": "w.ski",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "кататься на лыжах",
+     "hint": "зимний спорт"
+    },
+    {
+     "ru": "лыжа",
+     "hint": "доска для снега"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go skiing",
+     "ru": "кататься на лыжах"
+    },
+    {
+     "en": "a ski resort",
+     "ru": "горнолыжный курорт"
+    },
+    {
+     "en": "ski boots",
+     "ru": "лыжные ботинки"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 52312,
+     "ru_id": 3151876
+    },
+    {
+     "en_id": 310952,
+     "ru_id": 2423919
+    }
+   ]
+  },
+  {
+   "id": "w.whisper",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "шептать",
+     "hint": "говорить очень тихо"
+    },
+    {
+     "ru": "шёпот",
+     "hint": "очень тихий голос"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "whisper in her ear",
+     "ru": "шептать ей на ухо"
+    },
+    {
+     "en": "in a whisper",
+     "ru": "шёпотом"
+    },
+    {
+     "en": "whisper something",
+     "ru": "шепнуть что-то"
+    }
+   ],
+   "synonyms": [
+    "murmur"
+   ],
+   "examples": [
+    {
+     "en_id": 297574,
+     "ru_id": 9003814
+    },
+    {
+     "en_id": 4017407,
+     "ru_id": 13801020
+    }
+   ]
+  },
+  {
+   "id": "w.rear",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "задний",
+     "hint": "расположенный сзади"
+    },
+    {
+     "ru": "задняя часть",
+     "hint": "то, что находится сзади"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the rear window",
+     "ru": "заднее окно"
+    },
+    {
+     "en": "the rear of the house",
+     "ru": "задняя часть дома"
+    },
+    {
+     "en": "the rear seat",
+     "ru": "заднее сиденье"
+    }
+   ],
+   "synonyms": [
+    "back"
+   ],
+   "examples": [
+    {
+     "en": "The children sat in the rear seat.",
+     "ru": "Дети сидели на заднем сиденье."
+    },
+    {
+     "en": "The rear of the house faces the garden.",
+     "ru": "Задняя часть дома выходит в сад."
+    }
+   ]
+  },
+  {
+   "id": "w.menu",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "меню",
+     "hint": "список блюд в ресторане"
+    },
+    {
+     "ru": "меню",
+     "hint": "список команд в программе"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on the menu",
+     "ru": "в меню"
+    },
+    {
+     "en": "the lunch menu",
+     "ru": "обеденное меню"
+    },
+    {
+     "en": "a drop-down menu",
+     "ru": "выпадающее меню"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 880542,
+     "ru_id": 1494730
+    },
+    {
+     "en_id": 3071400,
+     "ru_id": 3071401
+    }
+   ]
+  },
+  {
+   "id": "w.species",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вид",
+     "hint": "группа животных или растений"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "endangered species",
+     "ru": "вымирающие виды"
+    },
+    {
+     "en": "a rare species",
+     "ru": "редкий вид"
+    },
+    {
+     "en": "animal species",
+     "ru": "виды животных"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1821325,
+     "ru_id": 4275890
+    },
+    {
+     "en_id": 13621855,
+     "ru_id": 13916764
+    }
+   ]
+  },
+  {
+   "id": "w.moon",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "Луна",
+     "hint": "спутник Земли"
+    },
+    {
+     "ru": "спутник",
+     "hint": "у другой планеты"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a full moon",
+     "ru": "полнолуние"
+    },
+    {
+     "en": "a new moon",
+     "ru": "новолуние"
+    },
+    {
+     "en": "the moon rises",
+     "ru": "луна восходит"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 238808,
+     "ru_id": 2802070
+    },
+    {
+     "en_id": 2784456,
+     "ru_id": 2784457
+    }
+   ]
+  },
+  {
+   "id": "w.presumably",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "предположительно, вероятно",
+     "hint": "думаю, что так"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "presumably because",
+     "ru": "вероятно, потому что"
+    },
+    {
+     "en": "you presumably know",
+     "ru": "ты, наверное, знаешь"
+    },
+    {
+     "en": "presumably true",
+     "ru": "вероятно, правда"
+    }
+   ],
+   "synonyms": [
+    "probably",
+    "supposedly"
+   ],
+   "examples": [
+    {
+     "en": "You are presumably tired after the trip.",
+     "ru": "Ты, наверное, устал после поездки."
+    },
+    {
+     "en": "Presumably, the store is closed on Sunday.",
+     "ru": "Вероятно, по воскресеньям магазин закрыт."
+    }
+   ]
+  }
+ ]
+}

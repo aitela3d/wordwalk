@@ -1,0 +1,1573 @@
+{
+ "category": "phrasal",
+ "items": [
+  {
+   "lemma": "keep up with",
+   "meanings": [
+    {
+     "ru": "не отставать от",
+     "hint": "идти в ногу с кем-то"
+    },
+    {
+     "ru": "следить за новостями",
+     "hint": "быть в курсе событий"
+    }
+   ],
+   "forms": [
+    "keep up with",
+    "keeps up with",
+    "kept up with",
+    "keeping up with"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to stay at the same level or speed as others",
+   "examples": [
+    {
+     "en": "I can't keep up with you.",
+     "ru": "Я не могу за тобой угнаться."
+    },
+    {
+     "en": "She tries to keep up with the news.",
+     "ru": "Она старается следить за новостями."
+    }
+   ],
+   "note": "Keep up! — «Не отставай!» (без with)."
+  },
+  {
+   "lemma": "catch up",
+   "meanings": [
+    {
+     "ru": "наверстать",
+     "hint": "догнать упущенное"
+    },
+    {
+     "ru": "пообщаться",
+     "hint": "рассказать друг другу новости"
+    }
+   ],
+   "forms": [
+    "catch up",
+    "catches up",
+    "caught up",
+    "catching up"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to reach the same level as others",
+   "examples": [
+    {
+     "en": "I need to catch up on my work.",
+     "ru": "Мне нужно наверстать работу."
+    },
+    {
+     "en": "Let's catch up over coffee.",
+     "ru": "Давай пообщаемся за кофе."
+    }
+   ],
+   "note": "Catch up with someone — догнать или повидаться с кем-то."
+  },
+  {
+   "lemma": "cheer up",
+   "meanings": [
+    {
+     "ru": "взбодриться",
+     "hint": "стать веселее"
+    },
+    {
+     "ru": "подбодрить",
+     "hint": "поднять настроение другому"
+    }
+   ],
+   "forms": [
+    "cheer up",
+    "cheers up",
+    "cheered up",
+    "cheering up"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to become happier or make someone happier",
+   "examples": [
+    {
+     "en": "Cheer up, it's not that bad!",
+     "ru": "Не грусти, всё не так плохо!"
+    },
+    {
+     "en": "The flowers cheered up my mom.",
+     "ru": "Цветы подняли маме настроение."
+    }
+   ],
+   "note": "Отделяемый: cheer him up."
+  },
+  {
+   "lemma": "calm down",
+   "meanings": [
+    {
+     "ru": "успокаиваться",
+     "hint": "перестать нервничать"
+    }
+   ],
+   "forms": [
+    "calm down",
+    "calms down",
+    "calmed down",
+    "calming down"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "relax"
+   ],
+   "definition": "to become less angry or less nervous",
+   "examples": [
+    {
+     "en": "Please calm down and listen.",
+     "ru": "Пожалуйста, успокойся и послушай."
+    },
+    {
+     "en": "He calmed down after a walk.",
+     "ru": "После прогулки он успокоился."
+    }
+   ],
+   "note": "Отделяемый: calm him down. Фраза «Calm down!» иногда злит людей."
+  },
+  {
+   "lemma": "slow down",
+   "meanings": [
+    {
+     "ru": "замедляться",
+     "hint": "ехать или говорить медленнее"
+    }
+   ],
+   "forms": [
+    "slow down",
+    "slows down",
+    "slowed down",
+    "slowing down"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to go or do something more slowly",
+   "examples": [
+    {
+     "en": "Please slow down, I can't follow.",
+     "ru": "Пожалуйста, помедленнее, я не успеваю."
+    },
+    {
+     "en": "The car slowed down at the corner.",
+     "ru": "Машина замедлила ход на углу."
+    }
+   ]
+  },
+  {
+   "lemma": "speed up",
+   "meanings": [
+    {
+     "ru": "ускоряться",
+     "hint": "двигаться быстрее"
+    }
+   ],
+   "forms": [
+    "speed up",
+    "speeds up",
+    "sped up",
+    "speeded up",
+    "speeding up"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "accelerate"
+   ],
+   "definition": "to go or do something faster",
+   "examples": [
+    {
+     "en": "We need to speed up.",
+     "ru": "Нам нужно ускориться."
+    },
+    {
+     "en": "The train sped up after the station.",
+     "ru": "После станции поезд набрал скорость."
+    }
+   ],
+   "note": "Отделяемый: speed it up."
+  },
+  {
+   "lemma": "hang on",
+   "meanings": [
+    {
+     "ru": "погоди",
+     "hint": "попросить подождать минуту"
+    }
+   ],
+   "forms": [
+    "hang on",
+    "hangs on",
+    "hung on",
+    "hanging on"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "hold on"
+   ],
+   "definition": "used to ask someone to wait a short time",
+   "examples": [
+    {
+     "en": "Hang on, I'll get my coat.",
+     "ru": "Погоди, я возьму пальто."
+    },
+    {
+     "en": "Hang on a second, I'm almost ready.",
+     "ru": "Секунду, я почти готов."
+    }
+   ],
+   "note": "Очень частое в живой речи: hang on a sec."
+  },
+  {
+   "lemma": "hurry up",
+   "meanings": [
+    {
+     "ru": "поторопиться",
+     "hint": "сделать быстрее"
+    }
+   ],
+   "forms": [
+    "hurry up",
+    "hurries up",
+    "hurried up",
+    "hurrying up"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to move or act more quickly",
+   "examples": [
+    {
+     "en": "Hurry up, we're late!",
+     "ru": "Поторопись, мы опаздываем!"
+    },
+    {
+     "en": "Anna hurried up and got dressed.",
+     "ru": "Анна поторопилась и оделась."
+    }
+   ],
+   "note": "Чаще используют как команду: Hurry up!"
+  },
+  {
+   "lemma": "clean up",
+   "meanings": [
+    {
+     "ru": "убирать",
+     "hint": "навести порядок в комнате"
+    }
+   ],
+   "forms": [
+    "clean up",
+    "cleans up",
+    "cleaned up",
+    "cleaning up"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "tidy up"
+   ],
+   "definition": "to make a place clean and tidy",
+   "examples": [
+    {
+     "en": "Please clean up your room.",
+     "ru": "Пожалуйста, убери свою комнату."
+    },
+    {
+     "en": "We cleaned up after the party.",
+     "ru": "Мы убрались после вечеринки."
+    }
+   ],
+   "note": "Отделяемый: clean it up."
+  },
+  {
+   "lemma": "tidy up",
+   "meanings": [
+    {
+     "ru": "наводить порядок",
+     "hint": "разложить вещи по местам"
+    }
+   ],
+   "forms": [
+    "tidy up",
+    "tidies up",
+    "tidied up",
+    "tidying up"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "clean up"
+   ],
+   "definition": "to put things in their places",
+   "examples": [
+    {
+     "en": "I need to tidy up before guests come.",
+     "ru": "Мне нужно навести порядок до прихода гостей."
+    },
+    {
+     "en": "He tidied up his desk.",
+     "ru": "Он прибрал свой стол."
+    }
+   ],
+   "note": "Отделяемый: tidy it up."
+  },
+  {
+   "lemma": "pay back",
+   "meanings": [
+    {
+     "ru": "возвращать долг",
+     "hint": "отдать занятые деньги"
+    }
+   ],
+   "forms": [
+    "pay back",
+    "pays back",
+    "paid back",
+    "paying back"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "repay"
+   ],
+   "definition": "to give money back to someone",
+   "examples": [
+    {
+     "en": "I'll pay back the money on Friday.",
+     "ru": "Я верну деньги в пятницу."
+    },
+    {
+     "en": "She paid back the money she owed.",
+     "ru": "Она вернула деньги, которые была должна."
+    }
+   ],
+   "note": "Отделяемый: pay it back, pay me back."
+  },
+  {
+   "lemma": "point out",
+   "meanings": [
+    {
+     "ru": "указывать на",
+     "hint": "обратить внимание на ошибку"
+    }
+   ],
+   "forms": [
+    "point out",
+    "points out",
+    "pointed out",
+    "pointing out"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to tell someone about something important",
+   "examples": [
+    {
+     "en": "He pointed out a mistake in my work.",
+     "ru": "Он указал на ошибку в моей работе."
+    },
+    {
+     "en": "I should point out that it's cold there.",
+     "ru": "Стоит заметить, что там холодно."
+    }
+   ],
+   "note": "Отделяемый: point it out."
+  },
+  {
+   "lemma": "ask out",
+   "meanings": [
+    {
+     "ru": "приглашать на свидание",
+     "hint": "позвать романтически"
+    }
+   ],
+   "forms": [
+    "ask out",
+    "asks out",
+    "asked out",
+    "asking out"
+   ],
+   "register": "informal",
+   "synonyms": [],
+   "definition": "to invite someone to go on a date",
+   "examples": [
+    {
+     "en": "Ben wants to ask out a girl from his class.",
+     "ru": "Бен хочет пригласить на свидание девушку из своего класса."
+    },
+    {
+     "en": "She wants to ask out her classmate.",
+     "ru": "Она хочет пригласить одноклассника на свидание."
+    }
+   ],
+   "note": "Отделяемый: ask her out."
+  },
+  {
+   "lemma": "back up",
+   "meanings": [
+    {
+     "ru": "делать резервную копию",
+     "hint": "сохранить файлы в запасе"
+    },
+    {
+     "ru": "подтверждать",
+     "hint": "поддержать чьи-то слова"
+    }
+   ],
+   "forms": [
+    "back up",
+    "backs up",
+    "backed up",
+    "backing up"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to make a copy of computer files",
+   "examples": [
+    {
+     "en": "Remember to back up your files.",
+     "ru": "Не забудь сделать резервную копию файлов."
+    },
+    {
+     "en": "My friend backed up my story.",
+     "ru": "Мой друг подтвердил мою историю."
+    }
+   ],
+   "note": "Существительное пишется backup: a backup."
+  },
+  {
+   "lemma": "break up",
+   "meanings": [
+    {
+     "ru": "расставаться",
+     "hint": "закончить отношения"
+    }
+   ],
+   "forms": [
+    "break up",
+    "breaks up",
+    "broke up",
+    "broken up",
+    "breaking up"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "split up"
+   ],
+   "definition": "to end a romantic relationship",
+   "examples": [
+    {
+     "en": "They broke up last month.",
+     "ru": "Они расстались в прошлом месяце."
+    },
+    {
+     "en": "I don't want to break up with him.",
+     "ru": "Я не хочу с ним расставаться."
+    }
+   ],
+   "note": "Break up with someone — расстаться с кем-то."
+  },
+  {
+   "lemma": "cut down on",
+   "meanings": [
+    {
+     "ru": "сокращать",
+     "hint": "есть или тратить меньше"
+    }
+   ],
+   "forms": [
+    "cut down on",
+    "cuts down on",
+    "cutting down on"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "reduce"
+   ],
+   "definition": "to use or do less of something",
+   "examples": [
+    {
+     "en": "I'm trying to cut down on sugar.",
+     "ru": "Я пытаюсь есть меньше сахара."
+    },
+    {
+     "en": "We cut down on spending last year.",
+     "ru": "В прошлом году мы сократили расходы."
+    }
+   ],
+   "note": "Форма cut одинакова во всех временах."
+  },
+  {
+   "lemma": "drop off",
+   "meanings": [
+    {
+     "ru": "подвозить",
+     "hint": "высадить человека где-то"
+    },
+    {
+     "ru": "привозить",
+     "hint": "оставить вещь по адресу"
+    }
+   ],
+   "forms": [
+    "drop off",
+    "drops off",
+    "dropped off",
+    "dropping off"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to take someone or something to a place",
+   "examples": [
+    {
+     "en": "Can you drop off the kids at school?",
+     "ru": "Ты можешь отвезти детей в школу?"
+    },
+    {
+     "en": "I dropped off the package this morning.",
+     "ru": "Я отвёз посылку сегодня утром."
+    }
+   ],
+   "note": "Отделяемый: drop me off."
+  },
+  {
+   "lemma": "drop by",
+   "meanings": [
+    {
+     "ru": "заглянуть",
+     "hint": "зайти ненадолго в гости"
+    }
+   ],
+   "forms": [
+    "drop by",
+    "drops by",
+    "dropped by",
+    "dropping by"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "stop by"
+   ],
+   "definition": "to visit someone for a short time",
+   "examples": [
+    {
+     "en": "Drop by anytime you want.",
+     "ru": "Заглядывай в любое время."
+    },
+    {
+     "en": "Tom dropped by after work.",
+     "ru": "Том заглянул после работы."
+    }
+   ],
+   "note": "Неотделяемый: drop by my place."
+  },
+  {
+   "lemma": "eat out",
+   "meanings": [
+    {
+     "ru": "ужинать вне дома",
+     "hint": "идти в ресторан или кафе"
+    }
+   ],
+   "forms": [
+    "eat out",
+    "eats out",
+    "ate out",
+    "eaten out",
+    "eating out"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to eat at a restaurant",
+   "examples": [
+    {
+     "en": "Let's eat out tonight.",
+     "ru": "Давай сегодня поужинаем в ресторане."
+    },
+    {
+     "en": "We ate out twice this week.",
+     "ru": "На этой неделе мы дважды ели в ресторане."
+    }
+   ],
+   "note": "Eat in — поесть дома."
+  },
+  {
+   "lemma": "fall apart",
+   "meanings": [
+    {
+     "ru": "разваливаться",
+     "hint": "ломаться на части"
+    }
+   ],
+   "forms": [
+    "fall apart",
+    "falls apart",
+    "fell apart",
+    "fallen apart",
+    "falling apart"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to break into pieces",
+   "examples": [
+    {
+     "en": "My old bag is falling apart.",
+     "ru": "Моя старая сумка разваливается."
+    },
+    {
+     "en": "The plan fell apart quickly.",
+     "ru": "План быстро развалился."
+    }
+   ],
+   "note": "Можно и о делах: Everything fell apart."
+  },
+  {
+   "lemma": "get over",
+   "meanings": [
+    {
+     "ru": "оправиться",
+     "hint": "пережить болезнь или обиду"
+    }
+   ],
+   "forms": [
+    "get over",
+    "gets over",
+    "got over",
+    "gotten over",
+    "getting over"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "recover from"
+   ],
+   "definition": "to feel better after something bad",
+   "examples": [
+    {
+     "en": "I finally got over my cold.",
+     "ru": "Я наконец-то справился с простудой."
+    },
+    {
+     "en": "It takes time to get over a breakup.",
+     "ru": "Нужно время, чтобы пережить расставание."
+    }
+   ],
+   "note": "Неотделяемый: get over it."
+  },
+  {
+   "lemma": "get through",
+   "meanings": [
+    {
+     "ru": "пережить",
+     "hint": "справиться с трудным временем"
+    },
+    {
+     "ru": "дозвониться",
+     "hint": "связаться по телефону"
+    }
+   ],
+   "forms": [
+    "get through",
+    "gets through",
+    "got through",
+    "gotten through",
+    "getting through"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to manage a difficult time or task",
+   "examples": [
+    {
+     "en": "We got through the winter together.",
+     "ru": "Мы вместе пережили зиму."
+    },
+    {
+     "en": "I couldn't get through to you.",
+     "ru": "Я не смог до тебя дозвониться."
+    }
+   ],
+   "note": "Get through to someone — дозвониться до кого-то."
+  },
+  {
+   "lemma": "get together",
+   "meanings": [
+    {
+     "ru": "встречаться",
+     "hint": "собраться компанией"
+    }
+   ],
+   "forms": [
+    "get together",
+    "gets together",
+    "got together",
+    "gotten together",
+    "getting together"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "meet up"
+   ],
+   "definition": "to meet with friends or family",
+   "examples": [
+    {
+     "en": "Let's get together this weekend.",
+     "ru": "Давай встретимся на выходных."
+    },
+    {
+     "en": "We got together for lunch.",
+     "ru": "Мы встретились пообедать."
+    }
+   ],
+   "note": "Существительное: a get-together — встреча, посиделки."
+  },
+  {
+   "lemma": "get away",
+   "meanings": [
+    {
+     "ru": "вырваться",
+     "hint": "уехать отдохнуть от дел"
+    },
+    {
+     "ru": "ускользнуть",
+     "hint": "убежать от кого-то"
+    }
+   ],
+   "forms": [
+    "get away",
+    "gets away",
+    "got away",
+    "gotten away",
+    "getting away"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "escape"
+   ],
+   "definition": "to go away for a rest or to escape",
+   "examples": [
+    {
+     "en": "I need to get away this weekend.",
+     "ru": "Мне нужно куда-то вырваться на выходные."
+    },
+    {
+     "en": "The cat got away from the dog.",
+     "ru": "Кошка убежала от собаки."
+    }
+   ],
+   "note": "Существительное: a getaway — короткий отдых, побег."
+  },
+  {
+   "lemma": "give in",
+   "meanings": [
+    {
+     "ru": "уступать",
+     "hint": "согласиться после споров"
+    }
+   ],
+   "forms": [
+    "give in",
+    "gives in",
+    "gave in",
+    "given in",
+    "giving in"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "surrender"
+   ],
+   "definition": "to agree to something after saying no",
+   "examples": [
+    {
+     "en": "I finally gave in and bought it.",
+     "ru": "В конце концов я сдался и купил это."
+    },
+    {
+     "en": "Don't give in to him.",
+     "ru": "Не уступай ему."
+    }
+   ],
+   "note": "Give in to someone/something — уступить кому-то."
+  },
+  {
+   "lemma": "go over",
+   "meanings": [
+    {
+     "ru": "проверять",
+     "hint": "просмотреть ещё раз внимательно"
+    },
+    {
+     "ru": "заходить в гости",
+     "hint": "пойти к кому-то домой"
+    }
+   ],
+   "forms": [
+    "go over",
+    "goes over",
+    "went over",
+    "gone over",
+    "going over"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "review"
+   ],
+   "definition": "to look at something carefully again",
+   "examples": [
+    {
+     "en": "Let's go over the plan again.",
+     "ru": "Давай ещё раз пройдёмся по плану."
+    },
+    {
+     "en": "I went over to my neighbor's house.",
+     "ru": "Я зашёл к соседу."
+    }
+   ],
+   "note": "Неотделяемый: go over it."
+  },
+  {
+   "lemma": "go through",
+   "meanings": [
+    {
+     "ru": "переживать",
+     "hint": "проходить через трудное время"
+    },
+    {
+     "ru": "просматривать",
+     "hint": "изучить бумаги или вещи"
+    }
+   ],
+   "forms": [
+    "go through",
+    "goes through",
+    "went through",
+    "gone through",
+    "going through"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "experience"
+   ],
+   "definition": "to experience something difficult",
+   "examples": [
+    {
+     "en": "She is going through a hard time.",
+     "ru": "Она переживает трудное время."
+    },
+    {
+     "en": "I went through my old photos.",
+     "ru": "Я просмотрел свои старые фотографии."
+    }
+   ],
+   "note": "Неотделяемый."
+  },
+  {
+   "lemma": "hand in",
+   "meanings": [
+    {
+     "ru": "сдавать",
+     "hint": "отдать домашнее задание или отчёт"
+    }
+   ],
+   "forms": [
+    "hand in",
+    "hands in",
+    "handed in",
+    "handing in"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "turn in"
+   ],
+   "definition": "to give your work to a teacher or boss",
+   "examples": [
+    {
+     "en": "Please hand in your homework tomorrow.",
+     "ru": "Пожалуйста, сдайте домашнее задание завтра."
+    },
+    {
+     "en": "Mia handed in her report on time.",
+     "ru": "Мия сдала отчёт вовремя."
+    }
+   ],
+   "note": "Отделяемый: hand it in."
+  },
+  {
+   "lemma": "join in",
+   "meanings": [
+    {
+     "ru": "присоединяться",
+     "hint": "участвовать в игре или разговоре"
+    }
+   ],
+   "forms": [
+    "join in",
+    "joins in",
+    "joined in",
+    "joining in"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "take part"
+   ],
+   "definition": "to take part in something with others",
+   "examples": [
+    {
+     "en": "Come and join in the game!",
+     "ru": "Присоединяйся к игре!"
+    },
+    {
+     "en": "Everyone joined in the song.",
+     "ru": "Все подхватили песню."
+    }
+   ],
+   "note": "Join in без объекта; join the team — присоединиться к команде (без in)."
+  },
+  {
+   "lemma": "keep on",
+   "meanings": [
+    {
+     "ru": "продолжать",
+     "hint": "делать что-то снова и снова"
+    }
+   ],
+   "forms": [
+    "keep on",
+    "keeps on",
+    "kept on",
+    "keeping on"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "carry on"
+   ],
+   "definition": "to continue doing something",
+   "examples": [
+    {
+     "en": "Keep on trying, you can do it.",
+     "ru": "Продолжай пытаться, у тебя получится."
+    },
+    {
+     "en": "He kept on talking about work.",
+     "ru": "Он продолжал говорить о работе."
+    }
+   ],
+   "note": "После keep on — глагол с -ing."
+  },
+  {
+   "lemma": "let down",
+   "meanings": [
+    {
+     "ru": "подводить",
+     "hint": "не оправдать ожидания"
+    }
+   ],
+   "forms": [
+    "let down",
+    "lets down",
+    "letting down"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "disappoint"
+   ],
+   "definition": "to disappoint someone who trusts you",
+   "examples": [
+    {
+     "en": "Please don't let down your team.",
+     "ru": "Пожалуйста, не подведи свою команду."
+    },
+    {
+     "en": "The team felt let down by the result.",
+     "ru": "Команда была разочарована результатом."
+    }
+   ],
+   "note": "Отделяемый: let me down. Форма let одинакова во всех временах."
+  },
+  {
+   "lemma": "log in",
+   "meanings": [
+    {
+     "ru": "входить в аккаунт",
+     "hint": "ввести логин и пароль"
+    }
+   ],
+   "forms": [
+    "log in",
+    "logs in",
+    "logged in",
+    "logging in"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "sign in"
+   ],
+   "definition": "to enter your name and password on a website",
+   "examples": [
+    {
+     "en": "I can't log in to my account.",
+     "ru": "Я не могу войти в свой аккаунт."
+    },
+    {
+     "en": "She logged in from her phone.",
+     "ru": "Она вошла с телефона."
+    }
+   ],
+   "note": "Существительное пишется login. Чаще пишут log in to."
+  },
+  {
+   "lemma": "log out",
+   "meanings": [
+    {
+     "ru": "выходить из аккаунта",
+     "hint": "завершить сеанс на сайте"
+    }
+   ],
+   "forms": [
+    "log out",
+    "logs out",
+    "logged out",
+    "logging out"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "sign out"
+   ],
+   "definition": "to leave your account on a website",
+   "examples": [
+    {
+     "en": "Don't forget to log out.",
+     "ru": "Не забудь выйти из аккаунта."
+    },
+    {
+     "en": "He logged out and closed the laptop.",
+     "ru": "Он вышел из аккаунта и закрыл ноутбук."
+    }
+   ],
+   "note": "Log out of an account — выйти из аккаунта."
+  },
+  {
+   "lemma": "move on",
+   "meanings": [
+    {
+     "ru": "двигаться дальше",
+     "hint": "оставить прошлое позади"
+    },
+    {
+     "ru": "переходить к",
+     "hint": "к следующей теме"
+    }
+   ],
+   "forms": [
+    "move on",
+    "moves on",
+    "moved on",
+    "moving on"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to stop thinking about the past",
+   "examples": [
+    {
+     "en": "It's time to move on.",
+     "ru": "Пора двигаться дальше."
+    },
+    {
+     "en": "Let's move on to the next topic.",
+     "ru": "Давайте перейдём к следующей теме."
+    }
+   ],
+   "note": "Move on to — перейти к чему-то."
+  },
+  {
+   "lemma": "move in",
+   "meanings": [
+    {
+     "ru": "въезжать",
+     "hint": "переехать в новое жильё"
+    }
+   ],
+   "forms": [
+    "move in",
+    "moves in",
+    "moved in",
+    "moving in"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to start living in a new home",
+   "examples": [
+    {
+     "en": "We moved in last week.",
+     "ru": "Мы въехали на прошлой неделе."
+    },
+    {
+     "en": "When do you move in?",
+     "ru": "Когда ты въезжаешь?"
+    }
+   ],
+   "note": "Move in with someone — съехаться с кем-то."
+  },
+  {
+   "lemma": "move out",
+   "meanings": [
+    {
+     "ru": "съезжать",
+     "hint": "уехать из квартиры совсем"
+    }
+   ],
+   "forms": [
+    "move out",
+    "moves out",
+    "moved out",
+    "moving out"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to leave your home for good",
+   "examples": [
+    {
+     "en": "She moved out at eighteen.",
+     "ru": "Она съехала от родителей в восемнадцать."
+    },
+    {
+     "en": "We're moving out next month.",
+     "ru": "Мы съезжаем в следующем месяце."
+    }
+   ],
+   "note": "Move out of the apartment — съехать с квартиры."
+  },
+  {
+   "lemma": "open up",
+   "meanings": [
+    {
+     "ru": "открываться",
+     "hint": "делиться личным с людьми"
+    },
+    {
+     "ru": "открывать",
+     "hint": "начать работу магазина"
+    }
+   ],
+   "forms": [
+    "open up",
+    "opens up",
+    "opened up",
+    "opening up"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to start to talk about your feelings",
+   "examples": [
+    {
+     "en": "He finds it hard to open up.",
+     "ru": "Ему трудно открываться людям."
+    },
+    {
+     "en": "They opened up a new store.",
+     "ru": "Они открыли новый магазин."
+    }
+   ],
+   "note": "Open up to someone — открыться кому-то."
+  },
+  {
+   "lemma": "pass on",
+   "meanings": [
+    {
+     "ru": "передавать",
+     "hint": "сообщить или отдать дальше"
+    },
+    {
+     "ru": "отказаться",
+     "hint": "пропустить предложение"
+    }
+   ],
+   "forms": [
+    "pass on",
+    "passes on",
+    "passed on",
+    "passing on"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to give something to another person",
+   "examples": [
+    {
+     "en": "Please pass on my thanks to Anna.",
+     "ru": "Пожалуйста, передай мою благодарность Анне."
+    },
+    {
+     "en": "I'll pass on dessert today.",
+     "ru": "Сегодня я откажусь от десерта."
+    }
+   ],
+   "note": "Отделяемый: pass it on."
+  },
+  {
+   "lemma": "pay off",
+   "meanings": [
+    {
+     "ru": "окупаться",
+     "hint": "усилия дали результат"
+    },
+    {
+     "ru": "выплачивать",
+     "hint": "закрыть долг полностью"
+    }
+   ],
+   "forms": [
+    "pay off",
+    "pays off",
+    "paid off",
+    "paying off"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to give a good result after hard work",
+   "examples": [
+    {
+     "en": "Your hard work will pay off.",
+     "ru": "Твоя упорная работа окупится."
+    },
+    {
+     "en": "He paid off his loan last year.",
+     "ru": "В прошлом году он выплатил кредит."
+    }
+   ],
+   "note": "Об усилиях: неотделяемый. О долге: pay it off."
+  },
+  {
+   "lemma": "plug in",
+   "meanings": [
+    {
+     "ru": "включать в розетку",
+     "hint": "подсоединить к электричеству"
+    }
+   ],
+   "forms": [
+    "plug in",
+    "plugs in",
+    "plugged in",
+    "plugging in"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to connect a device to electricity",
+   "examples": [
+    {
+     "en": "Plug in your phone, it's low.",
+     "ru": "Поставь телефон на зарядку, он садится."
+    },
+    {
+     "en": "She plugged in the lamp.",
+     "ru": "Она включила лампу в розетку."
+    }
+   ],
+   "note": "Отделяемый: plug it in. Противоположное: unplug."
+  },
+  {
+   "lemma": "put away",
+   "meanings": [
+    {
+     "ru": "убирать",
+     "hint": "положить вещь на место"
+    }
+   ],
+   "forms": [
+    "put away",
+    "puts away",
+    "putting away"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to put something in its proper place",
+   "examples": [
+    {
+     "en": "Please put away your toys.",
+     "ru": "Пожалуйста, убери свои игрушки."
+    },
+    {
+     "en": "He put away the dishes.",
+     "ru": "Он убрал посуду."
+    }
+   ],
+   "note": "Отделяемый: put it away. Форма put одинакова во всех временах."
+  },
+  {
+   "lemma": "put down",
+   "meanings": [
+    {
+     "ru": "класть",
+     "hint": "поставить что-то из рук"
+    }
+   ],
+   "forms": [
+    "put down",
+    "puts down",
+    "putting down"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to place something on a surface",
+   "examples": [
+    {
+     "en": "Put down the phone and eat.",
+     "ru": "Положи телефон и ешь."
+    },
+    {
+     "en": "She put down her bag by the door.",
+     "ru": "Она поставила сумку у двери."
+    }
+   ],
+   "note": "Отделяемый: put it down."
+  },
+  {
+   "lemma": "run away",
+   "meanings": [
+    {
+     "ru": "убегать",
+     "hint": "быстро уйти от опасности"
+    },
+    {
+     "ru": "сбегать",
+     "hint": "уйти из дома"
+    }
+   ],
+   "forms": [
+    "run away",
+    "runs away",
+    "ran away",
+    "running away"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "flee"
+   ],
+   "definition": "to leave a place quickly",
+   "examples": [
+    {
+     "en": "The dog ran away from the cat.",
+     "ru": "Собака убежала от кошки."
+    },
+    {
+     "en": "Don't run away from your problems.",
+     "ru": "Не убегай от своих проблем."
+    }
+   ],
+   "note": "Неотделяемый."
+  },
+  {
+   "lemma": "run into",
+   "meanings": [
+    {
+     "ru": "случайно встретить",
+     "hint": "нечаянно столкнуться с человеком"
+    }
+   ],
+   "forms": [
+    "run into",
+    "runs into",
+    "ran into",
+    "running into"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "bump into"
+   ],
+   "definition": "to meet someone by chance",
+   "examples": [
+    {
+     "en": "I ran into Tom at the store.",
+     "ru": "Я случайно встретил Тома в магазине."
+    },
+    {
+     "en": "You'll never guess who I ran into!",
+     "ru": "Ты не догадаешься, кого я встретил!"
+    }
+   ],
+   "note": "Неотделяемый: run into her."
+  },
+  {
+   "lemma": "put up with",
+   "meanings": [
+    {
+     "ru": "мириться с",
+     "hint": "терпеть что-то неприятное"
+    }
+   ],
+   "forms": [
+    "put up with",
+    "puts up with",
+    "putting up with"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "tolerate"
+   ],
+   "definition": "to accept something unpleasant without anger",
+   "examples": [
+    {
+     "en": "I can't put up with this noise.",
+     "ru": "Я не могу терпеть этот шум."
+    },
+    {
+     "en": "She puts up with a lot at work.",
+     "ru": "Она много чего терпит на работе."
+    }
+   ],
+   "note": "Неотделяемый. Форма put одинакова во всех временах."
+  },
+  {
+   "lemma": "take over",
+   "meanings": [
+    {
+     "ru": "брать на себя",
+     "hint": "принять дела от другого"
+    }
+   ],
+   "forms": [
+    "take over",
+    "takes over",
+    "took over",
+    "taken over",
+    "taking over"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to start doing a job from someone else",
+   "examples": [
+    {
+     "en": "Can you take over for an hour?",
+     "ru": "Ты можешь меня заменить на час?"
+    },
+    {
+     "en": "Anna took over the project in May.",
+     "ru": "Анна взяла проект на себя в мае."
+    }
+   ],
+   "note": "Take over from someone — принять дела от кого-то."
+  },
+  {
+   "lemma": "take up",
+   "meanings": [
+    {
+     "ru": "начать заниматься",
+     "hint": "увлечься новым хобби"
+    }
+   ],
+   "forms": [
+    "take up",
+    "takes up",
+    "took up",
+    "taken up",
+    "taking up"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "start"
+   ],
+   "definition": "to start a new hobby or activity",
+   "examples": [
+    {
+     "en": "I want to take up painting.",
+     "ru": "Я хочу начать заниматься живописью."
+    },
+    {
+     "en": "He took up running last year.",
+     "ru": "В прошлом году он начал бегать."
+    }
+   ],
+   "note": "Ещё значение: занимать место или время: It takes up a lot of space."
+  },
+  {
+   "lemma": "throw up",
+   "meanings": [
+    {
+     "ru": "стошнить",
+     "hint": "когда плохо и вырвало"
+    }
+   ],
+   "forms": [
+    "throw up",
+    "throws up",
+    "threw up",
+    "thrown up",
+    "throwing up"
+   ],
+   "register": "informal",
+   "synonyms": [
+    "vomit"
+   ],
+   "definition": "to bring food up from your stomach",
+   "examples": [
+    {
+     "en": "The baby threw up after lunch.",
+     "ru": "После обеда малыша вырвало."
+    },
+    {
+     "en": "I feel like I'm going to throw up.",
+     "ru": "Меня сейчас стошнит."
+    }
+   ],
+   "note": "Разговорный вариант; официально — vomit."
+  },
+  {
+   "lemma": "turn around",
+   "meanings": [
+    {
+     "ru": "оборачиваться",
+     "hint": "развернуться лицом назад"
+    }
+   ],
+   "forms": [
+    "turn around",
+    "turns around",
+    "turned around",
+    "turning around"
+   ],
+   "register": "neutral",
+   "synonyms": [],
+   "definition": "to face the other way",
+   "examples": [
+    {
+     "en": "Turn around and look at me.",
+     "ru": "Обернись и посмотри на меня."
+    },
+    {
+     "en": "She turned around and smiled.",
+     "ru": "Она обернулась и улыбнулась."
+    }
+   ],
+   "note": "В американском английском чаще around, в британском — round."
+  },
+  {
+   "lemma": "turn into",
+   "meanings": [
+    {
+     "ru": "превращаться в",
+     "hint": "стать чем-то другим"
+    }
+   ],
+   "forms": [
+    "turn into",
+    "turns into",
+    "turned into",
+    "turning into"
+   ],
+   "register": "neutral",
+   "synonyms": [
+    "become"
+   ],
+   "definition": "to change and become something else",
+   "examples": [
+    {
+     "en": "The rain turned into snow.",
+     "ru": "Дождь превратился в снег."
+    },
+    {
+     "en": "Water turns into ice in the cold.",
+     "ru": "На холоде вода превращается в лёд."
+    }
+   ],
+   "note": "Неотделяемый."
+  }
+ ]
+}

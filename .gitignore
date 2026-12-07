@@ -1,0 +1,14 @@
+# Xcode / build
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.xcresult
+
+# Raw downloads for the content pipeline
+data/raw/
+
+# macOS
+.DS_Store
+data/build/

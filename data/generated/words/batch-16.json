@@ -1,0 +1,2042 @@
+{
+ "batch": 16,
+ "items": [
+  {
+   "id": "w.floor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "пол",
+     "hint": "то, по чему ходят"
+    },
+    {
+     "ru": "этаж",
+     "hint": "в здании"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "on the floor",
+     "ru": "на полу"
+    },
+    {
+     "en": "first floor",
+     "ru": "первый этаж"
+    },
+    {
+     "en": "top floor",
+     "ru": "верхний этаж"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11589674,
+     "ru_id": 11589704
+    },
+    {
+     "en_id": 13606319,
+     "ru_id": 13606322
+    }
+   ]
+  },
+  {
+   "id": "w.stuff",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "вещи, всякое",
+     "hint": "когда не называют точно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "all this stuff",
+     "ru": "всё это"
+    },
+    {
+     "en": "good stuff",
+     "ru": "хорошая штука"
+    },
+    {
+     "en": "my stuff",
+     "ru": "мои вещи"
+    }
+   ],
+   "synonyms": [
+    "things"
+   ],
+   "examples": [
+    {
+     "en_id": 2891333,
+     "ru_id": 3787599
+    },
+    {
+     "en_id": 3006746,
+     "ru_id": 5250231
+    }
+   ],
+   "tags": [
+    "informal"
+   ]
+  },
+  {
+   "id": "w.wide",
+   "pos": [
+    "adjective",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "широкий",
+     "hint": "большое расстояние от края до края"
+    },
+    {
+     "ru": "широко",
+     "hint": "до конца, полностью"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a wide road",
+     "ru": "широкая дорога"
+    },
+    {
+     "en": "wide open",
+     "ru": "широко открытый"
+    },
+    {
+     "en": "a wide range",
+     "ru": "широкий выбор"
+    }
+   ],
+   "synonyms": [
+    "broad"
+   ],
+   "examples": [
+    {
+     "en_id": 319821,
+     "ru_id": 2722526
+    },
+    {
+     "en_id": 3045691,
+     "ru_id": 3045692
+    }
+   ]
+  },
+  {
+   "id": "w.anyone",
+   "pos": [
+    "pronoun"
+   ],
+   "meanings": [
+    {
+     "ru": "кто-нибудь",
+     "hint": "в вопросах и с not"
+    },
+    {
+     "ru": "любой, каждый",
+     "hint": "любой человек"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "anyone else",
+     "ru": "ещё кто-нибудь"
+    },
+    {
+     "en": "anyone can",
+     "ru": "любой может"
+    },
+    {
+     "en": "if anyone asks",
+     "ru": "если кто-нибудь спросит"
+    }
+   ],
+   "synonyms": [
+    "anybody"
+   ],
+   "examples": [
+    {
+     "en_id": 953305,
+     "ru_id": 2743659
+    },
+    {
+     "en_id": 276417,
+     "ru_id": 3659513
+    }
+   ]
+  },
+  {
+   "id": "w.method",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "метод, способ",
+     "hint": "организованный способ делать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a new method",
+     "ru": "новый метод"
+    },
+    {
+     "en": "teaching method",
+     "ru": "метод обучения"
+    },
+    {
+     "en": "method of payment",
+     "ru": "способ оплаты"
+    }
+   ],
+   "synonyms": [
+    "way"
+   ],
+   "examples": [
+    {
+     "en_id": 17343,
+     "ru_id": 5941098
+    },
+    {
+     "en_id": 55563,
+     "ru_id": 10345075
+    }
+   ]
+  },
+  {
+   "id": "w.analysis",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "анализ",
+     "hint": "подробное изучение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "data analysis",
+     "ru": "анализ данных"
+    },
+    {
+     "en": "careful analysis",
+     "ru": "тщательный анализ"
+    },
+    {
+     "en": "analysis of the results",
+     "ru": "анализ результатов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 11541555,
+     "ru_id": 8304119
+    },
+    {
+     "en_id": 12481087,
+     "ru_id": 13874005
+    }
+   ]
+  },
+  {
+   "id": "w.election",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "выборы",
+     "hint": "голосование за руководителя"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "win an election",
+     "ru": "выиграть выборы"
+    },
+    {
+     "en": "presidential election",
+     "ru": "президентские выборы"
+    },
+    {
+     "en": "school election",
+     "ru": "школьные выборы"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1316150,
+     "ru_id": 4492906
+    },
+    {
+     "en": "Who won the election?",
+     "ru": "Кто выиграл выборы?"
+    }
+   ]
+  },
+  {
+   "id": "w.military",
+   "pos": [
+    "adjective",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "военный",
+     "hint": "относящийся к армии"
+    },
+    {
+     "ru": "армия, военные",
+     "hint": "вооружённые силы страны"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "military service",
+     "ru": "военная служба"
+    },
+    {
+     "en": "military base",
+     "ru": "военная база"
+    },
+    {
+     "en": "military training",
+     "ru": "военная подготовка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 59631,
+     "ru_id": 3695790
+    },
+    {
+     "en_id": 1324081,
+     "ru_id": 4427712
+    }
+   ]
+  },
+  {
+   "id": "w.hotel",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "отель, гостиница",
+     "hint": "где останавливаются в поездке"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "book a hotel",
+     "ru": "забронировать отель"
+    },
+    {
+     "en": "hotel room",
+     "ru": "номер в отеле"
+    },
+    {
+     "en": "stay at a hotel",
+     "ru": "остановиться в отеле"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 436389,
+     "ru_id": 4978735
+    },
+    {
+     "en_id": 24583,
+     "ru_id": 3574538
+    }
+   ]
+  },
+  {
+   "id": "w.club",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "клуб",
+     "hint": "для людей с общими интересами"
+    },
+    {
+     "ru": "ночной клуб",
+     "hint": "где танцуют"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "join a club",
+     "ru": "вступить в клуб"
+    },
+    {
+     "en": "chess club",
+     "ru": "шахматный клуб"
+    },
+    {
+     "en": "night club",
+     "ru": "ночной клуб"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 281939,
+     "ru_id": 3572476
+    },
+    {
+     "en_id": 2306586,
+     "ru_id": 2932574
+    }
+   ]
+  },
+  {
+   "id": "w.below",
+   "pos": [
+    "preposition",
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "ниже, под",
+     "hint": "в более низком месте"
+    },
+    {
+     "ru": "ниже",
+     "hint": "по уровню или в тексте"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "below zero",
+     "ru": "ниже нуля"
+    },
+    {
+     "en": "see below",
+     "ru": "смотри ниже"
+    },
+    {
+     "en": "below average",
+     "ru": "ниже среднего"
+    }
+   ],
+   "synonyms": [
+    "under"
+   ],
+   "examples": [
+    {
+     "en_id": 9203912,
+     "ru_id": 6802431
+    },
+    {
+     "en_id": 680357,
+     "ru_id": 4416475
+    }
+   ]
+  },
+  {
+   "id": "w.movie",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "фильм, кино",
+     "hint": "то, что смотрят в кинотеатре"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "watch a movie",
+     "ru": "смотреть фильм"
+    },
+    {
+     "en": "go to the movies",
+     "ru": "ходить в кино"
+    },
+    {
+     "en": "movie theater",
+     "ru": "кинотеатр"
+    }
+   ],
+   "synonyms": [
+    "film"
+   ],
+   "examples": [
+    {
+     "en_id": 49519,
+     "ru_id": 2586880
+    },
+    {
+     "en_id": 60251,
+     "ru_id": 500577
+    }
+   ]
+  },
+  {
+   "id": "w.doctor",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "врач, доктор",
+     "hint": "лечит больных"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "see a doctor",
+     "ru": "сходить к врачу"
+    },
+    {
+     "en": "call a doctor",
+     "ru": "вызвать врача"
+    },
+    {
+     "en": "family doctor",
+     "ru": "семейный врач"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 28054,
+     "ru_id": 8174388
+    },
+    {
+     "en_id": 17433,
+     "ru_id": 4444540
+    }
+   ]
+  },
+  {
+   "id": "w.discussion",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "обсуждение, дискуссия",
+     "hint": "разговор на какую-то тему"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "take part in a discussion",
+     "ru": "участвовать в обсуждении"
+    },
+    {
+     "en": "group discussion",
+     "ru": "групповое обсуждение"
+    },
+    {
+     "en": "a long discussion",
+     "ru": "долгое обсуждение"
+    }
+   ],
+   "synonyms": [
+    "talk"
+   ],
+   "examples": [
+    {
+     "en_id": 6223246,
+     "ru_id": 6826860
+    },
+    {
+     "en_id": 248079,
+     "ru_id": 8057389
+    }
+   ]
+  },
+  {
+   "id": "w.sorry",
+   "pos": [
+    "adjective",
+    "interjection"
+   ],
+   "meanings": [
+    {
+     "ru": "извините, прости",
+     "hint": "когда виноват"
+    },
+    {
+     "ru": "жаль, сожалеющий",
+     "hint": "сочувствие или сожаление"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "I'm sorry",
+     "ru": "мне жаль, извини"
+    },
+    {
+     "en": "feel sorry for",
+     "ru": "жалеть кого-то"
+    },
+    {
+     "en": "sorry for being late",
+     "ru": "извините за опоздание"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 56389,
+     "ru_id": 5530625
+    },
+    {
+     "en_id": 54792,
+     "ru_id": 412090
+    }
+   ]
+  },
+  {
+   "id": "w.challenge",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "вызов, трудная задача",
+     "hint": "трудно, но интересно"
+    },
+    {
+     "ru": "оспаривать",
+     "hint": "ставить под сомнение"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "face a challenge",
+     "ru": "столкнуться с трудностью"
+    },
+    {
+     "en": "a big challenge",
+     "ru": "серьёзная задача"
+    },
+    {
+     "en": "accept the challenge",
+     "ru": "принять вызов"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2770816,
+     "ru_id": 6688724
+    },
+    {
+     "en_id": 5313573,
+     "ru_id": 5809913
+    }
+   ]
+  },
+  {
+   "id": "w.nation",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "страна, нация",
+     "hint": "народ с общей землёй"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the whole nation",
+     "ru": "вся страна"
+    },
+    {
+     "en": "United Nations",
+     "ru": "Организация Объединённых Наций"
+    },
+    {
+     "en": "a small nation",
+     "ru": "маленькая страна"
+    }
+   ],
+   "synonyms": [
+    "country"
+   ],
+   "examples": [
+    {
+     "en": "The whole nation watched the game.",
+     "ru": "Вся страна смотрела эту игру."
+    },
+    {
+     "en": "Many nations take part in the Olympics.",
+     "ru": "Много стран участвуют в Олимпийских играх."
+    }
+   ]
+  },
+  {
+   "id": "w.nearly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "почти",
+     "hint": "чуть меньше, чем полностью"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "nearly always",
+     "ru": "почти всегда"
+    },
+    {
+     "en": "nearly ready",
+     "ru": "почти готов"
+    },
+    {
+     "en": "nearly every day",
+     "ru": "почти каждый день"
+    }
+   ],
+   "synonyms": [
+    "almost"
+   ],
+   "examples": [
+    {
+     "en_id": 13493672,
+     "ru_id": 13491750
+    },
+    {
+     "en_id": 292772,
+     "ru_id": 13842427
+    }
+   ]
+  },
+  {
+   "id": "w.statement",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "заявление",
+     "hint": "официальные слова"
+    },
+    {
+     "ru": "утверждение",
+     "hint": "мысль, высказанная словами"
+    },
+    {
+     "ru": "выписка",
+     "hint": "из банка о счёте"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "make a statement",
+     "ru": "сделать заявление"
+    },
+    {
+     "en": "bank statement",
+     "ru": "выписка из банка"
+    },
+    {
+     "en": "a false statement",
+     "ru": "ложное утверждение"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4500029,
+     "ru_id": 4755047
+    },
+    {
+     "en": "That statement is not true.",
+     "ru": "Это утверждение неверно."
+    }
+   ]
+  },
+  {
+   "id": "w.link",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "связывать, соединять",
+     "hint": "соединять места или идеи"
+    },
+    {
+     "ru": "ссылка",
+     "hint": "в интернете"
+    },
+    {
+     "ru": "связь",
+     "hint": "между двумя вещами"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "click the link",
+     "ru": "нажать на ссылку"
+    },
+    {
+     "en": "send a link",
+     "ru": "отправить ссылку"
+    },
+    {
+     "en": "linked to",
+     "ru": "связанный с"
+    }
+   ],
+   "synonyms": [
+    "connect"
+   ],
+   "examples": [
+    {
+     "en": "The road links the two towns.",
+     "ru": "Дорога соединяет два города."
+    },
+    {
+     "en_id": 4500678,
+     "ru_id": 4751825
+    }
+   ]
+  },
+  {
+   "id": "w.despite",
+   "pos": [
+    "preposition"
+   ],
+   "meanings": [
+    {
+     "ru": "несмотря на",
+     "hint": "вопреки чему-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "despite the rain",
+     "ru": "несмотря на дождь"
+    },
+    {
+     "en": "despite everything",
+     "ru": "несмотря ни на что"
+    },
+    {
+     "en": "despite his age",
+     "ru": "несмотря на его возраст"
+    }
+   ],
+   "synonyms": [
+    "in spite of"
+   ],
+   "examples": [
+    {
+     "en_id": 418855,
+     "ru_id": 1937096
+    },
+    {
+     "en_id": 13583182,
+     "ru_id": 12397564
+    }
+   ]
+  },
+  {
+   "id": "w.introduce",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "представлять, познакомить",
+     "hint": "людей друг с другом"
+    },
+    {
+     "ru": "вводить, внедрять",
+     "hint": "что-то новое"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "introduce yourself",
+     "ru": "представиться"
+    },
+    {
+     "en": "introduce a friend",
+     "ru": "познакомить с другом"
+    },
+    {
+     "en": "introduce a new product",
+     "ru": "представить новый продукт"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3030912,
+     "ru_id": 3030916
+    },
+    {
+     "en_id": 308821,
+     "ru_id": 8150826
+    }
+   ]
+  },
+  {
+   "id": "w.advantage",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "преимущество",
+     "hint": "даёт больше шансов на успех"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "take advantage of",
+     "ru": "воспользоваться"
+    },
+    {
+     "en": "have an advantage",
+     "ru": "иметь преимущество"
+    },
+    {
+     "en": "a big advantage",
+     "ru": "большое преимущество"
+    }
+   ],
+   "synonyms": [
+    "benefit"
+   ],
+   "examples": [
+    {
+     "en_id": 23428,
+     "ru_id": 4781092
+    },
+    {
+     "en_id": 2264496,
+     "ru_id": 2264497
+    }
+   ]
+  },
+  {
+   "id": "w.ready",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "готовый",
+     "hint": "подготовленный к чему-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "get ready",
+     "ru": "готовиться"
+    },
+    {
+     "en": "ready to go",
+     "ru": "готов идти"
+    },
+    {
+     "en": "ready for",
+     "ru": "готовый к"
+    }
+   ],
+   "synonyms": [
+    "prepared"
+   ],
+   "examples": [
+    {
+     "en_id": 20674,
+     "ru_id": 425440
+    },
+    {
+     "en_id": 72848,
+     "ru_id": 738367
+    }
+   ]
+  },
+  {
+   "id": "w.marry",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "жениться, выйти замуж",
+     "hint": "стать мужем или женой"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "get married",
+     "ru": "пожениться"
+    },
+    {
+     "en": "marry him",
+     "ru": "выйти за него замуж"
+    },
+    {
+     "en": "marry young",
+     "ru": "рано вступить в брак"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 418623,
+     "ru_id": 660704
+    },
+    {
+     "en_id": 313417,
+     "ru_id": 7431280
+    }
+   ]
+  },
+  {
+   "id": "w.strike",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "бить, ударять",
+     "hint": "резко и сильно"
+    },
+    {
+     "ru": "забастовка",
+     "hint": "прекращение работы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go on strike",
+     "ru": "начать забастовку"
+    },
+    {
+     "en": "strike a match",
+     "ru": "зажечь спичку"
+    },
+    {
+     "en": "lightning struck",
+     "ru": "ударила молния"
+    }
+   ],
+   "synonyms": [
+    "hit"
+   ],
+   "examples": [
+    {
+     "en": "He struck the ball very hard.",
+     "ru": "Он очень сильно ударил по мячу."
+    },
+    {
+     "en_id": 13860313,
+     "ru_id": 5349381
+    }
+   ]
+  },
+  {
+   "id": "w.mile",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "миля",
+     "hint": "около 1,6 километра"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "one mile",
+     "ru": "одна миля"
+    },
+    {
+     "en": "miles away",
+     "ru": "за много миль"
+    },
+    {
+     "en": "miles per hour",
+     "ru": "миль в час"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 29068,
+     "ru_id": 519831
+    },
+    {
+     "en_id": 1098517,
+     "ru_id": 7985904
+    }
+   ]
+  },
+  {
+   "id": "w.seek",
+   "pos": [
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "искать, стремиться найти",
+     "hint": "в формальной речи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "seek help",
+     "ru": "обратиться за помощью"
+    },
+    {
+     "en": "seek advice",
+     "ru": "искать совета"
+    },
+    {
+     "en": "seek a job",
+     "ru": "искать работу"
+    }
+   ],
+   "synonyms": [
+    "look for"
+   ],
+   "examples": [
+    {
+     "en_id": 293219,
+     "ru_id": 2709744
+    },
+    {
+     "en_id": 1127502,
+     "ru_id": 5286072
+    }
+   ]
+  },
+  {
+   "id": "w.ability",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "способность, умение",
+     "hint": "уметь что-то делать"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the ability to",
+     "ru": "способность делать"
+    },
+    {
+     "en": "to the best of my ability",
+     "ru": "как можно лучше"
+    },
+    {
+     "en": "natural ability",
+     "ru": "природные способности"
+    }
+   ],
+   "synonyms": [
+    "skill"
+   ],
+   "examples": [
+    {
+     "en_id": 1987940,
+     "ru_id": 4784866
+    },
+    {
+     "en_id": 47603,
+     "ru_id": 3661387
+    }
+   ]
+  },
+  {
+   "id": "w.unit",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "единица",
+     "hint": "мера: секунда, метр"
+    },
+    {
+     "ru": "блок, раздел",
+     "hint": "часть курса или здания"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "unit of time",
+     "ru": "единица времени"
+    },
+    {
+     "en": "unit of length",
+     "ru": "единица длины"
+    },
+    {
+     "en": "military unit",
+     "ru": "воинская часть"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8856803,
+     "ru": "Единица времени — секунда."
+    },
+    {
+     "en_id": 10724803,
+     "ru_id": 7787225
+    }
+   ]
+  },
+  {
+   "id": "w.card",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "карточка, карта",
+     "hint": "из бумаги или пластика"
+    },
+    {
+     "ru": "игральная карта",
+     "hint": "для игры"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "credit card",
+     "ru": "кредитная карта"
+    },
+    {
+     "en": "business card",
+     "ru": "визитка"
+    },
+    {
+     "en": "play cards",
+     "ru": "играть в карты"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3732666,
+     "ru_id": 3972558
+    },
+    {
+     "en_id": 11184073,
+     "ru_id": 11894258
+    }
+   ]
+  },
+  {
+   "id": "w.hospital",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "больница",
+     "hint": "где лечат больных"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "go to the hospital",
+     "ru": "пойти в больницу"
+    },
+    {
+     "en": "in the hospital",
+     "ru": "в больнице"
+    },
+    {
+     "en": "hospital bed",
+     "ru": "больничная койка"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 1570751,
+     "ru_id": 4417639
+    },
+    {
+     "en_id": 1622656,
+     "ru_id": 1648474
+    }
+   ]
+  },
+  {
+   "id": "w.quickly",
+   "pos": [
+    "adverb"
+   ],
+   "meanings": [
+    {
+     "ru": "быстро",
+     "hint": "за короткое время"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "run quickly",
+     "ru": "быстро бегать"
+    },
+    {
+     "en": "very quickly",
+     "ru": "очень быстро"
+    },
+    {
+     "en": "answer quickly",
+     "ru": "быстро ответить"
+    }
+   ],
+   "synonyms": [
+    "fast"
+   ],
+   "examples": [
+    {
+     "en_id": 39518,
+     "ru_id": 1395674
+    },
+    {
+     "en_id": 22426,
+     "ru_id": 414909
+    }
+   ]
+  },
+  {
+   "id": "w.interview",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "собеседование, интервью",
+     "hint": "разговор о работе или для публикации"
+    },
+    {
+     "ru": "брать интервью",
+     "hint": "задавать вопросы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "job interview",
+     "ru": "собеседование"
+    },
+    {
+     "en": "give an interview",
+     "ru": "дать интервью"
+    },
+    {
+     "en": "interview a candidate",
+     "ru": "провести собеседование с кандидатом"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 4311295,
+     "ru_id": 4311375
+    },
+    {
+     "en_id": 266317,
+     "ru_id": 6381453
+    }
+   ]
+  },
+  {
+   "id": "w.agreement",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "согласие",
+     "hint": "одинаковое мнение"
+    },
+    {
+     "ru": "договор, соглашение",
+     "hint": "документ или договорённость"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "come to an agreement",
+     "ru": "прийти к соглашению"
+    },
+    {
+     "en": "in agreement",
+     "ru": "в согласии"
+    },
+    {
+     "en": "sign an agreement",
+     "ru": "подписать соглашение"
+    }
+   ],
+   "synonyms": [
+    "deal"
+   ],
+   "examples": [
+    {
+     "en_id": 2259539,
+     "ru_id": 5590962
+    },
+    {
+     "en_id": 2013983,
+     "ru_id": 2626935
+    }
+   ]
+  },
+  {
+   "id": "w.release",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "освобождать, отпускать",
+     "hint": "выпускать на свободу"
+    },
+    {
+     "ru": "выпускать, выпустить",
+     "hint": "фильм, игру, альбом"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "release a new album",
+     "ru": "выпустить новый альбом"
+    },
+    {
+     "en": "release the button",
+     "ru": "отпустить кнопку"
+    },
+    {
+     "en": "press release",
+     "ru": "пресс-релиз"
+    }
+   ],
+   "synonyms": [
+    "free",
+    "let go"
+   ],
+   "examples": [
+    {
+     "en_id": 2549343,
+     "ru_id": 5676211
+    },
+    {
+     "en": "The company will release a new game next month.",
+     "ru": "Компания выпустит новую игру в следующем месяце."
+    }
+   ]
+  },
+  {
+   "id": "w.tax",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "налог",
+     "hint": "деньги, которые платят государству"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pay taxes",
+     "ru": "платить налоги"
+    },
+    {
+     "en": "income tax",
+     "ru": "подоходный налог"
+    },
+    {
+     "en": "sales tax",
+     "ru": "налог с продаж"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3738461,
+     "ru_id": 12250914
+    },
+    {
+     "en_id": 5741145,
+     "ru_id": 7990495
+    }
+   ]
+  },
+  {
+   "id": "w.solution",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "решение",
+     "hint": "выход из проблемы"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "find a solution",
+     "ru": "найти решение"
+    },
+    {
+     "en": "the best solution",
+     "ru": "лучшее решение"
+    },
+    {
+     "en": "a simple solution",
+     "ru": "простое решение"
+    }
+   ],
+   "synonyms": [
+    "answer"
+   ],
+   "examples": [
+    {
+     "en_id": 5985233,
+     "ru_id": 10190869
+    },
+    {
+     "en_id": 6929800,
+     "ru_id": 6930217
+    }
+   ]
+  },
+  {
+   "id": "w.capital",
+   "pos": [
+    "noun",
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "столица",
+     "hint": "главный город страны"
+    },
+    {
+     "ru": "заглавная буква",
+     "hint": "большая буква"
+    },
+    {
+     "ru": "капитал",
+     "hint": "деньги для бизнеса"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "capital of France",
+     "ru": "столица Франции"
+    },
+    {
+     "en": "capital letter",
+     "ru": "заглавная буква"
+    },
+    {
+     "en": "capital city",
+     "ru": "столица"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 8197735,
+     "ru_id": 13453323
+    },
+    {
+     "en_id": 271262,
+     "ru_id": 13200632
+    }
+   ]
+  },
+  {
+   "id": "w.popular",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "популярный",
+     "hint": "нравится многим"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "popular song",
+     "ru": "популярная песня"
+    },
+    {
+     "en": "very popular",
+     "ru": "очень популярный"
+    },
+    {
+     "en": "popular with",
+     "ru": "популярный среди"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 241570,
+     "ru_id": 4757818
+    },
+    {
+     "en_id": 2485124,
+     "ru_id": 4976495
+    }
+   ]
+  },
+  {
+   "id": "w.specific",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "конкретный",
+     "hint": "точный, определённый"
+    },
+    {
+     "ru": "особый",
+     "hint": "свойственный чему-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "something specific",
+     "ru": "что-то конкретное"
+    },
+    {
+     "en": "be more specific",
+     "ru": "уточнить"
+    },
+    {
+     "en": "a specific reason",
+     "ru": "конкретная причина"
+    }
+   ],
+   "synonyms": [
+    "particular"
+   ],
+   "examples": [
+    {
+     "en_id": 5363432,
+     "ru_id": 5368451
+    },
+    {
+     "en_id": 4013243,
+     "ru_id": 4311200
+    }
+   ]
+  },
+  {
+   "id": "w.beautiful",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "красивый, прекрасный",
+     "hint": "очень приятный на вид"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "a beautiful day",
+     "ru": "прекрасный день"
+    },
+    {
+     "en": "a beautiful house",
+     "ru": "красивый дом"
+    },
+    {
+     "en": "a beautiful voice",
+     "ru": "красивый голос"
+    }
+   ],
+   "synonyms": [
+    "lovely",
+    "pretty"
+   ],
+   "examples": [
+    {
+     "en_id": 1570762,
+     "ru_id": 5988689
+    },
+    {
+     "en_id": 2045830,
+     "ru_id": 5154420
+    }
+   ]
+  },
+  {
+   "id": "w.fear",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "страх",
+     "hint": "чувство при опасности"
+    },
+    {
+     "ru": "бояться, опасаться",
+     "hint": "считать что-то опасным"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "fear of dogs",
+     "ru": "страх перед собаками"
+    },
+    {
+     "en": "overcome fear",
+     "ru": "преодолеть страх"
+    },
+    {
+     "en": "fear failure",
+     "ru": "бояться неудачи"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 7386354,
+     "ru_id": 8590924
+    },
+    {
+     "en_id": 6324261,
+     "ru_id": 7071689
+    }
+   ]
+  },
+  {
+   "id": "w.aim",
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "meanings": [
+    {
+     "ru": "цель",
+     "hint": "то, чего хочешь достичь"
+    },
+    {
+     "ru": "целиться, нацеливать",
+     "hint": "наводить на цель"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "the aim of",
+     "ru": "цель чего-то"
+    },
+    {
+     "en": "aim at",
+     "ru": "целиться в"
+    },
+    {
+     "en": "aim to",
+     "ru": "стремиться"
+    }
+   ],
+   "synonyms": [
+    "goal",
+    "purpose"
+   ],
+   "examples": [
+    {
+     "en_id": 2264466,
+     "ru_id": 5941712
+    },
+    {
+     "en_id": 2264460,
+     "ru_id": 2264461
+    }
+   ]
+  },
+  {
+   "id": "w.television",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "телевизор, телевидение",
+     "hint": "устройство и передачи"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "watch television",
+     "ru": "смотреть телевизор"
+    },
+    {
+     "en": "turn on the television",
+     "ru": "включить телевизор"
+    },
+    {
+     "en": "on television",
+     "ru": "по телевизору"
+    }
+   ],
+   "synonyms": [
+    "tv"
+   ],
+   "examples": [
+    {
+     "en_id": 39144,
+     "ru_id": 2533367
+    },
+    {
+     "en_id": 10579857,
+     "ru_id": 1643843
+    }
+   ]
+  },
+  {
+   "id": "w.serious",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "серьёзный",
+     "hint": "важный, опасный"
+    },
+    {
+     "ru": "серьёзный",
+     "hint": "о человеке, который не шутит"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "serious problem",
+     "ru": "серьёзная проблема"
+    },
+    {
+     "en": "be serious",
+     "ru": "говорить серьёзно"
+    },
+    {
+     "en": "serious illness",
+     "ru": "серьёзная болезнь"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 2358814,
+     "ru_id": 7089161
+    },
+    {
+     "en_id": 4015093,
+     "ru_id": 4903286
+    }
+   ]
+  },
+  {
+   "id": "w.target",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "цель, задача",
+     "hint": "число, которого хотят достичь"
+    },
+    {
+     "ru": "мишень",
+     "hint": "во что стреляют"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "meet the target",
+     "ru": "выполнить план"
+    },
+    {
+     "en": "sales target",
+     "ru": "план продаж"
+    },
+    {
+     "en": "hit the target",
+     "ru": "попасть в цель"
+    }
+   ],
+   "synonyms": [
+    "goal"
+   ],
+   "examples": [
+    {
+     "en": "Our target is to sell 100 cars this month.",
+     "ru": "Наша цель — продать 100 машин в этом месяце."
+    },
+    {
+     "en_id": 4282423,
+     "ru_id": 3496655
+    }
+   ]
+  },
+  {
+   "id": "w.degree",
+   "pos": [
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "градус",
+     "hint": "температура или угол"
+    },
+    {
+     "ru": "учёная степень, диплом",
+     "hint": "после университета"
+    },
+    {
+     "ru": "степень",
+     "hint": "насколько сильно"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "ten degrees",
+     "ru": "десять градусов"
+    },
+    {
+     "en": "college degree",
+     "ru": "высшее образование"
+    },
+    {
+     "en": "to some degree",
+     "ru": "до некоторой степени"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 3024108,
+     "ru_id": 4161227
+    },
+    {
+     "en_id": 7494156,
+     "ru_id": 9226796
+    }
+   ]
+  },
+  {
+   "id": "w.pull",
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "meanings": [
+    {
+     "ru": "тянуть, тащить",
+     "hint": "к себе"
+    },
+    {
+     "ru": "вытаскивать, вытащить",
+     "hint": "достать откуда-то"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "pull the door",
+     "ru": "потянуть дверь"
+    },
+    {
+     "en": "pull a rope",
+     "ru": "тянуть верёвку"
+    },
+    {
+     "en": "pull out",
+     "ru": "вытащить"
+    }
+   ],
+   "synonyms": [
+    "drag"
+   ],
+   "examples": [
+    {
+     "en_id": 10600084,
+     "ru_id": 6316426
+    },
+    {
+     "en_id": 4576399,
+     "ru_id": 5186720
+    }
+   ]
+  },
+  {
+   "id": "w.red",
+   "pos": [
+    "adjective"
+   ],
+   "meanings": [
+    {
+     "ru": "красный",
+     "hint": "цвет крови"
+    }
+   ],
+   "collocations": [
+    {
+     "en": "red light",
+     "ru": "красный свет"
+    },
+    {
+     "en": "a red car",
+     "ru": "красная машина"
+    },
+    {
+     "en": "turn red",
+     "ru": "покраснеть"
+    }
+   ],
+   "synonyms": [],
+   "examples": [
+    {
+     "en_id": 71787,
+     "ru_id": 894645
+    },
+    {
+     "en_id": 68035,
+     "ru_id": 4930802
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1937 @@
+{
+ "part": "a1-2",
+ "topics": [
+  {
+   "id": "g.a1.frequency",
+   "title": {
+    "en": "Adverbs of frequency",
+    "ru": "Наречия частоты: always, often, never"
+   },
+   "summary": "Слова, которые говорят, как часто что-то бывает: always, usually, often, sometimes, never.",
+   "explanation": [
+    "Эти слова отвечают на вопрос «как часто?». Always — всегда, usually — обычно, often — часто, sometimes — иногда, never — никогда.",
+    "Обычно такое слово стоит перед глаголом: I often walk to work. Но после глагола to be: She is always happy.",
+    "В английском слово never уже значит «не». Второго отрицания не нужно: I never eat meat, а не «I don't never eat».",
+    "Sometimes, usually и often можно ставить и в начало: Sometimes I walk home."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "always",
+      "всегда",
+      "I always get up early."
+     ],
+     [
+      "usually",
+      "обычно",
+      "We usually eat at home."
+     ],
+     [
+      "often",
+      "часто",
+      "He often calls me."
+     ],
+     [
+      "sometimes",
+      "иногда",
+      "I sometimes walk to work."
+     ],
+     [
+      "never",
+      "никогда",
+      "She never plays games."
+     ],
+     [
+      "to be + слово",
+      "после is / am / are",
+      "He is always late."
+     ]
+    ],
+    "caption": "Перед обычным глаголом, но после to be."
+   },
+   "examples": [
+    {
+     "en": "I always drink water.",
+     "ru": "Я всегда пью воду."
+    },
+    {
+     "en": "She is never late.",
+     "ru": "Она никогда не опаздывает."
+    },
+    {
+     "en": "We usually go home at six.",
+     "ru": "Обычно мы идём домой в шесть."
+    },
+    {
+     "en": "He often plays games.",
+     "ru": "Он часто играет в игры."
+    },
+    {
+     "en": "Sometimes I walk to work.",
+     "ru": "Иногда я хожу на работу пешком."
+    },
+    {
+     "en": "My sister is always happy.",
+     "ru": "Моя сестра всегда счастлива."
+    },
+    {
+     "en": "They never watch TV.",
+     "ru": "Они никогда не смотрят телевизор."
+    },
+    {
+     "en": "Do you often run?",
+     "ru": "Ты часто бегаешь?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I go always to work.",
+     "right": "I always go to work.",
+     "note": "Слово always ставим перед глаголом, а не после него."
+    },
+    {
+     "wrong": "She always is happy.",
+     "right": "She is always happy.",
+     "note": "С глаголом to be слово частоты стоит после него."
+    },
+    {
+     "wrong": "I don't never eat fish.",
+     "right": "I never eat fish.",
+     "note": "Never уже значит «не». Второе отрицание не нужно."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ drink water.",
+     "options": [
+      "always",
+      "always am",
+      "am always"
+     ],
+     "answer": 0,
+     "ru": "Я всегда пью воду.",
+     "explain": "Слово always стоит перед обычным глаголом eat."
+    },
+    {
+     "type": "choose",
+     "prompt": "She is ___ late.",
+     "options": [
+      "never",
+      "don't never",
+      "doesn't never"
+     ],
+     "answer": 0,
+     "ru": "Она никогда не опаздывает.",
+     "explain": "Never уже значит «не», второе отрицание не нужно."
+    },
+    {
+     "type": "choose",
+     "prompt": "He ___ plays games.",
+     "options": [
+      "often",
+      "is often",
+      "do often"
+     ],
+     "answer": 0,
+     "ru": "Он часто играет в игры.",
+     "explain": "Перед глаголом plays ставим often."
+    },
+    {
+     "type": "choose",
+     "prompt": "We are ___ at home on Sunday.",
+     "options": [
+      "usually",
+      "usually are",
+      "are usually"
+     ],
+     "answer": 0,
+     "ru": "По воскресеньям мы обычно дома.",
+     "explain": "Usually стоит после are, а в этой фразе are уже есть."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ run at night.",
+     "options": [
+      "sometimes",
+      "am sometimes",
+      "do sometimes"
+     ],
+     "answer": 0,
+     "ru": "Иногда я бегаю ночью.",
+     "explain": "Sometimes стоит перед обычным глаголом drink."
+    },
+    {
+     "type": "fix",
+     "wrong": "I go always to school.",
+     "accepted": [
+      "I always go to school."
+     ],
+     "ru": "Я всегда хожу в школу.",
+     "explain": "Always ставим перед глаголом."
+    },
+    {
+     "type": "fix",
+     "wrong": "He always is happy.",
+     "accepted": [
+      "He is always happy."
+     ],
+     "ru": "Он всегда счастлив.",
+     "explain": "После to be слово always идёт вторым."
+    },
+    {
+     "type": "fix",
+     "wrong": "She doesn't never run.",
+     "accepted": [
+      "She never runs."
+     ],
+     "ru": "Она никогда не бегает.",
+     "explain": "Never уже отрицание, и глагол без doesn't."
+    },
+    {
+     "type": "fix",
+     "wrong": "They are late never.",
+     "accepted": [
+      "They are never late."
+     ],
+     "ru": "Они никогда не опаздывают.",
+     "explain": "Never ставим после are, перед late."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.can",
+   "title": {
+    "en": "can / can't",
+    "ru": "can / can't"
+   },
+   "summary": "Can — «могу, умею»: говорим, что человек умеет или может что-то сделать.",
+   "explanation": [
+    "Can значит «могу» или «умею»: I can sing — я умею петь. Can't (или cannot) значит «не могу, не умею».",
+    "После can глагол стоит без to и без окончания: He can run, а не «He cans run» и не «He can to run».",
+    "Для вопроса ставим can перед подлежащим: Can you help me? Короткие ответы: Yes, I can. No, I can't.",
+    "Can ещё нужен для просьбы: Can I sit here? — Можно мне здесь сесть?"
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I can sing.",
+      "I can't sing.",
+      "Can I sing?"
+     ],
+     [
+      "He can run.",
+      "He can't run.",
+      "Can he run?"
+     ],
+     [
+      "She can drive.",
+      "She can't drive.",
+      "Can she drive?"
+     ],
+     [
+      "We can help.",
+      "We can't help.",
+      "Can we help?"
+     ],
+     [
+      "They can come.",
+      "They can't come.",
+      "Can they come?"
+     ]
+    ],
+    "caption": "Для всех лиц can одинаковый."
+   },
+   "examples": [
+    {
+     "en": "I can sing.",
+     "ru": "Я умею петь."
+    },
+    {
+     "en": "She can speak English.",
+     "ru": "Она говорит по-английски."
+    },
+    {
+     "en": "He can't drive.",
+     "ru": "Он не умеет водить машину."
+    },
+    {
+     "en": "Can you help me?",
+     "ru": "Ты можешь мне помочь?"
+    },
+    {
+     "en": "We can't come today.",
+     "ru": "Мы не можем прийти сегодня."
+    },
+    {
+     "en": "Can I sit here?",
+     "ru": "Можно мне здесь сесть?"
+    },
+    {
+     "en": "My dog can run fast.",
+     "ru": "Моя собака умеет быстро бегать."
+    },
+    {
+     "en": "Yes, I can.",
+     "ru": "Да, могу."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She cans sing.",
+     "right": "She can sing.",
+     "note": "У can нет окончания -s, даже с she, he, it."
+    },
+    {
+     "wrong": "I can to sing.",
+     "right": "I can sing.",
+     "note": "После can частицу to не ставим."
+    },
+    {
+     "wrong": "Do you can run?",
+     "right": "Can you run?",
+     "note": "Вопрос с can делаем без do: просто ставим can перед you."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "She ___ sing.",
+     "options": [
+      "can",
+      "cans",
+      "can to"
+     ],
+     "answer": 0,
+     "ru": "Она умеет петь.",
+     "explain": "Can не меняется и после него нет to."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you help me?",
+     "options": [
+      "Can",
+      "Do",
+      "Are"
+     ],
+     "answer": 0,
+     "ru": "Ты можешь мне помочь?",
+     "explain": "Вопрос начинаем с can."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ drive a car.",
+     "options": [
+      "can't",
+      "don't can",
+      "can't to"
+     ],
+     "answer": 0,
+     "ru": "Я не умею водить машину.",
+     "explain": "Отрицание — can't, без do и без to."
+    },
+    {
+     "type": "choose",
+     "prompt": "My son can ___ fast.",
+     "options": [
+      "run",
+      "runs",
+      "to run"
+     ],
+     "answer": 0,
+     "ru": "Мой сын умеет быстро бегать.",
+     "explain": "После can идёт простая форма глагола."
+    },
+    {
+     "type": "choose",
+     "prompt": "Can he run? No, he ___.",
+     "options": [
+      "can't",
+      "doesn't",
+      "isn't"
+     ],
+     "answer": 0,
+     "ru": "Он умеет бегать? Нет, не умеет.",
+     "explain": "В коротком ответе повторяем can: No, he can't."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ come on Monday.",
+     "options": [
+      "can't",
+      "can't to",
+      "don't can"
+     ],
+     "answer": 0,
+     "ru": "Мы не можем прийти в понедельник.",
+     "explain": "Can't — это целое слово, больше ничего не нужно."
+    },
+    {
+     "type": "fix",
+     "wrong": "He cans sing.",
+     "accepted": [
+      "He can sing."
+     ],
+     "ru": "Он умеет петь.",
+     "explain": "У can нет окончания -s."
+    },
+    {
+     "type": "fix",
+     "wrong": "I can to run.",
+     "accepted": [
+      "I can run."
+     ],
+     "ru": "Я умею бегать.",
+     "explain": "После can нет to."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you can sing?",
+     "accepted": [
+      "Can you sing?"
+     ],
+     "ru": "Ты умеешь петь?",
+     "explain": "С can не нужен do."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.imperatives",
+   "title": {
+    "en": "Imperatives",
+    "ru": "Повелительное наклонение"
+   },
+   "summary": "Как попросить или сказать, что делать: Open the door. Don't run. Let's go.",
+   "explanation": [
+    "Чтобы дать совет или команду, берём простую форму глагола без подлежащего: Open the door. Sit down. Listen.",
+    "Для «не делай» ставим don't перед глаголом: Don't run. Don't be late. Так говорят и одному человеку, и многим.",
+    "Чтобы сделать фразу вежливой, добавляем please: Please sit down. Close the window, please.",
+    "Let's + глагол значит «давай» или «давайте»: Let's go home. Let's eat. Отрицание: Let's not wait."
+   ],
+   "table": {
+    "columns": [
+     "Тип",
+     "Схема",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Сделай",
+      "глагол",
+      "Come here."
+     ],
+     [
+      "Не делай",
+      "Don't + глагол",
+      "Don't run."
+     ],
+     [
+      "Вежливо",
+      "Please + глагол",
+      "Please wait."
+     ],
+     [
+      "Давай",
+      "Let's + глагол",
+      "Let's go."
+     ],
+     [
+      "Давай не",
+      "Let's not + глагол",
+      "Let's not wait."
+     ],
+     [
+      "Будь",
+      "Be + слово",
+      "Be careful."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "Open the door.",
+     "ru": "Открой дверь."
+    },
+    {
+     "en": "Sit down, please.",
+     "ru": "Садись, пожалуйста."
+    },
+    {
+     "en": "Don't run.",
+     "ru": "Не бегай."
+    },
+    {
+     "en": "Be careful!",
+     "ru": "Будь осторожен!"
+    },
+    {
+     "en": "Please call me.",
+     "ru": "Пожалуйста, позвони мне."
+    },
+    {
+     "en": "Don't be late.",
+     "ru": "Не опаздывай."
+    },
+    {
+     "en": "Let's go home.",
+     "ru": "Давай пойдём домой."
+    },
+    {
+     "en": "Take a break.",
+     "ru": "Сделай перерыв."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "No run!",
+     "right": "Don't run!",
+     "note": "Для «не делай» нужно don't, а не no."
+    },
+    {
+     "wrong": "Don't to be late.",
+     "right": "Don't be late.",
+     "note": "После don't ставим глагол без to."
+    },
+    {
+     "wrong": "Let's to go.",
+     "right": "Let's go.",
+     "note": "После let's глагол идёт без to."
+    },
+    {
+     "wrong": "You open the door.",
+     "right": "Open the door.",
+     "note": "В команде слово you обычно не нужно."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ the door, please.",
+     "options": [
+      "Open",
+      "Opens",
+      "To open"
+     ],
+     "answer": 0,
+     "ru": "Открой дверь, пожалуйста.",
+     "explain": "В команде берём простую форму глагола."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ run in the house.",
+     "options": [
+      "Don't",
+      "No",
+      "Not"
+     ],
+     "answer": 0,
+     "ru": "Не бегай по дому.",
+     "explain": "Для «не делай» — don't + глагол."
+    },
+    {
+     "type": "choose",
+     "prompt": "Let's ___ to the park.",
+     "options": [
+      "go",
+      "to go",
+      "going"
+     ],
+     "answer": 0,
+     "ru": "Давай пойдём в парк.",
+     "explain": "После let's глагол без to."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ careful, it is hot!",
+     "options": [
+      "Be",
+      "Are",
+      "Is"
+     ],
+     "answer": 0,
+     "ru": "Будь осторожен, горячо!",
+     "explain": "В команде с to be берём be."
+    },
+    {
+     "type": "choose",
+     "prompt": "Please ___ here.",
+     "options": [
+      "wait",
+      "waits",
+      "waiting"
+     ],
+     "answer": 0,
+     "ru": "Пожалуйста, подожди здесь.",
+     "explain": "После please идёт простая форма глагола."
+    },
+    {
+     "type": "choose",
+     "prompt": "Don't ___ late.",
+     "options": [
+      "be",
+      "to be",
+      "are"
+     ],
+     "answer": 0,
+     "ru": "Не опаздывай.",
+     "explain": "После don't: be, без to и без are."
+    },
+    {
+     "type": "fix",
+     "wrong": "No talk, please.",
+     "accepted": [
+      "Don't talk, please.",
+      "Please don't talk."
+     ],
+     "ru": "Не разговаривай, пожалуйста.",
+     "explain": "Нужно don't, а не no."
+    },
+    {
+     "type": "fix",
+     "wrong": "Let's to eat.",
+     "accepted": [
+      "Let's eat."
+     ],
+     "ru": "Давай поедим.",
+     "explain": "После let's нет to."
+    },
+    {
+     "type": "fix",
+     "wrong": "Don't to open the window.",
+     "accepted": [
+      "Don't open the window."
+     ],
+     "ru": "Не открывай окно.",
+     "explain": "После don't нет to."
+    },
+    {
+     "type": "fix",
+     "wrong": "You sit down.",
+     "accepted": [
+      "Sit down."
+     ],
+     "ru": "Садись.",
+     "explain": "В команде you не нужен."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.prepositions-place",
+   "title": {
+    "en": "Prepositions of place",
+    "ru": "Предлоги места: in, on, under…"
+   },
+   "summary": "Предлоги in, on, under, next to и другие показывают, где находится предмет.",
+   "explanation": [
+    "In значит «в, внутри»: in the box, in the room. On значит «на поверхности»: on the table, on the wall. Under — «под»: under the bed.",
+    "Next to — «рядом с», between — «между», behind — «за, позади», in front of — «перед». Например: The store is next to the bank.",
+    "At говорим про место как точку: at home, at work, at school, at the bus stop. Слова «дома» и «на работе» по-английски — at home, at work.",
+    "Сначала назови предмет, потом предлог, потом место: The cat is under the table."
+   ],
+   "table": {
+    "columns": [
+     "Предлог",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "in",
+      "в, внутри",
+      "The keys are in the bag."
+     ],
+     [
+      "on",
+      "на",
+      "The book is on the table."
+     ],
+     [
+      "under",
+      "под",
+      "The cat is under the bed."
+     ],
+     [
+      "next to",
+      "рядом с",
+      "The store is next to the bank."
+     ],
+     [
+      "between",
+      "между",
+      "I sit between Tom and Ann."
+     ],
+     [
+      "behind",
+      "за, позади",
+      "The car is behind the house."
+     ],
+     [
+      "in front of",
+      "перед",
+      "He is in front of the door."
+     ],
+     [
+      "at",
+      "в, на (точка)",
+      "She is at work."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "The book is on the table.",
+     "ru": "Книга лежит на столе."
+    },
+    {
+     "en": "The keys are in my bag.",
+     "ru": "Ключи в моей сумке."
+    },
+    {
+     "en": "The cat is under the bed.",
+     "ru": "Кошка под кроватью."
+    },
+    {
+     "en": "The bank is next to the store.",
+     "ru": "Банк рядом с магазином."
+    },
+    {
+     "en": "I'm at home.",
+     "ru": "Я дома."
+    },
+    {
+     "en": "My car is behind the house.",
+     "ru": "Моя машина за домом."
+    },
+    {
+     "en": "He is in front of the door.",
+     "ru": "Он стоит перед дверью."
+    },
+    {
+     "en": "The park is between the school and the store.",
+     "ru": "Парк между школой и магазином."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I am in home.",
+     "right": "I am at home.",
+     "note": "«Дома» по-английски — at home, без in."
+    },
+    {
+     "wrong": "The book is in the table.",
+     "right": "The book is on the table.",
+     "note": "Предмет лежит на поверхности — это on, а не in."
+    },
+    {
+     "wrong": "She is on work.",
+     "right": "She is at work.",
+     "note": "«На работе» — at work."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "The keys are ___ my bag.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "ru": "Ключи в моей сумке.",
+     "explain": "Внутри сумки — in."
+    },
+    {
+     "type": "choose",
+     "prompt": "The phone is ___ the table.",
+     "options": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": 0,
+     "ru": "Телефон лежит на столе.",
+     "explain": "На поверхности стола — on."
+    },
+    {
+     "type": "choose",
+     "prompt": "The dog is ___ the bed.",
+     "options": [
+      "under",
+      "on",
+      "between"
+     ],
+     "answer": 0,
+     "ru": "Собака под кроватью.",
+     "explain": "Under значит «под»."
+    },
+    {
+     "type": "choose",
+     "prompt": "I'm ___ home today.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "ru": "Сегодня я дома.",
+     "explain": "«Дома» — at home."
+    },
+    {
+     "type": "choose",
+     "prompt": "The bank is ___ the store.",
+     "options": [
+      "next to",
+      "under",
+      "at"
+     ],
+     "answer": 0,
+     "ru": "Банк рядом с магазином.",
+     "explain": "Next to значит «рядом с»."
+    },
+    {
+     "type": "choose",
+     "prompt": "Anna is ___ Tom and Ben.",
+     "options": [
+      "between",
+      "behind",
+      "under"
+     ],
+     "answer": 0,
+     "ru": "Анна между Томом и Беном.",
+     "explain": "Between — «между» двумя людьми."
+    },
+    {
+     "type": "fix",
+     "wrong": "I am in home.",
+     "accepted": [
+      "I am at home.",
+      "I'm at home."
+     ],
+     "ru": "Я дома.",
+     "explain": "Нужно at home."
+    },
+    {
+     "type": "fix",
+     "wrong": "The book is in the table.",
+     "accepted": [
+      "The book is on the table."
+     ],
+     "ru": "Книга на столе.",
+     "explain": "На поверхности — on."
+    },
+    {
+     "type": "fix",
+     "wrong": "She is on work.",
+     "accepted": [
+      "She is at work.",
+      "She's at work."
+     ],
+     "ru": "Она на работе.",
+     "explain": "«На работе» — at work."
+    },
+    {
+     "type": "fix",
+     "wrong": "The cat is on the bed under.",
+     "accepted": [
+      "The cat is under the bed."
+     ],
+     "ru": "Кошка под кроватью.",
+     "explain": "Предлог идёт перед словом: under the bed."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.prepositions-time",
+   "title": {
+    "en": "Prepositions of time: in / on / at",
+    "ru": "Предлоги времени: in, on, at"
+   },
+   "summary": "Три предлога для времени: at — часы, on — дни, in — месяцы, годы и части дня.",
+   "explanation": [
+    "At ставим перед точным временем: at six o'clock, at noon, at night.",
+    "On ставим перед днями и датами: on Monday, on my birthday, on May 5. В американском английском — on the weekend.",
+    "In ставим перед месяцами, годами, временами года и частями дня: in June, in 2025, in winter, in the morning.",
+    "Перед today, tomorrow, yesterday, next week, every day предлог не нужен: I work tomorrow. Но «ночью» — at night."
+   ],
+   "table": {
+    "columns": [
+     "Предлог",
+     "Когда",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "at",
+      "часы",
+      "at 7:30, at noon"
+     ],
+     [
+      "at",
+      "ночь, полдень",
+      "at night, at noon"
+     ],
+     [
+      "on",
+      "дни",
+      "on Monday, on Friday"
+     ],
+     [
+      "on",
+      "даты, праздники",
+      "on May 5, on my birthday"
+     ],
+     [
+      "in",
+      "части дня",
+      "in the morning, in the evening"
+     ],
+     [
+      "in",
+      "месяцы, годы",
+      "in June, in 2025"
+     ],
+     [
+      "in",
+      "времена года",
+      "in winter, in summer"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I get up at seven.",
+     "ru": "Я встаю в семь."
+    },
+    {
+     "en": "We have class on Monday.",
+     "ru": "У нас занятие в понедельник."
+    },
+    {
+     "en": "Our party is in May.",
+     "ru": "Наша вечеринка в мае."
+    },
+    {
+     "en": "I drink water in the morning.",
+     "ru": "Я пью кофе утром."
+    },
+    {
+     "en": "It is hot in summer.",
+     "ru": "Летом жарко."
+    },
+    {
+     "en": "I sleep at night.",
+     "ru": "Я сплю ночью."
+    },
+    {
+     "en": "We go out on Saturday.",
+     "ru": "Мы гуляем в субботу."
+    },
+    {
+     "en": "I see my friends on the weekend.",
+     "ru": "Я вижу друзей на выходных."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I work in Monday.",
+     "right": "I work on Monday.",
+     "note": "Перед днями недели — on."
+    },
+    {
+     "wrong": "I get up in 7.",
+     "right": "I get up at 7.",
+     "note": "Перед точным временем — at."
+    },
+    {
+     "wrong": "We go home at the evening.",
+     "right": "We go home in the evening.",
+     "note": "Перед частями дня — in. Исключение: at night."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I get up ___ six.",
+     "options": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": 0,
+     "ru": "Я встаю в шесть.",
+     "explain": "Перед точным временем — at."
+    },
+    {
+     "type": "choose",
+     "prompt": "We have a test ___ Friday.",
+     "options": [
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 0,
+     "ru": "У нас тест в пятницу.",
+     "explain": "Перед днями недели — on."
+    },
+    {
+     "type": "choose",
+     "prompt": "The party is ___ June.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": 0,
+     "ru": "Вечеринка в июне.",
+     "explain": "Перед месяцами — in."
+    },
+    {
+     "type": "choose",
+     "prompt": "I read ___ the evening.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 0,
+     "ru": "Вечером я читаю.",
+     "explain": "Части дня — in the evening."
+    },
+    {
+     "type": "choose",
+     "prompt": "It's dark ___ night.",
+     "options": [
+      "at",
+      "in",
+      "on"
+     ],
+     "answer": 0,
+     "ru": "Ночью темно.",
+     "explain": "«Ночью» — at night, это особый случай."
+    },
+    {
+     "type": "choose",
+     "prompt": "We go to the park ___ summer.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 0,
+     "ru": "Летом мы ходим в парк.",
+     "explain": "Времена года — in."
+    },
+    {
+     "type": "fix",
+     "wrong": "I work in Monday.",
+     "accepted": [
+      "I work on Monday."
+     ],
+     "ru": "Я работаю в понедельник.",
+     "explain": "Дни недели — on."
+    },
+    {
+     "type": "fix",
+     "wrong": "The class starts in nine.",
+     "accepted": [
+      "The class starts at nine."
+     ],
+     "ru": "Урок начинается в девять часов.",
+     "explain": "Точное время — at."
+    },
+    {
+     "type": "fix",
+     "wrong": "I work at the afternoon.",
+     "accepted": [
+      "I work in the afternoon."
+     ],
+     "ru": "Днём я работаю.",
+     "explain": "Части дня — in."
+    },
+    {
+     "type": "fix",
+     "wrong": "She was born on 2001.",
+     "accepted": [
+      "She was born in 2001."
+     ],
+     "ru": "Она родилась в 2001 году.",
+     "explain": "Годы — in."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.question-words",
+   "title": {
+    "en": "Question words",
+    "ru": "Вопросительные слова"
+   },
+   "summary": "What, where, who, when, why, how — слова, с которых начинаются вопросы.",
+   "explanation": [
+    "What — что, какой. Where — где, куда. Who — кто. When — когда. Why — почему. How — как. Эти слова стоят в начале вопроса.",
+    "После вопросительного слова идёт обычный порядок вопроса: Where do you live? What is your name? Why are you sad?",
+    "С глаголом to be: Where is the bank? С другими глаголами нужен do или does: What do you want? Where does he work?",
+    "Who часто вопрос про человека: Who is she? Who lives here? Здесь после who does не нужен."
+   ],
+   "table": {
+    "columns": [
+     "Слово",
+     "Значение",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "what",
+      "что, какой",
+      "What is this?"
+     ],
+     [
+      "where",
+      "где, куда",
+      "Where do you live?"
+     ],
+     [
+      "who",
+      "кто",
+      "Who is he?"
+     ],
+     [
+      "when",
+      "когда",
+      "When do you work?"
+     ],
+     [
+      "why",
+      "почему",
+      "Why are you sad?"
+     ],
+     [
+      "how",
+      "как",
+      "How are you?"
+     ],
+     [
+      "how old",
+      "сколько лет",
+      "How old is she?"
+     ],
+     [
+      "how much / how many",
+      "сколько",
+      "How much is it?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "What is your name?",
+     "ru": "Как тебя зовут?"
+    },
+    {
+     "en": "Where do you live?",
+     "ru": "Где ты живёшь?"
+    },
+    {
+     "en": "Who is that man?",
+     "ru": "Кто этот мужчина?"
+    },
+    {
+     "en": "When does the store open?",
+     "ru": "Когда открывается магазин?"
+    },
+    {
+     "en": "Why are you tired?",
+     "ru": "Почему ты устал?"
+    },
+    {
+     "en": "How are you today?",
+     "ru": "Как дела сегодня?"
+    },
+    {
+     "en": "How old is your brother?",
+     "ru": "Сколько лет твоему брату?"
+    },
+    {
+     "en": "What do you want?",
+     "ru": "Что ты хочешь?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Where you live?",
+     "right": "Where do you live?",
+     "note": "После вопросительного слова нужен do или does."
+    },
+    {
+     "wrong": "What he wants?",
+     "right": "What does he want?",
+     "note": "С he, she, it — does, а у глагола нет -s."
+    },
+    {
+     "wrong": "How old you are?",
+     "right": "How old are you?",
+     "note": "Глагол to be ставим перед подлежащим."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "___ do you live?",
+     "options": [
+      "Where",
+      "Who",
+      "Why"
+     ],
+     "answer": 0,
+     "ru": "Где ты живёшь?",
+     "explain": "Спрашиваем про место — where."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ is that girl?",
+     "options": [
+      "Who",
+      "When",
+      "Where"
+     ],
+     "answer": 0,
+     "ru": "Кто эта девочка?",
+     "explain": "Спрашиваем про человека — who."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ does the class start?",
+     "options": [
+      "When",
+      "What",
+      "Who"
+     ],
+     "answer": 0,
+     "ru": "Когда начинается занятие?",
+     "explain": "Спрашиваем про время — when."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ are you sad?",
+     "options": [
+      "Why",
+      "How",
+      "Who"
+     ],
+     "answer": 0,
+     "ru": "Почему ты грустишь?",
+     "explain": "Причина — why."
+    },
+    {
+     "type": "choose",
+     "prompt": "How old ___ your sister?",
+     "options": [
+      "is",
+      "does",
+      "do"
+     ],
+     "answer": 0,
+     "ru": "Сколько лет твоей сестре?",
+     "explain": "Здесь глагол to be: is."
+    },
+    {
+     "type": "choose",
+     "prompt": "What ___ she want?",
+     "options": [
+      "does",
+      "do",
+      "is"
+     ],
+     "answer": 0,
+     "ru": "Что она хочет?",
+     "explain": "С she нужен does."
+    },
+    {
+     "type": "fix",
+     "wrong": "Where you work?",
+     "accepted": [
+      "Where do you work?"
+     ],
+     "ru": "Где ты работаешь?",
+     "explain": "Нужен do."
+    },
+    {
+     "type": "fix",
+     "wrong": "What he wants?",
+     "accepted": [
+      "What does he want?"
+     ],
+     "ru": "Что он хочет?",
+     "explain": "Нужен does, и глагол без -s."
+    },
+    {
+     "type": "fix",
+     "wrong": "How old you are?",
+     "accepted": [
+      "How old are you?"
+     ],
+     "ru": "Сколько тебе лет?",
+     "explain": "Глагол are идёт перед you."
+    },
+    {
+     "type": "fix",
+     "wrong": "Why you are late?",
+     "accepted": [
+      "Why are you late?"
+     ],
+     "ru": "Почему ты опоздал?",
+     "explain": "Порядок: why, are, you."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.present-continuous",
+   "title": {
+    "en": "Present Continuous",
+    "ru": "Present Continuous"
+   },
+   "summary": "Время для того, что происходит прямо сейчас: I am reading. She is cooking.",
+   "explanation": [
+    "Present Continuous говорит о том, что делается сейчас, в этот момент: I'm eating — я ем (сейчас). Ещё мы говорим так про планы на ближайшее время.",
+    "Строим так: am / is / are + глагол с -ing. I am working. She is cooking. They are playing.",
+    "Отрицание: добавляем not: He isn't sleeping. Вопрос: ставим am / is / are вперёд: Are you eating?",
+    "Правила для -ing: write — writing (e пропадает), run — running (согласная удваивается), play — playing."
+   ],
+   "table": {
+    "columns": [
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "I am (I'm) working",
+      "I'm not working",
+      "Am I working?"
+     ],
+     [
+      "he / she / it is working",
+      "he isn't working",
+      "Is he working?"
+     ],
+     [
+      "you / we / they are working",
+      "you aren't working",
+      "Are you working?"
+     ]
+    ],
+    "caption": "am / is / are + глагол + -ing"
+   },
+   "examples": [
+    {
+     "en": "I'm reading a book.",
+     "ru": "Я читаю книгу."
+    },
+    {
+     "en": "She is writing a book.",
+     "ru": "Она пишет книгу."
+    },
+    {
+     "en": "They are playing games.",
+     "ru": "Они играют в игры."
+    },
+    {
+     "en": "He isn't sleeping.",
+     "ru": "Он не спит."
+    },
+    {
+     "en": "Are you working now?",
+     "ru": "Ты сейчас работаешь?"
+    },
+    {
+     "en": "The bus is coming.",
+     "ru": "Автобус едет."
+    },
+    {
+     "en": "We are waiting for the bus.",
+     "ru": "Мы ждём автобус."
+    },
+    {
+     "en": "What are you doing?",
+     "ru": "Что ты делаешь?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I reading a book.",
+     "right": "I am reading a book.",
+     "note": "Нужен глагол am / is / are перед словом с -ing."
+    },
+    {
+     "wrong": "She is write now.",
+     "right": "She is writing now.",
+     "note": "После is нужна форма с -ing."
+    },
+    {
+     "wrong": "They playing now.",
+     "right": "They are playing now.",
+     "note": "Не забывай are после they."
+    },
+    {
+     "wrong": "He is runing.",
+     "right": "He is running.",
+     "note": "После короткого слова с одной гласной согласная удваивается: run — running."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ reading a book now.",
+     "options": [
+      "am",
+      "is",
+      "are"
+     ],
+     "answer": 0,
+     "ru": "Сейчас я читаю книгу.",
+     "explain": "С I — am."
+    },
+    {
+     "type": "choose",
+     "prompt": "She is ___ a book.",
+     "options": [
+      "writing",
+      "write",
+      "writes"
+     ],
+     "answer": 0,
+     "ru": "Она пишет книгу.",
+     "explain": "После is — слово с -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "They ___ playing now.",
+     "options": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "ru": "Они сейчас играют.",
+     "explain": "С they — are."
+    },
+    {
+     "type": "choose",
+     "prompt": "He ___ sleeping.",
+     "options": [
+      "isn't",
+      "doesn't",
+      "don't"
+     ],
+     "answer": 0,
+     "ru": "Он не спит.",
+     "explain": "Отрицание: is + not, и дальше -ing."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ you watching TV?",
+     "options": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "answer": 0,
+     "ru": "Ты смотришь телевизор?",
+     "explain": "Вопрос: are ставим перед you."
+    },
+    {
+     "type": "choose",
+     "prompt": "We are ___ for the bus.",
+     "options": [
+      "waiting",
+      "wait",
+      "waits"
+     ],
+     "answer": 0,
+     "ru": "Мы ждём автобус.",
+     "explain": "Are + слово с -ing."
+    },
+    {
+     "type": "fix",
+     "wrong": "I reading now.",
+     "accepted": [
+      "I am reading now.",
+      "I'm reading now."
+     ],
+     "ru": "Я сейчас читаю.",
+     "explain": "Нужен am."
+    },
+    {
+     "type": "fix",
+     "wrong": "She is write a book.",
+     "accepted": [
+      "She is writing a book.",
+      "She's writing a book."
+     ],
+     "ru": "Она пишет книгу.",
+     "explain": "Нужна форма writing."
+    },
+    {
+     "type": "fix",
+     "wrong": "He is runing fast.",
+     "accepted": [
+      "He is running fast.",
+      "He's running fast."
+     ],
+     "ru": "Он быстро бежит.",
+     "explain": "Run — running, n удваивается."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you eating now?",
+     "accepted": [
+      "Are you eating now?"
+     ],
+     "ru": "Ты сейчас ешь?",
+     "explain": "В этом времени вопрос с are, а не с do."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.simple-vs-continuous",
+   "title": {
+    "en": "Present Simple vs Present Continuous",
+    "ru": "Present Simple или Present Continuous"
+   },
+   "summary": "Simple — для привычек и фактов, Continuous — для того, что происходит сейчас.",
+   "explanation": [
+    "Present Simple — это то, что бывает всегда или часто: привычки, факты, расписание. I work every day. She lives in Boston.",
+    "Present Continuous — это то, что происходит сейчас: I'm working now. Она готовит ужин (прямо сейчас).",
+    "Подсказки: every day, always, usually, often, never — это Simple. Now, at the moment, today, right now — это Continuous.",
+    "Некоторые глаголы почти не ставим в Continuous: like, love, want, know, need. Говорим: I want tea, а не «I am wanting tea»."
+   ],
+   "table": {
+    "columns": [
+     "Что",
+     "Present Simple",
+     "Present Continuous"
+    ],
+    "rows": [
+     [
+      "Когда",
+      "всегда, часто, факты",
+      "сейчас, в этот момент"
+     ],
+     [
+      "Форма",
+      "work / works",
+      "am / is / are working"
+     ],
+     [
+      "Слова",
+      "every day, usually, often",
+      "now, today, right now"
+     ],
+     [
+      "Пример",
+      "I drink tea every day.",
+      "I'm drinking water now."
+     ],
+     [
+      "Пример",
+      "She works in a bank.",
+      "She is working now."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "en": "I drink water every day.",
+     "ru": "Я пью воду каждый день."
+    },
+    {
+     "en": "I'm drinking water now.",
+     "ru": "Сейчас я пью воду."
+    },
+    {
+     "en": "She works in a store.",
+     "ru": "Она работает в магазине."
+    },
+    {
+     "en": "She is working at home today.",
+     "ru": "Сегодня она работает дома."
+    },
+    {
+     "en": "They usually walk to school.",
+     "ru": "Обычно они ходят в школу пешком."
+    },
+    {
+     "en": "Look! The bus is coming.",
+     "ru": "Смотри! Автобус едет."
+    },
+    {
+     "en": "I like music.",
+     "ru": "Я люблю музыку."
+    },
+    {
+     "en": "Where are you going?",
+     "ru": "Куда ты идёшь?"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I am working every day.",
+     "right": "I work every day.",
+     "note": "Every day — это привычка, нужен Present Simple."
+    },
+    {
+     "wrong": "She watches TV now.",
+     "right": "She is watching TV now.",
+     "note": "Now — это сейчас, нужен Present Continuous."
+    },
+    {
+     "wrong": "I am wanting water.",
+     "right": "I want water.",
+     "note": "Want, like, need, know обычно не ставим в Continuous."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I ___ to work every day.",
+     "options": [
+      "walk",
+      "am walking",
+      "walking"
+     ],
+     "answer": 0,
+     "ru": "Я хожу на работу каждый день.",
+     "explain": "Every day — привычка, Present Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "Look! The dog ___.",
+     "options": [
+      "is running",
+      "runs",
+      "run"
+     ],
+     "answer": 0,
+     "ru": "Смотри! Собака бежит.",
+     "explain": "Look! — это сейчас, Present Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "She ___ in a bank.",
+     "options": [
+      "works",
+      "is working",
+      "work"
+     ],
+     "answer": 0,
+     "ru": "Она работает в банке.",
+     "explain": "Это факт о её работе, Present Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "We ___ TV right now.",
+     "options": [
+      "are watching",
+      "watch",
+      "watches"
+     ],
+     "answer": 0,
+     "ru": "Мы сейчас смотрим телевизор.",
+     "explain": "Right now — значит «сейчас», нужен Present Continuous."
+    },
+    {
+     "type": "choose",
+     "prompt": "I ___ music.",
+     "options": [
+      "like",
+      "am liking",
+      "likes"
+     ],
+     "answer": 0,
+     "ru": "Я люблю музыку.",
+     "explain": "Like обычно в Simple."
+    },
+    {
+     "type": "choose",
+     "prompt": "He usually ___ at six.",
+     "options": [
+      "gets up",
+      "is getting up",
+      "get up"
+     ],
+     "answer": 0,
+     "ru": "Обычно он встаёт в шесть.",
+     "explain": "Usually — привычка, Simple, и с he нужно -s."
+    },
+    {
+     "type": "fix",
+     "wrong": "I am working every day.",
+     "accepted": [
+      "I work every day."
+     ],
+     "ru": "Я работаю каждый день.",
+     "explain": "Every day — «каждый день», нужен Present Simple."
+    },
+    {
+     "type": "fix",
+     "wrong": "She watches TV now.",
+     "accepted": [
+      "She is watching TV now.",
+      "She's watching TV now."
+     ],
+     "ru": "Сейчас она смотрит телевизор.",
+     "explain": "Now — значит «сейчас», нужен Present Continuous."
+    },
+    {
+     "type": "fix",
+     "wrong": "I am wanting water.",
+     "accepted": [
+      "I want water."
+     ],
+     "ru": "Я хочу воды.",
+     "explain": "Want не ставим в Continuous."
+    },
+    {
+     "type": "fix",
+     "wrong": "They are playing games every Sunday.",
+     "accepted": [
+      "They play games every Sunday."
+     ],
+     "ru": "Каждое воскресенье они играют в игры.",
+     "explain": "Every Sunday — привычка, нужен Simple."
+    }
+   ]
+  },
+  {
+   "id": "g.a1.some-any",
+   "title": {
+    "en": "Countable and uncountable; some / any",
+    "ru": "Исчисляемые и неисчисляемые; some и any"
+   },
+   "summary": "Что можно посчитать (apple, book), а что нет (water, milk), и как сказать «немного» — some и any.",
+   "explanation": [
+    "Исчисляемые слова можно посчитать: one apple, two apples. Неисчисляемые — нельзя: water, milk, rice, bread, money. У них нет a / an и нет -s.",
+    "Some значит «немного, несколько». Ставим его в утверждении: I have some books. I want some water.",
+    "Any ставим в вопросе и отрицании: Do you have any food? I don't have any money. В русском тут часто нет отдельного слова.",
+    "Когда предлагаем или просим, говорим some: Would you like some water? Can I have some water?"
+   ],
+   "table": {
+    "columns": [
+     "Тип",
+     "Слова",
+     "Пример"
+    ],
+    "rows": [
+     [
+      "Исчисляемые",
+      "a book, two books",
+      "I have a book."
+     ],
+     [
+      "Неисчисляемые",
+      "water, milk, rice, money",
+      "I need some water."
+     ],
+     [
+      "+ (утверждение)",
+      "some",
+      "We have some milk."
+     ],
+     [
+      "– (отрицание)",
+      "not … any",
+      "We don't have any milk."
+     ],
+     [
+      "? (вопрос)",
+      "any",
+      "Do you have any food?"
+     ],
+     [
+      "Предложение, просьба",
+      "some",
+      "Would you like some water?"
+     ]
+    ],
+    "caption": "С неисчисляемыми словами не ставим a и не добавляем -s."
+   },
+   "examples": [
+    {
+     "en": "I have some books.",
+     "ru": "У меня есть несколько книг."
+    },
+    {
+     "en": "We need some water.",
+     "ru": "Нам нужно немного воды."
+    },
+    {
+     "en": "Do you have any water?",
+     "ru": "У тебя есть вода?"
+    },
+    {
+     "en": "I don't have any money.",
+     "ru": "У меня нет денег."
+    },
+    {
+     "en": "There isn't any food.",
+     "ru": "Еды нет."
+    },
+    {
+     "en": "Would you like some water?",
+     "ru": "Хочешь воды?"
+    },
+    {
+     "en": "Is there any food at home?",
+     "ru": "Дома есть еда?"
+    },
+    {
+     "en": "She has a car and some money.",
+     "ru": "У неё есть машина и немного денег."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I need a water.",
+     "right": "I need some water.",
+     "note": "Water неисчисляемое, a с ним не ставим."
+    },
+    {
+     "wrong": "I have moneys.",
+     "right": "I have some money.",
+     "note": "Money нельзя посчитать, -s не добавляем."
+    },
+    {
+     "wrong": "I don't have some money.",
+     "right": "I don't have any money.",
+     "note": "В отрицании нужен any."
+    },
+    {
+     "wrong": "Do you have some food?",
+     "right": "Do you have any food?",
+     "note": "В обычном вопросе нужен any."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "I want ___ water.",
+     "options": [
+      "some",
+      "any",
+      "a"
+     ],
+     "answer": 0,
+     "ru": "Я хочу воды.",
+     "explain": "В утверждении — some."
+    },
+    {
+     "type": "choose",
+     "prompt": "Do you have ___ money?",
+     "options": [
+      "any",
+      "some",
+      "a"
+     ],
+     "answer": 0,
+     "ru": "У тебя есть деньги?",
+     "explain": "В вопросе — any."
+    },
+    {
+     "type": "choose",
+     "prompt": "We don't have ___ food.",
+     "options": [
+      "any",
+      "some",
+      "a"
+     ],
+     "answer": 0,
+     "ru": "У нас нет еды.",
+     "explain": "В отрицании — any."
+    },
+    {
+     "type": "choose",
+     "prompt": "She has ___ old car.",
+     "options": [
+      "an",
+      "some",
+      "any"
+     ],
+     "answer": 0,
+     "ru": "У неё есть старая машина.",
+     "explain": "Одна машина, и old начинается с гласной — an."
+    },
+    {
+     "type": "choose",
+     "prompt": "Would you like ___ water?",
+     "options": [
+      "some",
+      "any",
+      "a"
+     ],
+     "answer": 0,
+     "ru": "Хочешь воды?",
+     "explain": "В предложении что-то взять — some."
+    },
+    {
+     "type": "choose",
+     "prompt": "I have ___ friends.",
+     "options": [
+      "some",
+      "any",
+      "an"
+     ],
+     "answer": 0,
+     "ru": "У меня есть друзья.",
+     "explain": "В утверждении — some, а friends можно посчитать."
+    },
+    {
+     "type": "fix",
+     "wrong": "I need a water.",
+     "accepted": [
+      "I need some water.",
+      "I need water."
+     ],
+     "ru": "Мне нужна вода.",
+     "explain": "С water не ставим a."
+    },
+    {
+     "type": "fix",
+     "wrong": "I don't have some money.",
+     "accepted": [
+      "I don't have any money."
+     ],
+     "ru": "У меня нет денег.",
+     "explain": "В отрицании — any."
+    },
+    {
+     "type": "fix",
+     "wrong": "Do you have some food?",
+     "accepted": [
+      "Do you have any food?"
+     ],
+     "ru": "У тебя есть хлеб?",
+     "explain": "В вопросе — any."
+    },
+    {
+     "type": "fix",
+     "wrong": "We have two moneys.",
+     "accepted": [
+      "We have some money."
+     ],
+     "ru": "У нас есть немного денег.",
+     "explain": "Money неисчисляемое, без -s."
+    }
+   ]
+  }
+ ]
+}

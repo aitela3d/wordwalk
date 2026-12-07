@@ -1,0 +1,2544 @@
+{
+ "schema": 1,
+ "level": "A2",
+ "stories": [
+  {
+   "id": "s.a2.past-be",
+   "unit": "u.a2.past-be",
+   "level": "A2",
+   "order": 1,
+   "kind": "story",
+   "words": 146,
+   "title": {
+    "en": "A Week at the Lake",
+    "ru": "Неделя на озере"
+   },
+   "names": [
+    "Ben"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Last year, my family was at a big lake for a week.",
+      "ru": "В прошлом году наша семья провела неделю на большом озере."
+     },
+     {
+      "en": "It was a nice time, and we were all happy.",
+      "ru": "Это было чудесное время, и мы все были счастливы."
+     },
+     {
+      "en": "The road was long, but the kids were still happy in the car.",
+      "ru": "Дорога была долгой, но дети всё равно радовались в машине."
+     },
+     {
+      "en": "I was a boy of nine, and my friend Ben was there too.",
+      "ru": "Мне было девять лет, и мой друг Бен тоже был с нами."
+     }
+    ],
+    [
+     {
+      "en": "At first, the water was too cold for us.",
+      "ru": "Сначала вода была для нас слишком холодной."
+     },
+     {
+      "en": "Ben was not happy about it.",
+      "ru": "Бен был этим недоволен."
+     },
+     {
+      "en": "But soon we were in the water all day.",
+      "ru": "Но скоро мы целыми днями сидели в воде."
+     },
+     {
+      "en": "There were many other kids at the lake, and they were nice to us.",
+      "ru": "На озере было много других детей, и они хорошо к нам относились."
+     },
+     {
+      "en": "Mom and Dad were near the water with a book.",
+      "ru": "Мама и папа сидели у воды с книгой."
+     },
+     {
+      "en": "They were happy to rest.",
+      "ru": "Они были рады отдохнуть."
+     }
+    ],
+    [
+     {
+      "en": "At night, we were all very happy.",
+      "ru": "Ночью мы все были очень счастливы."
+     },
+     {
+      "en": "We took a picture of the whole family.",
+      "ru": "Мы сфотографировали всю семью."
+     },
+     {
+      "en": "Then we made a list of things for the next day.",
+      "ru": "Потом мы составили список дел на следующий день."
+     },
+     {
+      "en": "The rest of the week was nice too, and we enjoyed every day.",
+      "ru": "Остаток недели тоже был чудесным, и мы наслаждались каждым днем."
+     },
+     {
+      "en": "I wish we were there now!",
+      "ru": "Как бы я хотел оказаться там сейчас!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "lake",
+     "ru": "озеро"
+    },
+    {
+     "word": "cold",
+     "ru": "холодный"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "How long was the family at the lake?",
+      "ru": "Как долго семья была на озере?"
+     },
+     "options": [
+      "A week",
+      "A day",
+      "A month"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who was not happy at first?",
+      "ru": "Кто сначала был недоволен?"
+     },
+     "options": [
+      "Mom",
+      "Ben",
+      "Dad"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What did the family do at night?",
+      "ru": "Что семья делала ночью?"
+     },
+     "options": [
+      "They went home",
+      "They played soccer",
+      "They took a picture and made a list"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.past-regular",
+   "unit": "u.a2.past-regular",
+   "level": "A2",
+   "order": 2,
+   "kind": "dialogue",
+   "words": 125,
+   "title": {
+    "en": "The Train That Never Came",
+    "ru": "Поезд, который не приехал"
+   },
+   "names": [
+    "Maya",
+    "Jake"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Maya",
+      "en": "Hi, Jake! What happened on Sunday?",
+      "ru": "Привет, Джейк! Что случилось в воскресенье?"
+     },
+     {
+      "speaker": "Maya",
+      "en": "You called me, but you looked so sad.",
+      "ru": "Ты мне звонил, но у тебя был такой грустный вид."
+     }
+    ],
+    [
+     {
+      "speaker": "Jake",
+      "en": "Hi, Maya. I wanted to go to town, so I waited for the train.",
+      "ru": "Привет, Майя. Я хотел поехать в город и ждал поезд."
+     },
+     {
+      "speaker": "Jake",
+      "en": "I waited for twenty minutes.",
+      "ru": "Я прождал двадцать минут."
+     },
+     {
+      "speaker": "Jake",
+      "en": "Then I checked the time on my phone.",
+      "ru": "Потом я посмотрел время в телефоне."
+     }
+    ],
+    [
+     {
+      "speaker": "Maya",
+      "en": "And?",
+      "ru": "И что?"
+     }
+    ],
+    [
+     {
+      "speaker": "Jake",
+      "en": "I realized I was wrong!",
+      "ru": "Я понял, что ошибся!"
+     },
+     {
+      "speaker": "Jake",
+      "en": "The train usually comes every ten minutes, but not on Sunday.",
+      "ru": "Обычно поезд приходит каждые десять минут, но не в воскресенье."
+     }
+    ],
+    [
+     {
+      "speaker": "Maya",
+      "en": "Did you listen to the news? They mentioned it.",
+      "ru": "Ты не слушал новости? Об этом говорили."
+     }
+    ],
+    [
+     {
+      "speaker": "Jake",
+      "en": "No, I didn't. I didn't pay attention.",
+      "ru": "Нет. Я не обратил внимания."
+     }
+    ],
+    [
+     {
+      "speaker": "Maya",
+      "en": "So what did you do?",
+      "ru": "И что ты сделал?"
+     }
+    ],
+    [
+     {
+      "speaker": "Jake",
+      "en": "I walked home instead. It took me one hour.",
+      "ru": "Я пошел домой пешком. Это заняло час."
+     },
+     {
+      "speaker": "Jake",
+      "en": "The air was good, and I saved some money.",
+      "ru": "Воздух был хорошим, и я еще сэкономил немного денег."
+     },
+     {
+      "speaker": "Jake",
+      "en": "It was a long walk, but I was not angry.",
+      "ru": "Прогулка вышла долгой, но я не злился."
+     }
+    ],
+    [
+     {
+      "speaker": "Maya",
+      "en": "That was a good choice! Next time, check the news first.",
+      "ru": "Отличный выбор! В следующий раз сначала проверь новости."
+     }
+    ],
+    [
+     {
+      "speaker": "Jake",
+      "en": "You're right. I will listen next time!",
+      "ru": "Ты права. В следующий раз я буду слушать!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "sad",
+     "ru": "грустный"
+    },
+    {
+     "word": "angry",
+     "ru": "злой, сердитый"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Why did Jake wait for the train?",
+      "ru": "Почему Джейк ждал поезд?"
+     },
+     "options": [
+      "He wanted to go to town",
+      "He wanted to see Maya",
+      "He wanted to go to work"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Why did the train not come?",
+      "ru": "Почему поезд не приехал?"
+     },
+     "options": [
+      "It was late",
+      "It was Sunday",
+      "It was cold"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How did Jake go home?",
+      "ru": "Как Джейк вернулся домой?"
+     },
+     "options": [
+      "By train",
+      "By car",
+      "He walked"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.past-irregular",
+   "unit": "u.a2.past-irregular",
+   "level": "A2",
+   "order": 3,
+   "kind": "news",
+   "words": 128,
+   "title": {
+    "en": "Max Comes Home",
+    "ru": "Макс вернулся домой"
+   },
+   "names": [
+    "Max",
+    "Sara Green"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "A small dog came home last night after two days away.",
+      "ru": "Маленькая собака вчера вечером вернулась домой после двух дней отсутствия."
+     },
+     {
+      "en": "The animal, Max, ran out of the house on Tuesday.",
+      "ru": "Пес по кличке Макс выбежал из дома во вторник."
+     },
+     {
+      "en": "Max lives with Sara Green, and she could not eat or work.",
+      "ru": "Макс живет с Сарой Грин, и она не могла ни есть, ни работать."
+     }
+    ],
+    [
+     {
+      "en": "She went to every street in the town.",
+      "ru": "Она обошла все улицы города."
+     },
+     {
+      "en": "She put a picture of Max on the door of the store.",
+      "ru": "Она повесила фото Макса на дверь магазина."
+     },
+     {
+      "en": "Many people saw it and wanted to help.",
+      "ru": "Многие люди увидели его и захотели помочь."
+     }
+    ],
+    [
+     {
+      "en": "On Thursday, a boy found a small animal behind the school.",
+      "ru": "В четверг мальчик нашел за школой маленькое животное."
+     },
+     {
+      "en": "He knew it was Max, and he took him to Sara.",
+      "ru": "Он понял, что это Макс, и отвел его к Саре."
+     },
+     {
+      "en": "When Max heard her voice, he ran to her arms.",
+      "ru": "Услышав ее голос, Макс бросился к ней в руки."
+     }
+    ],
+    [
+     {
+      "en": "Sara began to laugh.",
+      "ru": "Сара начала смеяться."
+     },
+     {
+      "en": "She said thank you to the boy again and again.",
+      "ru": "Она снова и снова благодарила мальчика."
+     },
+     {
+      "en": "Max ate a big meal, and then he rested all day.",
+      "ru": "Макс съел большую порцию еды, а потом отдыхал весь день."
+     },
+     {
+      "en": "Now Max is home, and his family is very happy.",
+      "ru": "Теперь Макс дома, а его семья очень счастлива."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "dog",
+     "ru": "собака, пес"
+    },
+    {
+     "word": "meal",
+     "ru": "еда, порция еды"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where did Max run away from?",
+      "ru": "Откуда убежал Макс?"
+     },
+     "options": [
+      "A school",
+      "A store",
+      "A house"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Who found Max?",
+      "ru": "Кто нашел Макса?"
+     },
+     "options": [
+      "A boy",
+      "Sara",
+      "A teacher"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where did Sara put the picture of Max?",
+      "ru": "Куда Сара повесила фото Макса?"
+     },
+     "options": [
+      "On a tree",
+      "On a car",
+      "On the door of the store"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.past-continuous",
+   "unit": "u.a2.past-continuous",
+   "level": "A2",
+   "order": 4,
+   "kind": "story",
+   "words": 124,
+   "title": {
+    "en": "The Lost Key",
+    "ru": "Потерянный ключ"
+   },
+   "names": [
+    "Emma",
+    "Sam"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi, I'm Emma.",
+      "ru": "Привет, я Эмма."
+     },
+     {
+      "en": "Last Saturday, I was sitting in the park.",
+      "ru": "В прошлую субботу я сидела в парке."
+     },
+     {
+      "en": "It was a pretty summer day, and everyone was having a good time.",
+      "ru": "Был красивый летний день, и все хорошо проводили время."
+     },
+     {
+      "en": "I was drinking water and reading an article on my cell phone.",
+      "ru": "Я пила воду и читала статью в телефоне."
+     }
+    ],
+    [
+     {
+      "en": "Then my friend Sam called.",
+      "ru": "Потом позвонил мой друг Сэм."
+     },
+     {
+      "en": "I was talking to him when I noticed a big problem.",
+      "ru": "Я разговаривала с ним, когда заметила большую проблему."
+     },
+     {
+      "en": "My key was not in my pocket!",
+      "ru": "Моего ключа не было в кармане!"
+     },
+     {
+      "en": "I was so worried.",
+      "ru": "Я очень разволновалась."
+     }
+    ],
+    [
+     {
+      "en": "I was walking back to the store when I saw something on the ground.",
+      "ru": "Я шла назад к магазину, когда увидела что-то на земле."
+     },
+     {
+      "en": "It was my key!",
+      "ru": "Это был мой ключ!"
+     },
+     {
+      "en": "I was running to my car earlier, and I dropped it.",
+      "ru": "Раньше я бежала к машине и уронила его."
+     },
+     {
+      "en": "A man was standing next to it and waiting.",
+      "ru": "Рядом стоял мужчина и ждал."
+     },
+     {
+      "en": "He gave me the key, and I said thank you.",
+      "ru": "Он отдал мне ключ, и я поблагодарила его."
+     }
+    ],
+    [
+     {
+      "en": "That was a big surprise.",
+      "ru": "Это был большой сюрприз."
+     },
+     {
+      "en": "Now I never forget to check my pocket!",
+      "ru": "Теперь я всегда проверяю карман!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "pocket",
+     "ru": "карман"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What was Emma doing in the park?",
+      "ru": "Что Эмма делала в парке?"
+     },
+     "options": [
+      "Running",
+      "Sitting and drinking water",
+      "Working"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What did she notice?",
+      "ru": "Что она заметила?"
+     },
+     "options": [
+      "Her phone was gone",
+      "Her car was broken",
+      "Her key was not in her pocket"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Who gave her the key?",
+      "ru": "Кто отдал ей ключ?"
+     },
+     "options": [
+      "A man",
+      "Sam",
+      "A store worker"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "s.a2.going-to",
+   "unit": "u.a2.going-to",
+   "level": "A2",
+   "order": 5,
+   "kind": "message",
+   "words": 122,
+   "title": {
+    "en": "Big Plans",
+    "ru": "Большие планы"
+   },
+   "names": [
+    "Ana",
+    "Carlos",
+    "Max",
+    "Tom"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Ana!",
+      "ru": "Привет, Ана!"
+     },
+     {
+      "en": "I have big news.",
+      "ru": "У меня большие новости."
+     },
+     {
+      "en": "I'm going to paint my house this Saturday!",
+      "ru": "В эту субботу я собираюсь красить дом!"
+     }
+    ],
+    [
+     {
+      "en": "I'm going to start in the morning.",
+      "ru": "Я собираюсь начать утром."
+     },
+     {
+      "en": "My son Max is going to help me.",
+      "ru": "Мой сын Макс будет мне помогать."
+     },
+     {
+      "en": "He isn't going to paint the high parts, but he can do the small ones.",
+      "ru": "Высокие места он красить не будет, но маленькие сможет."
+     },
+     {
+      "en": "I think the final color is going to look great, and Max thinks so too.",
+      "ru": "Я думаю, что итоговый цвет будет смотреться отлично, и Макс так тоже считает."
+     }
+    ],
+    [
+     {
+      "en": "Yesterday, I bought a simple table and a nice plant for the room.",
+      "ru": "Вчера я купил простой стол и красивое растение для комнаты."
+     },
+     {
+      "en": "I'm going to put the plant near the door.",
+      "ru": "Я поставлю растение возле двери."
+     },
+     {
+      "en": "I wonder if it's going to fit there.",
+      "ru": "Интересно, поместится ли оно там."
+     }
+    ],
+    [
+     {
+      "en": "Are you going to be free on Saturday evening?",
+      "ru": "Ты свободна в субботу вечером?"
+     },
+     {
+      "en": "Carlos and I are going to make food, and we want to see you.",
+      "ru": "Мы с Карлосом приготовим еду и хотим тебя видеть."
+     },
+     {
+      "en": "Please come and see the house!",
+      "ru": "Приходи посмотреть на дом!"
+     },
+     {
+      "en": "Bye for now, Tom!",
+      "ru": "Пока, твой Том!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "paint",
+     "ru": "красить, покрасить"
+    },
+    {
+     "word": "plant",
+     "ru": "растение"
+    },
+    {
+     "word": "wonder",
+     "ru": "интересно, мне интересно"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What is Tom going to paint?",
+      "ru": "Что Том собирается красить?"
+     },
+     "options": [
+      "His house",
+      "His car",
+      "His table"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who is going to help him?",
+      "ru": "Кто будет ему помогать?"
+     },
+     "options": [
+      "Carlos",
+      "His son Max",
+      "Ana"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Tom want Ana to do on Saturday evening?",
+      "ru": "Чего Том хочет от Аны в субботу вечером?"
+     },
+     "options": [
+      "Help with the paint",
+      "Buy a plant",
+      "Come and see the house"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.will",
+   "unit": "u.a2.will",
+   "level": "A2",
+   "order": 6,
+   "kind": "story",
+   "words": 124,
+   "title": {
+    "en": "Mia's Big Race",
+    "ru": "Большой забег Мии"
+   },
+   "names": [
+    "Mia",
+    "Tom"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Tomorrow is a big day for Mia.",
+      "ru": "Завтра у Мии большой день."
+     },
+     {
+      "en": "She will run her first race at the college.",
+      "ru": "Она пробежит свой первый забег в колледже."
+     },
+     {
+      "en": "It's a holiday, so many people will come.",
+      "ru": "Сегодня праздник, поэтому придет много людей."
+     },
+     {
+      "en": "Her friends and her family will be there too.",
+      "ru": "Ее друзья и семья тоже будут там."
+     },
+     {
+      "en": "It will be a long day.",
+      "ru": "Это будет долгий день."
+     },
+     {
+      "en": "Mia looks out the window and thinks.",
+      "ru": "Мия смотрит в окно и думает."
+     }
+    ],
+    [
+     {
+      "en": "\"I'm worried that I will fail,\" she says to her friend Tom.",
+      "ru": "«Я волнуюсь, что у меня не получится», - говорит она своему другу Тому."
+     },
+     {
+      "en": "\"No, you won't,\" Tom says.",
+      "ru": "«Получится», - говорит Том."
+     },
+     {
+      "en": "\"You will do well, and I will be there.\"",
+      "ru": "«У тебя все выйдет, и я буду рядом»."
+     }
+    ],
+    [
+     {
+      "en": "\"I'll meet you at the station at seven,\" he says.",
+      "ru": "«Я встречу тебя на станции в семь», - говорит он."
+     },
+     {
+      "en": "\"I'll carry your things, and I'll wait by the big tree at the end.\"",
+      "ru": "«Я понесу твои вещи и буду ждать у большого дерева в конце»."
+     },
+     {
+      "en": "\"You won't be alone.\"",
+      "ru": "«Ты будешь не одна»."
+     }
+    ],
+    [
+     {
+      "en": "Mia laughs.",
+      "ru": "Мия смеется."
+     },
+     {
+      "en": "\"Thanks, Tom. I'll try my best.\"",
+      "ru": "«Спасибо, Том. Я постараюсь изо всех сил»."
+     },
+     {
+      "en": "She will go to bed early tonight, and tomorrow she will run with a happy heart.",
+      "ru": "Сегодня она ляжет спать пораньше, а завтра побежит с радостным сердцем."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "tonight",
+     "ru": "сегодня вечером, сегодня ночью"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What will Mia do tomorrow?",
+      "ru": "Что Мия будет делать завтра?"
+     },
+     "options": [
+      "Run a race",
+      "Go to a party",
+      "Take a test"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How does Mia feel?",
+      "ru": "Что чувствует Мия?"
+     },
+     "options": [
+      "Bored",
+      "Angry",
+      "Worried she will fail"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Where will Tom wait for her?",
+      "ru": "Где Том будет ее ждать?"
+     },
+     "options": [
+      "At home",
+      "By a big tree",
+      "In a store"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.comparatives",
+   "unit": "u.a2.comparatives",
+   "level": "A2",
+   "order": 7,
+   "kind": "dialogue",
+   "words": 125,
+   "title": {
+    "en": "Choosing a Hotel",
+    "ru": "Выбираем отель"
+   },
+   "names": [
+    "Lena",
+    "Paul"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Lena",
+      "en": "Okay, Paul, we have two hotels. Which one is better?",
+      "ru": "Так, Пол, у нас два отеля. Какой лучше?"
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "Well, Lena, the first hotel costs less, but it's farther from the center.",
+      "ru": "Ну, Лена, первый отель стоит меньше, но он дальше от центра."
+     },
+     {
+      "speaker": "Paul",
+      "en": "It's nearly two miles away.",
+      "ru": "До него почти две мили."
+     }
+    ],
+    [
+     {
+      "speaker": "Lena",
+      "en": "The second hotel is newer, and the rooms are bigger.",
+      "ru": "Второй отель новее, и номера там больше."
+     },
+     {
+      "speaker": "Lena",
+      "en": "Our room is on a higher floor, so we get a better view.",
+      "ru": "Наш номер на более высоком этаже, так что вид будет лучше."
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "I'm sorry, but money is a problem.",
+      "ru": "Прости, но деньги - это проблема."
+     },
+     {
+      "speaker": "Paul",
+      "en": "The first hotel is twenty dollars less each night.",
+      "ru": "Первый отель дешевле на двадцать долларов за ночь."
+     }
+    ],
+    [
+     {
+      "speaker": "Lena",
+      "en": "But the second hotel is closer to the center.",
+      "ru": "Но второй отель ближе к центру."
+     },
+     {
+      "speaker": "Lena",
+      "en": "We can walk there quickly.",
+      "ru": "Мы сможем быстро дойти пешком."
+     },
+     {
+      "speaker": "Lena",
+      "en": "With the first hotel, we will pay more for a car!",
+      "ru": "А с первым отелем мы заплатим больше за машину!"
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "You're right. The second hotel is a better plan.",
+      "ru": "Ты права. Второй отель - план получше."
+     },
+     {
+      "speaker": "Paul",
+      "en": "Are you ready to book it?",
+      "ru": "Ты готова его бронировать?"
+     }
+    ],
+    [
+     {
+      "speaker": "Lena",
+      "en": "Yes! I'm doing it now, and I'm so happy.",
+      "ru": "Да! Делаю это прямо сейчас, и я так рада."
+     }
+    ],
+    [
+     {
+      "speaker": "Paul",
+      "en": "Thank you, Lena. We will have a great time!",
+      "ru": "Спасибо, Лена. Мы отлично проведем время!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "book",
+     "ru": "бронировать"
+    },
+    {
+     "word": "dollars",
+     "ru": "доллары"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Which hotel costs less?",
+      "ru": "Какой отель стоит меньше?"
+     },
+     "options": [
+      "The first hotel",
+      "The second hotel",
+      "They cost the same"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Why does Lena like the second hotel?",
+      "ru": "Почему Лене нравится второй отель?"
+     },
+     "options": [
+      "It has a pool",
+      "It costs less",
+      "It is newer and closer to the center"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Which hotel do they choose?",
+      "ru": "Какой отель они выбирают?"
+     },
+     "options": [
+      "Neither hotel",
+      "The second hotel",
+      "The first hotel"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.superlatives",
+   "unit": "u.a2.superlatives",
+   "level": "A2",
+   "order": 8,
+   "kind": "news",
+   "words": 125,
+   "title": {
+    "en": "The Best Day in Green Hill",
+    "ru": "Лучший день в Грин-Хилле"
+   },
+   "names": [
+    "Green Hill",
+    "Rose Miller"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Last Saturday was the biggest day of the year in the village of Green Hill.",
+      "ru": "Прошлая суббота была самым большим событием года в деревне Грин-Хилл."
+     },
+     {
+      "en": "About two hundred people came to the village market.",
+      "ru": "Около двухсот человек пришло на деревенский рынок."
+     },
+     {
+      "en": "Many came by bus from the capital for a day trip.",
+      "ru": "Многие приехали на автобусе из столицы на однодневную поездку."
+     }
+    ],
+    [
+     {
+      "en": "The most popular place was the food stand.",
+      "ru": "Самым популярным местом был прилавок с едой."
+     },
+     {
+      "en": "The fish meal was the best thing to eat, and it also cost the least.",
+      "ru": "Блюдо из рыбы оказалось самым вкусным, и к тому же стоило меньше всего."
+     },
+     {
+      "en": "Children loved the red games the most.",
+      "ru": "Больше всего детям понравились красные игры."
+     }
+    ],
+    [
+     {
+      "en": "The oldest person at the market was Rose Miller, who is ninety-two.",
+      "ru": "Самой пожилой гостьей рынка была Роуз Миллер, которой девяносто два года."
+     },
+     {
+      "en": "\"This is the most beautiful market I know,\" she said.",
+      "ru": "«Это самый красивый рынок из тех, что я знаю», - сказала она."
+     },
+     {
+      "en": "The local television was also there.",
+      "ru": "Местное телевидение тоже было там."
+     }
+    ],
+    [
+     {
+      "en": "At the end of the day, the village leaders made a promise.",
+      "ru": "В конце дня жители деревни дали обещание."
+     },
+     {
+      "en": "Next year's market is going to be even bigger.",
+      "ru": "Рынок в следующем году будет еще больше."
+     },
+     {
+      "en": "Most people went home happy, and many slept well that night.",
+      "ru": "Большинство людей отправилось домой счастливыми, и многие хорошо спали той ночью."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "village",
+     "ru": "деревня"
+    },
+    {
+     "word": "meal",
+     "ru": "еда, блюдо"
+    },
+    {
+     "word": "stand",
+     "ru": "прилавок, палатка"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where was the market?",
+      "ru": "Где был рынок?"
+     },
+     "options": [
+      "In the capital",
+      "In Green Hill",
+      "At a school"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What was the best thing to eat?",
+      "ru": "Что было самым вкусным?"
+     },
+     "options": [
+      "The fish meal",
+      "The cake",
+      "The soup"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Who was the oldest person at the market?",
+      "ru": "Кто был самым пожилым человеком на рынке?"
+     },
+     "options": [
+      "A leader",
+      "A child",
+      "Rose Miller"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.quantity",
+   "unit": "u.a2.quantity",
+   "level": "A2",
+   "order": 9,
+   "kind": "story",
+   "words": 134,
+   "title": {
+    "en": "Too Many Pictures",
+    "ru": "Слишком много снимков"
+   },
+   "names": [
+    "Nina",
+    "Tom"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Nina has a lot of files on her computer.",
+      "ru": "У Нины на компьютере очень много файлов."
+     },
+     {
+      "en": "She has too many pictures, and there is not much space.",
+      "ru": "У неё слишком много снимков, а места почти нет."
+     },
+     {
+      "en": "Her goal for today is to clean the computer.",
+      "ru": "Её цель на сегодня - почистить компьютер."
+     },
+     {
+      "en": "It is a huge task, but she has a lot of energy.",
+      "ru": "Это огромная задача, но у неё много энергии."
+     }
+    ],
+    [
+     {
+      "en": "First, she looks at her pictures.",
+      "ru": "Сначала она смотрит на свои снимки."
+     },
+     {
+      "en": "She has many pictures of the same old tree.",
+      "ru": "У неё много снимков одного и того же старого дерева."
+     },
+     {
+      "en": "How many does she need? Only a few!",
+      "ru": "Сколько ей нужно? Всего несколько!"
+     },
+     {
+      "en": "She throws away a lot of them and keeps a few good ones.",
+      "ru": "Она выбрасывает большинство и оставляет несколько хороших."
+     }
+    ],
+    [
+     {
+      "en": "In the middle of the work, a message comes from her friend Tom.",
+      "ru": "Посреди работы приходит сообщение от её друга Тома."
+     },
+     {
+      "en": "\"How much work do you have?\" he asks.",
+      "ru": "«Сколько у тебя работы?» - спрашивает он."
+     },
+     {
+      "en": "\"A little,\" she writes. \"I am almost done.\"",
+      "ru": "«Немного, - пишет она. - Я почти закончила»."
+     },
+     {
+      "en": "Tom has a lot of time today, so he comes to help her.",
+      "ru": "У Тома сегодня много времени, поэтому он приходит ей помочь."
+     },
+     {
+      "en": "Now the computer has a lot of free space, and there is no more trouble.",
+      "ru": "Теперь на компьютере много свободного места, и проблем больше нет."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "huge",
+     "ru": "огромный"
+    },
+    {
+     "word": "energy",
+     "ru": "энергия, силы"
+    },
+    {
+     "word": "trouble",
+     "ru": "проблема, беда"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What is Nina's goal for today?",
+      "ru": "Какая у Нины цель на сегодня?"
+     },
+     "options": [
+      "To clean her computer",
+      "To buy a new computer",
+      "To take new pictures"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "How many pictures of the tree does she keep?",
+      "ru": "Сколько снимков дерева она оставляет?"
+     },
+     "options": [
+      "A lot",
+      "A few",
+      "None"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Who writes to Nina?",
+      "ru": "Кто пишет Нине?"
+     },
+     "options": [
+      "Her teacher",
+      "Her sister",
+      "Her friend Tom"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.present-perfect",
+   "unit": "u.a2.present-perfect",
+   "level": "A2",
+   "order": 10,
+   "kind": "message",
+   "words": 131,
+   "title": {
+    "en": "An Email from the Dog Show",
+    "ru": "Письмо с выставки собак"
+   },
+   "names": [
+    "Rosa",
+    "Maria",
+    "Max"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Maria!",
+      "ru": "Привет, Мария!"
+     },
+     {
+      "en": "I have just come home from the town event, and I have so much to tell you.",
+      "ru": "Я только что вернулась домой с городского праздника, и мне так много нужно тебе рассказать."
+     },
+     {
+      "en": "Have you ever been to a dog competition?",
+      "ru": "Ты когда-нибудь была на конкурсе собак?"
+     },
+     {
+      "en": "I have never seen anything so good.",
+      "ru": "Я ещё никогда не видела ничего настолько классного."
+     }
+    ],
+    [
+     {
+      "en": "My dog Max has already won two competitions.",
+      "ru": "Мой пёс Макс уже выиграл два конкурса."
+     },
+     {
+      "en": "He has not won the big one yet, but I think he is a successful dog anyway.",
+      "ru": "Главный он пока не выиграл, но я всё равно считаю его успешным псом."
+     },
+     {
+      "en": "He has just learned to sing with me, and it was a lot of fun.",
+      "ru": "Он только что научился петь вместе со мной, и это было очень весело."
+     },
+     {
+      "en": "Guess what? The baby next to us laughed for ten minutes!",
+      "ru": "Угадай что? Малыш рядом с нами смеялся десять минут!"
+     }
+    ],
+    [
+     {
+      "en": "It was a hot day, and I have already drunk four bottles of water.",
+      "ru": "День был жаркий, и я уже выпила четыре бутылки воды."
+     },
+     {
+      "en": "I have not bought a new dress yet, but I have found a nice one in a small store.",
+      "ru": "Новое платье я пока не купила, но нашла красивое в маленьком магазине."
+     },
+     {
+      "en": "Have you ever come to our town event? Come next year!",
+      "ru": "Ты когда-нибудь приезжала на наш городской праздник? Приезжай в следующем году!"
+     },
+     {
+      "en": "Love, Rosa.",
+      "ru": "С любовью, Роза."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "competition",
+     "ru": "конкурс, соревнование"
+    },
+    {
+     "word": "baby",
+     "ru": "малыш, младенец"
+    },
+    {
+     "word": "bottles",
+     "ru": "бутылки"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where has Rosa just come from?",
+      "ru": "Откуда Роза только что вернулась?"
+     },
+     "options": [
+      "From a school",
+      "From a town event",
+      "From a store"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How many competitions has Max won?",
+      "ru": "Сколько конкурсов выиграл Макс?"
+     },
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Has Rosa bought a new dress?",
+      "ru": "Купила ли Роза новое платье?"
+     },
+     "options": [
+      "Yes, a blue one",
+      "No, not yet",
+      "Yes, two dresses"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.obligation",
+   "unit": "u.a2.obligation",
+   "level": "A2",
+   "order": 11,
+   "kind": "story",
+   "words": 132,
+   "title": {
+    "en": "A Busy Saturday",
+    "ru": "Занятая суббота"
+   },
+   "names": [
+    "Dan",
+    "Emma"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Dan has a very full weekend.",
+      "ru": "У Дэна очень насыщенные выходные."
+     },
+     {
+      "en": "On Saturday afternoon, he has to make food for everybody.",
+      "ru": "В субботу днём ему нужно приготовить еду для всех."
+     },
+     {
+      "en": "His daughter Emma says, \"Dad, you should look at the clock!\"",
+      "ru": "Его дочь Эмма говорит: «Пап, тебе стоит посмотреть на часы!»"
+     },
+     {
+      "en": "It is already three.",
+      "ru": "Уже три часа."
+     },
+     {
+      "en": "Everybody comes at six, so he must hurry.",
+      "ru": "Все придут в шесть, поэтому ему надо торопиться."
+     }
+    ],
+    [
+     {
+      "en": "Dan must go to the store first.",
+      "ru": "Сначала Дэну нужно сходить в магазин."
+     },
+     {
+      "en": "He must not forget the newspaper for his mother.",
+      "ru": "Он не должен забыть газету для своей мамы."
+     },
+     {
+      "en": "They must buy bread, milk, and some fruit too.",
+      "ru": "Им нужно ещё купить хлеб, молоко и немного фруктов."
+     },
+     {
+      "en": "Emma does not have to help, but she wants to.",
+      "ru": "Эмме не обязательно помогать, но она хочет."
+     },
+     {
+      "en": "\"You should wear something warm,\" Dan says. \"It is getting dark.\"",
+      "ru": "«Тебе стоит надеть что-нибудь тёплое, - говорит Дэн. - Темнеет»."
+     }
+    ],
+    [
+     {
+      "en": "At home, they sing a song and work together.",
+      "ru": "Дома они поют песню и вместе работают."
+     },
+     {
+      "en": "Emma says, \"We should try something green and new.\"",
+      "ru": "Эмма говорит: «Нам стоит попробовать что-нибудь зелёное и новое»."
+     },
+     {
+      "en": "Dan thinks it is a good idea.",
+      "ru": "Дэн считает, что это хорошая идея."
+     },
+     {
+      "en": "At six, everybody is at the table, and the food is great.",
+      "ru": "В шесть все за столом, и еда получилась отличная."
+     },
+     {
+      "en": "Dan says, \"You should rest now, Emma. You worked hard.\"",
+      "ru": "Дэн говорит: «Тебе стоит отдохнуть, Эмма. Ты хорошо поработала»."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "newspaper",
+     "ru": "газета"
+    },
+    {
+     "word": "clock",
+     "ru": "часы (настенные)"
+    },
+    {
+     "word": "hurry",
+     "ru": "торопиться"
+    },
+    {
+     "word": "warm",
+     "ru": "тёплый"
+    },
+    {
+     "word": "bread",
+     "ru": "хлеб"
+    },
+    {
+     "word": "fruit",
+     "ru": "фрукты"
+    },
+    {
+     "word": "milk",
+     "ru": "молоко"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What does Dan have to do on Saturday afternoon?",
+      "ru": "Что Дэну нужно сделать в субботу днём?"
+     },
+     "options": [
+      "Go to work",
+      "Make food",
+      "Clean the house"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What must Dan not forget at the store?",
+      "ru": "О чём Дэн не должен забыть в магазине?"
+     },
+     "options": [
+      "A newspaper",
+      "A green dish",
+      "A clock"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What do Dan and Emma do at home?",
+      "ru": "Что Дэн и Эмма делают дома?"
+     },
+     "options": [
+      "They watch TV",
+      "They work and sing",
+      "They sleep"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.too-enough",
+   "unit": "u.a2.too-enough",
+   "level": "A2",
+   "order": 12,
+   "kind": "dialogue",
+   "words": 132,
+   "title": {
+    "en": "The Right Dress",
+    "ru": "То самое платье"
+   },
+   "names": [
+    "Kim",
+    "Ben"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Kim",
+      "en": "Ben, I need new clothes for my sister's party.",
+      "ru": "Бен, мне нужна новая одежда для вечеринки моей сестры."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "Okay, Kim! Look at this dress. Is it nice?",
+      "ru": "Хорошо, Ким! Посмотри на это платье. Красивое?"
+     }
+    ],
+    [
+     {
+      "speaker": "Kim",
+      "en": "Yeah, but it is too long for me.",
+      "ru": "Да, но оно слишком длинное для меня."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "And this one is too small. It is not big enough.",
+      "ru": "А это слишком маленькое. Оно недостаточно большое."
+     }
+    ],
+    [
+     {
+      "speaker": "Kim",
+      "en": "Look at that magazine. Is it too expensive?",
+      "ru": "Посмотри на тот журнал. Он слишком дорогой?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "It is only five dollars. You have enough money.",
+      "ru": "Он стоит всего пять долларов. У тебя достаточно денег."
+     }
+    ],
+    [
+     {
+      "speaker": "Kim",
+      "en": "Good. Wait, this blue dress is perfect! It is not too short.",
+      "ru": "Хорошо. Постой, это синее платье идеально! Оно не слишком короткое."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "Somebody has to dance in it! Do you have enough time to try it?",
+      "ru": "Кому-то нужно в нём потанцевать! У тебя достаточно времени, чтобы его примерить?"
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "Is the dress too bright for a party? I do not think so.",
+      "ru": "Это платье слишком яркое для вечеринки? Я так не думаю."
+     }
+    ],
+    [
+     {
+      "speaker": "Kim",
+      "en": "Yes, the party is not until Saturday. I am too tired to dance now, though.",
+      "ru": "Да, вечеринка только в субботу. Хотя сейчас я слишком устала, чтобы танцевать."
+     }
+    ],
+    [
+     {
+      "speaker": "Ben",
+      "en": "That is fine. Thank you for the conversation, Kim. You are the best.",
+      "ru": "Ничего страшного. Спасибо за разговор, Ким. Ты лучшая."
+     }
+    ],
+    [
+     {
+      "speaker": "Kim",
+      "en": "You are welcome, Ben. Let's go home. I need some food!",
+      "ru": "Пожалуйста, Бен. Пойдём домой. Мне нужно поесть!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "dollars",
+     "ru": "доллары"
+    },
+    {
+     "word": "magazine",
+     "ru": "журнал"
+    },
+    {
+     "word": "expensive",
+     "ru": "дорогой"
+    },
+    {
+     "word": "perfect",
+     "ru": "идеальный"
+    },
+    {
+     "word": "tired",
+     "ru": "уставший"
+    },
+    {
+     "word": "bright",
+     "ru": "яркий"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Why does Kim need new clothes?",
+      "ru": "Зачем Ким нужна новая одежда?"
+     },
+     "options": [
+      "For a party",
+      "For work",
+      "For school"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What is wrong with the first dress?",
+      "ru": "Что не так с первым платьем?"
+     },
+     "options": [
+      "It is too short",
+      "It is too long",
+      "It is too dark"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "How much is the magazine?",
+      "ru": "Сколько стоит журнал?"
+     },
+     "options": [
+      "Ten dollars",
+      "Five dollars",
+      "One dollar"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.possessive-s",
+   "unit": "u.a2.possessive-s",
+   "level": "A2",
+   "order": 13,
+   "kind": "news",
+   "words": 129,
+   "title": {
+    "en": "Book Day at Oak School",
+    "ru": "День книги в школе Оук"
+   },
+   "names": [
+    "Lena",
+    "Brown",
+    "Oak"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "This weekend is Book Day at Oak School.",
+      "ru": "В эти выходные в школе Оук пройдёт День книги."
+     },
+     {
+      "en": "The school's teachers announced the news on Monday.",
+      "ru": "Учителя школы объявили об этом в понедельник."
+     },
+     {
+      "en": "Everybody is invited, and the day will be warm.",
+      "ru": "Приглашены все, и день обещает быть тёплым."
+     },
+     {
+      "en": "The children's books will be on tables in the school yard.",
+      "ru": "Детские книги будут лежать на столах во дворе школы."
+     },
+     {
+      "en": "Parents can come too, and there is enough room for everybody.",
+      "ru": "Родители тоже могут прийти, и места хватит всем."
+     }
+    ],
+    [
+     {
+      "en": "Whose class is the favorite this year?",
+      "ru": "Чей класс в этом году любимый?"
+     },
+     {
+      "en": "Many people say it is Mrs. Brown's class.",
+      "ru": "Многие говорят, что это класс миссис Браун."
+     },
+     {
+      "en": "Her students' stories are famous in town.",
+      "ru": "Рассказы её учеников известны в городе."
+     },
+     {
+      "en": "A writer will read a short story, and Lena's group will show a small play.",
+      "ru": "Писатель прочитает короткий рассказ, а группа Лены покажет маленький спектакль."
+     },
+     {
+      "en": "The students' parents helped them a lot.",
+      "ru": "Родители учеников им очень помогали."
+     }
+    ],
+    [
+     {
+      "en": "Books will cost one dollar each.",
+      "ru": "Каждая книга будет стоить один доллар."
+     },
+     {
+      "en": "It is a safe place for kids, and the school's gate will stay open all day.",
+      "ru": "Это безопасное место для детей, и школьные ворота будут открыты весь день."
+     },
+     {
+      "en": "Is this your book? Maybe you will find it there!",
+      "ru": "Это ваша книга? Может быть, вы найдёте её там!"
+     },
+     {
+      "en": "Suddenly, reading feels like fun again.",
+      "ru": "И вдруг чтение снова кажется весельем."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "announced",
+     "ru": "объявили, сообщили"
+    },
+    {
+     "word": "invited",
+     "ru": "приглашены"
+    },
+    {
+     "word": "favorite",
+     "ru": "любимый"
+    },
+    {
+     "word": "suddenly",
+     "ru": "вдруг, внезапно"
+    },
+    {
+     "word": "gate",
+     "ru": "ворота"
+    },
+    {
+     "word": "writer",
+     "ru": "писатель"
+    },
+    {
+     "word": "mrs",
+     "ru": "миссис"
+    },
+    {
+     "word": "yard",
+     "ru": "двор"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "When did the teachers announce Book Day?",
+      "ru": "Когда учителя объявили о Дне книги?"
+     },
+     "options": [
+      "On Sunday",
+      "On Monday",
+      "On Friday"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Whose class do many people like best?",
+      "ru": "Чей класс многим нравится больше всего?"
+     },
+     "options": [
+      "Lena's",
+      "The writer's",
+      "Mrs. Brown's"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "How much will each book cost?",
+      "ru": "Сколько будет стоить каждая книга?"
+     },
+     "options": [
+      "Five dollars",
+      "One dollar",
+      "Ten dollars"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.first-conditional",
+   "unit": "u.a2.first-conditional",
+   "level": "A2",
+   "order": 14,
+   "kind": "story",
+   "words": 142,
+   "title": {
+    "en": "If It Rains",
+    "ru": "Если пойдёт дождь"
+   },
+   "names": [
+    "Sam",
+    "Julia"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Sam wants to ride the bus to the park on Sunday.",
+      "ru": "Сэм хочет поехать на автобусе в парк в воскресенье."
+     },
+     {
+      "en": "But he is not sure about the weather.",
+      "ru": "Но он не уверен насчёт погоды."
+     },
+     {
+      "en": "He listens to the radio.",
+      "ru": "Он слушает радио."
+     },
+     {
+      "en": "\"If there is rain, you will need something warm,\" the man says.",
+      "ru": "«Если будет дождь, вам понадобится что-нибудь тёплое», - говорит мужчина."
+     },
+     {
+      "en": "Sam thinks, \"If it is sunny, I will take my book.\"",
+      "ru": "Сэм думает: «Если будет солнечно, я возьму свою книгу»."
+     }
+    ],
+    [
+     {
+      "en": "Sam calls his sister Julia on the telephone.",
+      "ru": "Сэм звонит своей сестре Джулии по телефону."
+     },
+     {
+      "en": "\"If it rains, we will stay at home,\" she says.",
+      "ru": "«Если пойдёт дождь, мы останемся дома», - говорит она."
+     },
+     {
+      "en": "\"If the day is nice, I will bring a heavy box of food.\"",
+      "ru": "«Если день будет хороший, я возьму тяжёлую коробку с едой»."
+     },
+     {
+      "en": "\"I trust you,\" Sam laughs. \"If you bring food, I will bring extra water.\"",
+      "ru": "«Я тебе верю, - смеётся Сэм. - Если ты принесёшь еду, я возьму лишнюю воду»."
+     }
+    ],
+    [
+     {
+      "en": "On Sunday morning, the sky is blue.",
+      "ru": "В воскресенье утром небо синее."
+     },
+     {
+      "en": "Julia says yes and takes the first bus.",
+      "ru": "Джулия говорит «да» и садится на первый автобус."
+     },
+     {
+      "en": "Sam sends Julia a text: \"If you are ready, I will meet you at the door.\"",
+      "ru": "Сэм отправляет Джулии сообщение: «Если ты готова, я встречу тебя у двери»."
+     },
+     {
+      "en": "They have a wonderful day in the park.",
+      "ru": "Они чудесно проводят день в парке."
+     },
+     {
+      "en": "If the weather stays good, they will come again next week.",
+      "ru": "Если погода останется хорошей, они придут снова на следующей неделе."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "radio",
+     "ru": "радио"
+    },
+    {
+     "word": "telephone",
+     "ru": "телефон"
+    },
+    {
+     "word": "heavy",
+     "ru": "тяжёлый"
+    },
+    {
+     "word": "extra",
+     "ru": "лишний, дополнительный"
+    },
+    {
+     "word": "trust",
+     "ru": "верить, доверять"
+    },
+    {
+     "word": "wonderful",
+     "ru": "чудесный"
+    },
+    {
+     "word": "rain",
+     "ru": "дождь"
+    },
+    {
+     "word": "rains",
+     "ru": "идёт дождь"
+    },
+    {
+     "word": "sky",
+     "ru": "небо"
+    },
+    {
+     "word": "sunny",
+     "ru": "солнечный"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "How does Sam want to go to the park?",
+      "ru": "Как Сэм хочет добраться до парка?"
+     },
+     "options": [
+      "By bus",
+      "By car",
+      "On foot"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What will Julia do if it rains?",
+      "ru": "Что сделает Джулия, если пойдёт дождь?"
+     },
+     "options": [
+      "Stay at home",
+      "Go to work",
+      "Go to the store"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What is the weather like on Sunday?",
+      "ru": "Какая погода в воскресенье?"
+     },
+     "options": [
+      "Rainy",
+      "Good",
+      "Very cold"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.indefinite-pronouns",
+   "unit": "u.a2.indefinite-pronouns",
+   "level": "A2",
+   "order": 15,
+   "kind": "message",
+   "words": 131,
+   "title": {
+    "en": "Where Is Everybody",
+    "ru": "Где все"
+   },
+   "names": [
+    "Paul",
+    "Anna",
+    "Ben"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Hi Anna!",
+      "ru": "Привет, Анна!"
+     },
+     {
+      "en": "I am at the new restaurant, and there is nobody here.",
+      "ru": "Я в новом ресторане, и здесь никого нет."
+     },
+     {
+      "en": "Is there anyone who knows about our dinner?",
+      "ru": "Есть ли кто-нибудь, кто знает о нашем ужине?"
+     },
+     {
+      "en": "I looked all around, but I cannot find anyone.",
+      "ru": "Я посмотрел вокруг, но никого не могу найти."
+     },
+     {
+      "en": "Somebody must know where everyone is.",
+      "ru": "Кто-то же должен знать, где все."
+     }
+    ],
+    [
+     {
+      "en": "I called Ben, but he did not reply.",
+      "ru": "Я позвонил Бену, но он не ответил."
+     },
+     {
+      "en": "Maybe somebody has the wrong time.",
+      "ru": "Может быть, кто-то перепутал время."
+     },
+     {
+      "en": "I have nothing to do, so I am reading the food list.",
+      "ru": "Мне нечего делать, поэтому я читаю список блюд."
+     },
+     {
+      "en": "Everything is cheap here, and the food looks perfect.",
+      "ru": "Здесь всё недорого, и еда выглядит прекрасно."
+     },
+     {
+      "en": "There is nothing wrong with the place, but nobody is here.",
+      "ru": "С этим местом всё в порядке, но здесь никого нет."
+     }
+    ],
+    [
+     {
+      "en": "Can you print the message from my phone?",
+      "ru": "Можешь распечатать сообщение с моего телефона?"
+     },
+     {
+      "en": "I think it says seven, not six.",
+      "ru": "Кажется, там написано семь, а не шесть."
+     },
+     {
+      "en": "If that is the truth, then we are an hour early.",
+      "ru": "Если это правда, то мы пришли на час раньше."
+     },
+     {
+      "en": "Anyway, please come when you can.",
+      "ru": "В любом случае, приходи, когда сможешь."
+     },
+     {
+      "en": "I have a table for four, and I will order a double dessert for us.",
+      "ru": "У меня есть столик на четверых, и я закажу нам двойной десерт."
+     },
+     {
+      "en": "Thanks, Paul.",
+      "ru": "Спасибо, Пол."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "reply",
+     "ru": "ответить"
+    },
+    {
+     "word": "print",
+     "ru": "распечатать"
+    },
+    {
+     "word": "truth",
+     "ru": "правда"
+    },
+    {
+     "word": "cheap",
+     "ru": "дешёвый"
+    },
+    {
+     "word": "double",
+     "ru": "двойной"
+    },
+    {
+     "word": "dessert",
+     "ru": "десерт"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where is Paul?",
+      "ru": "Где Пол?"
+     },
+     "options": [
+      "At home",
+      "At a restaurant",
+      "At work"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Who did Paul call?",
+      "ru": "Кому Пол позвонил?"
+     },
+     "options": [
+      "Anna",
+      "Ben",
+      "A waiter"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What time may the dinner be?",
+      "ru": "Во сколько, возможно, ужин?"
+     },
+     "options": [
+      "At six",
+      "At eight",
+      "At seven"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "s.a2.relative-basic",
+   "unit": "u.a2.relative-basic",
+   "level": "A2",
+   "order": 16,
+   "kind": "story",
+   "words": 125,
+   "title": {
+    "en": "The Taxi Man Who Loved Horses",
+    "ru": "Таксист, который любил лошадей"
+   },
+   "names": [
+    "Carlos",
+    "Lily"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Lily is a woman who works in a big office.",
+      "ru": "Лили - женщина, которая работает в большом офисе."
+     },
+     {
+      "en": "It is a hot day, and she needs a taxi that is fast.",
+      "ru": "День жаркий, и ей нужно такси, которое едет быстро."
+     },
+     {
+      "en": "The man who stops is named Carlos.",
+      "ru": "Мужчину, который останавливается, зовут Карлос."
+     },
+     {
+      "en": "\"Where do you want to go?\" he asks.",
+      "ru": "«Куда вам нужно?» - спрашивает он."
+     }
+    ],
+    [
+     {
+      "en": "The cars on the road are slow, so they talk.",
+      "ru": "Машины на дороге едут медленно, поэтому они разговаривают."
+     },
+     {
+      "en": "Carlos is a regular taxi man, but he has a farm that is far away.",
+      "ru": "Карлос обычный таксист, но у него есть ферма, которая далеко отсюда."
+     },
+     {
+      "en": "\"I love the horses that live there,\" he says.",
+      "ru": "«Я люблю лошадей, которые там живут», - говорит он."
+     },
+     {
+      "en": "\"I feed them every Sunday. It is a job that I never stop.\"",
+      "ru": "«Я кормлю их каждое воскресенье. Это работа, которую я никогда не бросаю»."
+     }
+    ],
+    [
+     {
+      "en": "Lily has never ridden a horse, and she is excited.",
+      "ru": "Лили никогда не ездила на лошади, и она в восторге."
+     },
+     {
+      "en": "\"I know a guide who can teach you,\" Carlos says.",
+      "ru": "«Я знаю инструктора, который может вас научить», - говорит Карлос."
+     },
+     {
+      "en": "She writes the phone number on a small paper.",
+      "ru": "Она записывает номер телефона на маленьком листке."
+     },
+     {
+      "en": "It is a good day that ends with a new plan.",
+      "ru": "Это хороший день, который заканчивается новым планом."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "regular",
+     "ru": "обычный"
+    },
+    {
+     "word": "horses",
+     "ru": "лошади"
+    },
+    {
+     "word": "feed",
+     "ru": "кормить"
+    },
+    {
+     "word": "guide",
+     "ru": "инструктор, проводник"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What is Carlos's job?",
+      "ru": "Кем работает Карлос?"
+     },
+     "options": [
+      "He is a teacher",
+      "He is a taxi man",
+      "He is a doctor"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "What does Carlos do every Sunday?",
+      "ru": "Что Карлос делает каждое воскресенье?"
+     },
+     "options": [
+      "He feeds his horses",
+      "He sells cars",
+      "He goes to the office"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What has Lily never done?",
+      "ru": "Что Лили никогда не делала?"
+     },
+     "options": [
+      "Taken a taxi",
+      "Ridden a horse",
+      "Worked in an office"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.verb-patterns",
+   "unit": "u.a2.verb-patterns",
+   "level": "A2",
+   "order": 17,
+   "kind": "dialogue",
+   "words": 134,
+   "title": {
+    "en": "A Weekend by the River",
+    "ru": "Выходные у реки"
+   },
+   "names": [
+    "Ava",
+    "Jack"
+   ],
+   "paragraphs": [
+    [
+     {
+      "speaker": "Ava",
+      "en": "Jack, I want to go to the river camp this weekend. Do you want to come?",
+      "ru": "Джек, я хочу поехать в лагерь у реки в эти выходные. Хочешь поехать?"
+     }
+    ],
+    [
+     {
+      "speaker": "Jack",
+      "en": "I would love to, Ava! I enjoy camping, and I like cooking outside.",
+      "ru": "С удовольствием, Ава! Я люблю походы, и мне нравится готовить на улице."
+     }
+    ],
+    [
+     {
+      "speaker": "Ava",
+      "en": "Great. I plan to take my phone for photographs. I love taking pictures.",
+      "ru": "Отлично. Я планирую взять телефон для фотографий. Я обожаю фотографировать."
+     }
+    ],
+    [
+     {
+      "speaker": "Jack",
+      "en": "You are an excellent artist. Please start taking pictures of the river early.",
+      "ru": "Ты отличный художник. Пожалуйста, начни снимать реку пораньше."
+     }
+    ],
+    [
+     {
+      "speaker": "Ava",
+      "en": "I will try to get up at six. Do you mind driving? I do not like driving in a crowd.",
+      "ru": "Постараюсь встать в шесть. Ты не против вести машину? Я не люблю ездить, когда много машин."
+     }
+    ],
+    [
+     {
+      "speaker": "Jack",
+      "en": "No problem. I will stop at the gas station on the corner first.",
+      "ru": "Без проблем. Сначала я заеду на заправку на углу."
+     }
+    ],
+    [
+     {
+      "speaker": "Ava",
+      "en": "Good idea. I forgot to buy more paper for the fire.",
+      "ru": "Хорошая идея. Я забыла купить ещё бумаги для костра."
+     }
+    ],
+    [
+     {
+      "speaker": "Jack",
+      "en": "I can help you lift the boxes. We need to leave early in the morning.",
+      "ru": "Я могу помочь тебе поднять коробки. Нам нужно выехать рано утром."
+     }
+    ],
+    [
+     {
+      "speaker": "Ava",
+      "en": "Okay. I keep thinking about the river already. It will be so nice.",
+      "ru": "Хорошо. Я уже всё время думаю о реке. Там будет так здорово."
+     }
+    ],
+    [
+     {
+      "speaker": "Jack",
+      "en": "Me too. I cannot wait to start!",
+      "ru": "Я тоже. Не могу дождаться, когда мы начнём!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "camp",
+     "ru": "лагерь, кемпинг"
+    },
+    {
+     "word": "excellent",
+     "ru": "отличный"
+    },
+    {
+     "word": "crowd",
+     "ru": "толпа"
+    },
+    {
+     "word": "gas",
+     "ru": "бензин"
+    },
+    {
+     "word": "lift",
+     "ru": "поднимать"
+    },
+    {
+     "word": "photographs",
+     "ru": "фотографии"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "Where do Ava and Jack want to go?",
+      "ru": "Куда хотят поехать Ава и Джек?"
+     },
+     "options": [
+      "To a river camp",
+      "To a big city",
+      "To a beach"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "What does Ava love?",
+      "ru": "Что любит Ава?"
+     },
+     "options": [
+      "Cooking",
+      "Driving",
+      "Taking pictures"
+     ],
+     "answer": 2
+    },
+    {
+     "prompt": {
+      "en": "Who will drive?",
+      "ru": "Кто будет за рулём?"
+     },
+     "options": [
+      "Ava",
+      "Jack",
+      "A friend"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "s.a2.level",
+   "unit": null,
+   "level": "A2",
+   "order": 18,
+   "kind": "story",
+   "words": 125,
+   "title": {
+    "en": "The Lost Key",
+    "ru": "Потерянный ключ"
+   },
+   "names": [
+    "Leo",
+    "Mia"
+   ],
+   "paragraphs": [
+    [
+     {
+      "en": "Last Friday, Leo lost his house key.",
+      "ru": "В прошлую пятницу Лео потерял ключ от дома."
+     },
+     {
+      "en": "He looked everywhere, but he did not find it.",
+      "ru": "Он посмотрел везде, но не нашёл его."
+     },
+     {
+      "en": "He has never lost a key before, so he was worried.",
+      "ru": "Он никогда раньше не терял ключ, поэтому он волновался."
+     },
+     {
+      "en": "\"I must call my friend Mia,\" he thought. \"She lives next door.\"",
+      "ru": "«Мне нужно позвонить моей подруге Мии, - подумал он. - Она живёт по соседству»."
+     }
+    ],
+    [
+     {
+      "en": "Mia has a second key that she keeps in a small box.",
+      "ru": "У Мии есть второй ключ, который она хранит в маленькой коробке."
+     },
+     {
+      "en": "She was making dinner when Leo called.",
+      "ru": "Она готовила ужин, когда позвонил Лео."
+     },
+     {
+      "en": "\"Don't worry,\" she said. \"I will come in ten minutes.\"",
+      "ru": "«Не волнуйся, - сказала она. - Я приду через десять минут»."
+     },
+     {
+      "en": "Leo felt much better.",
+      "ru": "Лео стало гораздо спокойнее."
+     }
+    ],
+    [
+     {
+      "en": "When Mia arrived, she gave him the key and some good advice.",
+      "ru": "Когда Мия пришла, она отдала ему ключ и дала хороший совет."
+     },
+     {
+      "en": "\"You should buy a second key and put it in a safe place,\" she said.",
+      "ru": "«Тебе стоит купить второй ключ и положить его в надёжное место», - сказала она."
+     },
+     {
+      "en": "\"If you lose this one too, you will have a problem.\"",
+      "ru": "«Если ты потеряешь и этот, у тебя будут проблемы»."
+     },
+     {
+      "en": "Later, Leo found his old key in his pocket. He laughed and thanked her again.",
+      "ru": "Позже Лео нашёл свой старый ключ в кармане. Он засмеялся и ещё раз поблагодарил её."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "word": "advice",
+     "ru": "совет"
+    },
+    {
+     "word": "everywhere",
+     "ru": "везде"
+    },
+    {
+     "word": "pocket",
+     "ru": "карман"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": {
+      "en": "What did Leo lose?",
+      "ru": "Что потерял Лео?"
+     },
+     "options": [
+      "His phone",
+      "His house key",
+      "His coat"
+     ],
+     "answer": 1
+    },
+    {
+     "prompt": {
+      "en": "Where does Mia keep her second key?",
+      "ru": "Где Мия хранит второй ключ?"
+     },
+     "options": [
+      "In a small box",
+      "In her bag",
+      "In a car"
+     ],
+     "answer": 0
+    },
+    {
+     "prompt": {
+      "en": "Where did Leo find his old key later?",
+      "ru": "Где Лео позже нашёл старый ключ?"
+     },
+     "options": [
+      "At work",
+      "In his pocket",
+      "In the kitchen"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ ]
+}
