@@ -17,12 +17,15 @@ struct RootView: View {
                 let overlayShown = model.overlayShown
                 ZStack {
                     // Kept alive under a session so the sidebar state survives; hidden from
-                    // clicks and VoiceOver while the session covers it.
+                    // clicks, keys and VoiceOver while the session covers it.
                     MainView()
                         // The window buttons stay; the title and the sidebar button go away.
                         .toolbar(removing: overlayShown ? .title : nil)
                         .toolbarBackgroundVisibility(overlayShown ? .hidden : .automatic, for: .windowToolbar)
                         .allowsHitTesting(!overlayShown)
+                        // Hit testing does not cover keyboard shortcuts: without this, Return on
+                        // "Continue" could press "Start walk" underneath and restart the session.
+                        .disabled(overlayShown)
                         .accessibilityHidden(overlayShown)
                     if let session = model.activeSession {
                         SessionView(session: session)

@@ -227,6 +227,71 @@ final class SmokeTests: XCTestCase {
         XCTFail("The practice did not finish.")
     }
 
+    /// The whole flow with the keyboard only (bug of 2026-12-08: the screen under a session still took
+    /// shortcuts, so Return on "Continue" could restart the session and the same exercise came back).
+    @MainActor
+    func testKeyboardOnly() throws {
+        let app = launch(["WORDWALK_DEBUG_EXPOSE_ANSWERS": "1", "WORDWALK_DEBUG_SKIP_PLACEMENT": "1"])
+        XCTAssertTrue(screen("today", in: app).waitForExistence(timeout: 10))
+        let step = app.staticTexts["ui.debug.answer"].firstMatch
+
+        // Path: ⌘Return continues the path. Inside the session the same keys must not reach the
+        // Path screen underneath and start it again.
+        app.typeKey("2", modifierFlags: .command)
+        XCTAssertTrue(screen("path", in: app).waitForExistence(timeout: 5))
+        app.typeKey(.return, modifierFlags: .command)
+        XCTAssertTrue(screen("session", in: app).waitForExistence(timeout: 5))
+        XCTAssertTrue(step.waitForExistence(timeout: 5))
+        let intro = step.value as? String ?? ""
+        XCTAssertTrue(intro.hasPrefix("intro|"), intro)
+        app.typeKey(.return, modifierFlags: [])
+        waitForChange(of: step, from: intro)
+        let question = step.value as? String ?? ""
+        XCTAssertTrue(question.hasPrefix("chooseMeaning|"), question)
+        app.typeKey(.return, modifierFlags: .command)
+        waitForChange(of: step, from: question)
+        XCTAssertEqual(step.value as? String, question, "⌘Return restarted the session")
+        app.typeKey(.escape, modifierFlags: [])
+        XCTAssertTrue(screen("path", in: app).waitForExistence(timeout: 5))
+
+        // Today: Return starts the walk, then every step is answered from the keyboard.
+        app.typeKey("1", modifierFlags: .command)
+        XCTAssertTrue(screen("today", in: app).waitForExistence(timeout: 5))
+        app.typeKey(.return, modifierFlags: [])
+        XCTAssertTrue(screen("session", in: app).waitForExistence(timeout: 5))
+        var intros: Set<String> = []
+        for _ in 0..<300 {
+            XCTAssertTrue(step.waitForExistence(timeout: 5))
+            let label = step.value as? String ?? ""
+            let parts = label.split(separator: "|", maxSplits: 1, omittingEmptySubsequences: false)
+            let kind = String(parts.first ?? "")
+            let answer = parts.count > 1 ? String(parts[1]) : ""
+            switch kind {
+            case "summary":
+                snapshot("keyboard-summary", app)
+                app.typeKey(.return, modifierFlags: [])
+                XCTAssertTrue(screen("today", in: app).waitForExistence(timeout: 5))
+                return
+            case "intro":
+                // A new item is introduced once; a second intro means the session started over.
+                XCTAssertTrue(intros.insert(answer).inserted, "The session started over at \(answer)")
+                app.typeKey(.return, modifierFlags: [])
+            case "feedback":
+                app.typeKey(.return, modifierFlags: [])
+            case "chooseMeaning":
+                app.typeKey(String(answer.dropFirst("option".count)), modifierFlags: [])
+            default:
+                let field = app.textFields["ui.session.answer"].firstMatch
+                XCTAssertTrue(field.waitForExistence(timeout: 5))
+                app.typeKey("9", modifierFlags: [.command, .option])
+                XCTAssertEqual(field.value as? String, answer)
+                app.typeKey(.return, modifierFlags: [])
+            }
+            waitForChange(of: step, from: label)
+        }
+        XCTFail("The session did not finish.")
+    }
+
     @MainActor
     private func finishSession(in app: XCUIApplication, prefix: String = "") {
         let step = app.staticTexts["ui.debug.answer"].firstMatch

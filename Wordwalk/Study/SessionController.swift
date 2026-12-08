@@ -71,11 +71,11 @@ final class SessionController {
     func card(for wordID: String) -> CardState? { model?.learner.memory[wordID] }
 
     /// The current step and its right answer for UI tests: "kind|answer", where the answer is
-    /// an option number or the text to type.
+    /// an option number or the text to type; an intro card gives its item id instead.
     var testAnswer: String {
         guard phase == .question, let exercise else { return phase == .summary ? "summary|" : "feedback|" }
         switch exercise.kind {
-        case .intro: return "intro|"
+        case .intro: return "intro|\(exercise.wordID)"
         case .chooseMeaning: return "chooseMeaning|option\(choice.correct + 1)"
         default: return "\(exercise.kind.rawValue)|\(accepted.first ?? "")"
         }
