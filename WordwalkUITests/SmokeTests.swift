@@ -355,6 +355,11 @@ final class SmokeTests: XCTestCase {
         app.launchEnvironment["WORDWALK_DEBUG_MUTE"] = "1"
         // Every test starts with the default window size, whatever size the app had last time.
         app.launchEnvironment["WORDWALK_DEBUG_FRESH_WINDOW"] = "1"
+        // Other debug options for screenshots come from outside, for example
+        // TEST_RUNNER_WORDWALK_DEBUG_WINDOW_SIZE=1280x800 xcodebuild test …
+        for (key, value) in ProcessInfo.processInfo.environment where key.hasPrefix("WORDWALK_DEBUG_") {
+            app.launchEnvironment[key] = value
+        }
         app.launchArguments += ["-ApplePersistenceIgnoreState", "YES"]
         for (key, value) in environment {
             app.launchEnvironment[key] = value

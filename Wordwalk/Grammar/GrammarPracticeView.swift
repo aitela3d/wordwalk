@@ -9,16 +9,10 @@ struct GrammarPracticeView: View {
     var body: some View {
         VStack(spacing: 0) {
             PracticeTopBar(practice: practice)
-            ScrollView {
-                VStack(spacing: DS.Spacing.xl) {
-                    content
-                }
-                .frame(maxWidth: 640)
-                .padding(.horizontal, DS.Spacing.xxl)
-                .padding(.vertical, DS.Spacing.xxxl)
-                .frame(maxWidth: .infinity)
+            // The summary has its own Biscuit.
+            ExerciseStage(reactions: practice.phase == .summary ? nil : practice.reactions) {
+                content
             }
-            .scrollBounceBehavior(.basedOnSize)
             if DebugLaunchOptions.exposesAnswers {
                 PracticeTestHooks(practice: practice)
             }
@@ -100,8 +94,6 @@ private struct PracticeTopBar: View {
             )
             .font(.callout.monospacedDigit())
             .foregroundStyle(.secondary)
-
-            ExerciseBuddy(reactions: practice.reactions)
         }
         .padding(.horizontal, DS.Spacing.xl)
         .padding(.vertical, DS.Spacing.m)

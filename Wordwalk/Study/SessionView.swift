@@ -10,16 +10,10 @@ struct SessionView: View {
     var body: some View {
         VStack(spacing: 0) {
             SessionTopBar(session: session)
-            ScrollView {
-                VStack(spacing: DS.Spacing.xl) {
-                    content
-                }
-                .frame(maxWidth: 640)
-                .padding(.horizontal, DS.Spacing.xxl)
-                .padding(.vertical, DS.Spacing.xxxl)
-                .frame(maxWidth: .infinity)
+            // The summary has its own Biscuit.
+            ExerciseStage(reactions: session.phase == .summary ? nil : session.reactions) {
+                content
             }
-            .scrollBounceBehavior(.basedOnSize)
             if DebugLaunchOptions.exposesAnswers {
                 TestHooks(session: session)
             }
@@ -109,8 +103,6 @@ private struct SessionTopBar: View {
             Text(verbatim: "\(session.engine.doneCount)/\(session.engine.itemCount)")
                 .font(.callout.monospacedDigit())
                 .foregroundStyle(.secondary)
-
-            ExerciseBuddy(reactions: session.reactions)
         }
         .padding(.horizontal, DS.Spacing.xl)
         .padding(.vertical, DS.Spacing.m)

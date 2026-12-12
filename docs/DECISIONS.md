@@ -372,3 +372,11 @@ plainly that the owner designed Wordwalk (idea, spec, product decisions) and Cla
 links an English "interesting facts" PDF (`docs/wordwalk-facts.pdf`, also attached to the v1.0.0
 release) with the time, cost, code and content numbers. The same framing goes into the social posts.
 The app itself still has no AI and makes no network calls.
+
+**D-049 · A big Biscuit beside the exercise (owner's request, 2026-12-12).** The 48 pt Biscuit in the top
+bar (D-039) was too small to notice. In word sessions and grammar practice he is now up to 360 pt tall
+(about 8 cm on the owner's screen, smaller only in a small window) and stands beside the exercise; the
+pair is centered in the window (`ExerciseStage`). He is beside and not above the exercise, because at
+this size the options or the answer card would not fit under him. He keeps his place between the question
+and the answer and while a long card scrolls; his lines appear over his head. Reactions did not change.
+Tests (unit review, checkpoint, placement) still have no Biscuit during the questions.
