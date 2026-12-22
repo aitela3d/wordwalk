@@ -1,3 +1,4 @@
+import AVFoundation
 import SwiftUI
 import WordwalkKit
 
@@ -50,7 +51,7 @@ struct GeneralSettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var retention = AppSettings().desiredRetention
     @State private var volume = AppSettings().soundVolume
-    @State private var voices: [Speaker.Voice] = []
+    @State private var voices: [SpeechVoice] = []
 
     var body: some View {
         Form {
@@ -105,15 +106,10 @@ struct GeneralSettingsView: View {
             }
 
             Section("settings.section.voice") {
-                Picker(
-                    "settings.voice",
-                    selection: binding(\.voiceIdentifier, .voiceIdentifier) { id in
-                        id.map(JSONValue.string) ?? .null
-                    }
-                ) {
+                Picker("settings.voice", selection: voiceSelection) {
                     Text("settings.voice.automatic").tag(String?.none)
                     ForEach(voices) { voice in
-                        Text(verbatim: voiceTitle(voice)).tag(Optional(voice.id))
+                        Text(verbatim: voice.name).tag(Optional(voice.id))
                     }
                 }
                 Picker("settings.speechRate", selection: binding(\.speechRate, .speechRate) { .string($0.rawValue) }) {
@@ -128,7 +124,13 @@ struct GeneralSettingsView: View {
                             voiceID: model.settings.voiceIdentifier, rate: model.settings.speechRate)
                     }
                 } label: {
-                    Text("settings.voice.tip")
+                    Text("settings.voice.testLabel")
+                }
+                LabeledContent {
+                    VoiceSettingsButton()
+                } label: {
+                    Text("settings.voice.more")
+                    Text("about.voice.path")
                 }
             }
 
@@ -149,18 +151,25 @@ struct GeneralSettingsView: View {
             volume = model.settings.soundVolume
             voices = Speaker.englishVoices()
         }
+        // A voice downloaded in System Settings appears in the list at once.
+        .onReceive(
+            NotificationCenter.default.publisher(for: AVSpeechSynthesizer.availableVoicesDidChangeNotification)
+                .receive(on: DispatchQueue.main)
+        ) { _ in
+            voices = Speaker.englishVoices()
+        }
     }
 
     private func commitRetention() {
         model.update(.desiredRetention, to: .double((retention * 100).rounded() / 100))
     }
 
-    private func voiceTitle(_ voice: Speaker.Voice) -> String {
-        switch voice.quality {
-        case .premium: "\(voice.name) — Premium"
-        case .enhanced: "\(voice.name) — Enhanced"
-        default: voice.name
-        }
+    /// A stored voice that is no longer offered shows as "Best installed", which is what is heard.
+    private var voiceSelection: Binding<String?> {
+        Binding(
+            get: { voices.first { $0.id == model.settings.voiceIdentifier }?.id },
+            set: { model.update(.voiceIdentifier, to: $0.map(JSONValue.string) ?? .null) }
+        )
     }
 
     /// A binding that shows the current setting and records a change event when the user edits it.
@@ -171,6 +180,20 @@ struct GeneralSettingsView: View {
             get: { model.settings[keyPath: keyPath] },
             set: { model.update(key, to: encode($0)) }
         )
+    }
+}
+
+/// Opens the macOS page where voices are downloaded (a local system link, not a network call).
+struct VoiceSettingsButton: View {
+    private static let page = URL(
+        string: "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?SpokenContent")
+
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        Button("settings.voice.openSystem") {
+            if let page = Self.page { openURL(page) }
+        }
     }
 }
 

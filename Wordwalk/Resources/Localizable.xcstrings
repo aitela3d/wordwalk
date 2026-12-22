@@ -160,13 +160,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Download a Premium or Enhanced US English voice, then pick it in Settings → Voice."
+            "value" : "Download a Premium US English voice. Wordwalk then uses the best voice by itself."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скачай голос Premium или Enhanced для английского (США), а потом выбери его в настройках голоса."
+            "value" : "Скачай голос высшего качества (Premium) для английского (США). Wordwalk сам начнёт говорить лучшим голосом."
           }
         }
       }
@@ -177,13 +177,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "System Settings → Accessibility → Spoken Content → System Voice → Manage Voices"
+            "value" : "Accessibility → Read & Speak → the ⓘ button next to System voice → English → Voice → Ava or Zoe (Premium)"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Системные настройки → Универсальный доступ → Устный контент → Голос системы → Управление голосами"
+            "value" : "Универсальный доступ → Чтение вслух → кнопка ⓘ у «Голос системы» → Английский → Голос → Ava или Zoe (высшее качество)"
           }
         }
       }
@@ -6990,6 +6990,40 @@
         }
       }
     },
+    "settings.voice.more" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get a better voice"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачать голос получше"
+          }
+        }
+      }
+    },
+    "settings.voice.openSystem" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open macOS Settings"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть настройки macOS"
+          }
+        }
+      }
+    },
     "settings.voice.test" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -7007,19 +7041,19 @@
         }
       }
     },
-    "settings.voice.tip" : {
+    "settings.voice.testLabel" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Premium and Enhanced voices sound more natural. See About for how to get them."
+            "value" : "Try the voice"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Голоса Premium и Enhanced звучат естественнее. Как их скачать — в разделе «О программе»."
+            "value" : "Проверить голос"
           }
         }
       }

@@ -380,3 +380,11 @@ pair is centered in the window (`ExerciseStage`). He is beside and not above the
 this size the options or the answer card would not fit under him. He keeps his place between the question
 and the answer and while a long card scrolls; his lines appear over his head. Reactions did not change.
 Tests (unit review, checkpoint, placement) still have no Biscuit during the questions.
+
+**D-050 · Only natural voices, and a way to get better ones (owner's report, 2026-12-22).** With no
+downloaded voice, "Best installed" sorted equal voices by name and picked Albert, a macOS joke voice.
+`SpeechVoice` in WordwalkKit now ranks the voices: joke and old robotic ones (`com.apple.speech.synthesis.voice.*`,
+`com.apple.eloquence.*`) are never offered, a stored choice of one falls back to the best voice, and a
+poorer copy of the same voice is hidden. macOS 26 renamed Spoken Content to Read & Speak, so the old
+path in About led nowhere; Settings and About now show the right path and a button that opens the page.
+The list updates by itself after a download. The owner's Mac has Ava and Zoe (Premium).

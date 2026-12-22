@@ -407,7 +407,7 @@ All exercises work offline. Active recall is preferred, and the list is in order
 ## 14. Audio & sound
 - **Voice:** TTS through `AVSpeechSynthesizer`, en-US only.
   - Settings: a voice picker (installed en-US voices, recommending a Premium or Enhanced one) and a speed (normal, or slow at about 0.75).
-  - About explains how to download a better voice: System Settings → Accessibility → Spoken Content → System Voice → Manage Voices.
+  - About explains how to download a better voice: System Settings → Accessibility → Read & Speak → ⓘ next to System voice → English → Voice.
 - **UI sounds:** 4 short, soft, premium sounds, generated once by a script and bundled.
   - Only for: correct, wrong, unit complete, chest.
   - A toggle and a volume setting.

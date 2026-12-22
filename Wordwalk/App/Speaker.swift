@@ -5,21 +5,16 @@ import WordwalkKit
 final class Speaker {
     private let synthesizer = AVSpeechSynthesizer()
 
-    struct Voice: Identifiable, Hashable {
-        var id: String
-        var name: String
-        var quality: AVSpeechSynthesisVoiceQuality
-    }
-
-    /// Installed en-US voices, best quality first.
-    static func englishVoices() -> [Voice] {
-        AVSpeechSynthesisVoice.speechVoices()
-            .filter { $0.language == "en-US" }
-            .map { Voice(id: $0.identifier, name: $0.name, quality: $0.quality) }
-            .sorted { lhs, rhs in
-                lhs.quality.rawValue == rhs.quality.rawValue
-                    ? lhs.name < rhs.name : lhs.quality.rawValue > rhs.quality.rawValue
-            }
+    /// Installed en-US voices worth offering, best first.
+    static func englishVoices() -> [SpeechVoice] {
+        SpeechVoice.ranked(
+            AVSpeechSynthesisVoice.speechVoices()
+                .filter { $0.language == "en-US" }
+                .map { voice in
+                    SpeechVoice(
+                        id: voice.identifier, name: voice.name,
+                        quality: SpeechVoice.Quality(rawValue: voice.quality.rawValue) ?? .standard)
+                })
     }
 
     func speak(_ text: String, voiceID: String?, rate: SpeechRate) {
@@ -35,11 +30,8 @@ final class Speaker {
     }
 
     static func voice(for identifier: String?) -> AVSpeechSynthesisVoice? {
-        if let identifier, let chosen = AVSpeechSynthesisVoice(identifier: identifier) {
-            return chosen
-        }
-        if let best = englishVoices().first {
-            return AVSpeechSynthesisVoice(identifier: best.id)
+        if let voice = SpeechVoice.pick(identifier, from: englishVoices()) {
+            return AVSpeechSynthesisVoice(identifier: voice.id)
         }
         return AVSpeechSynthesisVoice(language: "en-US")
     }

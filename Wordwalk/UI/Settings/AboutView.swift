@@ -50,6 +50,7 @@ struct AboutView: View {
                     .font(.callout.monospaced())
                     .foregroundStyle(.secondary)
                     .textSelection(.enabled)
+                VoiceSettingsButton()
             }
 
             Section("about.section.privacy") {
