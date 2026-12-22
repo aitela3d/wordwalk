@@ -5,6 +5,7 @@ import WordwalkKit
 struct SettingsView: View {
     enum Tab: String, CaseIterable, Identifiable {
         case general
+        case phone
         case backup
         case about
 
@@ -13,6 +14,7 @@ struct SettingsView: View {
         var title: LocalizedStringKey {
             switch self {
             case .general: "settings.tab.general"
+            case .phone: "settings.tab.phone"
             case .backup: "settings.tab.backup"
             case .about: "settings.tab.about"
             }
@@ -30,13 +32,14 @@ struct SettingsView: View {
             }
             .pickerStyle(.segmented)
             .labelsHidden()
-            .frame(maxWidth: 420)
+            .frame(maxWidth: 480)
             .padding(.top, DS.Spacing.l)
             .padding(.bottom, DS.Spacing.xs)
 
             Group {
                 switch tab {
                 case .general: GeneralSettingsView()
+                case .phone: PhoneSettingsView()
                 case .backup: BackupSettingsView()
                 case .about: AboutView()
                 }

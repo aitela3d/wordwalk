@@ -68,8 +68,9 @@ public enum SessionPlanner {
                 reviews.append((id, due, card.stability, word.rank))
             }
         }
-        reviews.sort { ($0.due, $0.stability, $0.rank) < ($1.due, $1.stability, $1.rank) }
-        continuing.sort { $0.rank < $1.rank }
+        // The id settles ties: a word and a contraction can share a rank, and a dictionary has no order of its own.
+        reviews.sort { ($0.due, $0.stability, $0.rank, $0.id) < ($1.due, $1.stability, $1.rank, $1.id) }
+        continuing.sort { ($0.rank, $0.item.wordID) < ($1.rank, $1.item.wordID) }
         let reviewItems = reviews.map { PlannedItem(wordID: $0.id, stage: .review) }
         let continuingItems = continuing.map(\.item)
 

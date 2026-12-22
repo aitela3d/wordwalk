@@ -18,6 +18,11 @@ public enum DataLocation {
         directory.appendingPathComponent("wordwalk.sqlite")
     }
 
+    /// Notes about the exchange with the phone (D-051). Losing them is harmless.
+    public static func syncDirectory(in directory: URL) -> URL {
+        directory.appendingPathComponent("Sync", isDirectory: true)
+    }
+
     public static func backupsDirectory(in directory: URL) -> URL {
         directory.appendingPathComponent("Backups", isDirectory: true)
     }

@@ -1,0 +1,11 @@
+.contents { display: contents }
+.map { position: relative; display: flex; flex-direction: column; gap: 2px } .map::before { content: ""; position: absolute; left: 32px; top: 24px; bottom: 24px; width: 2px; background: var(--stroke-strong) }
+.node { position: relative; display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 7px 10px; border-radius: var(--r-l); color: var(--text); width: 100% } .node:active { background: var(--surface2) } .node > .icon { color: var(--text3) } .node .strong { line-height: 1.3; display: block }
+.node.now { background: var(--surface); box-shadow: 0 0 0 1.5px var(--accent) }
+.mark-box { position: relative; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--surface2); box-shadow: 0 0 0 4px var(--bg); flex: none; color: var(--text) } .node.now .mark-box { box-shadow: none } .mark-box .ring { position: absolute; inset: 1px } .mark-box .ring circle { stroke-width: 3 } .mark-box.square { border-radius: 13px }
+.node.done .mark-box { background: var(--good); color: var(--on-accent) } .node.locked { color: var(--text2) } .node.locked .mark-box { color: var(--text3) }
+.node.chest { min-height: 48px; font-size: 15px; color: var(--text2) } .node.chest .mark-box { width: 32px; height: 32px; margin: 0 6px; color: var(--text3) } .node.chest.ready { color: var(--accent-text); font-weight: 600 } .node.chest.ready .mark-box { background: var(--accent); color: var(--on-accent) }
+.chest-card { padding-top: 6px } .big-gift { color: var(--text3); display: grid; place-items: center }
+.step { display: flex; gap: 12px } .step .muted { margin-top: 2px } .step-n { width: 28px; height: 28px; border-radius: 50%; background: var(--surface2); display: grid; place-items: center; font: 650 15px var(--round); flex: none } .step-n.done { background: var(--good); color: var(--on-accent) }
+.chips { gap: 6px } .mini { display: inline-flex; align-items: center; min-height: 32px; padding: 0 11px; border-radius: 16px; background: var(--surface2); color: var(--text2); font-size: 14.5px } .mini.on { background: var(--good-soft); color: var(--text) } .mini:active { background: var(--stroke-strong) }
+.good { color: var(--good) }

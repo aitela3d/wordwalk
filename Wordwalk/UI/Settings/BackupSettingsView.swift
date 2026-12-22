@@ -85,7 +85,11 @@ struct BackupSettingsView: View {
             }
             Button("common.cancel", role: .cancel) {}
         } message: { url in
-            Text("backup.restore.confirmMessage \(url.lastPathComponent)")
+            if model.phone.isOn {
+                Text("backup.restore.confirmMessage.sync \(url.lastPathComponent)")
+            } else {
+                Text("backup.restore.confirmMessage \(url.lastPathComponent)")
+            }
         }
     }
 }
@@ -115,6 +119,7 @@ private struct BackupRow: View {
         case .manual: "backup.kind.manual"
         case .beforeRestore: "backup.kind.beforeRestore"
         case .beforeImport: "backup.kind.beforeImport"
+        case .beforeSync: "backup.kind.beforeSync"
         }
     }
 }

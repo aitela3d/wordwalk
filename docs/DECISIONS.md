@@ -388,3 +388,38 @@ downloaded voice, "Best installed" sorted equal voices by name and picked Albert
 poorer copy of the same voice is hidden. macOS 26 renamed Spoken Content to Read & Speak, so the old
 path in About led nowhere; Settings and About now show the right path and a button that opens the page.
 The list updates by itself after a download. The owner's Mac has Ava and Zoe (Premium).
+
+**D-051 · Phone version and sync through a private GitHub repository (owner's request, 2026-12-22).** The
+owner asked for Wordwalk on the phone "exactly like Latent": an installable web app and free sync through
+GitHub. This replaces "Mac only" and "no network at all" (SPEC §2, §3, §19; CLAUDE.md rule 1).
+- *Phone version:* `web/` (Vite + React + TypeScript, the versions Latent uses, pinned exactly), published to
+  GitHub Pages from the branch `gh-pages`. A native iPhone app would need a paid Apple account or a new
+  install every 7 days. It works offline after the first visit. The content is the same `content/` folder, the
+  texts come from the String Catalog, and the study rules are a TypeScript port of WordwalkKit; fixtures made
+  by the Swift code (`scripts/make_fixtures.sh`) prove that both count the same.
+- *Sync:* off until the owner pastes a key; without it the app makes no network calls, as before. The only
+  address is `api.github.com`, the only repository is the owner's private `wordwalk-data`; a public one is
+  refused. The key lives in the Mac keychain and in the phone's browser storage, never in backups or exports.
+- *Format:* the event log is already append-only with unique ids and derived state does not depend on the
+  order of merging (SPEC §15), so sync is a union of events. Files are
+  `devices/<device of the events>/<Monday, UTC>.json`; a week keeps uploads small and the file count low.
+  After reading, a device always knows at least what the file holds, so it writes a file only when it has more
+  events of that device and week than the file does. No event can be lost, also after a restore or an import.
+- *Shared:* everything that is an event, and the study settings (new items, goal, retention). The look, the
+  language, the voice and the sounds of the phone stay on the phone.
+- *Mac only:* shadowing (Safari would send the voice to Apple's servers), CSV import, SQLite backups.
+- *When:* at launch, on returning to the app, 60 s after the last change, 1.5 s after a session or a test, on
+  leaving, on quitting (the Mac waits up to 5 s) and every 5 minutes while open. Failures are repeated with
+  growing pauses, up to 30 minutes. Without the internet nothing is shown as an error.
+- *Safety:* the Mac makes a backup before sync is turned on. A file is written only over the version that was
+  read, so a simultaneous write by the other device makes this one read again. A file of a newer format stops
+  the exchange instead of being guessed at.
+- *Restoring an old backup* with sync on brings the newer events back from GitHub, because they still exist
+  there. To really go back, turn sync off first. The restore screen says so.
+- *Tests:* `scripts/check.sh` runs the phone version's types, unit tests, build and browser tests as well.
+  `scripts/e2e_sync.sh` lets the real Mac code and the real phone app exchange progress through a local server
+  that behaves like GitHub.
+- *One copy of the app:* `scripts/clean_builds.sh` removes the copies that builds leave in `build/`, so macOS
+  shows only the installed one.
+- *A fix found on the way:* reviews with the same due day, stability and rank (a word and a contraction can
+  share a rank) came in a random order that changed from run to run. The id now settles ties on both sides.

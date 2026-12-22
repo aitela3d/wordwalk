@@ -46,6 +46,17 @@ struct SessionPlannerTests {
         #expect(plan.allSatisfy { $0.stage == .review })
     }
 
+    /// A word and a contraction can share a rank; without a rule for that the order changed from run to run.
+    @Test func equallyUrgentReviewsAlwaysComeInTheSameOrder() throws {
+        let words = (1...12).map { testWord("tie\($0)", rank: 7, ru: russianName($0)) }
+        let ids = words.map(\.id).sorted()
+        let events = try ids.reversed().map { try reviewEvent($0, .good, day: 10) }
+        let plan = SessionPlanner.plan(
+            mode: .reviewsOnly, library: ContentLibrary(words: words), state: LearnerState(replaying: events),
+            today: 200, settings: settings)
+        #expect(plan.map(\.wordID) == ids)
+    }
+
     @Test func learnNewUsesTheChosenBand() {
         let big = testLibrary(count: 400)
         let plan = SessionPlanner.plan(

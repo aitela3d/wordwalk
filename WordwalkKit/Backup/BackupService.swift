@@ -10,6 +10,8 @@ public enum BackupKind: String, Sendable, CaseIterable {
     case beforeRestore = "before-restore"
     /// Made automatically right before an import merges new events.
     case beforeImport = "before-import"
+    /// Made automatically right before sync with the phone is turned on.
+    case beforeSync = "before-sync"
 }
 
 public struct BackupInfo: Sendable, Hashable, Identifiable {

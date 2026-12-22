@@ -47,6 +47,22 @@ enum DebugLaunchOptions {
         static let opensAddMyWord = environment["WORDWALK_DEBUG_ADD_MY_WORD"] == "1"
         /// Start a walk session at launch.
         static let startsWalk = environment["WORDWALK_DEBUG_WALK"] == "1"
+        /// Checks of sync with the phone: a local server that behaves like GitHub (web/e2e/hub-server.ts).
+        static let gitHub: GitHubClient? = environment["WORDWALK_DEBUG_GITHUB"].map { address in
+            GitHubClient { request in
+                var local = request
+                local.url = request.url.flatMap {
+                    URL(string: $0.absoluteString.replacingOccurrences(of: "https://api.github.com", with: address))
+                }
+                let (data, response) = try await URLSession.shared.data(for: local)
+                guard let http = response as? HTTPURLResponse else { throw URLError(.badServerResponse) }
+                return (data, http)
+            }
+        }
+        /// The made-up key for that server, kept in memory: test runs never touch the Keychain.
+        static let gitHubKeys: SyncKeyStore? = environment["WORDWALK_DEBUG_GITHUB_KEY"].map { key in
+            SyncKeyStore(read: { key }, save: { _ in true }, delete: {})
+        }
         /// Override the theme: "light", "dark" or "system".
         static let appearance = environment["WORDWALK_DEBUG_APPEARANCE"].flatMap(AppAppearance.init(rawValue:))
         /// UI tests: open the window at its default size and do not remember its frame.
@@ -79,6 +95,8 @@ enum DebugLaunchOptions {
         static let shadowHeard: String? = nil
         static let opensAddMyWord = false
         static let startsWalk = false
+        static let gitHub: GitHubClient? = nil
+        static let gitHubKeys: SyncKeyStore? = nil
         static let appearance: AppAppearance? = nil
     #endif
 }

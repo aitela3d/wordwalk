@@ -57,6 +57,9 @@ final class AppModel {
     /// Where the learner is on the Path (derived from the learner state).
     var pathProgress: PathProgress { PathProgress(plan: pathPlan, library: library, state: learner) }
 
+    /// Sync with the phone (D-051); off until the owner pastes a key.
+    let phone = PhoneSync()
+
     @ObservationIgnored let speaker = Speaker()
     @ObservationIgnored private let sounds = SoundPlayer()
     @ObservationIgnored private var celebrationCount = 0
@@ -66,6 +69,8 @@ final class AppModel {
     @ObservationIgnored private var dataDirectory: URL?
     @ObservationIgnored private var hasStarted = false
     @ObservationIgnored private var lastWrite: Task<Void, Never>?
+    /// Grows with every recorded event, so a slow replay can tell that it missed one.
+    @ObservationIgnored private var recordedCount = 0
     @ObservationIgnored private let logger = Logger(subsystem: "app.wordwalk", category: "model")
 
     private static let secondaryFolderDefaultsKey = "secondaryBackupFolderPath"
@@ -122,7 +127,8 @@ final class AppModel {
             settings = try await opened.loadSettings()
             database = opened
             eventFactory = EventFactory(device: device)
-            backupService = BackupService(database: opened, directory: DataLocation.backupsDirectory(in: directory))
+            let backups = BackupService(database: opened, directory: DataLocation.backupsDirectory(in: directory))
+            backupService = backups
             await loadContent()
             try await replayLearner()
             applyDebugLaunchOptions()
@@ -130,6 +136,11 @@ final class AppModel {
             unlockAchievements()
             offerPlacementIfNeeded()
             await runDailyBackup()
+            // Last, so the daily backup is made before anything arrives from the phone.
+            await phone.start(
+                database: opened, backups: backups, folder: DataLocation.syncDirectory(in: directory),
+                beforeSync: { [weak self] in await self?.waitForPendingWrites() },
+                onNewEvents: { [weak self] in await self?.takeInNewEvents() })
         } catch {
             logger.error("Opening the database failed: \(String(describing: error), privacy: .public)")
             loadState = .failed(String(describing: error))
@@ -160,6 +171,7 @@ final class AppModel {
         guard isReady else { return }
         today = StudyDay.number(for: Date())
         Task { await runDailyBackup() }
+        phone.becameActive()
     }
 
     // MARK: - Learning
@@ -475,6 +487,7 @@ final class AppModel {
         do {
             let events = try payloads.map { try factory.make(type: type, payload: $0) }
             eventFactory = factory
+            recordedCount += events.count
             for event in events {
                 learner.apply(event)
             }
@@ -486,6 +499,7 @@ final class AppModel {
                 await previous?.value
                 do {
                     try await database.append(events)
+                    self.phone.noteLocalChange()
                 } catch {
                     self.logger.error("Saving events failed: \(String(describing: error), privacy: .public)")
                     self.show(error: error)
@@ -551,6 +565,7 @@ final class AppModel {
         isBusy = true
         defer { isBusy = false }
         await waitForPendingWrites()
+        await phone.prepareForRestore()
         do {
             _ = try await Task.detached(priority: .userInitiated) {
                 try backupService.restore(from: url)
@@ -560,6 +575,7 @@ final class AppModel {
         } catch {
             show(error: error)
         }
+        await phone.dataWasReplaced()
         await refreshBackups()
     }
 
@@ -650,6 +666,7 @@ final class AppModel {
                 return try await database.importData(data)
             }.value
             try await reloadDerivedState()
+            phone.noteLocalChange()
             notice = Notice(
                 style: .success,
                 text: "notice.importDone \(result.added) \(result.alreadyPresent)")
@@ -671,6 +688,27 @@ final class AppModel {
         guard let database else { return }
         settings = try await database.loadSettings()
         try await replayLearner()
+        unlockAchievements()
+    }
+
+    /// Answers given on the phone arrived: everything derived is computed again from the log. An answer given here
+    /// in the meantime is not lost: the replay is repeated with it.
+    private func takeInNewEvents() async {
+        guard let database else { return }
+        while true {
+            let before = recordedCount
+            await waitForPendingWrites()
+            guard let events = try? await database.allEvents() else { return }
+            let (state, newSettings) = await Task.detached(priority: .userInitiated) {
+                (LearnerState(replaying: events), AppSettings.replay(events))
+            }.value
+            guard before == recordedCount else { continue }
+            learner = state
+            settings = newSettings
+            break
+        }
+        today = StudyDay.number(for: Date())
+        await refreshLibrary()
         unlockAchievements()
     }
 

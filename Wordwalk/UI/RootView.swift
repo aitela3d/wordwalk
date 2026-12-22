@@ -52,6 +52,9 @@ struct RootView: View {
             }
         }
         .overlay(alignment: .bottom) { NoticeOverlay() }
+        .onChange(of: model.overlayShown) { _, isShown in
+            if !isShown { model.phone.syncSoon() }
+        }
         .sheet(isPresented: $model.showsShortcuts) { ShortcutsView() }
     }
 }

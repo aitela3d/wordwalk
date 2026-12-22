@@ -36,4 +36,7 @@ ditto "$APP" "$DEST"
 # Register with Launch Services so Launchpad and Spotlight pick up the new copy.
 /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$DEST" || true
 
+# Only the installed copy stays on this Mac (D-051).
+scripts/clean_builds.sh
+
 echo "Installed $(defaults read "$DEST/Contents/Info" CFBundleShortVersionString) to $DEST"

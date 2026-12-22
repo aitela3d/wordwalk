@@ -12,3 +12,9 @@ data/raw/
 # macOS
 .DS_Store
 data/build/
+
+# Phone version (web/)
+web/node_modules/
+web/dist/
+web/generated/
+web/test-results/

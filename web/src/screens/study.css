@@ -1,0 +1,29 @@
+/* The study screens fill the part of the screen above the keyboard. */
+.study { position: fixed; left: 0; right: 0; top: var(--vvo, 0px); height: var(--vvh, 100%); display: flex; flex-direction: column; background: var(--bg); padding-top: var(--safe-t) }
+.study-bar { display: flex; align-items: center; gap: 10px; padding: 4px 16px 4px 6px; flex: none; width: 100%; max-width: 680px; margin: 0 auto } .study-bar .grow { display: flex; flex-direction: column; gap: 5px } .study-bar .progress { background: var(--surface2) }
+.study-body { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; -webkit-overflow-scrolling: touch }
+.study-inner { min-height: 100%; max-width: 560px; margin: 0 auto; padding: 8px 16px 20px; display: flex; flex-direction: column; gap: 16px } .study-inner > * { flex: none; min-width: 0 } .study-inner > .biscuit { align-self: center }
+.study-foot { flex: none; display: flex; gap: 10px; width: 100%; max-width: 560px; margin: 0 auto; padding: 10px 16px calc(12px + var(--safe-b)); background: var(--bg) } .study-foot .btn { flex: 1 1 0; min-width: 0; padding: 0 8px; white-space: normal; line-height: 1.15; text-align: center } .study-foot .btn.primary { flex-grow: 1.35 }
+[data-kb] .study { padding-top: max(var(--safe-t) - var(--vvo, 0px), 0px) } [data-kb] .study-foot { padding-bottom: 8px; padding-top: 6px } [data-kb] .study-inner { gap: 10px; padding: 0 16px 8px; justify-content: center }
+.middle { margin: auto 0; display: flex; flex-direction: column; gap: 26px }
+
+/* His place keeps its height whatever he does. */
+.buddy { height: clamp(150px, 29vh, 250px); display: flex; align-items: center; justify-content: center; gap: 4px } .buddy .biscuit { height: 100%; margin: 0 -9% 0 -5%; max-width: none } .buddy .bubble { flex: 0 1 auto; max-width: 180px; min-width: 104px; font-size: 15.5px; padding: 10px 13px; animation: pop .22s cubic-bezier(.2, .8, .3, 1.2) }
+.buddy.small { height: clamp(120px, 19vh, 170px) } [data-kb] .buddy { height: clamp(72px, var(--vvh) * .235, 140px) }
+@keyframes pop { from { opacity: 0; transform: scale(.9) } }
+
+.ask { text-align: center; color: var(--text2); font-weight: 600 } .ask.accent { color: var(--accent-text) }
+.lemma { font: 700 30px/1.15 var(--round); letter-spacing: -.01em; overflow-wrap: anywhere } .lemma.huge { font-size: 42px } .center-row { justify-content: center } [data-kb] .lemma { font-size: 26px }
+.sentence { font-size: 20px; line-height: 1.4; font-weight: 550; text-wrap: balance }
+.options { display: flex; flex-direction: column; gap: 9px } .option { display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 9px 15px; border-radius: 14px; background: var(--surface); border: 1px solid var(--stroke); font-size: 17px; line-height: 1.3; transition: background .14s, border-color .14s, opacity .14s; width: 100% } .option:disabled { opacity: 1 } .option:active:not(:disabled) { background: var(--surface2) }
+.option.right { background: var(--good-soft); border-color: var(--good) } .option.right .icon { color: var(--good) } .option.wrong { background: var(--bad-soft); border-color: var(--bad) } .option.wrong .icon { color: var(--bad) } .option.dim { opacity: .5 } .option.on { border-color: var(--accent-text); background: var(--tint) }
+.pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 9px } .pairs .option { min-height: 62px; font-size: 16px; padding: 8px 12px; overflow-wrap: anywhere } .pairs .option.right { opacity: .55 }
+.answer-form { display: block } .answer { display: block; width: 100%; min-height: 58px; padding: 12px 14px; text-align: center; font: 600 22px/1.3 var(--round); background: var(--surface); border: 1.5px solid var(--stroke-strong); border-radius: 16px; resize: none; caret-color: var(--accent-text); appearance: none } .answer.long { font-size: 18px; min-height: 58px; field-sizing: content } .answer:focus { outline: none; border-color: var(--accent-text) } .answer::placeholder { color: var(--text3); opacity: 1; font-weight: 500 }
+[data-kb] .answer { min-height: 52px; padding: 9px 14px } [data-kb] .answer.long { min-height: 52px }
+.note { display: flex; gap: 8px; align-items: center; justify-content: center; color: var(--warn); font-weight: 550 }
+.listen { align-self: center; width: 104px; height: 104px; border-radius: 50%; background: var(--tint); color: var(--accent-text); display: grid; place-items: center } .listen:active { transform: scale(.96) } [data-kb] .listen { width: 76px; height: 76px } [data-kb] .listen .icon { width: 34px !important; height: 34px !important }
+.verdict { display: flex; gap: 12px; padding: 14px; border-radius: var(--r-l); align-items: flex-start } .verdict.good { background: var(--good-soft); color: var(--good) } .verdict.bad { background: var(--bad-soft); color: var(--bad) } .verdict .strong:first-child { font-size: 18px; line-height: 28px } .ink { color: var(--text) } .ink.muted { color: var(--text2) }
+.diff { color: var(--text); font: 500 19px/1.4 var(--mono); overflow-wrap: anywhere } .diff del { color: var(--bad); text-decoration-thickness: 2px } .diff ins { color: var(--good); text-underline-offset: 3px }
+.mark { display: flex; align-items: center; gap: 8px } .mark.good > .icon { color: var(--good) } .mark.bad > .icon { color: var(--bad) } .mark s { color: var(--text2) }
+.tiles-row { justify-content: center } .tiles-row .tag { min-height: 44px; font-size: 17px } .tag.used { opacity: .35 }
+.band { width: 78px } .share { width: 44px; text-align: right }

@@ -1,9 +1,9 @@
-# Wordwalk — Product Specification v1.1 (native macOS)
+# Wordwalk — Product Specification v1.2 (native macOS, with a phone version)
 
 **Wordwalk** is a personal, non-commercial app. The owner is a native Russian speaker whose English is about A1–A2. The mascot is **Biscuit (Бисквит)**, a corgi. A study session is called a **"walk"**: a dog needs a walk every day, and so do your words.
 
 ## 1. Goal
-The app is free and fully offline. It takes one learner from A1 to a **confident B2** in American English over months or years. Typical study time is 20–30 minutes a day, anywhere from 10 to 120 minutes.
+The app is free and works offline. It takes one learner from A1 to a **confident B2** in American English over months or years. Typical study time is 20–30 minutes a day, anywhere from 10 to 120 minutes.
 
 The owner wants English in order to:
 - understand foreign videos, news and texts;
@@ -20,12 +20,12 @@ The app's core is built from four parts:
 Light gamification and the corgi mascot sit on top of that core.
 
 ## 2. Non-negotiable principles
-1. **Zero runtime cost and no network.** No AI or API calls, no backend, no accounts, no analytics, no ads, no subscriptions. Everything ships inside the app.
+1. **Zero runtime cost and no network.** No AI calls, no backend of ours, no accounts, no analytics, no ads, no subscriptions. Everything ships inside the app. The only exception is sync with the phone, which is off until the owner turns it on (§21).
 2. **Reliability like a calculator.** No data loss, no crashes. A few features done perfectly beat many features done roughly.
 3. **Effectiveness first, game second.** The method rests on active recall, spaced repetition (FSRS), words in context and comprehensible reading. Gamification wraps the learning and never replaces it.
 4. **One click to study.** No artificial limits, no hearts or lives, no punishment for mistakes, no interstitial screens.
 5. **Minimal, premium, native macOS look.** The dark theme comes first. The interface language is Russian or English (a toggle).
-6. **Mac only.** The app is native and keyboard-first.
+6. **The Mac comes first.** The Mac app is native and keyboard-first. The phone version (§21) is its companion with the same content and the same rules.
 
 ## 3. Platform & distribution
 - **App:** a native macOS app in SwiftUI for Apple silicon. Deployment target: macOS 26.0.
@@ -41,6 +41,7 @@ Light gamification and the corgi mascot sit on top of that core.
 - **Scheduling:** **FSRS**. Use the Swift package from open-spaced-repetition if it is current and maintained. Otherwise port the current FSRS from ts-fsrs and verify the port against its reference test vectors.
 - **Audio:** `AVSpeechSynthesizer` for TTS and `AVAudioPlayer` for UI sounds.
 - **Speech:** the Speech framework, on-device recognition only. Use `SpeechAnalyzer`/`SpeechTranscriber` if available, otherwise `SFSpeechRecognizer` with `requiresOnDeviceRecognition`.
+- **Phone version:** TypeScript, React and Vite as an installable web app; Vitest and Playwright (WebKit) for tests (§21).
 - **Tests:** Swift Testing for unit tests, XCUITest for one smoke test.
 - **Formatting:** `swift format`.
 - **Localization:** a String Catalog (ru, en).
@@ -438,7 +439,7 @@ All exercises work offline. Active recall is preferred, and the list is in order
 - **Strings:** all copy exists in Russian and English.
 
 ## 17. Quality gates
-Every commit passes: the build with no warnings in our code, the unit tests, `swift format lint` and the content validator.
+Every commit passes: the build with no warnings in our code, the unit tests, `swift format lint`, the content validator and the checks of the phone version.
 
 **Unit tests must cover:**
 - FSRS integration and the grade mapping;
@@ -484,9 +485,9 @@ These phases are the build order of v1.0, not separate products.
 8. **Hardening:** full QA, performance, offline checks, the light theme, About and credits.
 
 ## 19. Out of scope
-- AI chat or any network API;
-- accounts or servers;
-- iPhone, Android or web versions;
+- AI chat or any network API other than the sync of §21;
+- accounts or servers of our own;
+- a native iPhone or Android app;
 - notifications or reminders;
 - leagues or social features;
 - hearts or lives;
@@ -503,3 +504,21 @@ These phases are the build order of v1.0, not separate products.
 - Tatoeba sentences, CC BY 2.0 FR.
 
 List everything in `CREDITS.md` and on the About screen.
+
+## 21. Phone version and sync
+Added on the owner's request on 2026-12-22 (D-051).
+
+**Phone version.** An installable web app (`web/`) on GitHub Pages, opened from the iPhone Home Screen. After the first visit it works offline. It has the same content, study rules, awards and texts as the Mac app. Tabs: **Today · Path · Words · Reading · More** (Grammar, Stats, Profile, Settings).
+- Biscuit stays big during exercises. Above the keyboard he shrinks, so that the question, the answer field and the buttons are all visible.
+- Only on the Mac: shadowing with the microphone, CSV import and SQLite backups.
+- The export file is the same on both.
+
+**Sync.**
+- Off until the owner pastes a key on both devices. Without it neither version sends anything.
+- The only address is `api.github.com`, the only repository is his private `wordwalk-data`. A public repository is refused.
+- The key lives in the macOS Keychain and in the browser storage of the phone. It never gets into backups, exports, logs or addresses.
+- What syncs: every event (§15) and the study settings. The look, the language, the voice and the sounds stay on each device.
+- The result does not depend on the order of the exchange, and nothing is ever lost: not after a restored backup, not after an import, not when both devices write at once.
+- A copy of the data is made before sync is turned on.
+- When: at launch, on returning to the app, a minute after the last change, right after a session, on closing, and every 5 minutes while open.
+- When sync needs the owner (an expired key), both versions show it outside the settings too.

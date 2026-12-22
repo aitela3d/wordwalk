@@ -41,13 +41,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sounds: made by the app itself. Speech and listening: macOS voices and on-device recognition."
+            "value" : "Sounds: made by the app itself. Speech: macOS voices (on the phone, the phone’s own voices). Listening: on-device recognition on the Mac."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Звуки сделаны самим приложением. Озвучка и распознавание речи — встроенные средства macOS, прямо на Mac."
+            "value" : "Звуки сделаны самим приложением. Озвучка — голоса macOS (на телефоне — голоса телефона). Распознавание речи — встроенное в macOS, прямо на Mac."
           }
         }
       }
@@ -58,13 +58,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wordwalk never connects to the internet. All your data stays on this Mac."
+            "value" : "Your data stays on this Mac. Wordwalk goes online only if you turn on sync with the phone: then your progress goes to your own private GitHub repository and nowhere else."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wordwalk не подключается к интернету. Все данные хранятся только на этом Mac."
+            "value" : "Все данные хранятся на этом Mac. Wordwalk выходит в интернет, только если ты сам включишь синхронизацию с телефоном: тогда прогресс уходит в твоё закрытое хранилище на GitHub и больше никуда."
           }
         }
       }
@@ -126,13 +126,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A personal English trainer. Free and fully offline."
+            "value" : "A personal English trainer. Free, works offline."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Личный тренажёр английского. Бесплатно и без интернета."
+            "value" : "Личный тренажёр английского. Бесплатный, работает без интернета."
           }
         }
       }
@@ -1225,6 +1225,23 @@
         }
       }
     },
+    "backup.kind.beforeSync" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before turning on sync"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перед включением синхронизации"
+          }
+        }
+      }
+    },
     "backup.kind.daily" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1340,6 +1357,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Текущие данные заменятся копией «%@». Перед этим они сохранятся отдельной копией, так что это можно отменить."
+          }
+        }
+      }
+    },
+    "backup.restore.confirmMessage.sync %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your current data will be replaced with “%@”. It is saved as a separate backup first. Sync with the phone is on, so newer progress will come right back from GitHub. To stay on the old copy, turn sync off first on the Phone tab."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущие данные заменятся копией «%@». Перед этим они сохранятся отдельной копией. Синхронизация с телефоном включена, поэтому более новый прогресс сразу вернётся с GitHub. Чтобы остаться на старой копии, сначала выключи синхронизацию во вкладке «Телефон»."
           }
         }
       }
@@ -4251,6 +4285,57 @@
         }
       }
     },
+    "phone.install" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Point the iPhone camera at the code and open the page in Safari. Tap Share (in the menu next to the address), then “Add to Home Screen”. After that Wordwalk opens like an app and works offline."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наведи камеру iPhone на код и открой страницу в Safari. Нажми «Поделиться» (в меню рядом с адресом), потом «Добавить на экран „Домой“». Дальше Wordwalk открывается как приложение и работает без интернета."
+          }
+        }
+      }
+    },
+    "phone.qr" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR code with the address of the phone version"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR-код с адресом версии для телефона"
+          }
+        }
+      }
+    },
+    "phone.section.app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wordwalk on the iPhone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wordwalk на iPhone"
+          }
+        }
+      }
+    },
     "placement.body" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -6956,6 +7041,23 @@
         }
       }
     },
+    "settings.tab.phone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Телефон"
+          }
+        }
+      }
+    },
     "settings.voice" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -8380,6 +8482,567 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Опыт за 14 дней"
+          }
+        }
+      }
+    },
+    "sync.about" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your progress on the Mac and the phone becomes one through your private wordwalk-data repository on GitHub. It is free."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прогресс на Mac и телефоне станет общим через твоё закрытое хранилище wordwalk-data на GitHub. Это бесплатно."
+          }
+        }
+      }
+    },
+    "sync.attention" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync has stopped: see Settings → Phone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизация остановилась: Настройки → Телефон"
+          }
+        }
+      }
+    },
+    "sync.busy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncing…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизирую…"
+          }
+        }
+      }
+    },
+    "sync.checking" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверяю…"
+          }
+        }
+      }
+    },
+    "sync.connect" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключить"
+          }
+        }
+      }
+    },
+    "sync.connected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key works, sync is on"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ подошёл, синхронизация включена"
+          }
+        }
+      }
+    },
+    "sync.create" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a key on GitHub…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать ключ на GitHub…"
+          }
+        }
+      }
+    },
+    "sync.error.access" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key lacks a permission. It needs Contents: Read and write."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключу не хватает прав. Нужно право Contents: Read and write."
+          }
+        }
+      }
+    },
+    "sync.error.conflict" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both devices were writing at once. Wordwalk will try again by itself."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оба устройства писали одновременно. Wordwalk повторит сам чуть позже."
+          }
+        }
+      }
+    },
+    "sync.error.connecting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key could not be checked right now. Try again a little later."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас не получилось проверить ключ. Попробуй ещё раз чуть позже."
+          }
+        }
+      }
+    },
+    "sync.error.isPublic" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wordwalk-data is public. Make it private so that only you see your progress."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хранилище wordwalk-data открыто для всех. Сделай его закрытым (Private), чтобы прогресс видел только ты."
+          }
+        }
+      }
+    },
+    "sync.error.limit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub asks to wait. Wordwalk will try again by itself."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub просит подождать. Wordwalk повторит сам чуть позже."
+          }
+        }
+      }
+    },
+    "sync.error.newer" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The phone has a newer Wordwalk. Update the app on this Mac."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На телефоне более новая версия Wordwalk. Обнови приложение на этом Mac."
+          }
+        }
+      }
+    },
+    "sync.error.noRepo" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is valid but can’t see wordwalk-data. Check that it is selected in the key’s settings."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ верный, но хранилища wordwalk-data он не видит. Проверь, что оно выбрано в настройках ключа."
+          }
+        }
+      }
+    },
+    "sync.error.offline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet. Everything is saved here and will be sent later."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет интернета. Всё сохранено здесь и отправится потом."
+          }
+        }
+      }
+    },
+    "sync.error.server" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub didn’t answer properly. Wordwalk will try again by itself."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub не ответил как надо. Wordwalk повторит сам чуть позже."
+          }
+        }
+      }
+    },
+    "sync.error.storage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key or the data could not be saved on this Mac. Check the free space."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не получилось сохранить ключ или данные на этом Mac. Проверь свободное место."
+          }
+        }
+      }
+    },
+    "sync.error.token" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub didn’t accept the key: it is wrong or has expired. Create a new one and paste it here. Your progress is safe."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub не принял ключ: он неверный или срок истёк. Создай новый и вставь его сюда. Прогресс цел."
+          }
+        }
+      }
+    },
+    "sync.justNow" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "just now"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "только что"
+          }
+        }
+      }
+    },
+    "sync.key" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub key"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ GitHub"
+          }
+        }
+      }
+    },
+    "sync.last %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last synced %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последний раз: %@"
+          }
+        }
+      }
+    },
+    "sync.never" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not synced yet"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё не синхронизировано"
+          }
+        }
+      }
+    },
+    "sync.now" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync now"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизировать"
+          }
+        }
+      }
+    },
+    "sync.off" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn off"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить"
+          }
+        }
+      }
+    },
+    "sync.off.confirmMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key is removed from this Mac. Your progress stays here, on the phone and in the repository."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ключ удалится с этого Mac. Прогресс останется и здесь, и на телефоне, и в хранилище."
+          }
+        }
+      }
+    },
+    "sync.off.confirmTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn off sync on this Mac?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить синхронизацию на этом Mac?"
+          }
+        }
+      }
+    },
+    "sync.privacy" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without a key Wordwalk never goes online. With a key it talks only to GitHub and only about your progress. The key is kept in the macOS Keychain."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без ключа Wordwalk не выходит в интернет. С ключом он обращается только к GitHub и передаёт только твой прогресс. Ключ хранится в «Связке ключей» macOS."
+          }
+        }
+      }
+    },
+    "sync.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync with the phone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизация с телефоном"
+          }
+        }
+      }
+    },
+    "sync.state" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синхронизация"
+          }
+        }
+      }
+    },
+    "sync.step1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Create a key"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Создай ключ"
+          }
+        }
+      }
+    },
+    "sync.step1.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On the page that opens choose “Only select repositories” → wordwalk-data, then press Generate token and copy the key."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На открывшейся странице выбери «Only select repositories» → wordwalk-data, нажми «Generate token» и скопируй ключ."
+          }
+        }
+      }
+    },
+    "sync.step2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Paste it here"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Вставь его сюда"
+          }
+        }
+      }
+    },
+    "sync.step2.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "And the same key on the phone: More → Settings."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "И этот же ключ на телефоне: Ещё → Настройки."
           }
         }
       }

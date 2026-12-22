@@ -24,7 +24,7 @@ NAMESPACES = {
     "about", "backup", "common", "error", "failure", "mascot", "menu", "notice", "panel",
     "section", "settings", "shortcuts", "soon", "today", "session", "placement", "words", "word", "stats",
     "pos", "tag", "category", "register", "grammar", "quiz", "path", "accent", "reading", "achievement",
-    "profile", "shadowing",
+    "profile", "shadowing", "phone", "sync",
 }
 ACHIEVEMENTS = ROOT / "WordwalkKit" / "Gamification" / "Achievements.swift"
 MASCOT_LINES = APP_SOURCES / "UI" / "Mascot" / "MascotLines.swift"

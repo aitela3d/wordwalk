@@ -46,6 +46,14 @@ private struct SidebarFooterButton: View {
                     .frame(width: 24)
                 Text(item.title).lineLimit(1)
                 Spacer(minLength: 0)
+                // A stopped sync must not stay unnoticed until somebody looks into the settings.
+                if item == .settings, model.phone.status.needsOwner {
+                    Image(systemName: "exclamationmark.circle.fill")
+                        .foregroundStyle(DS.Palette.danger)
+                        .padding(.trailing, DS.Spacing.s)
+                        .accessibilityLabel(Text("sync.attention"))
+                        .help(Text("sync.attention"))
+                }
             }
             .padding(.leading, DS.Spacing.s)
             .padding(.vertical, DS.Spacing.s)

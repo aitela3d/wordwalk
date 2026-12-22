@@ -37,12 +37,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         model.applicationDidBecomeActive()
     }
 
+    func applicationDidResignActive(_ notification: Notification) {
+        model.phone.resignedActive()
+    }
+
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool { true }
 
-    /// Lets every recorded event reach the disk before the app quits.
+    /// Lets every recorded event reach the disk, and the phone if sync is on, before the app quits.
     func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
         Task {
             await model.waitForPendingWrites()
+            await model.phone.finish()
             sender.reply(toApplicationShouldTerminate: true)
         }
         return .terminateLater

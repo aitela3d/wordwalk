@@ -39,3 +39,4 @@ hdiutil verify "$OUT/Wordwalk.dmg" -quiet
 VERSION=$(defaults read "$PWD/$APP/Contents/Info" CFBundleShortVersionString)
 echo "Wordwalk $VERSION → $OUT/Wordwalk.dmg"
 shasum -a 256 "$OUT/Wordwalk.dmg"
+scripts/clean_builds.sh

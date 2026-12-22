@@ -19,8 +19,8 @@ Wordwalk is a personal, non-commercial app. Every source is listed here and on t
 ## Sound and speech
 - UI sounds (correct, wrong, unit done, chest) are synthesized by `scripts/make_sounds.py` during
   development and ship as WAV files. No third-party audio.
-- Pronunciation uses the voices built into macOS; shadowing uses Apple's on-device speech recognition.
-  Nothing is downloaded or sent anywhere.
+- Pronunciation uses the voices built into macOS and, in the phone version, into the phone; shadowing
+  (Mac only) uses Apple's on-device speech recognition. Nothing is downloaded or sent anywhere.
 
 ## Code
 - **FSRS-6** spaced-repetition algorithm and its default parameters — Open Spaced Repetition
@@ -28,6 +28,8 @@ Wordwalk is a personal, non-commercial app. Every source is listed here and on t
   Ported to Swift in `WordwalkKit/Learning/FSRS.swift`.
 - **GRDB.swift** 7.12.1 — © Gwendal Roué. [github.com/groue/GRDB.swift](https://github.com/groue/GRDB.swift).
   License: MIT.
+- **Phone version** (`web/`): React and React DOM, © Meta Platforms, Inc. and affiliates (MIT), and
+  Workbox, © Google LLC (MIT). Their license texts are in `web/public/licenses.txt`.
 
 ## Licenses
 - **Code** — MIT, see [LICENSE](LICENSE).
