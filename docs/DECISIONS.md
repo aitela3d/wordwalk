@@ -423,3 +423,7 @@ GitHub. This replaces "Mac only" and "no network at all" (SPEC §2, §3, §19; C
   shows only the installed one.
 - *A fix found on the way:* reviews with the same due day, stability and rank (a word and a contraction can
   share a rank) came in a random order that changed from run to run. The id now settles ties on both sides.
+
+**D-052 · No local paths in the downloadable app (2026-12-22).** The debug symbols in the released binaries named
+the source files on the build Mac, and with them its user account. `scripts/release.sh` now strips the debug
+symbols, maps the remaining paths to the repository root, and stops if a local path is still inside.

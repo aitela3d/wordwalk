@@ -17,6 +17,8 @@ echo "==> Building Release (ad-hoc signed)"
 if ! xcodebuild -project Wordwalk.xcodeproj -scheme Wordwalk -configuration Release \
     -destination 'platform=macOS,arch=arm64' -derivedDataPath "$DERIVED" \
     CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= PROVISIONING_PROFILE_SPECIFIER= \
+    DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES STRIP_STYLE=debugging COPY_PHASE_STRIP=YES \
+    "OTHER_SWIFT_FLAGS=\$(inherited) -file-prefix-map $PWD=." \
     build > "$LOG_DIR/release-dmg.log" 2>&1; then
     grep -E "error:" "$LOG_DIR/release-dmg.log" | head -20 || true
     echo "Release build FAILED. Full log: $LOG_DIR/release-dmg.log"
@@ -25,6 +27,13 @@ fi
 
 APP="$DERIVED/Build/Products/Release/Wordwalk.app"
 codesign --verify --deep --strict "$APP"
+
+# Debug symbols name the files on this Mac, and with them the user of this Mac. Nothing of that may leave.
+if grep -raqF -e "$(id -un)" -e "/Users/" "$APP"; then
+    echo "Stopped: the app contains paths of this Mac:"
+    grep -raolF -e "$(id -un)" -e "/Users/" "$APP"
+    exit 1
+fi
 
 echo "==> Packaging"
 STAGE=$(mktemp -d)
