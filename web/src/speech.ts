@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { isIOS } from './platform'
 import { getPrefs } from './prefs'
 
 /** The voices of the phone itself: nothing is sent anywhere. */
@@ -31,7 +32,12 @@ if (typeof document !== 'undefined') document.addEventListener('visibilitychange
 export const useVoices = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), () => voices)
 
 export const canSpeak = () => { if (!voices.length) read(); return voices.length > 0 }
-const chosen = () => { const id = getPrefs().voice; const v = voices.find((x) => x.id === id) ?? voices[0]; return v && synth?.getVoices().find((x) => x.voiceURI === v.id) }
+/**
+ * Safari hides downloaded voices from web pages, but an utterance without a voice is spoken by the one chosen in the
+ * settings of the iPhone, and that can be a downloaded one (D-053). So on the iPhone no voice is ever named.
+ */
+export const systemVoice = isIOS
+const chosen = () => { if (systemVoice()) return undefined; const id = getPrefs().voice; const v = voices.find((x) => x.id === id) ?? voices[0]; return v && synth?.getVoices().find((x) => x.voiceURI === v.id) }
 
 function utterance(text: string) {
   const u = new SpeechSynthesisUtterance(text)

@@ -5,11 +5,11 @@ import { isoDate, today } from '../core/day'
 import { GOALS, NEW_ITEMS } from '../core/settings'
 import { exportJson, parseImport, saveFile } from '../data/transfer'
 import { useI18n } from '../i18n'
-import { isIOS, isInstalled } from '../platform'
+import { isInstalled } from '../platform'
 import { ACCENTS, setPrefs, usePrefs } from '../prefs'
 import { useOffline, useUpdate } from '../pwa'
 import { play } from '../sound'
-import { speak, useVoices } from '../speech'
+import { speak, systemVoice, useVoices } from '../speech'
 import { log, useLearner } from '../store'
 import { sync, syncNow, useSync } from '../sync'
 import { PASSING } from '../sync/engine'
@@ -60,11 +60,12 @@ function VoiceGroup() {
   return (
     <Group title={t('settings.section.voice')}>
       {voices.length > 0 ? <>
-        <Row tall label={t('settings.voice')}><select className="field" aria-label={t('settings.voice')} value={voices.some((v) => v.id === p.voice) ? p.voice! : ''} onChange={(e) => { setPrefs({ voice: e.target.value || null }); speak('A few words a day is the trick.') }}><option value="">{t('voice.auto')}</option>{voices.map((v) => <option key={v.id} value={v.id}>{v.name}{v.quality === 3 ? ' (Premium)' : v.quality === 2 ? ' (Enhanced)' : ''}</option>)}</select></Row>
+        {systemVoice() ? <Row label={t('settings.voice')} note={t('voice.system')} />
+          : <Row tall label={t('settings.voice')}><select className="field" aria-label={t('settings.voice')} value={voices.some((v) => v.id === p.voice) ? p.voice! : ''} onChange={(e) => { setPrefs({ voice: e.target.value || null }); speak('A few words a day is the trick.') }}><option value="">{t('voice.auto')}</option>{voices.map((v) => <option key={v.id} value={v.id}>{v.name}{v.quality === 3 ? ' (Premium)' : v.quality === 2 ? ' (Enhanced)' : ''}</option>)}</select></Row>}
         <Row tall label={t('settings.speechRate')}><Seg label={t('settings.speechRate')} value={p.slow} onChange={(slow) => { setPrefs({ slow }); speak('A few words a day is the trick.') }} options={[{ value: false, label: t('settings.speechRate.normal') }, { value: true, label: t('settings.speechRate.slow') }]} /></Row>
         <Row label={t('settings.voice.testLabel')}><Btn size="sm" icon="sound" onClick={() => speak('A few words a day is the trick.')}>{t('settings.voice.test')}</Btn></Row>
       </> : <Row label={t('voice.none')} />}
-      {isIOS() && (voices[0]?.quality ?? 1) < 2 && <div className="li"><p className="muted small">{t('voice.better')}</p></div>}
+      {systemVoice() && <div className="li"><p className="muted small">{t('voice.better')}</p></div>}
       <Row label={t('settings.sounds')}><Switch label={t('settings.sounds')} value={p.sounds} onChange={(sounds) => { setPrefs({ sounds }); play('correct') }} /></Row>
     </Group>
   )

@@ -427,3 +427,10 @@ GitHub. This replaces "Mac only" and "no network at all" (SPEC §2, §3, §19; C
 **D-052 · No local paths in the downloadable app (2026-12-22).** The debug symbols in the released binaries named
 the source files on the build Mac, and with them its user account. `scripts/release.sh` now strips the debug
 symbols, maps the remaining paths to the repository root, and stops if a local path is still inside.
+
+**D-053 · The iPhone speaks with the voice chosen in its settings (2026-12-23).** Safari lists only the built-in
+voices to web pages, so a downloaded Enhanced or Premium voice never appears in Wordwalk's own list, and naming a
+voice always meant the plain Samantha. An utterance without a voice is spoken by the voice chosen for English in
+Settings → Accessibility → Spoken Content → Voices. So the phone version names no voice on the iPhone, shows no list
+there, and explains where to choose. Other browsers keep the list. The owner chose this over audio recorded in
+advance (Ava in the private repository, or a free model) and over a native iPhone app.

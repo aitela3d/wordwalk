@@ -78,7 +78,8 @@ export const WEB = {
   'keyErr.passing': ['Сейчас не получилось проверить ключ. Попробуй ещё раз чуть позже.', 'The key could not be checked right now. Try again a little later.'],
 
   'voice.none': ['На телефоне нет английского голоса, поэтому слова пока без звука.', 'This phone has no English voice, so words are silent for now.'],
-  'voice.better': ['Голос звучит плохо? Скачай хороший: Настройки iPhone → Универсальный доступ → Устный контент → Голоса → Английский. Подойдут голоса с пометкой «улучшенный» или «премиум».', 'Does the voice sound poor? Download a better one: iPhone Settings → Accessibility → Spoken Content → Voices → English. Pick one marked Enhanced or Premium.'],
+  'voice.system': ['Тот, что выбран в настройках iPhone', 'The one chosen in the iPhone settings'],
+  'voice.better': ['Чтобы голос звучал живее, открой Настройки iPhone → Универсальный доступ → Устный контент → Голоса → Английский, скачай американский голос с пометкой «улучшенный» или «премиум» и выбери его. Если «Голосов» не видно, включи там «Проговаривание». Голос не сменился? Закрой Wordwalk и открой снова.', 'For a more natural voice open iPhone Settings → Accessibility → Spoken Content → Voices → English, download a US voice marked Enhanced or Premium and select it. If you don’t see Voices, turn on Speak Selection there. Still the old voice? Close Wordwalk and open it again.'],
   'voice.auto': ['Лучший из установленных', 'Best installed'],
 
   'data.title': ['Прогресс', 'Progress'],

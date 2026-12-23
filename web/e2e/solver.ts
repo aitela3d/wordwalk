@@ -8,13 +8,16 @@ export const fakeVoice = (page: Page) => page.addInitScript(() => {
   const voice = { voiceURI: 'com.apple.voice.compact.en-US.Samantha', name: 'Samantha', lang: 'en-US', localService: true, default: true }
   class Utterance { text: string; voice = null; lang = ''; rate = 1; onstart: (() => void) | null = null; onend: (() => void) | null = null; onboundary: ((e: object) => void) | null = null; constructor(t: string) { this.text = t } }
   const said: string[] = []
+  const voices: (string | null)[] = []
   let queue: Utterance[] = []
   let timer = 0
   const next = () => { const u = queue[0]; if (!u) return; u.onstart?.(); u.onboundary?.({ name: 'word', charIndex: 0 }); timer = window.setTimeout(() => { queue.shift(); u.onend?.(); next() }, 400) }
-  const synth = { speaking: false, pending: false, getVoices: () => [voice], speak: (u: Utterance) => { said.push(u.text); queue.push(u); if (queue.length === 1) next() }, cancel: () => { queue = []; clearTimeout(timer) }, resume() {}, pause() {}, addEventListener() {} }
-  Object.assign(window, { SpeechSynthesisUtterance: Utterance, __said: said })
+  const synth = { speaking: false, pending: false, getVoices: () => [voice], speak: (u: Utterance) => { said.push(u.text); voices.push((u.voice as { name: string } | null)?.name ?? null); queue.push(u); if (queue.length === 1) next() }, cancel: () => { queue = []; clearTimeout(timer) }, resume() {}, pause() {}, addEventListener() {} }
+  Object.assign(window, { SpeechSynthesisUtterance: Utterance, __said: said, __voices: voices })
   Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true })
 })
+/** The voice named for every phrase, null when the choice is left to the phone. */
+export const namedVoices = (page: Page) => page.evaluate(() => (window as unknown as { __voices: (string | null)[] }).__voices)
 export const said = (page: Page) => page.evaluate(() => (window as unknown as { __said: string[] }).__said)
 
 const fixes = new Map(library.grammar.flatMap((t) => t.exercises.map((e) => [e.type === 'fix' ? e.wrong : e.prompt.replaceAll(GAP, BLANK), e] as const)))

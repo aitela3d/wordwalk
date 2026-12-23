@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 import { fits, history, load, open } from './helpers'
-import { fakeVoice, said } from './solver'
+import { fakeVoice, namedVoices, said } from './solver'
 
 test.beforeEach(({ page }) => fakeVoice(page))
 
@@ -91,6 +91,17 @@ test('settings: study settings, language and theme stay after a restart; a copy 
   await page.getByRole('button', { name: 'Erase', exact: true }).click()
   await page.goto('./#/today')
   await expect(page.getByText('Hi! I’m Biscuit.')).toBeVisible()
+})
+
+test('the iPhone speaks with the voice chosen in its own settings', async ({ page }) => {
+  // An older version could remember a voice by name: it must not win.
+  await open(page, 'settings', { voice: 'com.apple.voice.compact.en-US.Samantha' })
+  await expect(page.getByText('Тот, что выбран в настройках iPhone')).toBeVisible()
+  await page.getByRole('button', { name: 'Прослушать' }).click()
+  await page.goto('./#/word/w.dog')
+  await page.locator('.speak.big').click()
+  expect(await said(page)).toHaveLength(2)
+  expect(await namedVoices(page)).toEqual([null, null])
 })
 
 test('no language mix and no missing text on any page', async ({ page }) => {
