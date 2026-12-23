@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/aitela3d/wordwalk/releases/latest/download/Wordwalk.dmg"><img alt="Download Wordwalk for Mac" src="https://img.shields.io/badge/Download-Wordwalk%20for%20Mac-2EA043?style=for-the-badge&logo=apple&logoColor=white"></a><br>
-  <sub>Free · 12 MB · macOS 26+ on Apple silicon · <a href="#install">first launch steps</a></sub>
+  <sub>Free · 11 MB · macOS 26+ on Apple silicon · <a href="#install">first launch steps</a></sub>
 </p>
 
 <p align="center">
@@ -84,6 +84,9 @@ stories, path and awards, made for one hand and a phone screen.
 
 - **Install it:** open the link in Safari on the iPhone, tap **Share → Add to Home Screen**. On
   Android, choose **Install app** in the browser menu. It then opens like an app and works offline.
+- **A more natural voice on the iPhone:** open **Settings → Accessibility → Spoken Content → Voices →
+  English**, download a US voice marked *Enhanced* or *Premium* and select it. Wordwalk speaks with
+  the voice chosen there.
 - **Only on the Mac:** shadowing with the microphone, importing words from a file, and daily backups.
 
 Without sync, progress stays in the browser of the phone. iOS may clear the storage of a page that
@@ -142,8 +145,9 @@ All content ships inside the app as static JSON. Nothing is generated or downloa
   on sync.
 - The Mac keeps the key in the Keychain. The phone keeps it in the browser's storage, so give the key
   access to `wordwalk-data` only. It never gets into exports or backups.
-- Pronunciation uses the voices built into macOS. Shadowing uses Apple's **on-device** speech
-  recognition. The microphone is requested only when you first open a speaking exercise.
+- Pronunciation uses the system voices of the Mac or the phone. Shadowing (Mac only) uses Apple's
+  **on-device** speech recognition. The microphone is requested only when you first open a speaking
+  exercise.
 - Your progress is an append-only event log in
   `~/Library/Application Support/Wordwalk/wordwalk.sqlite`. Everything else (card states, XP,
   streaks, stats) is derived from it and can always be rebuilt.
@@ -202,7 +206,7 @@ Wordwalk/            SwiftUI app: screens, study sessions, reader, audio, design
 WordwalkKit/         Pure Swift core: FSRS-6, event log, derived state, path, answer checking, sync
 WordwalkKitTests/    144 unit tests (Swift Testing)
 WordwalkUITests/     6 UI smoke tests (XCUITest)
-web/                 Phone version: 44 unit tests (Vitest), 21 browser tests (Playwright, WebKit)
+web/                 Phone version: 44 unit tests (Vitest), 22 browser tests (Playwright, WebKit)
 content/             Bundled learning content (JSON)
 scripts/             Content pipeline (Python standard library), checks, install
 docs/DECISIONS.md    The log of every design decision
